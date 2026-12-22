@@ -2,6 +2,8 @@
 
 Le hub 3D du Discord Supreme City : connecte ton compte Discord et entre dans la ville.
 
+**Site du jeu : https://botsupremecity.github.io/supreme-city-jeu/**
+
 ## Télécharger et installer (Windows 10 / 11, 64 bits)
 
 1. **[Télécharger Supreme City](https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe)**

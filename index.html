@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supreme City — le hub 3D du Discord</title>
+<meta name="description" content="Supreme City : le hub 3D du Discord. Connecte ton compte Discord, entre dans la ville, joue au casino et aux autres univers. Téléchargement gratuit pour Windows.">
+<link rel="icon" href="favicon.ico">
+<style>
+@font-face { font-family: "Rajdhani"; src: url("fonts/Rajdhani-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Rajdhani"; src: url("fonts/Rajdhani-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Rajdhani"; src: url("fonts/Rajdhani-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  --gold: #fbd24e;
+  --gold-soft: rgba(251, 210, 78, .38);
+  --gold-faint: rgba(251, 210, 78, .14);
+  --cyan: #8ef0ff;
+  --ink: #0b0a12;
+  --bg: #08070d;
+  --panel: rgba(34, 33, 44, .82);
+  --text: #f0f0f5;
+  --muted: #a3a3b2;
+  --discord: #5865f2;
+  --cut: 26px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Rajdhani", "Segoe UI", system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.wrap { width: min(1180px, 100% - 48px); margin-inline: auto; }
+
+/* --- Briques : coins coupés, liserés ------------------------------------ */
+.cut {
+  position: relative;
+  clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+}
+.kicker {
+  font-weight: 700; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted);
+}
+.kicker.cyan { color: var(--cyan); }
+h1, h2, h3 { font-weight: 700; text-transform: uppercase; letter-spacing: .09em; margin: 0; text-wrap: balance; }
+.blocks { display: inline-flex; gap: 5px; vertical-align: middle; }
+.blocks i { display: block; height: 6px; background: var(--cyan); }
+.blocks i:nth-child(1) { width: 26px; }
+.blocks i:nth-child(2) { width: 12px; opacity: .7; }
+.blocks i:nth-child(3) { width: 6px; opacity: .4; }
+
+.btn {
+  --c: 13px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 17px 38px;
+  font: inherit; font-weight: 700; font-size: 21px; letter-spacing: .08em; text-transform: uppercase; text-decoration: none;
+  color: var(--ink); background: var(--gold);
+  border: 0; cursor: pointer;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%);
+  transition: background .18s ease, transform .18s ease;
+}
+.btn:hover, .btn:focus-visible { background: #fff0b0; transform: translateY(-2px); }
+.btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+.btn svg { width: 22px; height: 22px; flex: none; }
+.btn.small { padding: 11px 24px; font-size: 16px; }
+.btn.discord { background: var(--discord); color: #fff; font-size: 17px; padding: 13px 28px; }
+.btn.discord:hover, .btn.discord:focus-visible { background: #7480ff; }
+.actions { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+
+/* --- En-tête ------------------------------------------------------------- */
+header.top {
+  position: absolute; inset: 0 0 auto 0; z-index: 3;
+  padding: 22px 0;
+}
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: .2em; font-size: 15px; text-decoration: none; }
+.brand img { width: 34px; height: 34px; }
+
+/* --- Hero ---------------------------------------------------------------- */
+.hero {
+  position: relative; isolation: isolate;
+  min-height: min(100svh, 900px);
+  display: grid; align-items: center;
+  padding: 130px 0 90px;
+  overflow: hidden;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -2;
+  background: url("img/ville.jpg") center 30% / cover no-repeat;
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(8,7,13,.72) 0%, rgba(8,7,13,.30) 34%, rgba(8,7,13,.62) 72%, var(--bg) 100%),
+    repeating-linear-gradient(180deg, rgba(255,235,180,.035) 0 1px, transparent 1px 4px);
+}
+.hero-card {
+  width: min(760px, 100%);
+  margin-inline: auto;
+  text-align: center;
+  position: relative;
+}
+.hero-card .frame {
+  --cut: 34px;
+  background: var(--panel);
+  padding: 46px clamp(22px, 6vw, 64px) 30px;
+  backdrop-filter: blur(3px);
+}
+/* liseré doré qui suit les coins coupés */
+.hero-card .edge {
+  position: absolute; inset: 0; pointer-events: none;
+  --cut: 34px;
+  background: var(--gold);
+  opacity: .6;
+  clip-path: polygon(
+    var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut), var(--cut) 0,
+    calc(var(--cut) + .7px) 1.5px, 1.5px calc(var(--cut) + .7px), 1.5px calc(100% - 1.5px),
+    calc(100% - var(--cut) - .7px) calc(100% - 1.5px), calc(100% - 1.5px) calc(100% - var(--cut) - .7px), calc(100% - 1.5px) 1.5px, calc(var(--cut) + .7px) 1.5px);
+}
+/* repères d'angle */
+.hero-card::before, .hero-card::after {
+  content: ""; position: absolute; width: 26px; height: 26px; border: 2px solid var(--gold);
+}
+.hero-card::before { top: -10px; right: -10px; border-left: 0; border-bottom: 0; }
+.hero-card::after { bottom: -10px; left: -10px; border-right: 0; border-top: 0; }
+
+.hero h1 {
+  font-size: clamp(44px, 9.2vw, 92px);
+  line-height: 1;
+  color: var(--gold);
+  margin: 14px 0 22px;
+  letter-spacing: .1em;
+}
+.hero .rule { height: 1px; background: var(--gold-soft); margin: 0 0 22px; }
+.hero p.lead { font-size: clamp(18px, 2.4vw, 22px); margin: 0 auto 30px; max-width: 30em; text-wrap: pretty; }
+.meta { margin-top: 16px; font-size: 15px; color: var(--muted); letter-spacing: .04em; }
+.meta b { color: var(--text); font-weight: 600; }
+.tech {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--gold-faint);
+  font-size: 11px; font-weight: 700; letter-spacing: .16em; color: rgba(163,163,178,.75); text-transform: uppercase;
+}
+
+/* --- Sections ------------------------------------------------------------ */
+section { padding: 84px 0; }
+.sec-head { border-top: 1px solid rgba(142,240,255,.5); padding-top: 16px; margin-bottom: 34px; }
+.sec-head h2 { font-size: clamp(26px, 4vw, 38px); color: var(--gold); margin-top: 6px; }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.feature { background: var(--panel); padding: 0 0 22px; --cut: 20px; }
+.feature img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-bottom: 1px solid var(--gold-soft); }
+.feature h3 { font-size: 21px; color: var(--gold); margin: 20px 24px 6px; }
+.feature p { margin: 0 24px; color: var(--muted); text-wrap: pretty; }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: step; list-style: none; padding: 0; margin: 0; }
+.steps li { background: var(--panel); padding: 24px 26px 26px; --cut: 20px; counter-increment: step; }
+.steps li::before {
+  content: "0" counter(step);
+  display: block; font-weight: 700; font-size: 34px; letter-spacing: .08em; color: var(--cyan); margin-bottom: 6px;
+}
+.steps h3 { font-size: 20px; color: var(--text); margin-bottom: 6px; }
+.steps p { margin: 0; color: var(--muted); text-wrap: pretty; }
+.note {
+  margin-top: 26px; padding: 18px 22px; border-left: 3px solid var(--gold); background: rgba(251,210,78,.06);
+  color: var(--text); max-width: 62em;
+}
+.note b { color: var(--gold); font-weight: 600; }
+
+.specs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--gold-faint); }
+.specs div { padding: 18px 20px 4px 0; border-bottom: 1px solid var(--gold-faint); }
+.specs dt { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.specs dd { margin: 4px 0 14px; font-weight: 600; font-size: 20px; }
+
+.cta { text-align: center; padding-top: 30px; }
+.cta h2 { font-size: clamp(28px, 5vw, 46px); color: var(--gold); margin-bottom: 26px; }
+
+footer { border-top: 1px solid var(--gold-faint); padding: 26px 0 40px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; letter-spacing: .06em; }
+
+@media (max-width: 860px) {
+  .features, .steps { grid-template-columns: 1fr; }
+  .specs { grid-template-columns: 1fr 1fr; }
+  section { padding: 60px 0; }
+  header.top .btn { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/logo.png" alt="">SUPREME CITY</a>
+    <a class="btn small" href="https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe">Télécharger</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="edge cut"></div>
+        <div class="frame cut">
+          <div class="kicker cyan">Hub officiel du Discord</div>
+          <div class="blocks" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h1>Supreme City</h1>
+          <div class="rule"></div>
+          <p class="lead">Une ville néon en 3D où ton personnage est relié à ton compte Discord. Entre, balade-toi, joue.</p>
+          <div class="actions">
+            <a class="btn" id="download" href="https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>
+              Télécharger pour Windows
+            </a>
+            <a class="btn discord" href="https://discord.gg/XZPCJpAkCF" target="_blank" rel="noopener noreferrer">Rejoindre le Discord</a>
+          </div>
+          <div class="meta">Gratuit · <b id="version">Version 0.1.0</b> · environ 330 Mo · Windows 10 / 11</div>
+          <div class="tech" aria-hidden="true"><span>SC//HUB.NET · Accès citoyen</span><span>Auth Discord</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Dans le jeu</div>
+        <h2>Ta ville, ton compte, tes jeux</h2>
+      </div>
+      <div class="features">
+        <article class="feature cut">
+          <img src="img/connexion.jpg" alt="Écran de connexion du jeu avec le bouton Se connecter avec Discord" loading="lazy">
+          <h3>Connexion Discord</h3>
+          <p>Un clic pour te connecter avec ton compte Discord. Le jeu s'en souvient : tu entres directement les fois suivantes.</p>
+        </article>
+        <article class="feature cut">
+          <img src="img/casino.jpg" alt="Menu du Casino : Blackjack, Roulette, Machines à sous, Pile ou Face, Dés, Mines" loading="lazy">
+          <h3>Des univers à visiter</h3>
+          <p>Casino, Hôtel de Ville, Shyns, Surge… chaque bâtiment de la ville ouvre sur son univers et ses activités.</p>
+        </article>
+        <article class="feature cut">
+          <img src="img/menu.jpg" alt="Menu du jeu : profil du joueur, solde de Supremium et couleur d'accent" loading="lazy">
+          <h3>Ton profil et ton Supremium</h3>
+          <p>Ton pseudo, ton solde de Supremium et l'apparence de ton personnage te suivent, comme sur le Discord.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="installer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Installation</div>
+        <h2>Trois étapes, une minute</h2>
+      </div>
+      <ol class="steps">
+        <li class="cut">
+          <h3>Télécharge</h3>
+          <p>Clique sur « Télécharger pour Windows ». Tu récupères un seul fichier : <b>SupremeCity-Setup.exe</b>.</p>
+        </li>
+        <li class="cut">
+          <h3>Installe</h3>
+          <p>Ouvre le fichier puis clique sur « Installer ». Pas besoin d'être administrateur, un raccourci est créé sur le Bureau.</p>
+        </li>
+        <li class="cut">
+          <h3>Connecte-toi</h3>
+          <p>Le jeu se lance tout seul. Clique sur « Se connecter avec Discord » et entre dans la ville.</p>
+        </li>
+      </ol>
+      <p class="note">
+        <b>Windows affiche « Windows a protégé votre ordinateur » ?</b> C'est normal pour un jeu indépendant sans certificat payant.
+        Clique sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Configuration</div>
+        <h2>Ce qu'il te faut</h2>
+      </div>
+      <dl class="specs">
+        <div><dt>Système</dt><dd>Windows 10 ou 11, 64 bits</dd></div>
+        <div><dt>Carte graphique</dt><dd>Compatible DirectX 12</dd></div>
+        <div><dt>Espace disque</dt><dd>500 Mo</dd></div>
+        <div><dt>Compte</dt><dd>Discord, membre du serveur</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Prêt à entrer dans la ville ?</h2>
+      <a class="btn" href="https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 21h16"/></svg>
+        Télécharger pour Windows
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>SUPREME CITY · Le hub 3D du Discord</span>
+    <span>Police Rajdhani — licence SIL Open Font</span>
+  </div>
+</footer>
+
+<script>
+// Affiche le numéro de la dernière version publiée (même fichier que celui lu par le jeu).
+fetch("version.json", { cache: "no-store" })
+  .then(function (r) { return r.ok ? r.json() : null; })
+  .then(function (v) {
+    if (v && typeof v.version === "string" && /^[0-9.]{1,12}$/.test(v.version)) {
+      document.getElementById("version").textContent = "Version " + v.version;
+    }
+  })
+  .catch(function () {});
+</script>
+</body>
+</html>

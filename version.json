@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "f604c82921162ebca0259c9c80a831ea1cef038c693d2448f085dad033f85913",
-  "size": 375412543,
-  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.3.3/files.json"
+  "sha256": "b00728ef81df3920ab5a42d4a19cf8509ff1d69503e6d36ac0eb5710228d777a",
+  "size": 375666739,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.3.4/files.json"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "28a78153f17341d8349e903b1ffba121690a88c12a712bf4981f83015d148c50",
-  "size": 486265971,
-  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.0/files.json",
+  "sha256": "90072fb0700a308e66168f14c6583c9d0eaa4555ebef02ee58fd45b614b14181",
+  "size": 510160463,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.1/files.json",
   "notes": [
-    "Casino : roulette commune, 15 machines à sous, blackjack et poker à plusieurs",
-    "Shyns : prends le tube, capture 176 créatures, décroche 8 badges et la Ligue du Nexus",
-    "Surge : 10 classes, cartes à chaque niveau, boss et 5 paliers de difficulté",
-    "Eldoria : 11 régions à portails, 10 classes, combats au tour par tour, forge et quêtes",
-    "Hôtel de Ville : quêtes du jour, succès, boutique de sillages — Portail : invocation ×10",
-    "Ville vivante : passants, autres joueurs visibles, bulles de discussion (touches 1 à 6)",
-    "Launcher : nouveautés, classement du serveur, vitesse de téléchargement"
+    "Shyns : tube express, accueil guidé par Nova, hautes herbes et arène dans le ciel",
+    "Montre au poignet : touche TAB dans la ville et les bâtiments",
+    "Casino : bar central, choix du siège, blackjack façon casino en ligne, machines plus spectaculaires",
+    "Eldoria : combat en tours simultanés, expéditions et métiers",
+    "Surge : trou d'accès, ordinateur de choix et cinq cartes à relief",
+    "Ville : flèches au sol, limite en dôme, succès vérifiés et « Tout récupérer »",
+    "Sons : pas calés sur la course, démarrage du jetpack retiré"
   ]
 }

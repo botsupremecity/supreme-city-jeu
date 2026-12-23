@@ -1,7 +1,16 @@
 {
-  "version": "0.3.4",
+  "version": "0.4.0",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "b00728ef81df3920ab5a42d4a19cf8509ff1d69503e6d36ac0eb5710228d777a",
-  "size": 375666739,
-  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.3.4/files.json"
+  "sha256": "28a78153f17341d8349e903b1ffba121690a88c12a712bf4981f83015d148c50",
+  "size": 486265971,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.0/files.json",
+  "notes": [
+    "Casino : roulette commune, 15 machines à sous, blackjack et poker à plusieurs",
+    "Shyns : prends le tube, capture 176 créatures, décroche 8 badges et la Ligue du Nexus",
+    "Surge : 10 classes, cartes à chaque niveau, boss et 5 paliers de difficulté",
+    "Eldoria : 11 régions à portails, 10 classes, combats au tour par tour, forge et quêtes",
+    "Hôtel de Ville : quêtes du jour, succès, boutique de sillages — Portail : invocation ×10",
+    "Ville vivante : passants, autres joueurs visibles, bulles de discussion (touches 1 à 6)",
+    "Launcher : nouveautés, classement du serveur, vitesse de téléchargement"
+  ]
 }

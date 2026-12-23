@@ -305,7 +305,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           </a>
           <a class="btn ghost" href="https://discord.gg/XZPCJpAkCF" target="_blank" rel="noopener noreferrer">Rejoindre le Discord</a>
         </div>
-        <p class="meta" style="--i:5">Gratuit · <b id="version">Version 0.2.0</b> · environ 330 Mo · Windows 10 / 11</p>
+        <p class="meta" style="--i:5">Gratuit · <b id="version">Version 0.2.0</b> · <span id="taille">environ 360 Mo</span> · Windows 10 / 11</p>
+        <div id="news" hidden style="margin-top:22px;max-width:560px;padding:14px 18px;border:1px solid rgba(251,210,78,.28);background:rgba(11,10,18,.62);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)">
+          <div id="news-title" style="font-weight:700;font-size:12px;letter-spacing:.28em;color:#8ef0ff;text-transform:uppercase"></div>
+          <ul id="news-list" style="list-style:none;margin:8px 0 0;padding:0;font-size:15.5px;line-height:1.55;color:#f0f0f5"></ul>
+        </div>
       </div>
 
       <div class="stage" aria-hidden="true">
@@ -481,6 +485,27 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     .then(function (v) {
       if (v && typeof v.version === "string" && /^[0-9.]{1,12}$/.test(v.version)) {
         document.getElementById("version").textContent = "Version " + v.version;
+        if (typeof v.size === "number" && v.size > 0) {
+          document.getElementById("taille").textContent = "environ " + Math.round(v.size / 1048576 / 10) * 10 + " Mo";
+        }
+        // Nouveautés de la version (mêmes lignes que dans le launcher). Texte seulement, jamais de HTML.
+        if (Array.isArray(v.notes) && v.notes.length) {
+          var list = document.getElementById("news-list");
+          v.notes.slice(0, 7).forEach(function (n) {
+            if (typeof n !== "string") { return; }
+            var li = document.createElement("li");
+            var dot = document.createElement("span");
+            dot.textContent = "■ ";
+            dot.style.color = "#fbd24e";
+            dot.style.fontSize = "10px";
+            dot.style.verticalAlign = "2px";
+            li.appendChild(dot);
+            li.appendChild(document.createTextNode(n.slice(0, 120)));
+            list.appendChild(li);
+          });
+          document.getElementById("news-title").textContent = "Nouveautés · version " + v.version;
+          document.getElementById("news").hidden = false;
+        }
       }
     })
     .catch(function () {});

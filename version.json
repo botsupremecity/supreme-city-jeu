@@ -1,16 +1,16 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "90072fb0700a308e66168f14c6583c9d0eaa4555ebef02ee58fd45b614b14181",
-  "size": 510160463,
-  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.1/files.json",
+  "sha256": "e17499ffe485257d3acc948fc5bff9906aba272396a734e01885176c61a6b3be",
+  "size": 529292505,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.2/files.json",
   "notes": [
-    "Shyns : tube express, accueil guidé par Nova, hautes herbes et arène dans le ciel",
-    "Montre au poignet : touche TAB dans la ville et les bâtiments",
-    "Casino : bar central, choix du siège, blackjack façon casino en ligne, machines plus spectaculaires",
-    "Eldoria : combat en tours simultanés, expéditions et métiers",
-    "Surge : trou d'accès, ordinateur de choix et cinq cartes à relief",
-    "Ville : flèches au sol, limite en dôme, succès vérifiés et « Tout récupérer »",
-    "Sons : pas calés sur la course, démarrage du jetpack retiré"
+    "Montre : téléportation vers chaque bâtiment, même allure dans tous les jeux",
+    "Casino : verre à 100 Supremium, ivresse par crans qui suit en ville, place réservée aux machines, poker en anglais",
+    "Surge : ordinateur de choix, cinq grandes cartes à relief que le simulateur construit à l'arrivée",
+    "Shyns : hautes herbes plus denses, début deux fois plus rapide, dresseurs éclairés",
+    "Eldoria : écrans dans la montre, boss de serveur l'Assaut",
+    "Portail rangé en trois onglets : Invoquer, Équipement, Collection",
+    "Anti-inactivité au casino : levé après 2 minutes sans jouer"
   ]
 }

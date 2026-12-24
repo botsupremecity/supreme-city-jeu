@@ -1,16 +1,16 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "e17499ffe485257d3acc948fc5bff9906aba272396a734e01885176c61a6b3be",
-  "size": 529292505,
-  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.2/files.json",
+  "sha256": "708a844ca1f82b31a9358d097e0ea237d9bc6c6c262b820d0d260c7b4a21dbeb",
+  "size": 578224369,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.3/files.json",
   "notes": [
-    "Montre : téléportation vers chaque bâtiment, même allure dans tous les jeux",
-    "Casino : verre à 100 Supremium, ivresse par crans qui suit en ville, place réservée aux machines, poker en anglais",
-    "Surge : ordinateur de choix, cinq grandes cartes à relief que le simulateur construit à l'arrivée",
-    "Shyns : hautes herbes plus denses, début deux fois plus rapide, dresseurs éclairés",
-    "Eldoria : écrans dans la montre, boss de serveur l'Assaut",
-    "Portail rangé en trois onglets : Invoquer, Équipement, Collection",
-    "Anti-inactivité au casino : levé après 2 minutes sans jouer"
+    "Eldoria : nouveau combat en temps réel (portail DONJONS, épée, esquive, compétences)",
+    "Shyns : nouveau monde, 10 villes à thème reliées par des routes",
+    "Casino : rotonde, cinq salons, videur, ivresse refaite",
+    "Ville : habitants assis, vitrines, portes d'entrée plus lisibles",
+    "Pubs illustrées et icônes sur la minicarte",
+    "Écran de chargement et fin des chutes sous la carte",
+    "Mise à jour détectée en 30 secondes"
   ]
 }

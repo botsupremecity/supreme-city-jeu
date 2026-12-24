@@ -1,16 +1,16 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "708a844ca1f82b31a9358d097e0ea237d9bc6c6c262b820d0d260c7b4a21dbeb",
-  "size": 578224369,
-  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.3/files.json",
+  "sha256": "23d8fb51158dd5191cb9ad9bd99f1e91a0dd9ee9bb0f62539fbc075048130011",
+  "size": 633034430,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.4/files.json",
   "notes": [
-    "Eldoria : nouveau combat en temps réel (portail DONJONS, épée, esquive, compétences)",
-    "Shyns : nouveau monde, 10 villes à thème reliées par des routes",
-    "Casino : rotonde, cinq salons, videur, ivresse refaite",
-    "Ville : habitants assis, vitrines, portes d'entrée plus lisibles",
-    "Pubs illustrées et icônes sur la minicarte",
-    "Écran de chargement et fin des chutes sous la carte",
-    "Mise à jour détectée en 30 secondes"
+    "Eldoria : dix classes, arbres de compétences, monstres, donjons à dix boss, Bot Suprême",
+    "Eldoria : sac, équipement visible, vie qui se régénère, sons de combat",
+    "Casino : cinq salles à thème, croupiers et videur qui parlent, vrais sons",
+    "Shyns : cartes une par une, rencontres à plusieurs, capture sur une touche, duels et échanges",
+    "Surge : cartes de 1 km, viseur, dix personnages gratuits, gardiens, sons et musiques",
+    "Ville : bulles, roue d'émotes, bancs, habitants et guides à qui parler, sillages",
+    "Un seul système de dialogue dans tout le jeu"
   ]
 }

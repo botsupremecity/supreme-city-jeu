@@ -238,9 +238,19 @@ window.WIKI["ville"] = {
      ],
      "lignes": [
       [
+       "Parvis central",
+       "0 à 80 m",
+       "L'Hôtel de Ville, un trottoir de passants"
+      ],
+      [
        "Esplanade",
        "80 à 228 m",
        "Les cinq bâtiments, 8 bassins, 48 bancs"
+      ],
+      [
+       "Rocade extérieure",
+       "228 à 250 m",
+       "Le trottoir du bord, le garde-corps, puis le dôme"
       ]
      ]
     }
@@ -445,6 +455,11 @@ window.WIKI["ville"] = {
       "Où"
      ],
      "lignes": [
+      [
+       "Passants",
+       "26",
+       "Trois trottoirs ronds : 7 au parvis, 9 sur l'esplanade, 10 au bord"
+      ],
       [
        "Groupes devant les bâtiments",
        "25",

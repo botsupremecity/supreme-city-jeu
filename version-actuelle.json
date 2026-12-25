@@ -1,0 +1,16 @@
+{
+  "version": "0.1.2",
+  "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
+  "sha256": "fa54c25f7122aa33b34017ae24406a0e1d9ff927b6ad4ab5b53c864af6219de6",
+  "size": 638282568,
+  "files": "https://github.com/botsupremecity/supreme-city-jeu/releases/download/v0.4.5/files.json",
+  "notes": [
+    "Eldoria : quitter un combat par Échap ou la montre, annulation des actions, dash immédiat",
+    "Eldoria : exploration, métiers et fabrication, quêtes, raids et cinq boss, hôtel des ventes",
+    "Shyns : entrée par la montre corrigée, donjons enchaînés, intérieurs, minicarte, aide en schémas",
+    "Shyns : routes reliées au Quartier des Néons et au Bio-Dôme",
+    "Surge : hologrammes du personnage et de la carte, compétences au choix, évolutions",
+    "Montre : Téléportation et Profil ; plus de Ville, Moi ni classement",
+    "Menu Échap : Sauvegarder et quitter la partie en cours ; kiosque à garde-robe à l'Hôtel de Ville"
+  ]
+}

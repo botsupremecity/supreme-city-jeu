@@ -19,7 +19,7 @@ Paramètres Windows → Applications → Supreme City → Désinstaller.
 
 ---
 
-Ce dépôt ne contient que les versions téléchargeables du jeu et le fichier `version.json` que le jeu lit pour proposer les mises à jour.
+Ce dépôt ne contient que les versions téléchargeables du jeu et le fichier `version-actuelle.json` que le jeu lit pour proposer les mises à jour.
 
 
 Crédits des sons et musiques : voir [CREDITS.md](CREDITS.md).

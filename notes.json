@@ -1,6 +1,6 @@
 [
  {
-  "version": "0.4.5",
+  "version": "0.1.2",
   "date": "2026-12-25",
   "notes": [
    "Eldoria : quitter un combat par Échap ou la montre, annulation des actions, dash immédiat",
@@ -13,7 +13,7 @@
   ]
  },
  {
-  "version": "0.4.4",
+  "version": "0.1.1",
   "date": "2026-12-24",
   "notes": [
    "Eldoria : dix classes, arbres de compétences, monstres, donjons à dix boss, Bot Suprême",
@@ -26,7 +26,7 @@
   ]
  },
  {
-  "version": "0.4.3",
+  "version": "0.1.0",
   "date": "2026-12-24",
   "notes": [
    "Eldoria : nouveau combat en temps réel (portail DONJONS, épée, esquive, compétences)",
@@ -39,7 +39,7 @@
   ]
  },
  {
-  "version": "0.4.2",
+  "version": "0.0.9",
   "date": "2026-12-23",
   "notes": [
    "Montre : téléportation vers chaque bâtiment, même allure dans tous les jeux",
@@ -52,7 +52,7 @@
   ]
  },
  {
-  "version": "0.4.1",
+  "version": "0.0.8",
   "date": "2026-12-23",
   "notes": [
    "Shyns : tube express, accueil guidé par Nova, hautes herbes et arène dans le ciel",
@@ -65,7 +65,7 @@
   ]
  },
  {
-  "version": "0.4.0",
+  "version": "0.0.7",
   "date": "2026-12-23",
   "notes": [
    "Casino : roulette commune, 15 machines à sous, blackjack et poker à plusieurs",
@@ -78,37 +78,37 @@
   ]
  },
  {
-  "version": "0.3.4",
+  "version": "0.0.6",
   "date": "2026-12-22",
   "notes": []
  },
  {
-  "version": "0.3.3",
+  "version": "0.0.5",
   "date": "2026-12-22",
   "notes": []
  },
  {
-  "version": "0.3.2",
+  "version": "0.0.4",
   "date": "2026-12-22",
   "notes": []
  },
  {
-  "version": "0.3.1",
+  "version": "0.0.3",
   "date": "2026-12-22",
   "notes": []
  },
  {
-  "version": "0.3.0",
+  "version": "0.0.2",
   "date": "2026-12-22",
   "notes": []
  },
  {
-  "version": "0.2.0",
+  "version": "0.0.1",
   "date": "2026-12-22",
   "notes": []
  },
  {
-  "version": "0.1.0",
+  "version": "0.0.0",
   "date": "2026-12-22",
   "notes": []
  }

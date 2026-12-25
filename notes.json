@@ -1,0 +1,115 @@
+[
+ {
+  "version": "0.4.5",
+  "date": "2026-12-25",
+  "notes": [
+   "Eldoria : quitter un combat par Échap ou la montre, annulation des actions, dash immédiat",
+   "Eldoria : exploration, métiers et fabrication, quêtes, raids et cinq boss, hôtel des ventes",
+   "Shyns : entrée par la montre corrigée, donjons enchaînés, intérieurs, minicarte, aide en schémas",
+   "Shyns : routes reliées au Quartier des Néons et au Bio-Dôme",
+   "Surge : hologrammes du personnage et de la carte, compétences au choix, évolutions",
+   "Montre : Téléportation et Profil ; plus de Ville, Moi ni classement",
+   "Menu Échap : Sauvegarder et quitter la partie en cours ; kiosque à garde-robe à l'Hôtel de Ville"
+  ]
+ },
+ {
+  "version": "0.4.4",
+  "date": "2026-12-24",
+  "notes": [
+   "Eldoria : dix classes, arbres de compétences, monstres, donjons à dix boss, Bot Suprême",
+   "Eldoria : sac, équipement visible, vie qui se régénère, sons de combat",
+   "Casino : cinq salles à thème, croupiers et videur qui parlent, vrais sons",
+   "Shyns : cartes une par une, rencontres à plusieurs, capture sur une touche, duels et échanges",
+   "Surge : cartes de 1 km, viseur, dix personnages gratuits, gardiens, sons et musiques",
+   "Ville : bulles, roue d'émotes, bancs, habitants et guides à qui parler, sillages",
+   "Un seul système de dialogue dans tout le jeu"
+  ]
+ },
+ {
+  "version": "0.4.3",
+  "date": "2026-12-24",
+  "notes": [
+   "Eldoria : nouveau combat en temps réel (portail DONJONS, épée, esquive, compétences)",
+   "Shyns : nouveau monde, 10 villes à thème reliées par des routes",
+   "Casino : rotonde, cinq salons, videur, ivresse refaite",
+   "Ville : habitants assis, vitrines, portes d'entrée plus lisibles",
+   "Pubs illustrées et icônes sur la minicarte",
+   "Écran de chargement et fin des chutes sous la carte",
+   "Mise à jour détectée en 30 secondes"
+  ]
+ },
+ {
+  "version": "0.4.2",
+  "date": "2026-12-23",
+  "notes": [
+   "Montre : téléportation vers chaque bâtiment, même allure dans tous les jeux",
+   "Casino : verre à 100 Supremium, ivresse par crans qui suit en ville, place réservée aux machines, poker en anglais",
+   "Surge : ordinateur de choix, cinq grandes cartes à relief que le simulateur construit à l'arrivée",
+   "Shyns : hautes herbes plus denses, début deux fois plus rapide, dresseurs éclairés",
+   "Eldoria : écrans dans la montre, boss de serveur l'Assaut",
+   "Portail rangé en trois onglets : Invoquer, Équipement, Collection",
+   "Anti-inactivité au casino : levé après 2 minutes sans jouer"
+  ]
+ },
+ {
+  "version": "0.4.1",
+  "date": "2026-12-23",
+  "notes": [
+   "Shyns : tube express, accueil guidé par Nova, hautes herbes et arène dans le ciel",
+   "Montre au poignet : touche TAB dans la ville et les bâtiments",
+   "Casino : bar central, choix du siège, blackjack façon casino en ligne, machines plus spectaculaires",
+   "Eldoria : combat en tours simultanés, expéditions et métiers",
+   "Surge : trou d'accès, ordinateur de choix et cinq cartes à relief",
+   "Ville : flèches au sol, limite en dôme, succès vérifiés et « Tout récupérer »",
+   "Sons : pas calés sur la course, démarrage du jetpack retiré"
+  ]
+ },
+ {
+  "version": "0.4.0",
+  "date": "2026-12-23",
+  "notes": [
+   "Casino : roulette commune, 15 machines à sous, blackjack et poker à plusieurs",
+   "Shyns : prends le tube, capture 176 créatures, décroche 8 badges et la Ligue du Nexus",
+   "Surge : 10 classes, cartes à chaque niveau, boss et 5 paliers de difficulté",
+   "Eldoria : 11 régions à portails, 10 classes, combats au tour par tour, forge et quêtes",
+   "Hôtel de Ville : quêtes du jour, succès, boutique de sillages — Portail : invocation ×10",
+   "Ville vivante : passants, autres joueurs visibles, bulles de discussion (touches 1 à 6)",
+   "Launcher : nouveautés, classement du serveur, vitesse de téléchargement"
+  ]
+ },
+ {
+  "version": "0.3.4",
+  "date": "2026-12-22",
+  "notes": []
+ },
+ {
+  "version": "0.3.3",
+  "date": "2026-12-22",
+  "notes": []
+ },
+ {
+  "version": "0.3.2",
+  "date": "2026-12-22",
+  "notes": []
+ },
+ {
+  "version": "0.3.1",
+  "date": "2026-12-22",
+  "notes": []
+ },
+ {
+  "version": "0.3.0",
+  "date": "2026-12-22",
+  "notes": []
+ },
+ {
+  "version": "0.2.0",
+  "date": "2026-12-22",
+  "notes": []
+ },
+ {
+  "version": "0.1.0",
+  "date": "2026-12-22",
+  "notes": []
+ }
+]

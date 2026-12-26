@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.1.3",
+  "date": "2026-12-26",
+  "notes": [
+   "Surge : départ par une plateforme vitrée qui descend dans l'arène, écran de fin petit à petit, 100 artéfacts",
+   "Eldoria : 1000 niveaux, 70 classes et évolutions, dix métiers, nouveau bâtiment, corps propre à chaque boss",
+   "Shyns : gains de fin de combat un par un, capture et évolution mises en scène",
+   "Casino : gains animés, vue dégagée en se levant, plantes solides",
+   "Portail : nouveaux artéfacts en 10 raretés, bonus cumulés",
+   "Caméra refaite près des murs, sortie toujours devant la porte du bâtiment",
+   "Montre et menus en images, notes de version et wiki sur le site"
+  ]
+ },
+ {
   "version": "0.1.2",
   "date": "2026-12-25",
   "notes": [

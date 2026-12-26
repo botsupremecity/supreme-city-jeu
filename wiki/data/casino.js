@@ -55,7 +55,7 @@ window.WIKI["casino"] = {
        "Tire jusqu'à 17"
       ]
      ],
-     "texte": "Avoir plus que le croupier sans dépasser 21. Tirer, rester, doubler, séparer, abandonner. Trois tables aux mises de plus en plus hautes.",
+     "texte": "Avoir plus que le croupier sans dépasser 21. Hit, stand, double, split, surrender. Trois tables aux mises de plus en plus hautes.",
      "secret": false
     },
     {
@@ -2071,7 +2071,7 @@ window.WIKI["casino"] = {
      "groupe": "Les gains"
     },
     {
-     "nom": "Tirer",
+     "nom": "HIT (tirer)",
      "img": "wiki/img/casino/bj_tirer.png",
      "badge": "ESPACE",
      "chiffres": [],
@@ -2080,7 +2080,7 @@ window.WIKI["casino"] = {
      "groupe": "Les coups"
     },
     {
-     "nom": "Rester",
+     "nom": "STAND (rester)",
      "img": "wiki/img/casino/bj_rester.png",
      "badge": "ENTRÉE",
      "chiffres": [],
@@ -2089,7 +2089,7 @@ window.WIKI["casino"] = {
      "groupe": "Les coups"
     },
     {
-     "nom": "Doubler",
+     "nom": "DOUBLE (doubler)",
      "img": "wiki/img/casino/bj_doubler.png",
      "badge": "D",
      "chiffres": [
@@ -2107,7 +2107,7 @@ window.WIKI["casino"] = {
      "groupe": "Les coups"
     },
     {
-     "nom": "Séparer",
+     "nom": "SPLIT (séparer)",
      "img": "wiki/img/casino/bj_separer.png",
      "badge": "S",
      "chiffres": [
@@ -2125,7 +2125,7 @@ window.WIKI["casino"] = {
      "groupe": "Les coups"
     },
     {
-     "nom": "Abandonner",
+     "nom": "SURRENDER (abandonner)",
      "img": "wiki/img/casino/bj_abandonner.png",
      "badge": "A",
      "chiffres": [
@@ -2295,31 +2295,31 @@ window.WIKI["casino"] = {
      ],
      "lignes": [
       [
-       "Tirer",
+       "HIT (tirer)",
        "ESPACE",
        "À ton tour",
        "Une carte de plus"
       ],
       [
-       "Rester",
+       "STAND (rester)",
        "ENTRÉE",
        "À ton tour",
        "Tu t'arrêtes"
       ],
       [
-       "Doubler",
+       "DOUBLE (doubler)",
        "D",
        "Deux premières cartes",
        "Mise doublée, une seule carte"
       ],
       [
-       "Séparer",
+       "SPLIT (séparer)",
        "S",
        "Deux cartes de même valeur, une fois",
        "Deux mains, deuxième mise égale"
       ],
       [
-       "Abandonner",
+       "SURRENDER (abandonner)",
        "A",
        "Deux premières cartes, main non séparée",
        "La moitié de la mise est rendue"
@@ -2868,6 +2868,142 @@ window.WIKI["casino"] = {
        "Rien de tout cela : la plus haute carte compte."
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "montre",
+   "titre": "La montre",
+   "cartes": [
+    {
+     "nom": "Gains",
+     "img": "wiki/img/casino/montre_gains.jpg",
+     "chiffres": [
+      [
+       "Où",
+       "Debout dans le casino"
+      ],
+      [
+       "Touche",
+       "TAB"
+      ]
+     ],
+     "texte": "Tes jetons, ton bilan du jour jeu par jeu, ton plus beau coup, et les bonus de tes artéfacts Casino.",
+     "secret": false
+    },
+    {
+     "nom": "Salles",
+     "img": "wiki/img/casino/montre_salles.jpg",
+     "chiffres": [
+      [
+       "Où",
+       "Debout dans le casino"
+      ]
+     ],
+     "texte": "Combien de joueurs sont assis à la roulette, aux machines et à chaque table.",
+     "secret": false
+    },
+    {
+     "nom": "Bar",
+     "img": "wiki/img/casino/montre_bar.jpg",
+     "chiffres": [
+      [
+       "Où",
+       "Debout dans le casino"
+      ]
+     ],
+     "texte": "Le prix du verre.",
+     "secret": false
+    },
+    {
+     "nom": "Règles",
+     "img": "wiki/img/casino/montre_regles.jpg",
+     "chiffres": [
+      [
+       "Où",
+       "Assis à un jeu"
+      ]
+     ],
+     "texte": "Les règles du jeu en cours, en une phrase chacune.",
+     "secret": false
+    },
+    {
+     "nom": "Session",
+     "img": "wiki/img/casino/montre_session.jpg",
+     "chiffres": [
+      [
+       "Où",
+       "Assis à un jeu"
+      ]
+     ],
+     "texte": "Coups joués, gains et record depuis que tu t'es assis, et le bouton pour te lever.",
+     "secret": false
+    }
+   ]
+  },
+  {
+   "id": "artefacts",
+   "titre": "Artéfacts",
+   "cartes": [
+    {
+     "nom": "Gains",
+     "chiffres": [
+      [
+       "Au plus",
+       "+2 %"
+      ],
+      [
+       "Jeux",
+       "Machines à sous"
+      ]
+     ],
+     "texte": "Augmente les gains de lignes.",
+     "secret": false
+    },
+    {
+     "nom": "Jackpot",
+     "chiffres": [
+      [
+       "Au plus",
+       "+5 %"
+      ],
+      [
+       "Jeux",
+       "Machines à sous"
+      ]
+     ],
+     "texte": "Augmente les jackpots.",
+     "secret": false
+    },
+    {
+     "nom": "Retour",
+     "chiffres": [
+      [
+       "Au plus",
+       "1,5 %"
+      ],
+      [
+       "Jeux",
+       "Machines à sous"
+      ]
+     ],
+     "texte": "Une part de la mise d'un tour perdant te revient.",
+     "secret": false
+    },
+    {
+     "nom": "Mise maximale",
+     "chiffres": [
+      [
+       "Au plus",
+       "+10 %"
+      ],
+      [
+       "Jeux",
+       "Machines et roulette"
+      ]
+     ],
+     "texte": "Relève la mise la plus haute. Le Méga Pot garde sa mise fixe.",
+     "secret": false
     }
    ]
   },

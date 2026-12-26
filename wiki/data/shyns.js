@@ -112,7 +112,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Touche",
-       "C"
+       "C (réglable)"
       ]
      ],
      "texte": "Affaiblis-le, puis capture-le.",
@@ -940,7 +940,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Flotte sans jamais se poser et réchauffe l'air autour de lui.",
@@ -965,7 +965,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Court dans les ruelles et réchauffe l'air autour de lui.",
@@ -1165,7 +1165,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Remonte les caniveaux et aime la pluie.",
@@ -1190,7 +1190,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Se cache dans les recoins et laisse des flaques derrière lui.",
@@ -1215,7 +1215,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Ondule au-dessus du sol et aime la pluie.",
@@ -1240,7 +1240,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "S'enroule autour des pylônes et laisse des flaques derrière lui.",
@@ -1265,7 +1265,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Plane au-dessus des toits et laisse des flaques derrière lui.",
@@ -1290,7 +1290,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Avance lentement mais sûrement et aime la pluie.",
@@ -1490,7 +1490,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Suit la lumière des néons et verdit tout ce qu'il touche.",
@@ -1515,7 +1515,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Vit en essaim sous les ponts et sent la serre après l'arrosage.",
@@ -3565,7 +3565,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Sort à la tombée de la nuit et laisse une traînée de braises.",
@@ -3865,7 +3865,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Court dans les ruelles et laisse une traînée de braises.",
@@ -4040,7 +4040,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Niche au sommet des tours et réchauffe l'air autour de lui.",
@@ -4165,7 +4165,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Garde jalousement son territoire et laisse des flaques derrière lui.",
@@ -4240,7 +4240,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvage",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ]
      ],
      "texte": "Niche au sommet des tours et sent la serre après l'arrosage.",
@@ -5040,7 +5040,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Où",
-       "As d'une ligue"
+       "grotte cachée"
       ]
      ],
      "texte": "Shyn légendaire : on ne le croise qu'une fois.",
@@ -5065,7 +5065,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Où",
-       "As d'une ligue"
+       "grotte cachée"
       ]
      ],
      "texte": "Shyn légendaire : on ne le croise qu'une fois.",
@@ -5179,7 +5179,7 @@ window.WIKI["shyns"] = {
        "Feu, Eau, Plante",
        "zones niv. 1–26",
        "zones niv. 16–26",
-       "aucune zone"
+       "zones niv. 34 et + (1 Shyn sur 5)"
       ],
       [
        "Foudre, Métal, Glace, Terre",
@@ -5361,7 +5361,7 @@ window.WIKI["shyns"] = {
        "26",
        "28",
        "28",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "012",
@@ -5373,7 +5373,7 @@ window.WIKI["shyns"] = {
        "26",
        "26",
        "24",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "013",
@@ -5469,7 +5469,7 @@ window.WIKI["shyns"] = {
        "25",
        "24",
        "28",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "021",
@@ -5481,7 +5481,7 @@ window.WIKI["shyns"] = {
        "21",
        "28",
        "20",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "022",
@@ -5493,7 +5493,7 @@ window.WIKI["shyns"] = {
        "24",
        "24",
        "26",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "023",
@@ -5505,7 +5505,7 @@ window.WIKI["shyns"] = {
        "29",
        "23",
        "26",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "024",
@@ -5517,7 +5517,7 @@ window.WIKI["shyns"] = {
        "28",
        "21",
        "31",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "025",
@@ -5529,7 +5529,7 @@ window.WIKI["shyns"] = {
        "26",
        "31",
        "16",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "026",
@@ -5625,7 +5625,7 @@ window.WIKI["shyns"] = {
        "24",
        "29",
        "20",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "034",
@@ -5637,7 +5637,7 @@ window.WIKI["shyns"] = {
        "29",
        "23",
        "29",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "035",
@@ -6621,7 +6621,7 @@ window.WIKI["shyns"] = {
        "28",
        "21",
        "33",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "117",
@@ -6765,7 +6765,7 @@ window.WIKI["shyns"] = {
        "26",
        "26",
        "24",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "129",
@@ -6849,7 +6849,7 @@ window.WIKI["shyns"] = {
        "30",
        "25",
        "24",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "136",
@@ -6909,7 +6909,7 @@ window.WIKI["shyns"] = {
        "30",
        "25",
        "24",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "141",
@@ -6945,7 +6945,7 @@ window.WIKI["shyns"] = {
        "30",
        "25",
        "24",
-       "aucune zone"
+       "zones niv. 34 et + (rare)"
       ],
       [
        "144",
@@ -7329,7 +7329,7 @@ window.WIKI["shyns"] = {
        "33",
        "30",
        "30",
-       "As d'une ligue"
+       "Grotte cachée"
       ],
       [
        "176",
@@ -7341,7 +7341,7 @@ window.WIKI["shyns"] = {
        "29",
        "29",
        "32",
-       "As d'une ligue"
+       "Grotte cachée"
       ]
      ]
     }
@@ -7390,7 +7390,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 1–26"
+       "niv. 1–26 ; palier 3 : niv. 34 et +"
       ]
      ],
      "secret": false
@@ -7413,7 +7413,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 1–26"
+       "niv. 1–26 ; palier 3 : niv. 34 et +"
       ]
      ],
      "secret": false
@@ -7436,7 +7436,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 1–26"
+       "niv. 1–26 ; palier 3 : niv. 34 et +"
       ]
      ],
      "secret": false
@@ -7634,7 +7634,7 @@ window.WIKI["shyns"] = {
        "Eau",
        "Eau",
        "Magmapolis",
-       "niv. 1–26"
+       "niv. 1–26 ; palier 3 : niv. 34 et +"
       ],
       [
        "Eau",
@@ -7642,7 +7642,7 @@ window.WIKI["shyns"] = {
        "Plante",
        "Plante",
        "Hydropole",
-       "niv. 1–26"
+       "niv. 1–26 ; palier 3 : niv. 34 et +"
       ],
       [
        "Plante",
@@ -7650,7 +7650,7 @@ window.WIKI["shyns"] = {
        "Feu",
        "Feu",
        "Bio-Dôme",
-       "niv. 1–26"
+       "niv. 1–26 ; palier 3 : niv. 34 et +"
       ],
       [
        "Foudre",
@@ -10188,7 +10188,7 @@ window.WIKI["shyns"] = {
     {
      "nom": "Le bouton CAPTURER",
      "img": "wiki/img/shyns/capture_bouton.jpg",
-     "badge": "Touche C",
+     "badge": "Touche C, réglable",
      "chiffres": [
       [
        "Chance maximale",
@@ -10205,7 +10205,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "100 Supremium"
+       "300 Supremium"
       ],
       [
        "Capture",
@@ -10222,7 +10222,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "400 Supremium"
+       "1 500 Supremium"
       ],
       [
        "Capture",
@@ -10239,7 +10239,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "1 200 Supremium"
+       "8 000 Supremium"
       ],
       [
        "Capture",
@@ -10659,19 +10659,19 @@ window.WIKI["shyns"] = {
      "lignes": [
       [
        "Simple Sphère",
-       "100",
+       "300",
        "×1,0",
        "partout"
       ],
       [
        "Super Sphère",
-       "400",
+       "1 500",
        "×1,6",
        "dès Magmapolis"
       ],
       [
        "Hyper Sphère",
-       "1 200",
+       "8 000",
        "×2,5",
        "dès Cité Voltaïque"
       ]
@@ -12057,7 +12057,7 @@ window.WIKI["shyns"] = {
        "6 badges"
       ]
      ],
-     "texte": "Elles s'ouvrent aussi dès que tu les prends dans l'autre sens.",
+     "texte": "Elles s'ouvrent aussi, pour de bon et dans les deux sens, dès que tu arrives par la route.",
      "secret": false
     },
     {
@@ -12076,9 +12076,13 @@ window.WIKI["shyns"] = {
       [
        "Niv. 59 et +",
        "Lumière à Temps"
+      ],
+      [
+       "Niv. 34 et +",
+       "1 sur 5 : Feu, Eau, Plante"
       ]
      ],
-     "texte": "Palier 2 dès les zones de niveau 16, palier 3 dès le niveau 34.",
+     "texte": "Palier 2 dès les zones de niveau 16, palier 3 dès le niveau 34. À partir de là, un Shyn sauvage sur cinq est un Feu, Eau ou Plante de palier 3.",
      "secret": false
     },
     {
@@ -13281,6 +13285,40 @@ window.WIKI["shyns"] = {
      "chiffres": [],
      "texte": "Cette porte ne s'ouvre que de l'autre côté : arrive par la route, et elle restera ouverte des deux côtés.",
      "secret": false
+    },
+    {
+     "nom": "Shyns visibles dans les herbes",
+     "img": "wiki/img/shyns/route.jpg",
+     "badge": "Hautes herbes",
+     "chiffres": [
+      [
+       "Par carte",
+       "jusqu'à 3"
+      ],
+      [
+       "Hardis",
+       "ils foncent sur toi"
+      ],
+      [
+       "Craintifs",
+       "ils filent"
+      ]
+     ],
+     "texte": "Ils bondissent au-dessus des hautes herbes. Touche-en un pour le combattre.",
+     "secret": false
+    },
+    {
+     "nom": "Shyns en vol",
+     "img": "wiki/img/shyns/route_lointaine.jpg",
+     "badge": "Décor",
+     "chiffres": [
+      [
+       "Par carte",
+       "2 ou 3"
+      ]
+     ],
+     "texte": "Lève les yeux : ils tournent au-dessus des routes.",
+     "secret": false
     }
    ],
    "tableaux": [
@@ -13459,7 +13497,7 @@ window.WIKI["shyns"] = {
        "Route 14",
        "Croisement",
        "35–37",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "25 %",
        "3",
@@ -13471,7 +13509,7 @@ window.WIKI["shyns"] = {
        "Route 15",
        "Route",
        "39–41",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "25 %",
        "3",
@@ -13483,7 +13521,7 @@ window.WIKI["shyns"] = {
        "Route 16",
        "Route",
        "41–43",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "25 %",
        "3",
@@ -13495,7 +13533,7 @@ window.WIKI["shyns"] = {
        "Route 17",
        "Croisement",
        "43–45",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "30 %",
        "3",
@@ -13507,7 +13545,7 @@ window.WIKI["shyns"] = {
        "Route 18",
        "Route",
        "47–49",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "30 %",
        "3",
@@ -13519,7 +13557,7 @@ window.WIKI["shyns"] = {
        "Route 19",
        "Route",
        "49–51",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "30 %",
        "4",
@@ -13531,7 +13569,7 @@ window.WIKI["shyns"] = {
        "Route 20",
        "Croisement",
        "51–53",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "35 %",
        "4",
@@ -13543,7 +13581,7 @@ window.WIKI["shyns"] = {
        "Route 21",
        "Route",
        "55–57",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "35 %",
        "4",
@@ -13555,7 +13593,7 @@ window.WIKI["shyns"] = {
        "Route 22",
        "Route",
        "57–59",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "35 %",
        "4",
@@ -13567,7 +13605,7 @@ window.WIKI["shyns"] = {
        "Route 23",
        "Croisement",
        "59–61",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "40 %",
        "4",
@@ -13579,7 +13617,7 @@ window.WIKI["shyns"] = {
        "Route 24",
        "Route",
        "63–65",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "40 %",
        "4",
@@ -13639,7 +13677,7 @@ window.WIKI["shyns"] = {
        "Route 29",
        "Croisement",
        "35–37",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "25 %",
        "3",
@@ -13651,7 +13689,7 @@ window.WIKI["shyns"] = {
        "Route 30",
        "Route",
        "39–41",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "25 %",
        "3",
@@ -13663,7 +13701,7 @@ window.WIKI["shyns"] = {
        "Route 31",
        "Route",
        "49–51",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "30 %",
        "4",
@@ -13675,7 +13713,7 @@ window.WIKI["shyns"] = {
        "Route 32",
        "Croisement",
        "51–53",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "35 %",
        "4",
@@ -13687,7 +13725,7 @@ window.WIKI["shyns"] = {
        "Route 33",
        "Route",
        "55–57",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "35 %",
        "4",
@@ -13699,7 +13737,7 @@ window.WIKI["shyns"] = {
        "Route 34",
        "Route",
        "57–59",
-       "Foudre, Métal, Glace, Terre",
+       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
        "1–3",
        "35 %",
        "4",
@@ -13711,7 +13749,7 @@ window.WIKI["shyns"] = {
        "Route 35",
        "Croisement",
        "59–61",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "40 %",
        "4",
@@ -13723,7 +13761,7 @@ window.WIKI["shyns"] = {
        "Route 36",
        "Route",
        "63–65",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "40 %",
        "4",
@@ -13735,7 +13773,7 @@ window.WIKI["shyns"] = {
        "Voie de Datapolis I",
        "Route",
        "65–67",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "40 %",
        "5",
@@ -13747,7 +13785,7 @@ window.WIKI["shyns"] = {
        "Carrefour Ouest",
        "Carrefour",
        "67–69",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13759,7 +13797,7 @@ window.WIKI["shyns"] = {
        "Voie de Datapolis II",
        "Route",
        "71–73",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13771,7 +13809,7 @@ window.WIKI["shyns"] = {
        "Voie du Nexus I",
        "Route",
        "73–75",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13783,7 +13821,7 @@ window.WIKI["shyns"] = {
        "Carrefour Est",
        "Carrefour",
        "75–77",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13795,7 +13833,7 @@ window.WIKI["shyns"] = {
        "Voie du Nexus II",
        "Route",
        "79–81",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13807,7 +13845,7 @@ window.WIKI["shyns"] = {
        "Montée des Maîtres I",
        "Route",
        "81–83",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13819,7 +13857,7 @@ window.WIKI["shyns"] = {
        "Carrefour Nord",
        "Carrefour",
        "83–85",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13831,7 +13869,7 @@ window.WIKI["shyns"] = {
        "Montée des Maîtres II",
        "Route",
        "86–88",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13843,7 +13881,7 @@ window.WIKI["shyns"] = {
        "Descente Suprême I",
        "Route",
        "88–90",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13855,7 +13893,7 @@ window.WIKI["shyns"] = {
        "Carrefour Sud",
        "Carrefour",
        "90–92",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -13867,7 +13905,7 @@ window.WIKI["shyns"] = {
        "Descente Suprême II",
        "Route",
        "93–95",
-       "Lumière, Ténèbres, Temps",
+       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
        "1–3",
        "45 %",
        "5",
@@ -14016,7 +14054,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "10 000"
+       "16 000"
       ]
      ],
      "texte": "Type Plante. Viens avec du type Feu. Outil gagné : la Hache.",
@@ -14041,7 +14079,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "13 200"
+       "32 640"
       ]
      ],
      "texte": "Type Feu. Viens avec du type Eau. Outil gagné : la Torche.",
@@ -14066,7 +14104,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "16 400"
+       "56 960"
       ]
      ],
      "texte": "Type Eau. Viens avec du type Plante. Outil gagné : le Jet d'Eau.",
@@ -14091,7 +14129,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "19 600"
+       "88 960"
       ]
      ],
      "texte": "Type Foudre. Viens avec du type Terre. Outil gagné : le Conducteur.",
@@ -14116,7 +14154,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "22 800"
+       "128 640"
       ]
      ],
      "texte": "Type Métal. Viens avec du type Foudre. Outil gagné : l'Aimant.",
@@ -14141,7 +14179,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "26 000"
+       "176 000"
       ]
      ],
      "texte": "Type Glace. Viens avec du type Métal. Outil gagné : le Marteau Cryo.",
@@ -14166,7 +14204,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "29 200"
+       "231 040"
       ]
      ],
      "texte": "Type Terre. Viens avec du type Glace. Outil gagné : la Pioche.",
@@ -14191,7 +14229,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "32 400"
+       "293 760"
       ]
      ],
      "texte": "Type Lumière. Viens avec du type Temps. Outil gagné : le Prisme.",
@@ -14216,7 +14254,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "35 600"
+       "364 160"
       ]
      ],
      "texte": "Type Ténèbres. Viens avec du type Lumière. Outil gagné : la Lanterne d'Ombre.",
@@ -14241,7 +14279,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "38 800"
+       "442 240"
       ]
      ],
      "texte": "Type Temps. Viens avec du type Ténèbres. Outil gagné : les dix badges.",
@@ -14342,7 +14380,7 @@ window.WIKI["shyns"] = {
        "2",
        "8 (as 10)",
        "4 et 5",
-       "10 000",
+       "16 000",
        "Hache",
        "2"
       ],
@@ -14356,7 +14394,7 @@ window.WIKI["shyns"] = {
        "3",
        "16 (as 18)",
        "12 et 13",
-       "13 200",
+       "32 640",
        "Torche",
        "3"
       ],
@@ -14370,7 +14408,7 @@ window.WIKI["shyns"] = {
        "3",
        "24 (as 26)",
        "20 et 21",
-       "16 400",
+       "56 960",
        "Jet d'Eau",
        "3"
       ],
@@ -14384,7 +14422,7 @@ window.WIKI["shyns"] = {
        "4",
        "32 (as 34)",
        "28 et 29",
-       "19 600",
+       "88 960",
        "Conducteur",
        "3"
       ],
@@ -14398,7 +14436,7 @@ window.WIKI["shyns"] = {
        "4",
        "40 (as 42)",
        "36 et 37",
-       "22 800",
+       "128 640",
        "Aimant",
        "3"
       ],
@@ -14412,7 +14450,7 @@ window.WIKI["shyns"] = {
        "4",
        "48 (as 50)",
        "44 et 45",
-       "26 000",
+       "176 000",
        "Marteau Cryo",
        "3"
       ],
@@ -14426,7 +14464,7 @@ window.WIKI["shyns"] = {
        "5",
        "56 (as 58)",
        "52 et 53",
-       "29 200",
+       "231 040",
        "Pioche",
        "3"
       ],
@@ -14440,7 +14478,7 @@ window.WIKI["shyns"] = {
        "5",
        "64 (as 66)",
        "60 et 61",
-       "32 400",
+       "293 760",
        "Prisme",
        "3"
       ],
@@ -14454,7 +14492,7 @@ window.WIKI["shyns"] = {
        "5",
        "72 (as 74)",
        "68 et 69",
-       "35 600",
+       "364 160",
        "Lanterne d'Ombre",
        "3"
       ],
@@ -14468,7 +14506,7 @@ window.WIKI["shyns"] = {
        "5",
        "80 (as 82)",
        "76 et 77",
-       "38 800",
+       "442 240",
        "Les dix badges",
        "3"
       ]
@@ -14760,7 +14798,7 @@ window.WIKI["shyns"] = {
      ]
     },
     {
-     "titre": "Portes de la place de départ",
+     "titre": "Portes à débloquer",
      "colonnes": [
       "Porte",
       "Côté",
@@ -14790,6 +14828,12 @@ window.WIKI["shyns"] = {
        "Route 31",
        "ouest",
        "6",
+       "la prendre dans l'autre sens"
+      ],
+      [
+       "Route 36, depuis le Bio-Dôme",
+       "—",
+       "aucun badge ne suffit",
        "la prendre dans l'autre sens"
       ]
      ]
@@ -14845,6 +14889,10 @@ window.WIKI["shyns"] = {
       [
        "Coffre",
        "potions, sphères"
+      ],
+      [
+       "Supremium",
+       "55 × un combat"
       ]
      ],
      "texte": "Une seule fois, gros coffre, et une place de plus dans ton équipe (jusqu'à 5).",
@@ -14910,7 +14958,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "3 780"
+       "4 752"
       ],
       [
        "Butin",
@@ -14931,7 +14979,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "50 000"
+       "52 250"
       ],
       [
        "Coffre",
@@ -14956,7 +15004,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "5 220"
+       "10 512"
       ],
       [
        "Butin",
@@ -14977,7 +15025,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "60 000"
+       "117 370"
       ],
       [
        "Coffre",
@@ -15002,7 +15050,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "6 660"
+       "19 728"
       ],
       [
        "Butin",
@@ -15023,7 +15071,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "6 660"
+       "19 728"
       ],
       [
        "Butin",
@@ -15044,7 +15092,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "70 000"
+       "224 730"
       ],
       [
        "Coffre",
@@ -15069,7 +15117,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "70 000"
+       "224 730"
       ],
       [
        "Coffre",
@@ -15094,7 +15142,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "8 100"
+       "32 400"
       ],
       [
        "Butin",
@@ -15115,7 +15163,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "80 000"
+       "374 330"
       ],
       [
        "Coffre",
@@ -15140,7 +15188,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "9 540"
+       "48 528"
       ],
       [
        "Butin",
@@ -15161,7 +15209,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "9 540"
+       "48 528"
       ],
       [
        "Butin",
@@ -15182,7 +15230,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "90 000"
+       "566 170"
       ],
       [
        "Coffre",
@@ -15207,7 +15255,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "90 000"
+       "566 170"
       ],
       [
        "Coffre",
@@ -15232,7 +15280,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "10 980"
+       "68 112"
       ],
       [
        "Butin",
@@ -15253,7 +15301,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "100 000"
+       "800 250"
       ],
       [
        "Coffre",
@@ -15278,7 +15326,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "12 420"
+       "91 152"
       ],
       [
        "Butin",
@@ -15299,7 +15347,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "12 420"
+       "91 152"
       ],
       [
        "Butin",
@@ -15320,7 +15368,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "110 000"
+       "1 076 570"
       ],
       [
        "Coffre",
@@ -15345,7 +15393,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "110 000"
+       "1 076 570"
       ],
       [
        "Coffre",
@@ -15370,7 +15418,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "13 860"
+       "117 648"
       ],
       [
        "Butin",
@@ -15391,7 +15439,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "13 860"
+       "117 648"
       ],
       [
        "Butin",
@@ -15412,7 +15460,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "120 000"
+       "1 395 130"
       ],
       [
        "Coffre",
@@ -15437,7 +15485,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "120 000"
+       "1 395 130"
       ],
       [
        "Coffre",
@@ -15462,7 +15510,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "15 300"
+       "147 600"
       ],
       [
        "Butin",
@@ -15483,7 +15531,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "130 000"
+       "1 755 930"
       ],
       [
        "Coffre",
@@ -15508,7 +15556,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "16 740"
+       "181 008"
       ],
       [
        "Butin",
@@ -15529,7 +15577,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "140 000"
+       "2 158 970"
       ],
       [
        "Coffre",
@@ -15554,7 +15602,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "18 180"
+       "217 872"
       ],
       [
        "Butin",
@@ -15575,7 +15623,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "150 000"
+       "2 604 250"
       ],
       [
        "Coffre",
@@ -15600,7 +15648,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "19 440"
+       "252 963"
       ],
       [
        "Butin",
@@ -15621,7 +15669,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Supremium",
-       "158 750"
+       "3 028 520"
       ],
       [
        "Coffre",
@@ -15698,7 +15746,7 @@ window.WIKI["shyns"] = {
        "Route 2",
        "3",
        "4–6",
-       "3 780",
+       "4 752",
        "1 Potion",
        "oui"
       ],
@@ -15708,7 +15756,7 @@ window.WIKI["shyns"] = {
        "Route 2",
        "4",
        "5–8",
-       "50 000",
+       "52 250",
        "3 Super Potions, 5 Super Sphères, 1 Rappel",
        "non"
       ],
@@ -15718,7 +15766,7 @@ window.WIKI["shyns"] = {
        "Route 5",
        "3",
        "12–14",
-       "5 220",
+       "10 512",
        "1 Potion",
        "oui"
       ],
@@ -15728,7 +15776,7 @@ window.WIKI["shyns"] = {
        "Route 5",
        "4",
        "13–16",
-       "60 000",
+       "117 370",
        "3 Super Potions, 5 Super Sphères, 1 Rappel",
        "non"
       ],
@@ -15738,7 +15786,7 @@ window.WIKI["shyns"] = {
        "Route 26",
        "3",
        "20–22",
-       "6 660",
+       "19 728",
        "1 Super Potion",
        "oui"
       ],
@@ -15748,7 +15796,7 @@ window.WIKI["shyns"] = {
        "Route 8",
        "3",
        "20–22",
-       "6 660",
+       "19 728",
        "1 Super Potion",
        "oui"
       ],
@@ -15758,7 +15806,7 @@ window.WIKI["shyns"] = {
        "Route 26",
        "4",
        "21–24",
-       "70 000",
+       "224 730",
        "4 Hyper Potions, 6 Hyper Sphères, 2 Rappel",
        "non"
       ],
@@ -15768,7 +15816,7 @@ window.WIKI["shyns"] = {
        "Route 8",
        "4",
        "21–24",
-       "70 000",
+       "224 730",
        "4 Hyper Potions, 6 Hyper Sphères, 2 Rappel",
        "non"
       ],
@@ -15778,7 +15826,7 @@ window.WIKI["shyns"] = {
        "Route 11",
        "3",
        "28–30",
-       "8 100",
+       "32 400",
        "1 Super Potion",
        "oui"
       ],
@@ -15788,7 +15836,7 @@ window.WIKI["shyns"] = {
        "Route 11",
        "4",
        "29–32",
-       "80 000",
+       "374 330",
        "4 Hyper Potions, 6 Hyper Sphères, 2 Rappel",
        "non"
       ],
@@ -15798,7 +15846,7 @@ window.WIKI["shyns"] = {
        "Route 29",
        "3",
        "36–38",
-       "9 540",
+       "48 528",
        "1 Super Potion",
        "oui"
       ],
@@ -15808,7 +15856,7 @@ window.WIKI["shyns"] = {
        "Route 14",
        "3",
        "36–38",
-       "9 540",
+       "48 528",
        "1 Super Potion",
        "oui"
       ],
@@ -15818,7 +15866,7 @@ window.WIKI["shyns"] = {
        "Route 29",
        "4",
        "37–40",
-       "90 000",
+       "566 170",
        "4 Hyper Potions, 6 Hyper Sphères, 2 Rappel",
        "non"
       ],
@@ -15828,7 +15876,7 @@ window.WIKI["shyns"] = {
        "Route 14",
        "4",
        "37–40",
-       "90 000",
+       "566 170",
        "4 Hyper Potions, 6 Hyper Sphères, 2 Rappel",
        "non"
       ],
@@ -15838,7 +15886,7 @@ window.WIKI["shyns"] = {
        "Route 17",
        "3",
        "44–46",
-       "10 980",
+       "68 112",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15848,7 +15896,7 @@ window.WIKI["shyns"] = {
        "Route 17",
        "4",
        "45–48",
-       "100 000",
+       "800 250",
        "5 Hyper Potions, 7 Hyper Sphères, 3 Rappel",
        "non"
       ],
@@ -15858,7 +15906,7 @@ window.WIKI["shyns"] = {
        "Route 32",
        "3",
        "52–54",
-       "12 420",
+       "91 152",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15868,7 +15916,7 @@ window.WIKI["shyns"] = {
        "Route 20",
        "3",
        "52–54",
-       "12 420",
+       "91 152",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15878,7 +15926,7 @@ window.WIKI["shyns"] = {
        "Route 32",
        "4",
        "53–56",
-       "110 000",
+       "1 076 570",
        "5 Hyper Potions, 7 Hyper Sphères, 3 Rappel",
        "non"
       ],
@@ -15888,7 +15936,7 @@ window.WIKI["shyns"] = {
        "Route 20",
        "4",
        "53–56",
-       "110 000",
+       "1 076 570",
        "5 Hyper Potions, 7 Hyper Sphères, 3 Rappel",
        "non"
       ],
@@ -15898,7 +15946,7 @@ window.WIKI["shyns"] = {
        "Route 35",
        "3",
        "60–62",
-       "13 860",
+       "117 648",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15908,7 +15956,7 @@ window.WIKI["shyns"] = {
        "Route 23",
        "3",
        "60–62",
-       "13 860",
+       "117 648",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15918,7 +15966,7 @@ window.WIKI["shyns"] = {
        "Route 35",
        "4",
        "61–64",
-       "120 000",
+       "1 395 130",
        "6 Hyper Potions, 8 Hyper Sphères, 4 Rappel",
        "non"
       ],
@@ -15928,7 +15976,7 @@ window.WIKI["shyns"] = {
        "Route 23",
        "4",
        "61–64",
-       "120 000",
+       "1 395 130",
        "6 Hyper Potions, 8 Hyper Sphères, 4 Rappel",
        "non"
       ],
@@ -15938,7 +15986,7 @@ window.WIKI["shyns"] = {
        "Carrefour Ouest",
        "3",
        "68–70",
-       "15 300",
+       "147 600",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15948,7 +15996,7 @@ window.WIKI["shyns"] = {
        "Carrefour Ouest",
        "4",
        "69–72",
-       "130 000",
+       "1 755 930",
        "6 Hyper Potions, 8 Hyper Sphères, 4 Rappel",
        "non"
       ],
@@ -15958,7 +16006,7 @@ window.WIKI["shyns"] = {
        "Carrefour Est",
        "3",
        "76–78",
-       "16 740",
+       "181 008",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15968,7 +16016,7 @@ window.WIKI["shyns"] = {
        "Carrefour Est",
        "4",
        "77–80",
-       "140 000",
+       "2 158 970",
        "6 Hyper Potions, 8 Hyper Sphères, 4 Rappel",
        "non"
       ],
@@ -15978,7 +16026,7 @@ window.WIKI["shyns"] = {
        "Carrefour Nord",
        "3",
        "84–86",
-       "18 180",
+       "217 872",
        "1 Hyper Potion",
        "oui"
       ],
@@ -15988,7 +16036,7 @@ window.WIKI["shyns"] = {
        "Carrefour Nord",
        "4",
        "85–88",
-       "150 000",
+       "2 604 250",
        "7 Hyper Potions, 9 Hyper Sphères, 5 Rappel",
        "non"
       ],
@@ -15998,7 +16046,7 @@ window.WIKI["shyns"] = {
        "Carrefour Sud",
        "3",
        "91–93",
-       "19 440",
+       "252 963",
        "1 Hyper Potion",
        "oui"
       ],
@@ -16008,7 +16056,7 @@ window.WIKI["shyns"] = {
        "Carrefour Sud",
        "4",
        "92–95",
-       "158 750",
+       "3 028 520",
        "7 Hyper Potions, 9 Hyper Sphères, 5 Rappel",
        "non"
       ]
@@ -16122,7 +16170,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "2 160"
+       "2 322"
       ]
      ],
      "texte": "« Hé ! Mon Voltyx est le plus rapide du quartier ! »",
@@ -16143,7 +16191,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "2 280"
+       "2 568"
       ]
      ],
      "texte": "« La brume est dense aujourd'hui. Un combat pour se réchauffer ? »",
@@ -16164,7 +16212,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "2 640"
+       "3 522"
       ]
      ],
      "texte": "« Mes machines sont réglées au millimètre. »",
@@ -16185,7 +16233,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "2 760"
+       "3 912"
       ]
      ],
      "texte": "« Ça mord dans le flux ce matin ! »",
@@ -16206,7 +16254,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "2 880"
+       "4 338"
       ]
      ],
      "texte": "« Peu de gens arrivent jusqu'ici. »",
@@ -16243,11 +16291,11 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Dresseur",
-       "3 × (600 + 40 × niv.)"
+       "3 × un combat"
       ],
       [
        "Champion",
-       "10 × (600 + 40 × niv.)"
+       "10 × un combat"
       ]
      ],
      "texte": "Chaque dresseur et chaque champion ne paie qu'à la première victoire.",
@@ -16281,6 +16329,19 @@ window.WIKI["shyns"] = {
      "chiffres": [],
      "texte": "Un dresseur battu ne redemande pas de combat : il te redit simplement sa réplique de fin.",
      "secret": false
+    },
+    {
+     "nom": "Un dresseur te repère",
+     "img": "wiki/img/shyns/dresseur.jpg",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Distance",
+       "7 m"
+      ]
+     ],
+     "texte": "Il se tourne vers toi, marche jusqu'à toi, te parle, puis le combat commence. Son premier Shyn se tient à côté de lui.",
+     "secret": false
     }
    ],
    "tableaux": [
@@ -16298,35 +16359,35 @@ window.WIKI["shyns"] = {
        "Gamin Léo",
        "Route 1",
        "Voltyx niv. 3",
-       "2 160",
+       "2 322",
        "« Hé ! Mon Voltyx est le plus rapide du quartier ! »"
       ],
       [
        "Randonneuse Mia",
        "Route 1",
        "Sporidian niv. 3, Abyssome niv. 4",
-       "2 280",
+       "2 568",
        "« La brume est dense aujourd'hui. Un combat pour se réchauffer ? »"
       ],
       [
        "Technicien Rob",
        "Route 2",
        "Servomek niv. 6, Dronix niv. 7",
-       "2 640",
+       "3 522",
        "« Mes machines sont réglées au millimètre. »"
       ],
       [
        "Pêcheuse Lys",
        "Route 3",
        "Marémence niv. 7, Hydraflux niv. 8",
-       "2 760",
+       "3 912",
        "« Ça mord dans le flux ce matin ! »"
       ],
       [
        "Ermite Kai",
        "Route 3",
        "Braisor niv. 8, Mycélink niv. 9",
-       "2 880",
+       "4 338",
        "« Peu de gens arrivent jusqu'ici. »"
       ]
      ]
@@ -16344,31 +16405,31 @@ window.WIKI["shyns"] = {
        "1–15",
        "1",
        "1",
-       "1 920 à 3 600"
+       "1 938 à 7 650"
       ],
       [
        "16–31",
        "2",
        "2",
-       "3 720 à 5 640"
+       "8 328 à 24 072"
       ],
       [
        "32–47",
        "3",
        "3",
-       "5 640 à 7 680"
+       "24 072 à 50 898"
       ],
       [
        "48–63",
        "4",
        "3",
-       "7 560 à 9 720"
+       "49 032 à 88 128"
       ],
       [
        "64–95",
        "5",
        "3",
-       "9 480 à 13 680"
+       "83 208 à 190 098"
       ]
      ]
     },
@@ -16385,271 +16446,271 @@ window.WIKI["shyns"] = {
        "Route 4",
        "1",
        "9",
-       "2 880"
+       "4 338"
       ],
       [
        "Route 5",
        "1",
        "11",
-       "3 120"
+       "5 298"
       ],
       [
        "Route 6",
        "1",
        "15",
-       "3 600"
+       "7 650"
       ],
       [
        "Route 7",
        "2",
        "17, 18",
-       "7 800"
+       "18 834"
       ],
       [
        "Route 8",
        "2",
        "19, 20",
-       "8 280"
+       "21 978"
       ],
       [
        "Route 9",
        "2",
        "23, 24",
-       "9 240"
+       "29 130"
       ],
       [
        "Route 10",
        "2",
        "25, 26",
-       "9 720"
+       "33 138"
       ],
       [
        "Route 11",
        "2",
        "27, 28",
-       "10 200"
+       "37 434"
       ],
       [
        "Route 12",
        "2",
        "31, 32",
-       "11 160"
+       "46 890"
       ],
       [
        "Route 13",
        "3",
        "33, 34, 35",
-       "17 640"
+       "80 100"
       ],
       [
        "Route 14",
        "3",
        "35, 36, 37",
-       "18 360"
+       "88 380"
       ],
       [
        "Route 15",
        "3",
        "39, 40, 41",
-       "19 800"
+       "106 236"
       ],
       [
        "Route 16",
        "3",
        "41, 42, 43",
-       "20 520"
+       "115 812"
       ],
       [
        "Route 17",
        "3",
        "43, 44, 45",
-       "21 240"
+       "125 820"
       ],
       [
        "Route 18",
        "3",
        "47, 48, 49",
-       "22 680"
+       "147 132"
       ],
       [
        "Route 19",
        "4",
        "49, 50, 51, 52",
-       "31 440"
+       "215 148"
       ],
       [
        "Route 20",
        "4",
        "51, 52, 53, 54",
-       "32 400"
+       "230 940"
       ],
       [
        "Route 21",
        "4",
        "55, 56, 57, 58",
-       "34 320"
+       "264 252"
       ],
       [
        "Route 22",
        "4",
        "57, 58, 59, 60",
-       "35 280"
+       "281 772"
       ],
       [
        "Route 23",
        "4",
        "59, 60, 61, 62",
-       "36 240"
+       "299 868"
       ],
       [
        "Route 24",
        "4",
        "63, 64, 65, 66",
-       "38 160"
+       "337 788"
       ],
       [
        "Route 25",
        "2",
        "17, 18",
-       "7 800"
+       "18 834"
       ],
       [
        "Route 26",
        "2",
        "19, 20",
-       "8 280"
+       "21 978"
       ],
       [
        "Route 27",
        "2",
        "23, 24",
-       "9 240"
+       "29 130"
       ],
       [
        "Route 28",
        "3",
        "33, 34, 35",
-       "17 640"
+       "80 100"
       ],
       [
        "Route 29",
        "3",
        "35, 36, 37",
-       "18 360"
+       "88 380"
       ],
       [
        "Route 30",
        "3",
        "39, 40, 41",
-       "19 800"
+       "106 236"
       ],
       [
        "Route 31",
        "4",
        "49, 50, 51, 52",
-       "31 440"
+       "215 148"
       ],
       [
        "Route 32",
        "4",
        "51, 52, 53, 54",
-       "32 400"
+       "230 940"
       ],
       [
        "Route 33",
        "4",
        "55, 56, 57, 58",
-       "34 320"
+       "264 252"
       ],
       [
        "Route 34",
        "4",
        "57, 58, 59, 60",
-       "35 280"
+       "281 772"
       ],
       [
        "Route 35",
        "4",
        "59, 60, 61, 62",
-       "36 240"
+       "299 868"
       ],
       [
        "Route 36",
        "4",
        "63, 64, 65, 66",
-       "38 160"
+       "337 788"
       ],
       [
        "Voie de Datapolis I",
        "5",
        "65, 66, 67, 68, 69",
-       "49 200"
+       "453 390"
       ],
       [
        "Carrefour Ouest",
        "5",
        "67, 68, 69, 70, 71",
-       "50 400"
+       "479 070"
       ],
       [
        "Voie de Datapolis II",
        "5",
        "71, 72, 73, 74, 75",
-       "52 800"
+       "532 590"
       ],
       [
        "Voie du Nexus I",
        "5",
        "73, 74, 75, 76, 77",
-       "54 000"
+       "560 430"
       ],
       [
        "Carrefour Est",
        "5",
        "75, 76, 77, 78, 79",
-       "55 200"
+       "588 990"
       ],
       [
        "Voie du Nexus II",
        "5",
        "79, 80, 81, 82, 83",
-       "57 600"
+       "648 270"
       ],
       [
        "Montée des Maîtres I",
        "5",
        "81, 82, 83, 84, 85",
-       "58 800"
+       "678 990"
       ],
       [
        "Carrefour Nord",
        "5",
        "83, 84, 85, 86, 87",
-       "60 000"
+       "710 430"
       ],
       [
        "Montée des Maîtres II",
        "5",
        "86, 87, 88, 89, 90",
-       "61 800"
+       "758 940"
       ],
       [
        "Descente Suprême I",
        "5",
        "88, 89, 90, 91, 92",
-       "63 000"
+       "792 180"
       ],
       [
        "Carrefour Sud",
        "5",
        "90, 91, 92, 93, 94",
-       "64 200"
+       "826 140"
       ],
       [
        "Descente Suprême II",
        "5",
        "93, 94, 95, 96, 97",
-       "66 000"
+       "878 430"
       ]
      ]
     }
@@ -16695,7 +16756,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "41 200"
+       "505 840"
       ]
      ],
      "texte": "« La Ligue des Maîtres ne s'offre à personne. »",
@@ -16712,7 +16773,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "41 600"
+       "516 860"
       ]
      ],
      "texte": "« La Ligue des Maîtres ne s'offre à personne. »",
@@ -16729,7 +16790,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "42 000"
+       "528 000"
       ]
      ],
      "texte": "« La Ligue des Maîtres ne s'offre à personne. »",
@@ -16746,7 +16807,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "42 400"
+       "539 260"
       ]
      ],
      "texte": "« La Ligue des Maîtres ne s'offre à personne. »",
@@ -16763,7 +16824,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "42 800"
+       "550 640"
       ],
       [
        "As",
@@ -16809,7 +16870,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "44 000"
+       "585 500"
       ]
      ],
      "texte": "« Ici finit la route. Ou commence la légende. »",
@@ -16826,7 +16887,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "44 400"
+       "597 360"
       ]
      ],
      "texte": "« Ici finit la route. Ou commence la légende. »",
@@ -16843,7 +16904,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "44 800"
+       "609 340"
       ]
      ],
      "texte": "« Ici finit la route. Ou commence la légende. »",
@@ -16860,7 +16921,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "45 200"
+       "621 440"
       ]
      ],
      "texte": "« Ici finit la route. Ou commence la légende. »",
@@ -16877,7 +16938,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Gain",
-       "45 600"
+       "633 660"
       ],
       [
        "As",
@@ -16939,7 +17000,7 @@ window.WIKI["shyns"] = {
        "Maître Kael",
        "4 Shyns niv. 87",
        "niv. 88",
-       "41 200"
+       "505 840"
       ],
       [
        "Maîtres",
@@ -16947,7 +17008,7 @@ window.WIKI["shyns"] = {
        "Maître Doran",
        "4 Shyns niv. 88",
        "niv. 89",
-       "41 600"
+       "516 860"
       ],
       [
        "Maîtres",
@@ -16955,7 +17016,7 @@ window.WIKI["shyns"] = {
        "Maîtresse Sora",
        "4 Shyns niv. 89",
        "niv. 90",
-       "42 000"
+       "528 000"
       ],
       [
        "Maîtres",
@@ -16963,7 +17024,7 @@ window.WIKI["shyns"] = {
        "Maître Ferro",
        "4 Shyns niv. 90",
        "niv. 91",
-       "42 400"
+       "539 260"
       ],
       [
        "Maîtres",
@@ -16971,7 +17032,7 @@ window.WIKI["shyns"] = {
        "Maître Vahl",
        "4 Shyns niv. 91",
        "niv. 92 (Panthéos)",
-       "42 800"
+       "550 640"
       ],
       [
        "Suprême",
@@ -16979,7 +17040,7 @@ window.WIKI["shyns"] = {
        "Varek",
        "4 Shyns niv. 94",
        "niv. 95",
-       "44 000"
+       "585 500"
       ],
       [
        "Suprême",
@@ -16987,7 +17048,7 @@ window.WIKI["shyns"] = {
        "Nyx",
        "4 Shyns niv. 95",
        "niv. 96",
-       "44 400"
+       "597 360"
       ],
       [
        "Suprême",
@@ -16995,7 +17056,7 @@ window.WIKI["shyns"] = {
        "Spectre du Trône",
        "4 Shyns niv. 96",
        "niv. 97",
-       "44 800"
+       "609 340"
       ],
       [
        "Suprême",
@@ -17003,7 +17064,7 @@ window.WIKI["shyns"] = {
        "Zeyra",
        "4 Shyns niv. 97",
        "niv. 98",
-       "45 200"
+       "621 440"
       ],
       [
        "Suprême",
@@ -17011,7 +17072,7 @@ window.WIKI["shyns"] = {
        "Souverain Ultime",
        "4 Shyns niv. 98",
        "niv. 99 (Éternarque)",
-       "45 600"
+       "633 660"
       ]
      ]
     }
@@ -17298,19 +17359,23 @@ window.WIKI["shyns"] = {
      "badge": "Lumière",
      "chiffres": [
       [
-       "Vu chez",
-       "Maître Vahl"
+       "Grotte",
+       "Le Nexus"
       ],
       [
        "Niveau",
        "92"
       ],
       [
+       "Rareté",
+       "Légendaire"
+      ],
+      [
        "Talent",
        "Garde"
       ]
      ],
-     "texte": "L'as du dernier maître de la ligue.",
+     "texte": "Il ne répond qu'après Chronovore et la Ligue des Maîtres. Seul indice : une griffure au dos de la tablette. Les mêmes runes, vues dans un miroir.",
      "secret": true
     },
     {
@@ -17319,19 +17384,23 @@ window.WIKI["shyns"] = {
      "badge": "Temps",
      "chiffres": [
       [
-       "Vu chez",
-       "Souverain Ultime"
+       "Grotte",
+       "L'Abysse"
       ],
       [
        "Niveau",
        "99"
       ],
       [
+       "Rareté",
+       "Légendaire"
+      ],
+      [
        "Talent",
        "Voile"
       ]
      ],
-     "texte": "L'as du dernier maître de la ligue.",
+     "texte": "Il ne répond qu'après Nihiléon et la Ligue Suprême. Seul indice : une griffure au dos de la tablette. Les mêmes runes, vues dans un miroir.",
      "secret": true
     },
     {
@@ -17389,7 +17458,32 @@ window.WIKI["shyns"] = {
        "12 sur 130"
       ]
      ],
-     "texte": "Douze espèces : dix dans les grottes des villes, deux chez les derniers maîtres des ligues.",
+     "texte": "Douze espèces : dix dans les grottes des villes, deux qui ne se montrent qu'aux maîtres des ligues.",
+     "secret": true
+    },
+    {
+     "nom": "Réveiller une seconde présence",
+     "img": "wiki/img/shyns/grotte.jpg",
+     "badge": "Énigme",
+     "chiffres": [
+      [
+       "Avant",
+       "légendaire de la grotte capturé"
+      ],
+      [
+       "Le Nexus",
+       "+ Ligue des Maîtres"
+      ],
+      [
+       "L'Abysse",
+       "+ Ligue Suprême"
+      ],
+      [
+       "Runes",
+       "à rebours"
+      ]
+     ],
+     "texte": "Foule les quatre runes dans l'ordre inverse de la tablette, puis va à l'autel. Vaincu sans être capturé, il reviendra.",
      "secret": true
     }
    ],
@@ -17555,7 +17649,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "100 Supremium"
+       "300 Supremium"
       ],
       [
        "Capture",
@@ -17576,7 +17670,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "400 Supremium"
+       "1 500 Supremium"
       ],
       [
        "Capture",
@@ -17597,7 +17691,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "1 200 Supremium"
+       "8 000 Supremium"
       ],
       [
        "Capture",
@@ -17618,7 +17712,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "80 Supremium"
+       "200 Supremium"
       ],
       [
        "Soin",
@@ -17639,7 +17733,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "300 Supremium"
+       "1 000 Supremium"
       ],
       [
        "Soin",
@@ -17660,7 +17754,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "900 Supremium"
+       "5 000 Supremium"
       ],
       [
        "Soin",
@@ -17681,7 +17775,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Prix",
-       "300 Supremium"
+       "2 000 Supremium"
       ],
       [
        "Ranime à",
@@ -17774,49 +17868,49 @@ window.WIKI["shyns"] = {
       [
        "Simple Sphère",
        "Capture",
-       "100",
+       "300",
        "capture ×1,0",
        "partout"
       ],
       [
        "Super Sphère",
        "Capture",
-       "400",
+       "1 500",
        "capture ×1,6",
        "dès Magmapolis"
       ],
       [
        "Hyper Sphère",
        "Capture",
-       "1 200",
+       "8 000",
        "capture ×2,5",
        "dès Cité Voltaïque"
       ],
       [
        "Potion",
        "Soins",
-       "80",
+       "200",
        "rend 40 PV",
        "partout"
       ],
       [
        "Super Potion",
        "Soins",
-       "300",
+       "1 000",
        "rend 120 PV",
        "dès Magmapolis"
       ],
       [
        "Hyper Potion",
        "Soins",
-       "900",
+       "5 000",
        "rend 400 PV",
        "dès Cité Voltaïque"
       ],
       [
        "Rappel",
        "Rappels",
-       "300",
+       "2 000",
        "ranime avec 50 % des PV",
        "partout"
       ]
@@ -18714,22 +18808,22 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Formule",
-       "600 + 40 × niveau"
+       "600 + 40 × niveau + 6 × niveau²"
       ],
       [
        "Niveau 1",
-       "640"
+       "646"
       ],
       [
        "Niveau 50",
-       "2 600"
+       "17 600"
       ],
       [
        "Niveau 100",
-       "4 600"
+       "64 600"
       ]
      ],
-     "texte": "Le niveau est celui de l'ennemi.",
+     "texte": "Le niveau est celui de l'ennemi. Plus tu avances, plus un combat rapporte.",
      "secret": false
     },
     {
@@ -18755,11 +18849,11 @@ window.WIKI["shyns"] = {
       ],
       [
        "Niveau 10",
-       "3 000"
+       "4 800"
       ],
       [
        "Niveau 50",
-       "7 800"
+       "52 800"
       ]
      ],
      "texte": "Une seule fois chacun.",
@@ -18776,11 +18870,11 @@ window.WIKI["shyns"] = {
       ],
       [
        "Badge 1",
-       "10 000"
+       "16 000"
       ],
       [
        "Badge 10",
-       "38 800"
+       "442 240"
       ]
      ],
      "texte": "Une seule fois chacun. Pareil pour les maîtres des ligues.",
@@ -18797,11 +18891,11 @@ window.WIKI["shyns"] = {
       ],
       [
        "La première",
-       "3 780"
+       "4 752"
       ],
       [
        "La dernière",
-       "19 440"
+       "252 963"
       ]
      ],
      "texte": "Payée au dernier gardien. Rejouable, une par minute au plus.",
@@ -18814,18 +18908,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Le premier",
-       "50 000"
+       "52 250"
       ],
       [
        "Le dernier",
-       "158 750"
+       "3 028 520"
       ],
       [
-       "Par niveau",
-       "+1 250"
+       "Gain",
+       "55 × un combat"
       ]
      ],
-     "texte": "Une seule fois : environ une demi-heure de jeu.",
+     "texte": "Une seule fois chacun, au niveau de sa zone.",
      "secret": false
     },
     {
@@ -18835,7 +18929,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Gain",
-       "600 + 40 × niveau"
+       "600 + 40 × niveau + 6 × niveau²"
       ]
      ],
      "texte": "Contre l'équipe d'un autre joueur pilotée par le jeu, ou des hologrammes.",
@@ -18851,15 +18945,15 @@ window.WIKI["shyns"] = {
        "150 000 / heure"
       ],
       [
-       "Par dresseur battu",
-       "+40 000"
+       "Par récompense unique",
+       "+60 000"
       ],
       [
        "Entre deux gains",
        "8 secondes"
       ]
      ],
-     "texte": "Le plafond des gains de combat et de capture monte avec ta progression.",
+     "texte": "Le plafond des combats sauvages, duels, captures et Distorsions monte à chaque dresseur, champion ou Relais doré vaincu.",
      "secret": false
     },
     {
@@ -18903,10 +18997,10 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Niveau payé au plus",
-       "6 + 4 par dresseur battu"
+       "6 + 4 par récompense unique"
       ]
      ],
-     "texte": "Les gains sont vérifiés par le serveur. Le niveau d'ennemi payé est plafonné tant que tu n'as pas battu assez de dresseurs.",
+     "texte": "Les gains sont calculés par le serveur. Le niveau d'ennemi payé est plafonné tant que tu n'as pas battu assez de dresseurs, de champions et de Relais dorés.",
      "secret": false
     }
    ],
@@ -18923,94 +19017,94 @@ window.WIKI["shyns"] = {
      "lignes": [
       [
        "1",
-       "640",
-       "1 920",
-       "6 400",
-       "3 240"
+       "646",
+       "1 938",
+       "6 460",
+       "3 483"
       ],
       [
        "5",
-       "800",
-       "2 400",
-       "8 000",
-       "3 960"
+       "950",
+       "2 850",
+       "9 500",
+       "5 283"
       ],
       [
        "10",
-       "1 000",
-       "3 000",
-       "10 000",
-       "4 860"
+       "1 600",
+       "4 800",
+       "16 000",
+       "8 748"
       ],
       [
        "20",
-       "1 400",
-       "4 200",
-       "14 000",
-       "6 660"
-      ],
-      [
-       "30",
-       "1 800",
-       "5 400",
-       "18 000",
-       "8 460"
-      ],
-      [
-       "40",
-       "2 200",
-       "6 600",
-       "22 000",
-       "10 260"
-      ],
-      [
-       "50",
-       "2 600",
-       "7 800",
-       "26 000",
-       "12 060"
-      ],
-      [
-       "60",
-       "3 000",
-       "9 000",
-       "30 000",
-       "13 860"
-      ],
-      [
-       "70",
-       "3 400",
-       "10 200",
-       "34 000",
-       "15 660"
-      ],
-      [
-       "80",
        "3 800",
        "11 400",
        "38 000",
-       "17 460"
+       "19 728"
+      ],
+      [
+       "30",
+       "7 200",
+       "21 600",
+       "72 000",
+       "36 108"
+      ],
+      [
+       "40",
+       "11 800",
+       "35 400",
+       "118 000",
+       "57 888"
+      ],
+      [
+       "50",
+       "17 600",
+       "52 800",
+       "176 000",
+       "85 068"
+      ],
+      [
+       "60",
+       "24 600",
+       "73 800",
+       "246 000",
+       "117 648"
+      ],
+      [
+       "70",
+       "32 800",
+       "98 400",
+       "328 000",
+       "155 628"
+      ],
+      [
+       "80",
+       "42 200",
+       "126 600",
+       "422 000",
+       "199 008"
       ],
       [
        "90",
-       "4 200",
-       "12 600",
-       "42 000",
-       "19 260"
+       "52 800",
+       "158 400",
+       "528 000",
+       "247 788"
       ],
       [
        "100",
-       "4 600",
-       "13 800",
-       "46 000",
-       "20 700"
+       "64 600",
+       "193 800",
+       "646 000",
+       "290 700"
       ]
      ]
     },
     {
      "titre": "Plafond des gains de combat et de capture",
      "colonnes": [
-      "Dresseurs battus",
+      "Récompenses uniques gagnées",
       "Plafond par heure",
       "Niveau d'ennemi payé au plus"
      ],
@@ -19022,32 +19116,32 @@ window.WIKI["shyns"] = {
       ],
       [
        "1",
-       "190 000",
+       "210 000",
        "10"
       ],
       [
        "2",
-       "230 000",
+       "270 000",
        "14"
       ],
       [
        "5",
-       "350 000",
+       "450 000",
        "26"
       ],
       [
        "10",
-       "550 000",
+       "750 000",
        "46"
       ],
       [
        "15",
-       "750 000",
+       "1 050 000",
        "66"
       ],
       [
        "24",
-       "1 110 000",
+       "1 590 000",
        "100"
       ]
      ]
@@ -19062,7 +19156,7 @@ window.WIKI["shyns"] = {
      "lignes": [
       [
        "Combat sauvage",
-       "600 + 40 × niveau",
+       "600 + 40 × niveau + 6 × niveau²",
        "oui"
       ],
       [
@@ -19072,27 +19166,27 @@ window.WIKI["shyns"] = {
       ],
       [
        "Duel d'entraînement",
-       "600 + 40 × niveau",
+       "600 + 40 × niveau + 6 × niveau²",
        "oui"
       ],
       [
        "Distorsion",
-       "4,5 × (600 + 40 × (niveau + 2))",
+       "4,5 × un combat (niveau + 2)",
        "oui, une par minute"
       ],
       [
        "Dresseur",
-       "3 × (600 + 40 × niveau)",
+       "3 × un combat",
        "non"
       ],
       [
        "Champion, maître",
-       "10 × (600 + 40 × niveau)",
+       "10 × un combat",
        "non"
       ],
       [
        "Relais doré",
-       "50 000 + 1 250 × (niveau − 5)",
+       "55 × un combat",
        "non"
       ],
       [
@@ -19109,6 +19203,373 @@ window.WIKI["shyns"] = {
        "Combat entre joueurs",
        "0",
        "—"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artefacts",
+   "titre": "Artéfacts",
+   "cartes": [
+    {
+     "nom": "Les artéfacts Shyns",
+     "img": "wiki/img/shyns/cristal.png",
+     "badge": "Portail",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "28"
+      ],
+      [
+       "Effets",
+       "6"
+      ],
+      [
+       "Cumul",
+       "oui"
+      ]
+     ],
+     "texte": "On les invoque au Portail de la ville. Chaque artéfact possédé donne son bonus, sans rien équiper.",
+     "secret": false
+    },
+    {
+     "nom": "Supremium gagné",
+     "img": "wiki/img/shyns/combat.jpg",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "5"
+      ],
+      [
+       "Au total",
+       "+4,1 %"
+      ]
+     ],
+     "texte": "Sur tout ce que paie le serveur : combats, dresseurs, champions, donjons, captures.",
+     "secret": false
+    },
+    {
+     "nom": "Expérience",
+     "img": "wiki/img/shyns/voltyx.png",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "5"
+      ],
+      [
+       "Au total",
+       "+5,1 %"
+      ]
+     ],
+     "texte": "Sur l'expérience gagnée après un combat.",
+     "secret": false
+    },
+    {
+     "nom": "Chance de capture",
+     "img": "wiki/img/shyns/sphere.jpg",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "5"
+      ],
+      [
+       "Au total",
+       "+5,2 %"
+      ]
+     ],
+     "texte": "Multiplie la chance de ta sphère.",
+     "secret": false
+    },
+    {
+     "nom": "Butin",
+     "img": "wiki/img/shyns/cristal.png",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "4"
+      ],
+      [
+       "Au total",
+       "+2,9 %"
+      ]
+     ],
+     "texte": "Une chance de trouver un objet de plus dans un cristal.",
+     "secret": false
+    },
+    {
+     "nom": "Prix des soins",
+     "img": "wiki/img/shyns/boutique_etagere.jpg",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "4"
+      ],
+      [
+       "Au total",
+       "−3 %"
+      ]
+     ],
+     "texte": "Rabais sur les potions et le Rappel, 25 % au plus.",
+     "secret": false
+    },
+    {
+     "nom": "Shyns rares",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "4"
+      ],
+      [
+       "Au total",
+       "+3,5 %"
+      ]
+     ],
+     "texte": "Les raretés Rare, Épique et Légendaire sortent un peu plus souvent.",
+     "secret": false
+    },
+    {
+     "nom": "Le Lien Absolu",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Suprême",
+     "chiffres": [
+      [
+       "Rareté",
+       "10"
+      ],
+      [
+       "Effet",
+       "×1,10"
+      ]
+     ],
+     "texte": "Renforce de 10 % tous les autres artéfacts Shyns.",
+     "secret": false
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Les 28 artéfacts Shyns",
+     "colonnes": [
+      "Artéfact",
+      "Rareté",
+      "Effet",
+      "Valeur"
+     ],
+     "lignes": [
+      [
+       "Baie synthétique",
+       "1",
+       "Supremium gagné",
+       "+0,2 %"
+      ],
+      [
+       "Grelot de signal",
+       "1",
+       "Expérience",
+       "+0,2 %"
+      ],
+      [
+       "Capsule usée",
+       "1",
+       "Chance de capture",
+       "+0,2 %"
+      ],
+      [
+       "Plume irisée",
+       "1",
+       "Butin",
+       "+0,2 %"
+      ],
+      [
+       "Collier de fibre",
+       "2",
+       "Prix des soins",
+       "−0,3 %"
+      ],
+      [
+       "Gamelle chromée",
+       "2",
+       "Shyns rares",
+       "+0,3 %"
+      ],
+      [
+       "Sifflet à ultrasons",
+       "2",
+       "Supremium gagné",
+       "+0,3 %"
+      ],
+      [
+       "Carte du Quartier des Néons",
+       "2",
+       "Expérience",
+       "+0,3 %"
+      ],
+      [
+       "Capsule polie",
+       "3",
+       "Chance de capture",
+       "+0,4 %"
+      ],
+      [
+       "Badge de dresseur",
+       "3",
+       "Butin",
+       "+0,4 %"
+      ],
+      [
+       "Jouet à ressort",
+       "3",
+       "Prix des soins",
+       "−0,4 %"
+      ],
+      [
+       "Écaille prismatique",
+       "3",
+       "Shyns rares",
+       "+0,4 %"
+      ],
+      [
+       "Œuf tiède",
+       "4",
+       "Supremium gagné",
+       "+0,6 %"
+      ],
+      [
+       "Médaille de champion",
+       "4",
+       "Expérience",
+       "+0,6 %"
+      ],
+      [
+       "Capsule néon",
+       "4",
+       "Chance de capture",
+       "+0,6 %"
+      ],
+      [
+       "Griffe ancienne",
+       "5",
+       "Butin",
+       "+0,8 %"
+      ],
+      [
+       "Trophée de ligue",
+       "5",
+       "Prix des soins",
+       "−0,8 %"
+      ],
+      [
+       "Nid de cristal",
+       "5",
+       "Shyns rares",
+       "+0,8 %"
+      ],
+      [
+       "Œuf étoilé",
+       "6",
+       "Supremium gagné",
+       "+1 %"
+      ],
+      [
+       "Clé des Distorsions",
+       "6",
+       "Expérience",
+       "+1 %"
+      ],
+      [
+       "Croc du gardien",
+       "6",
+       "Chance de capture",
+       "+1 %"
+      ],
+      [
+       "Capsule maîtresse",
+       "7",
+       "Butin",
+       "+1,5 %"
+      ],
+      [
+       "Cœur de Distorsion",
+       "7",
+       "Prix des soins",
+       "−1,5 %"
+      ],
+      [
+       "Couronne de ligue",
+       "8",
+       "Shyns rares",
+       "+2 %"
+      ],
+      [
+       "Œuf primordial",
+       "8",
+       "Supremium gagné",
+       "+2 %"
+      ],
+      [
+       "Âme du premier Shyn",
+       "9",
+       "Expérience",
+       "+3 %"
+      ],
+      [
+       "Sceptre du Maître",
+       "9",
+       "Chance de capture",
+       "+3 %"
+      ],
+      [
+       "Le Lien Absolu",
+       "10",
+       "tous les autres artéfacts Shyns",
+       "×1,10"
+      ]
+     ]
+    },
+    {
+     "titre": "Total par effet",
+     "colonnes": [
+      "Effet",
+      "Tous les artéfacts",
+      "Avec Le Lien Absolu"
+     ],
+     "lignes": [
+      [
+       "Supremium gagné",
+       "+4,1 %",
+       "+4,51 %"
+      ],
+      [
+       "Expérience",
+       "+5,1 %",
+       "+5,61 %"
+      ],
+      [
+       "Chance de capture",
+       "+5,2 %",
+       "+5,72 %"
+      ],
+      [
+       "Butin",
+       "+2,9 %",
+       "+3,19 %"
+      ],
+      [
+       "Prix des soins",
+       "−3 %",
+       "−3,3 %"
+      ],
+      [
+       "Shyns rares",
+       "+3,5 %",
+       "+3,85 %"
       ]
      ]
     }
@@ -19201,7 +19662,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Gain",
-       "600 + 40 × niveau"
+       "600 + 40 × niveau + 6 × niveau²"
       ],
       [
        "Adversaires",
@@ -19261,7 +19722,7 @@ window.WIKI["shyns"] = {
        "Duel d'entraînement",
        "arène de la station",
        "équipe d'un autre joueur pilotée par le jeu",
-       "600 + 40 × niveau"
+       "600 + 40 × niveau + 6 × niveau²"
       ],
       [
        "Échange face à face",
@@ -19290,9 +19751,26 @@ window.WIKI["shyns"] = {
    "titre": "Montre",
    "cartes": [
     {
-     "nom": "Téléporteurs",
+     "nom": "Deux montres",
+     "img": "wiki/img/shyns/montre_badges.jpg",
+     "badge": "Touche TAB",
+     "chiffres": [
+      [
+       "Dans la station",
+       "ÉQUIPE, DEX, BADGES, STOCK"
+      ],
+      [
+       "Sur la carte",
+       "ÉQUIPE, SAC, CARTE, TÉLÉPORT, QUÊTE, AIDE"
+      ]
+     ],
+     "texte": "Les onglets changent selon l'endroit où tu es.",
+     "secret": false
+    },
+    {
+     "nom": "TÉLÉPORT",
      "img": "wiki/img/shyns/montre_teleporteurs.jpg",
-     "badge": "Onglet",
+     "badge": "En partie",
      "chiffres": [
       [
        "Lieux",
@@ -19303,17 +19781,17 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Carte",
+     "nom": "CARTE",
      "img": "wiki/img/shyns/montre_carte.jpg",
-     "badge": "Onglet",
+     "badge": "En partie",
      "chiffres": [],
      "texte": "Le monde de Shyns et ta position.",
      "secret": false
     },
     {
-     "nom": "Équipe",
-     "img": "wiki/img/shyns/stockage.jpg",
-     "badge": "Onglet",
+     "nom": "ÉQUIPE",
+     "img": "wiki/img/shyns/montre_equipe.jpg",
+     "badge": "Partout",
      "chiffres": [
       [
        "Places",
@@ -19324,9 +19802,9 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Sac",
+     "nom": "SAC",
      "img": "wiki/img/shyns/montre_sac.jpg",
-     "badge": "Onglet",
+     "badge": "En partie",
      "chiffres": [
       [
        "Poches",
@@ -19337,9 +19815,9 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Shynodex",
+     "nom": "DEX",
      "img": "wiki/img/shyns/shynodex_ecran.jpg",
-     "badge": "Onglet",
+     "badge": "Station",
      "chiffres": [
       [
        "Espèces",
@@ -19350,9 +19828,9 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Quêtes",
+     "nom": "QUÊTE",
      "img": "wiki/img/shyns/montre_quetes.jpg",
-     "badge": "Onglet",
+     "badge": "En partie",
      "chiffres": [
       [
        "Histoire",
@@ -19363,13 +19841,13 @@ window.WIKI["shyns"] = {
        "16"
       ]
      ],
-     "texte": "La prochaine étape et les récompenses à prendre.",
+     "texte": "La quête en cours, le fil de l'histoire et les succès, avec leurs récompenses à prendre.",
      "secret": false
     },
     {
-     "nom": "Aide",
+     "nom": "AIDE",
      "img": "wiki/img/shyns/types_cycles.jpg",
-     "badge": "Onglet",
+     "badge": "En partie",
      "chiffres": [],
      "texte": "Qui bat qui, et les quatre étapes du jeu.",
      "secret": false
@@ -19387,7 +19865,33 @@ window.WIKI["shyns"] = {
      "img": "wiki/img/shyns/montre_carte.jpg",
      "badge": "Bouton",
      "chiffres": [],
-     "texte": "Ta partie est aussi enregistrée après chaque combat, chaque capture et chaque achat.",
+     "texte": "En partie seulement : ta partie est enregistrée et tu reviens à la station. Elle l'est aussi après chaque combat, chaque capture et chaque achat.",
+     "secret": false
+    },
+    {
+     "nom": "BADGES",
+     "img": "wiki/img/shyns/montre_badges.jpg",
+     "badge": "Station",
+     "chiffres": [
+      [
+       "Badges",
+       "10"
+      ]
+     ],
+     "texte": "Les dix badges : en couleur quand tu les as.",
+     "secret": false
+    },
+    {
+     "nom": "STOCK",
+     "img": "wiki/img/shyns/stockage.jpg",
+     "badge": "Station",
+     "chiffres": [
+      [
+       "Réserve",
+       "200 Shyns"
+      ]
+     ],
+     "texte": "Tes Shyns en réserve.",
      "secret": false
     }
    ],
@@ -19396,35 +19900,53 @@ window.WIKI["shyns"] = {
      "titre": "Onglets de la montre",
      "colonnes": [
       "Onglet",
+      "Où",
       "Contenu"
      ],
      "lignes": [
       [
-       "Téléporteurs",
-       "13 lieux, une fois activés"
-      ],
-      [
-       "Carte",
-       "le monde, ta position, la légende"
-      ],
-      [
-       "Équipe",
+       "ÉQUIPE",
+       "station et partie",
        "ordre d'entrée, surnoms (16 lettres), mise en réserve"
       ],
       [
-       "Sac",
-       "poches Capture, Soins, Rappels, Outils"
-      ],
-      [
-       "Shynodex",
+       "DEX",
+       "station",
        "176 espèces : vues en gris, capturées en couleur"
       ],
       [
-       "Quêtes",
+       "BADGES",
+       "station",
+       "les dix badges"
+      ],
+      [
+       "STOCK",
+       "station",
+       "les Shyns en réserve"
+      ],
+      [
+       "SAC",
+       "partie",
+       "poches Capture, Soins, Rappels, Outils"
+      ],
+      [
+       "CARTE",
+       "partie",
+       "le monde, ta position, la légende"
+      ],
+      [
+       "TÉLÉPORT",
+       "partie",
+       "13 lieux, une fois activés"
+      ],
+      [
+       "QUÊTE",
+       "partie",
        "19 quêtes d'histoire, 16 succès, récompenses à prendre"
       ],
       [
-       "Aide",
+       "AIDE",
+       "partie",
        "qui bat qui, les quatre étapes"
       ]
      ]

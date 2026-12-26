@@ -1,7 +1,7 @@
 window.WIKI = window.WIKI || {};
 window.WIKI["eldoria"] = {
  "titre": "Eldoria",
- "accroche": "RPG d'action : dix classes, une tour de 10 000 étages, donjons, raids et métiers.",
+ "accroche": "Dix classes, soixante évolutions, une tour de 10 000 étages, donjons, raids et métiers.",
  "couleur": "#33eb9e",
  "onglets": [
   {
@@ -9,104 +9,41 @@ window.WIKI["eldoria"] = {
    "titre": "Découvrir",
    "cartes": [
     {
-     "nom": "Le hub",
-     "img": "wiki/img/eldoria/cap_hub.jpg",
+     "nom": "Eldoria",
+     "img": "wiki/img/eldoria/cap2_bat_entree.jpg",
      "chiffres": [
       [
-       "Portails",
-       "3"
+       "Classes",
+       "10"
       ],
       [
-       "Postes",
-       "3"
-      ]
-     ],
-     "texte": "Un couloir gothique émeraude et or, puis une place ronde sous coupole. On n'y combat pas.",
-     "secret": false
-    },
-    {
-     "nom": "Cristal du personnage",
-     "img": "wiki/img/eldoria/obj_cristal.jpg",
-     "chiffres": [],
-     "texte": "Au milieu du couloir : il sert à choisir sa classe.",
-     "secret": false
-    },
-    {
-     "nom": "Portail Exploration",
-     "img": "wiki/img/eldoria/obj_portail_explo.jpg",
-     "badge": "Gauche",
-     "chiffres": [
+       "Évolutions",
+       "60"
+      ],
       [
-       "Énergie",
-       "10"
-      ]
-     ],
-     "texte": "Récolte et métiers : dix zones à parcourir.",
-     "secret": false
-    },
-    {
-     "nom": "Portail Donjons",
-     "img": "wiki/img/eldoria/obj_portail_donjons.jpg",
-     "badge": "Milieu",
-     "chiffres": [],
-     "texte": "Tour d'aventure, donjons et raids.",
-     "secret": false
-    },
-    {
-     "nom": "Portail Évènement",
-     "img": "wiki/img/eldoria/obj_portail_evenement.jpg",
-     "badge": "Droite",
-     "chiffres": [
+       "Niveaux",
+       "1 000"
+      ],
       [
-       "Énergie",
-       "20"
+       "Étages",
+       "10 000"
       ]
      ],
-     "texte": "Le Bot Suprême, à affronter chaque semaine.",
-     "secret": false
-    },
-    {
-     "nom": "Forge",
-     "img": "wiki/img/eldoria/obj_forge.jpg",
-     "badge": "Métiers",
-     "chiffres": [],
-     "texte": "Le poste des métiers et de la fabrication.",
-     "secret": false
-    },
-    {
-     "nom": "Étal",
-     "img": "wiki/img/eldoria/obj_etal.jpg",
-     "badge": "Ventes",
-     "chiffres": [],
-     "texte": "Le poste de l'hôtel des ventes.",
-     "secret": false
-    },
-    {
-     "nom": "Stèle",
-     "img": "wiki/img/eldoria/obj_stele.jpg",
-     "badge": "Quêtes",
-     "chiffres": [],
-     "texte": "Le poste des quêtes : guide et quêtes du jour.",
-     "secret": false
-    },
-    {
-     "nom": "Les trois portails",
-     "img": "wiki/img/eldoria/cap_portails.jpg",
-     "chiffres": [],
-     "texte": "Exploration à gauche, donjons au milieu, évènement à droite.",
+     "texte": "Un jeu de rôle et d'action : on monte une tour, on affronte des boss, on récolte et on fabrique.",
      "secret": false
     },
     {
      "nom": "Combat en temps réel",
-     "img": "wiki/img/eldoria/cap_combat.jpg",
+     "img": "wiki/img/eldoria/cap2_cnx_raid_1.jpg",
      "chiffres": [],
-     "texte": "L'ennemi annonce son attaque au sol, en rouge : sors de la zone avant qu'elle se remplisse.",
+     "texte": "L'ennemi annonce son attaque au sol, en rouge : sors de la zone avant le coup.",
      "secret": false
     },
     {
      "nom": "Attaque",
      "img": "wiki/img/eldoria/ic_coupepee_d9e0eb.png",
      "badge": "Clic gauche",
+     "groupe": "Les touches",
      "chiffres": [
       [
        "Coup 1",
@@ -121,13 +58,14 @@ window.WIKI["eldoria"] = {
        "×1,6"
       ]
      ],
-     "texte": "Un enchaînement de trois coups.",
+     "texte": "Un enchaînement de trois coups. Les classes à distance tirent un projectile.",
      "secret": false
     },
     {
      "nom": "Compétences",
      "img": "wiki/img/eldoria/ic_personnage_33eb9e.png",
      "badge": "4 touches",
+     "groupe": "Les touches",
      "chiffres": [
       [
        "1",
@@ -146,12 +84,22 @@ window.WIKI["eldoria"] = {
        "R"
       ]
      ],
-     "texte": "Quatre compétences actives sur les touches. Q remplace A si A sert à se déplacer.",
+     "texte": "Q remplace A si A sert à se déplacer.",
+     "secret": false
+    },
+    {
+     "nom": "Touche de classe",
+     "img": "wiki/img/eldoria/ic_ccontrole_bf73ff.png",
+     "badge": "V",
+     "groupe": "Les touches",
+     "chiffres": [],
+     "texte": "Créature, forme de bête ou parade, selon la classe. Se change dans les réglages.",
      "secret": false
     },
     {
      "nom": "Esquive",
      "img": "wiki/img/eldoria/ic_esquive_40d9ff.png",
+     "groupe": "Les touches",
      "chiffres": [],
      "texte": "Un bond qui passe à travers les ennemis et annule le geste en cours.",
      "secret": false
@@ -160,6 +108,7 @@ window.WIKI["eldoria"] = {
      "nom": "Potion",
      "img": "wiki/img/eldoria/ic_potion_ff4c3d.png",
      "badge": "F",
+     "groupe": "Les touches",
      "chiffres": [
       [
        "Recharge",
@@ -172,6 +121,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Arbre et sac",
      "img": "wiki/img/eldoria/ic_sac_ffb85c.png",
+     "groupe": "Les touches",
      "chiffres": [
       [
        "Arbre",
@@ -186,70 +136,423 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "La montre",
-     "img": "wiki/img/eldoria/cap_montre.jpg",
+     "nom": "Viser",
+     "img": "wiki/img/eldoria/ic_critique_d9e0eb.png",
+     "groupe": "Bien se battre",
      "chiffres": [],
-     "texte": "Personnage, compétences, sac, métiers et quêtes à portée de main.",
+     "texte": "Visée libre : tout part dans la direction de la caméra. Les zones se posent là où elle regarde le sol.",
      "secret": false
     },
     {
      "nom": "Annuler un geste",
      "img": "wiki/img/eldoria/ic_fermer_40d9ff.png",
+     "groupe": "Bien se battre",
      "chiffres": [],
-     "texte": "La dernière touche pressée a la priorité. Coupée pendant l'incantation, une compétence est perdue mais ne lance pas sa recharge ; coupée après, son effet est acquis.",
+     "texte": "La dernière touche pressée a la priorité. Coupée avant de partir, une compétence est perdue, mais pas sa recharge.",
      "secret": false
     },
     {
      "nom": "Touche en avance",
      "img": "wiki/img/eldoria/ic_sablier_d9e0eb.png",
+     "groupe": "Bien se battre",
      "chiffres": [
       [
        "Mémoire",
        "0,28 s"
       ]
      ],
-     "texte": "Une touche pressée un peu trop tôt n'est pas perdue : l'action part dès que c'est possible.",
+     "texte": "Pressée un peu trop tôt, l'action part dès que c'est possible.",
      "secret": false
     },
     {
      "nom": "Après un coup reçu",
      "img": "wiki/img/eldoria/ic_invulnerable_40d9ff.png",
+     "groupe": "Bien se battre",
      "chiffres": [
       [
        "Répit",
        "0,35 s"
       ]
      ],
-     "texte": "Un coup reçu repousse le héros et le protège un court instant. Il interrompt aussi une récolte.",
+     "texte": "Un court instant de protection. Le coup interrompt une récolte.",
      "secret": false
     },
     {
      "nom": "Pause",
      "img": "wiki/img/eldoria/ic_reglages_d9e0eb.png",
+     "groupe": "Bien se battre",
      "chiffres": [],
-     "texte": "Ouvrir la montre ou le menu en plein combat met le combat en pause : les ennemis sont figés.",
+     "texte": "Ouvrir la montre ou le menu fige les ennemis.",
      "secret": false
     },
     {
      "nom": "Sauvegarder et quitter",
      "img": "wiki/img/eldoria/ic_coche_33eb9e.png",
+     "groupe": "Bien se battre",
      "chiffres": [],
-     "texte": "On peut quitter une pièce à tout moment : la vie restante, le héros, le sac, les matières et les quêtes sont enregistrés. La pièce en cours reste à faire.",
+     "texte": "À tout moment : vie, héros, sac, matières et quêtes sont gardés. La pièce en cours reste à faire.",
      "secret": false
     },
     {
-     "nom": "Viser",
-     "img": "wiki/img/eldoria/ic_critique_d9e0eb.png",
+     "nom": "Héros",
+     "img": "wiki/img/eldoria/ic_personnage_33eb9e.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
      "chiffres": [],
-     "texte": "Visée libre : tout part dans la direction de la caméra. Les zones se posent là où la caméra regarde le sol.",
+     "texte": "Classe, niveau, équipement porté.",
      "secret": false
     },
     {
-     "nom": "Tir de base",
-     "img": "wiki/img/eldoria/ic_compfleche_ffb85c.png",
-     "badge": "Classes à distance",
+     "nom": "Sac",
+     "img": "wiki/img/eldoria/ic_sac_ffb85c.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
      "chiffres": [],
-     "texte": "Archer, Mage et Chronomage : l'attaque de base lâche un projectile au lieu d'un coup d'arme.",
+     "texte": "Tes objets.",
+     "secret": false
+    },
+    {
+     "nom": "Banque",
+     "img": "wiki/img/eldoria/ic_cbanque_ffb85c.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
+     "chiffres": [],
+     "texte": "Dans le bâtiment seulement.",
+     "secret": false
+    },
+    {
+     "nom": "Métier",
+     "img": "wiki/img/eldoria/ic_fabrication_ff7326.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
+     "chiffres": [],
+     "texte": "Niveaux des dix métiers. Dans le bâtiment seulement.",
+     "secret": false
+    },
+    {
+     "nom": "Quêtes",
+     "img": "wiki/img/eldoria/ic_quete_ff40bf.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
+     "chiffres": [],
+     "texte": "Guide et quêtes du jour. Dans le bâtiment seulement.",
+     "secret": false
+    },
+    {
+     "nom": "Vitalité",
+     "img": "wiki/img/eldoria/ic_vie_ff4c3d.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
+     "chiffres": [],
+     "texte": "Vie, énergie, pains.",
+     "secret": false
+    },
+    {
+     "nom": "Progrès",
+     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
+     "badge": "Onglet",
+     "groupe": "La montre",
+     "chiffres": [],
+     "texte": "Pendant une aventure : où tu en es.",
+     "secret": false
+    }
+   ]
+  },
+  {
+   "id": "batiment",
+   "titre": "Bâtiment",
+   "cartes": [
+    {
+     "nom": "La grande nef",
+     "img": "wiki/img/eldoria/cap2_bat_milieu.jpg",
+     "groupe": "La nef",
+     "chiffres": [
+      [
+       "Portails",
+       "3"
+      ],
+      [
+       "Pièces de métier",
+       "10"
+      ],
+      [
+       "Habitants",
+       "13"
+      ]
+     ],
+     "texte": "Une pièce par fonction, de chaque côté de l'allée. On n'y combat pas.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal de classe",
+     "img": "wiki/img/eldoria/bat_cristal.jpg",
+     "badge": "Milieu",
+     "groupe": "La nef",
+     "chiffres": [],
+     "texte": "On y choisit sa classe, et rien d'autre.",
+     "secret": false
+    },
+    {
+     "nom": "Choisir sa classe",
+     "img": "wiki/img/eldoria/ic_personnage_40d9ff.png",
+     "groupe": "La nef",
+     "chiffres": [
+      [
+       "Classes",
+       "10"
+      ]
+     ],
+     "texte": "On change quand on veut : chaque classe garde son arbre.",
+     "secret": false
+    },
+    {
+     "nom": "Les trois portails",
+     "img": "wiki/img/eldoria/cap2_bat_portails.jpg",
+     "badge": "Fond",
+     "groupe": "La nef",
+     "chiffres": [],
+     "texte": "Exploration à gauche, tour, donjons et raids au milieu, Bot Suprême à droite.",
+     "secret": false
+    },
+    {
+     "nom": "Portail Exploration",
+     "img": "wiki/img/eldoria/obj_portail_explo.jpg",
+     "badge": "Gauche",
+     "groupe": "La nef",
+     "chiffres": [
+      [
+       "Énergie",
+       "10"
+      ]
+     ],
+     "texte": "Dix zones : récolte, gibier et campements.",
+     "secret": false
+    },
+    {
+     "nom": "Portail Donjons",
+     "img": "wiki/img/eldoria/obj_portail_donjons.jpg",
+     "badge": "Milieu",
+     "groupe": "La nef",
+     "chiffres": [],
+     "texte": "Tour d'aventure, donjons et raids.",
+     "secret": false
+    },
+    {
+     "nom": "Portail Évènement",
+     "img": "wiki/img/eldoria/obj_portail_evenement.jpg",
+     "badge": "Droite",
+     "groupe": "La nef",
+     "chiffres": [
+      [
+       "Énergie",
+       "20"
+      ]
+     ],
+     "texte": "Le Bot Suprême.",
+     "secret": false
+    },
+    {
+     "nom": "Salle du héros",
+     "img": "wiki/img/eldoria/cap2_bat_heros.jpg",
+     "badge": "Ouest",
+     "groupe": "La salle du héros",
+     "chiffres": [],
+     "texte": "Équipement, compétences et duels d'évolution.",
+     "secret": false
+    },
+    {
+     "nom": "Présentoir",
+     "img": "wiki/img/eldoria/bat_presentoir.jpg",
+     "badge": "Équipement",
+     "groupe": "La salle du héros",
+     "chiffres": [],
+     "texte": "Porter, améliorer, poser une rune.",
+     "secret": false
+    },
+    {
+     "nom": "Stèle des compétences",
+     "img": "wiki/img/eldoria/bat_stele.jpg",
+     "badge": "Compétences",
+     "groupe": "La salle du héros",
+     "chiffres": [],
+     "texte": "Placer ses points et ses touches.",
+     "secret": false
+    },
+    {
+     "nom": "Cercle de duel",
+     "img": "wiki/img/eldoria/bat_duel.jpg",
+     "badge": "Évolutions",
+     "groupe": "La salle du héros",
+     "chiffres": [
+      [
+       "Instructeurs",
+       "2"
+      ],
+      [
+       "Vie pour entrer",
+       "10 %"
+      ]
+     ],
+     "texte": "Un instructeur par voie. Les battre fait évoluer la classe.",
+     "secret": false
+    },
+    {
+     "nom": "Auberge",
+     "img": "wiki/img/eldoria/cap2_bat_auberge.jpg",
+     "badge": "Est",
+     "groupe": "Auberge, banque et ventes",
+     "chiffres": [
+      [
+       "Vie",
+       "×4"
+      ],
+      [
+       "Recharge",
+       "+1 % toutes les 5 s"
+      ]
+     ],
+     "texte": "Il suffit d'y rester : la vie revient 4 fois plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Banque",
+     "img": "wiki/img/eldoria/cap2_bat_banque.jpg",
+     "groupe": "Auberge, banque et ventes",
+     "chiffres": [
+      [
+       "Places",
+       "90"
+      ]
+     ],
+     "texte": "En plus des 88 places du sac. Vide-la ou remplis-la depuis l'onglet Banque.",
+     "secret": false
+    },
+    {
+     "nom": "Hôtel des ventes",
+     "img": "wiki/img/eldoria/cap2_bat_ventes.jpg",
+     "groupe": "Auberge, banque et ventes",
+     "chiffres": [
+      [
+       "Taxe",
+       "5 %"
+      ]
+     ],
+     "texte": "Vendre, acheter ou troquer avec les autres joueurs.",
+     "secret": false
+    },
+    {
+     "nom": "Bûcheron",
+     "img": "wiki/img/eldoria/bat_m_bucheron.jpg",
+     "badge": "Récolte",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Le maître bûcheron, son enseigne et son poste.",
+     "secret": false
+    },
+    {
+     "nom": "Mineur",
+     "img": "wiki/img/eldoria/bat_m_mineur.jpg",
+     "badge": "Récolte",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Le maître mineur, son enseigne et son poste.",
+     "secret": false
+    },
+    {
+     "nom": "Herboriste",
+     "img": "wiki/img/eldoria/bat_m_herboriste.jpg",
+     "badge": "Récolte",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Le maître herboriste, son enseigne et son poste.",
+     "secret": false
+    },
+    {
+     "nom": "Pêcheur",
+     "img": "wiki/img/eldoria/bat_m_pecheur.jpg",
+     "badge": "Récolte",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Le maître pêcheur, son enseigne et son poste.",
+     "secret": false
+    },
+    {
+     "nom": "Chasseur",
+     "img": "wiki/img/eldoria/bat_m_chasseur.jpg",
+     "badge": "Récolte",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Le maître chasseur, son enseigne et son poste.",
+     "secret": false
+    },
+    {
+     "nom": "Forgeron",
+     "img": "wiki/img/eldoria/bat_m_forge.jpg",
+     "badge": "Fabrication",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Casque, plastron, armes et les cinq outils.",
+     "secret": false
+    },
+    {
+     "nom": "Tailleur",
+     "img": "wiki/img/eldoria/bat_m_tailleur.jpg",
+     "badge": "Fabrication",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Ceinture, jambières, chaussures et ailes.",
+     "secret": false
+    },
+    {
+     "nom": "Alchimiste",
+     "img": "wiki/img/eldoria/bat_m_alchimie.jpg",
+     "badge": "Fabrication",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Potion artisanale et élixir de force.",
+     "secret": false
+    },
+    {
+     "nom": "Cuisinier",
+     "img": "wiki/img/eldoria/bat_m_cuisine.jpg",
+     "badge": "Fabrication",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Ragoût, festin et pain.",
+     "secret": false
+    },
+    {
+     "nom": "Graveur",
+     "img": "wiki/img/eldoria/bat_m_graveur.jpg",
+     "badge": "Fabrication",
+     "groupe": "Les dix pièces de métier",
+     "chiffres": [],
+     "texte": "Amulette, anneau et rune.",
+     "secret": false
+    },
+    {
+     "nom": "Treize habitants",
+     "img": "wiki/img/eldoria/ic_personnage_ffb85c.png",
+     "groupe": "Les habitants",
+     "chiffres": [
+      [
+       "Maîtres de métier",
+       "10"
+      ],
+      [
+       "Autres",
+       "3"
+      ]
+     ],
+     "texte": "L'aubergiste, la banquière et le crieur complètent les dix maîtres.",
+     "secret": false
+    },
+    {
+     "nom": "Un « ! » sur la tête",
+     "img": "wiki/img/eldoria/ic_quete_ffb85c.png",
+     "groupe": "Les habitants",
+     "chiffres": [],
+     "texte": "Il a une quête pour toi : l'étape du guide, ou les quêtes du jour.",
      "secret": false
     }
    ]
@@ -260,8 +563,9 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Guerrier",
-     "img": "wiki/img/eldoria/classe_guerrier.jpg",
+     "img": "wiki/img/eldoria/classe2_0.jpg",
      "badge": "Mêlée",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
@@ -272,17 +576,18 @@ window.WIKI["eldoria"] = {
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Lame, Garde, Fureur.",
+     "texte": "La plus simple : solide, au contact.",
      "secret": false
     },
     {
      "nom": "Archer",
-     "img": "wiki/img/eldoria/classe_archer.jpg",
+     "img": "wiki/img/eldoria/classe2_1.jpg",
      "badge": "Distance",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
@@ -293,17 +598,18 @@ window.WIKI["eldoria"] = {
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Tir, Piège, Agilité.",
+     "texte": "Frappe de loin, pose des pièges, bouge beaucoup.",
      "secret": false
     },
     {
      "nom": "Mage",
-     "img": "wiki/img/eldoria/classe_mage.jpg",
+     "img": "wiki/img/eldoria/classe2_2.jpg",
      "badge": "Distance",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
@@ -314,17 +620,18 @@ window.WIKI["eldoria"] = {
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Feu, Glace, Arcane.",
+     "texte": "De gros dégâts de zone, mais fragile.",
      "secret": false
     },
     {
      "nom": "Assassin",
-     "img": "wiki/img/eldoria/classe_assassin.jpg",
+     "img": "wiki/img/eldoria/classe2_3.jpg",
      "badge": "Mêlée",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
@@ -335,17 +642,18 @@ window.WIKI["eldoria"] = {
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Ombre, Poison, Fuite.",
+     "texte": "Rapide, empoisonne et disparaît.",
      "secret": false
     },
     {
      "nom": "Paladin",
-     "img": "wiki/img/eldoria/classe_paladin.jpg",
+     "img": "wiki/img/eldoria/classe2_4.jpg",
      "badge": "Mêlée",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
@@ -356,17 +664,84 @@ window.WIKI["eldoria"] = {
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Jugement, Lumière, Bastion.",
+     "texte": "Se protège, se soigne et frappe lourd.",
      "secret": false
     },
     {
-     "nom": "Vampire",
-     "img": "wiki/img/eldoria/classe_vampire.jpg",
+     "nom": "Invocateur",
+     "img": "wiki/img/eldoria/classe2_5.jpg",
+     "badge": "Distance",
+     "groupe": "Les dix classes",
+     "chiffres": [
+      [
+       "Arme",
+       "Grimoire"
+      ],
+      [
+       "Compétences",
+       "12"
+      ],
+      [
+       "Évolutions",
+       "6"
+      ]
+     ],
+     "texte": "Se bat avec une créature et peut la contrôler.",
+     "secret": false
+    },
+    {
+     "nom": "Moine",
+     "img": "wiki/img/eldoria/classe2_6.jpg",
      "badge": "Mêlée",
+     "groupe": "Les dix classes",
+     "chiffres": [
+      [
+       "Arme",
+       "Bandes de combat"
+      ],
+      [
+       "Compétences",
+       "12"
+      ],
+      [
+       "Évolutions",
+       "6"
+      ]
+     ],
+     "texte": "Trois postures : chacune ouvre ses trois suites.",
+     "secret": false
+    },
+    {
+     "nom": "Druide",
+     "img": "wiki/img/eldoria/classe2_7.jpg",
+     "badge": "Distance",
+     "groupe": "Les dix classes",
+     "chiffres": [
+      [
+       "Arme",
+       "Bâton de druide"
+      ],
+      [
+       "Compétences",
+       "12"
+      ],
+      [
+       "Évolutions",
+       "6"
+      ]
+     ],
+     "texte": "Deux formes : humaine à distance, bête au contact.",
+     "secret": false
+    },
+    {
+     "nom": "Duelliste",
+     "img": "wiki/img/eldoria/classe2_8.jpg",
+     "badge": "Mêlée",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
@@ -377,95 +752,293 @@ window.WIKI["eldoria"] = {
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Sang, Nuit, Malédiction.",
+     "texte": "Pare au bon moment, puis frappe bien plus fort.",
      "secret": false
     },
     {
-     "nom": "Nécromancien",
-     "img": "wiki/img/eldoria/classe_necromancien.jpg",
-     "badge": "Mêlée",
-     "chiffres": [
-      [
-       "Arme",
-       "Faux"
-      ],
-      [
-       "Compétences",
-       "12"
-      ],
-      [
-       "Branches",
-       "3"
-      ]
-     ],
-     "texte": "Branches : Os, Peste, Tombe.",
-     "secret": false
-    },
-    {
-     "nom": "Lycan",
-     "img": "wiki/img/eldoria/classe_lycan.jpg",
-     "badge": "Mêlée",
-     "chiffres": [
-      [
-       "Arme",
-       "Griffes"
-      ],
-      [
-       "Compétences",
-       "12"
-      ],
-      [
-       "Branches",
-       "3"
-      ]
-     ],
-     "texte": "Branches : Griffes, Meute, Bête.",
-     "secret": false
-    },
-    {
-     "nom": "Chronomage",
-     "img": "wiki/img/eldoria/classe_chronomage.jpg",
+     "nom": "Barde",
+     "img": "wiki/img/eldoria/classe2_9.jpg",
      "badge": "Distance",
+     "groupe": "Les dix classes",
      "chiffres": [
       [
        "Arme",
-       "Sceptre"
+       "Luth"
       ],
       [
        "Compétences",
        "12"
       ],
       [
-       "Branches",
-       "3"
+       "Évolutions",
+       "6"
       ]
      ],
-     "texte": "Branches : Éclat, Arrêt, Flux.",
+     "texte": "Joue trois notes : chaque accord est une compétence.",
      "secret": false
     },
     {
-     "nom": "Spectre",
-     "img": "wiki/img/eldoria/classe_spectre.jpg",
-     "badge": "Mêlée",
+     "nom": "Sa créature",
+     "img": "wiki/img/eldoria/meca_creature.jpg",
+     "groupe": "Invocateur · la créature",
      "chiffres": [
       [
-       "Arme",
-       "Lame spectrale"
+       "Vie",
+       "60 % de la tienne"
       ],
       [
-       "Compétences",
-       "12"
+       "Régénération",
+       "2 % par s"
       ],
       [
-       "Branches",
+       "Coup",
+       "×0,45"
+      ],
+      [
+       "Toutes les",
+       "1,2 s"
+      ]
+     ],
+     "texte": "Elle se bat toute seule à tes côtés.",
+     "secret": false
+    },
+    {
+     "nom": "Prendre le contrôle",
+     "img": "wiki/img/eldoria/ic_ccontrole_9980ff.png",
+     "badge": "V",
+     "groupe": "Invocateur · la créature",
+     "chiffres": [
+      [
+       "Recharge",
+       "1 s"
+      ]
+     ],
+     "texte": "Tu joues la créature : ton corps reste à l'abri, marqué d'un cristal. V pour revenir.",
+     "secret": false
+    },
+    {
+     "nom": "Touches de la créature",
+     "img": "wiki/img/eldoria/ic_compgriffe_9980ff.png",
+     "groupe": "Invocateur · la créature",
+     "chiffres": [],
+     "texte": "Clic droit, A et E prennent la colonne Créature. R garde la colonne Lien.",
+     "secret": false
+    },
+    {
+     "nom": "Créature vaincue",
+     "img": "wiki/img/eldoria/ic_sablier_9980ff.png",
+     "groupe": "Invocateur · la créature",
+     "chiffres": [
+      [
+       "Retour",
+       "12 s"
+      ],
+      [
+       "Dégâts subis",
+       "÷ 2"
+      ]
+     ],
+     "texte": "Libre, elle n'encaisse que la moitié des coups.",
+     "secret": false
+    },
+    {
+     "nom": "Posture du poing",
+     "img": "wiki/img/eldoria/ic_cpoing_ff9e33.png",
+     "badge": "A",
+     "groupe": "Moine · les postures",
+     "chiffres": [
+      [
+       "Ouverte",
+       "3 s"
+      ],
+      [
+       "Suites",
+       "A, E, R"
+      ]
+     ],
+     "texte": "Uppercut, Rafale, Poing du dragon : les dégâts.",
+     "secret": false
+    },
+    {
+     "nom": "Posture de la paume",
+     "img": "wiki/img/eldoria/ic_cpaume_ff9e33.png",
+     "badge": "E",
+     "groupe": "Moine · les postures",
+     "chiffres": [
+      [
+       "Ouverte",
+       "3 s"
+      ],
+      [
+       "Suites",
+       "A, E, R"
+      ]
+     ],
+     "texte": "Onde de chi, Souffle intérieur, Paume du vide : distance et soin.",
+     "secret": false
+    },
+    {
+     "nom": "Posture du pied",
+     "img": "wiki/img/eldoria/ic_cpied_ff9e33.png",
+     "badge": "R",
+     "groupe": "Moine · les postures",
+     "chiffres": [
+      [
+       "Ouverte",
+       "3 s"
+      ],
+      [
+       "Suites",
+       "A, E, R"
+      ]
+     ],
+     "texte": "Coup de pied sauté, Pas du vent, Tornade : mouvement.",
+     "secret": false
+    },
+    {
+     "nom": "Forme humaine",
+     "img": "wiki/img/eldoria/classe2_7.jpg",
+     "badge": "Distance",
+     "groupe": "Druide · les deux formes",
+     "chiffres": [
+      [
+       "Marque la proie",
+       "6 s"
+      ]
+     ],
+     "texte": "Ses coups marquent l'ennemi.",
+     "secret": false
+    },
+    {
+     "nom": "Forme de bête",
+     "img": "wiki/img/eldoria/meca_bete.jpg",
+     "badge": "Mêlée",
+     "groupe": "Druide · les deux formes",
+     "chiffres": [
+      [
+       "Frappe",
+       "30 % plus vite"
+      ],
+      [
+       "Vol de vie",
+       "+6 %"
+      ],
+      [
+       "Proie marquée",
+       "×1,35"
+      ]
+     ],
+     "texte": "Frapper une proie marquée permet aussi de changer de forme aussitôt.",
+     "secret": false
+    },
+    {
+     "nom": "Changer de forme",
+     "img": "wiki/img/eldoria/ic_cforme_80eb4c.png",
+     "badge": "V",
+     "groupe": "Druide · les deux formes",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ]
+     ],
+     "texte": "Chaque forme garde ses propres recharges.",
+     "secret": false
+    },
+    {
+     "nom": "Parade",
+     "img": "wiki/img/eldoria/ic_cparade_bfe6ff.png",
+     "badge": "V",
+     "groupe": "Duelliste · la parade",
+     "chiffres": [
+      [
+       "Fenêtre",
+       "0,35 s"
+      ],
+      [
+       "Ratée",
+       "1,5 s d'attente"
+      ],
+      [
+       "Réussie",
+       "0,25 s"
+      ]
+     ],
+     "texte": "Réussie : aucun dégât, et l'attaquant est étourdi 0,9 s.",
+     "secret": false
+    },
+    {
+     "nom": "Riposte",
+     "img": "wiki/img/eldoria/ic_critique_bfe6ff.png",
+     "groupe": "Duelliste · la parade",
+     "chiffres": [
+      [
+       "Compétence suivante",
+       "+60 %"
+      ],
+      [
+       "Case Riposte",
+       "+15 % par rang"
+      ]
+     ],
+     "texte": "Une parade réussie renforce la compétence qui suit.",
+     "secret": false
+    },
+    {
+     "nom": "DO",
+     "img": "wiki/img/eldoria/ic_cdo_ff8cd9.png",
+     "badge": "Clic gauche",
+     "groupe": "Barde · les notes",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "RÉ",
+     "img": "wiki/img/eldoria/ic_cre_ff8cd9.png",
+     "badge": "Clic droit",
+     "groupe": "Barde · les notes",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "MI",
+     "img": "wiki/img/eldoria/ic_cmi_ff8cd9.png",
+     "badge": "A",
+     "groupe": "Barde · les notes",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "FA",
+     "img": "wiki/img/eldoria/ic_cfa_ff8cd9.png",
+     "badge": "E",
+     "groupe": "Barde · les notes",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "SOL",
+     "img": "wiki/img/eldoria/ic_csol_ff8cd9.png",
+     "badge": "R",
+     "groupe": "Barde · les notes",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Une composition",
+     "img": "wiki/img/eldoria/cap2_barde_1.jpg",
+     "groupe": "Barde · les notes",
+     "chiffres": [
+      [
+       "Notes",
        "3"
       ]
      ],
-     "texte": "Branches : Faux, Voile, Effroi.",
+     "texte": "Trois notes jouées de suite lancent la compétence. Une fausse suite ne donne rien.",
      "secret": false
     }
    ],
@@ -522,44 +1095,5771 @@ window.WIKI["eldoria"] = {
        "Bastion"
       ],
       [
-       "Vampire",
+       "Invocateur",
+       "Grimoire",
+       "Distance",
+       "Esprit",
+       "Créature",
+       "Lien"
+      ],
+      [
+       "Moine",
+       "Bandes de combat",
+       "Mêlée",
+       "Poing",
+       "Paume",
+       "Pied"
+      ],
+      [
+       "Druide",
+       "Bâton de druide",
+       "Distance",
+       "Ronces",
+       "Bête",
+       "Sève"
+      ],
+      [
+       "Duelliste",
        "Rapière",
        "Mêlée",
-       "Sang",
-       "Nuit",
-       "Malédiction"
+       "Estoc",
+       "Garde",
+       "Panache"
       ],
       [
-       "Nécromancien",
-       "Faux",
-       "Mêlée",
-       "Os",
-       "Peste",
-       "Tombe"
+       "Barde",
+       "Luth",
+       "Distance",
+       "Fracas",
+       "Harmonie",
+       "Cadence"
+      ]
+     ]
+    },
+    {
+     "titre": "Barde : ses douze compositions",
+     "colonnes": [
+      "Composition",
+      "Notes",
+      "Effet"
+     ],
+     "lignes": [
+      [
+       "Accord brisant",
+       "DO · DO · SOL",
+       "un trait sonore droit devant."
       ],
       [
-       "Lycan",
-       "Griffes",
-       "Mêlée",
-       "Griffes",
+       "Crescendo",
+       "DO · MI · SOL",
+       "une onde qui traverse tout."
+      ],
+      [
+       "Staccato",
+       "SOL · SOL · SOL",
+       "cinq notes en éventail."
+      ],
+      [
+       "Fortissimo",
+       "SOL · MI · DO",
+       "une explosion là où tu vises."
+      ],
+      [
+       "Berceuse",
+       "MI · RÉ · DO",
+       "rend de la vie."
+      ],
+      [
+       "Hymne",
+       "DO · RÉ · MI",
+       "frappe plus fort pendant 8 secondes."
+      ],
+      [
+       "Choral",
+       "RÉ · FA · RÉ",
+       "un bouclier."
+      ],
+      [
+       "Requiem",
+       "MI · MI · MI",
+       "rend beaucoup de vie."
+      ],
+      [
+       "Dissonance",
+       "FA · FA · FA",
+       "étourdit autour de soi."
+      ],
+      [
+       "Ritournelle",
+       "RÉ · MI · FA",
+       "une zone qui ralentit là où tu vises."
+      ],
+      [
+       "Tempo",
+       "FA · RÉ · FA",
+       "les ennemis vivent au ralenti."
+      ],
+      [
+       "Fugue",
+       "SOL · FA · MI",
+       "un bond dans la direction visée."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "competences",
+   "titre": "Compétences",
+   "cartes": [
+    {
+     "nom": "Coup lourd",
+     "img": "wiki/img/eldoria/ic_couplourd_33eb9e.png",
+     "badge": "Lame",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "2,5 s"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ]
+     ],
+     "texte": "Grand coup qui interrompt l'ennemi.",
+     "secret": false
+    },
+    {
+     "nom": "Tourbillon",
+     "img": "wiki/img/eldoria/ic_tourbillon_33eb9e.png",
+     "badge": "Lame",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "7 s"
+      ],
+      [
+       "Dégâts",
+       "×1,8"
+      ]
+     ],
+     "texte": "Frappe tout autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Saignée",
+     "img": "wiki/img/eldoria/ic_saignement_33eb9e.png",
+     "badge": "Lame · passif",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Par rang",
+       "+10 % du coup"
+      ],
+      [
+       "Sur",
+       "4 s"
+      ]
+     ],
+     "texte": "Chaque coup fait saigner l'ennemi.",
+     "secret": false
+    },
+    {
+     "nom": "Exécution",
+     "img": "wiki/img/eldoria/ic_critique_33eb9e.png",
+     "badge": "Lame",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "10 s"
+      ],
+      [
+       "Dégâts",
+       "×3,4"
+      ],
+      [
+       "Sous 35 % de vie",
+       "×5,1"
+      ]
+     ],
+     "texte": "Bond et coup fatal, plus fort sur un ennemi affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Brise-garde",
+     "img": "wiki/img/eldoria/ic_brisegarde_33eb9e.png",
+     "badge": "Garde",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×0,9"
+      ],
+      [
+       "Affaiblit",
+       "6 s"
+      ]
+     ],
+     "texte": "L'ennemi encaisse plus et ralentit.",
+     "secret": false
+    },
+    {
+     "nom": "Peau de fer",
+     "img": "wiki/img/eldoria/ic_defense_33eb9e.png",
+     "badge": "Garde · passif",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Vie par rang",
+       "+8 %"
+      ]
+     ],
+     "texte": "Plus de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Rempart",
+     "img": "wiki/img/eldoria/ic_invulnerable_33eb9e.png",
+     "badge": "Garde",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "16 s"
+      ],
+      [
+       "Bouclier",
+       "25 % de la vie"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ]
+     ],
+     "texte": "Un bouclier absorbe les coups.",
+     "secret": false
+    },
+    {
+     "nom": "Onde de choc",
+     "img": "wiki/img/eldoria/ic_compondechoc_33eb9e.png",
+     "badge": "Garde",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ],
+      [
+       "Étourdit",
+       "1,6 s"
+      ]
+     ],
+     "texte": "Frappe le sol : étourdit autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Cri de guerre",
+     "img": "wiki/img/eldoria/ic_crideguerre_33eb9e.png",
+     "badge": "Fureur",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Dégâts",
+       "+35 %"
+      ],
+      [
+       "Durée",
+       "8 s"
+      ]
+     ],
+     "texte": "Plus de dégâts pendant un moment.",
+     "secret": false
+    },
+    {
+     "nom": "Charge",
+     "img": "wiki/img/eldoria/ic_compcharge_33eb9e.png",
+     "badge": "Fureur",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "8 s"
+      ],
+      [
+       "Dégâts",
+       "×1,5"
+      ]
+     ],
+     "texte": "Fonce à travers les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Soif de sang",
+     "img": "wiki/img/eldoria/ic_soin_33eb9e.png",
+     "badge": "Fureur · passif",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Vol de vie par rang",
+       "+4 %"
+      ]
+     ],
+     "texte": "Chaque coup rend un peu de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Lame d'énergie",
+     "img": "wiki/img/eldoria/ic_complameenergie_33eb9e.png",
+     "badge": "Fureur",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×2,2"
+      ]
+     ],
+     "texte": "Lance une lame qui traverse tout, au loin.",
+     "secret": false
+    },
+    {
+     "nom": "Tir puissant",
+     "img": "wiki/img/eldoria/ic_compfleche_ffb85c.png",
+     "badge": "Tir",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ],
+      [
+       "Dégâts",
+       "×2,4"
+      ],
+      [
+       "Traverse",
+       "oui"
+      ]
+     ],
+     "texte": "Une flèche qui traverse tous les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Pluie de flèches",
+     "img": "wiki/img/eldoria/ic_comppluiefleches_ffb85c.png",
+     "badge": "Tir",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×0,6 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "4 s"
+      ]
+     ],
+     "texte": "Des flèches tombent là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Œil de lynx",
+     "img": "wiki/img/eldoria/ic_critique_ffb85c.png",
+     "badge": "Tir · passif",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Critique par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de coups critiques.",
+     "secret": false
+    },
+    {
+     "nom": "Éventail",
+     "img": "wiki/img/eldoria/ic_arme_ffb85c.png",
+     "badge": "Tir",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "8 s"
+      ],
+      [
+       "Dégâts",
+       "×1"
+      ],
+      [
+       "Projectiles",
+       "5"
+      ]
+     ],
+     "texte": "Cinq flèches d'un coup, en éventail.",
+     "secret": false
+    },
+    {
+     "nom": "Flèche empoisonnée",
+     "img": "wiki/img/eldoria/ic_poison_ffb85c.png",
+     "badge": "Piège",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "8 s"
+      ],
+      [
+       "Dégâts",
+       "×1,2"
+      ],
+      [
+       "Empoisonne",
+       "6 s"
+      ]
+     ],
+     "texte": "Empoisonne l'ennemi touché.",
+     "secret": false
+    },
+    {
+     "nom": "Piège",
+     "img": "wiki/img/eldoria/ic_comppiege_ffb85c.png",
+     "badge": "Piège",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×0,4 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ],
+      [
+       "Effet",
+       "Ralentit"
+      ]
+     ],
+     "texte": "Une zone qui ralentit et blesse.",
+     "secret": false
+    },
+    {
+     "nom": "Venin",
+     "img": "wiki/img/eldoria/ic_poison_ffb85c.png",
+     "badge": "Piège · passif",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Par rang",
+       "+8 % du coup"
+      ],
+      [
+       "Sur",
+       "5 s"
+      ]
+     ],
+     "texte": "Chaque flèche empoisonne un peu.",
+     "secret": false
+    },
+    {
+     "nom": "Tir paralysant",
+     "img": "wiki/img/eldoria/ic_etourdi_ffb85c.png",
+     "badge": "Piège",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×1"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Étourdit l'ennemi touché.",
+     "secret": false
+    },
+    {
+     "nom": "Roulade",
+     "img": "wiki/img/eldoria/ic_esquive_ffb85c.png",
+     "badge": "Agilité",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Distance",
+       "6,5 m"
+      ]
+     ],
+     "texte": "Un bond rapide dans la direction visée.",
+     "secret": false
+    },
+    {
+     "nom": "Main sûre",
+     "img": "wiki/img/eldoria/ic_attaque_ffb85c.png",
+     "badge": "Agilité · passif",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Attaque par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de dégâts.",
+     "secret": false
+    },
+    {
+     "nom": "Instinct",
+     "img": "wiki/img/eldoria/ic_sablier_ffb85c.png",
+     "badge": "Agilité · passif",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge par rang",
+       "−6 %"
+      ]
+     ],
+     "texte": "Les compétences reviennent plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Frénésie",
+     "img": "wiki/img/eldoria/ic_bonusdegats_ffb85c.png",
+     "badge": "Agilité",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Dégâts",
+       "+30 %"
+      ],
+      [
+       "Durée",
+       "8 s"
+      ]
+     ],
+     "texte": "Plus de dégâts pendant un moment.",
+     "secret": false
+    },
+    {
+     "nom": "Boule de feu",
+     "img": "wiki/img/eldoria/ic_compboulefeu_40d9ff.png",
+     "badge": "Feu",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ],
+      [
+       "Brûle",
+       "4 s"
+      ]
+     ],
+     "texte": "Brûle l'ennemi touché.",
+     "secret": false
+    },
+    {
+     "nom": "Pilier de feu",
+     "img": "wiki/img/eldoria/ic_brulure_40d9ff.png",
+     "badge": "Feu",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×0,8 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "5 s"
+      ],
+      [
+       "Effet",
+       "Brûle"
+      ]
+     ],
+     "texte": "Le sol brûle là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Embrasement",
+     "img": "wiki/img/eldoria/ic_brulure_40d9ff.png",
+     "badge": "Feu · passif",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Par rang",
+       "+10 % du coup"
+      ],
+      [
+       "Sur",
+       "4 s"
+      ]
+     ],
+     "texte": "Chaque sort laisse une brûlure.",
+     "secret": false
+    },
+    {
+     "nom": "Météore",
+     "img": "wiki/img/eldoria/ic_compboulefeu_40d9ff.png",
+     "badge": "Feu",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "16 s"
+      ],
+      [
+       "Dégâts",
+       "×4,2"
+      ],
+      [
+       "Délai",
+       "0,9 s"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Une explosion tombe là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Éclat de glace",
+     "img": "wiki/img/eldoria/ic_compeclatglace_40d9ff.png",
+     "badge": "Glace",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ],
+      [
+       "Ralentit",
+       "4 s"
+      ]
+     ],
+     "texte": "Ralentit l'ennemi touché.",
+     "secret": false
+    },
+    {
+     "nom": "Nova de givre",
+     "img": "wiki/img/eldoria/ic_gel_40d9ff.png",
+     "badge": "Glace",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×1,2"
+      ],
+      [
+       "Gèle",
+       "2 s"
+      ]
+     ],
+     "texte": "Gèle les ennemis autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Armure de givre",
+     "img": "wiki/img/eldoria/ic_compboucliermagique_40d9ff.png",
+     "badge": "Glace",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "16 s"
+      ],
+      [
+       "Bouclier",
+       "30 % de la vie"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ]
+     ],
+     "texte": "Un bouclier absorbe les coups.",
+     "secret": false
+    },
+    {
+     "nom": "Blizzard",
+     "img": "wiki/img/eldoria/ic_gel_40d9ff.png",
+     "badge": "Glace",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Dégâts",
+       "×0,5 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ],
+      [
+       "Effet",
+       "Ralentit"
+      ]
+     ],
+     "texte": "Une tempête qui ralentit et blesse.",
+     "secret": false
+    },
+    {
+     "nom": "Transfert",
+     "img": "wiki/img/eldoria/ic_compteleportation_40d9ff.png",
+     "badge": "Arcane",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Distance",
+       "8,5 m"
+      ]
+     ],
+     "texte": "Se téléporte dans la direction visée.",
+     "secret": false
+    },
+    {
+     "nom": "Esprit vif",
+     "img": "wiki/img/eldoria/ic_sablier_40d9ff.png",
+     "badge": "Arcane · passif",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge par rang",
+       "−6 %"
+      ]
+     ],
+     "texte": "Les sorts reviennent plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Puissance",
+     "img": "wiki/img/eldoria/ic_attaque_40d9ff.png",
+     "badge": "Arcane · passif",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Attaque par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de dégâts.",
+     "secret": false
+    },
+    {
+     "nom": "Éclair",
+     "img": "wiki/img/eldoria/ic_compeclair_40d9ff.png",
+     "badge": "Arcane",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×3,4"
+      ],
+      [
+       "Traverse",
+       "oui"
+      ],
+      [
+       "Étourdit",
+       "0,6 s"
+      ]
+     ],
+     "texte": "Un trait de foudre qui traverse tout.",
+     "secret": false
+    },
+    {
+     "nom": "Coup bas",
+     "img": "wiki/img/eldoria/ic_compdague_bf73ff.png",
+     "badge": "Ombre",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ],
+      [
+       "Dégâts",
+       "×2,4"
+      ],
+      [
+       "Sous 35 % de vie",
+       "×3,8"
+      ]
+     ],
+     "texte": "Un coup vif, bien plus fort sur un ennemi affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Éventail de lames",
+     "img": "wiki/img/eldoria/ic_arme_bf73ff.png",
+     "badge": "Ombre",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "7 s"
+      ],
+      [
+       "Dégâts",
+       "×0,9"
+      ],
+      [
+       "Projectiles",
+       "5"
+      ]
+     ],
+     "texte": "Cinq dagues lancées en éventail.",
+     "secret": false
+    },
+    {
+     "nom": "Point faible",
+     "img": "wiki/img/eldoria/ic_critique_bf73ff.png",
+     "badge": "Ombre · passif",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Critique par rang",
+       "+8 %"
+      ]
+     ],
+     "texte": "Plus de coups critiques.",
+     "secret": false
+    },
+    {
+     "nom": "Assassinat",
+     "img": "wiki/img/eldoria/ic_boss_bf73ff.png",
+     "badge": "Ombre",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×4"
+      ],
+      [
+       "Sous 35 % de vie",
+       "×7,2"
+      ]
+     ],
+     "texte": "Bond et coup mortel sur un ennemi affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Lame empoisonnée",
+     "img": "wiki/img/eldoria/ic_poison_bf73ff.png",
+     "badge": "Poison",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "8 s"
+      ],
+      [
+       "Dégâts",
+       "×1"
+      ],
+      [
+       "Empoisonne",
+       "6 s"
+      ]
+     ],
+     "texte": "Un coup qui empoisonne.",
+     "secret": false
+    },
+    {
+     "nom": "Nuage toxique",
+     "img": "wiki/img/eldoria/ic_compfumee_bf73ff.png",
+     "badge": "Poison",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×0,5 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ],
+      [
+       "Effet",
+       "Empoisonne"
+      ]
+     ],
+     "texte": "Un nuage de poison là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Venin",
+     "img": "wiki/img/eldoria/ic_poison_bf73ff.png",
+     "badge": "Poison · passif",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Par rang",
+       "+10 % du coup"
+      ],
+      [
+       "Sur",
+       "5 s"
+      ]
+     ],
+     "texte": "Chaque coup empoisonne un peu.",
+     "secret": false
+    },
+    {
+     "nom": "Dague paralysante",
+     "img": "wiki/img/eldoria/ic_etourdi_bf73ff.png",
+     "badge": "Poison",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×1,2"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Une dague lancée qui étourdit.",
+     "secret": false
+    },
+    {
+     "nom": "Pas de l'ombre",
+     "img": "wiki/img/eldoria/ic_compteleportation_bf73ff.png",
+     "badge": "Fuite",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Distance",
+       "7 m"
+      ]
+     ],
+     "texte": "Se glisse à travers l'ennemi.",
+     "secret": false
+    },
+    {
+     "nom": "Réflexes",
+     "img": "wiki/img/eldoria/ic_sablier_bf73ff.png",
+     "badge": "Fuite · passif",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge par rang",
+       "−6 %"
+      ]
+     ],
+     "texte": "Les compétences reviennent plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Sang-froid",
+     "img": "wiki/img/eldoria/ic_attaque_bf73ff.png",
+     "badge": "Fuite · passif",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Attaque par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de dégâts.",
+     "secret": false
+    },
+    {
+     "nom": "Danse des lames",
+     "img": "wiki/img/eldoria/ic_tourbillon_bf73ff.png",
+     "badge": "Fuite",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×2,2"
+      ]
+     ],
+     "texte": "Frappe tout autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Marteau du juste",
+     "img": "wiki/img/eldoria/ic_compmarteau_ffe699.png",
+     "badge": "Jugement",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ],
+      [
+       "Dégâts",
+       "×2,8"
+      ]
+     ],
+     "texte": "Un grand coup de marteau.",
+     "secret": false
+    },
+    {
+     "nom": "Consécration",
+     "img": "wiki/img/eldoria/ic_compaurasacree_ffe699.png",
+     "badge": "Jugement",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×0,7 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "5 s"
+      ],
+      [
+       "Effet",
+       "Brûle"
+      ]
+     ],
+     "texte": "Le sol sacré brûle les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Zèle",
+     "img": "wiki/img/eldoria/ic_attaque_ffe699.png",
+     "badge": "Jugement · passif",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Attaque par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de dégâts.",
+     "secret": false
+    },
+    {
+     "nom": "Jugement",
+     "img": "wiki/img/eldoria/ic_compeclair_ffe699.png",
+     "badge": "Jugement",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "16 s"
+      ],
+      [
+       "Dégâts",
+       "×4"
+      ],
+      [
+       "Délai",
+       "0,8 s"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "La foudre tombe là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Lumière",
+     "img": "wiki/img/eldoria/ic_soin_ffe699.png",
+     "badge": "Lumière",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Soin",
+       "25 % de la vie"
+      ]
+     ],
+     "texte": "Rend de la vie.",
+     "secret": false
+    },
+    {
+     "nom": "Ferveur",
+     "img": "wiki/img/eldoria/ic_vie_ffe699.png",
+     "badge": "Lumière · passif",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Vol de vie par rang",
+       "+3 %"
+      ]
+     ],
+     "texte": "Chaque coup rend un peu de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Bénédiction",
+     "img": "wiki/img/eldoria/ic_bonusdegats_ffe699.png",
+     "badge": "Lumière",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Dégâts",
+       "+30 %"
+      ],
+      [
+       "Durée",
+       "8 s"
+      ]
+     ],
+     "texte": "Plus de dégâts pendant un moment.",
+     "secret": false
+    },
+    {
+     "nom": "Éclat sacré",
+     "img": "wiki/img/eldoria/ic_compondechoc_ffe699.png",
+     "badge": "Lumière",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Une onde de lumière étourdit autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Bouclier divin",
+     "img": "wiki/img/eldoria/ic_compboucliermagique_ffe699.png",
+     "badge": "Bastion",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "16 s"
+      ],
+      [
+       "Bouclier",
+       "30 % de la vie"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ]
+     ],
+     "texte": "Un bouclier absorbe les coups.",
+     "secret": false
+    },
+    {
+     "nom": "Armure bénie",
+     "img": "wiki/img/eldoria/ic_defense_ffe699.png",
+     "badge": "Bastion · passif",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Vie par rang",
+       "+10 %"
+      ]
+     ],
+     "texte": "Plus de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Charge sainte",
+     "img": "wiki/img/eldoria/ic_compcharge_ffe699.png",
+     "badge": "Bastion",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ]
+     ],
+     "texte": "Fonce à travers les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Châtiment",
+     "img": "wiki/img/eldoria/ic_brisegarde_ffe699.png",
+     "badge": "Bastion",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×1,2"
+      ],
+      [
+       "Affaiblit",
+       "6 s"
+      ]
+     ],
+     "texte": "L'ennemi encaisse plus et ralentit.",
+     "secret": false
+    },
+    {
+     "nom": "Éclat d'esprit",
+     "img": "wiki/img/eldoria/ic_compfantome_9980ff.png",
+     "badge": "Esprit",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ],
+      [
+       "Dégâts",
+       "×1,7"
+      ]
+     ],
+     "texte": "Invocateur. Un trait d'esprit droit devant.",
+     "secret": false
+    },
+    {
+     "nom": "Cercle d'invocation",
+     "img": "wiki/img/eldoria/ic_compchaine_9980ff.png",
+     "badge": "Esprit",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×0,45 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "5 s"
+      ],
+      [
+       "Effet",
+       "Ralentit"
+      ]
+     ],
+     "texte": "Invocateur. Un cercle qui ralentit et blesse.",
+     "secret": false
+    },
+    {
+     "nom": "Savoir ancien",
+     "img": "wiki/img/eldoria/ic_attaque_9980ff.png",
+     "badge": "Esprit · passif",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Attaque par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus d'attaque, pour lui et sa créature.",
+     "secret": false
+    },
+    {
+     "nom": "Déchirure",
+     "img": "wiki/img/eldoria/ic_compondechoc_9980ff.png",
+     "badge": "Esprit",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×3,4"
+      ],
+      [
+       "Délai",
+       "0,8 s"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Invocateur. Une faille s'ouvre là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Griffe spectrale",
+     "img": "wiki/img/eldoria/ic_compgriffe_9980ff.png",
+     "badge": "Créature",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "3,5 s"
+      ],
+      [
+       "Dégâts",
+       "×2,2"
+      ]
+     ],
+     "texte": "Créature. Un grand coup de griffe.",
+     "secret": false
+    },
+    {
+     "nom": "Charge",
+     "img": "wiki/img/eldoria/ic_compcharge_9980ff.png",
+     "badge": "Créature",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ]
+     ],
+     "texte": "Créature. Fonce à travers les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Cuir d'esprit",
+     "img": "wiki/img/eldoria/ic_defense_9980ff.png",
+     "badge": "Créature · passif",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Vie par rang",
+       "+8 %"
+      ]
+     ],
+     "texte": "Plus de vie, pour lui et sa créature.",
+     "secret": false
+    },
+    {
+     "nom": "Fracas",
+     "img": "wiki/img/eldoria/ic_etourdi_9980ff.png",
+     "badge": "Créature",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "10 s"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ],
+      [
+       "Étourdit",
+       "1,5 s"
+      ]
+     ],
+     "texte": "Créature. Frappe le sol et étourdit autour d'elle.",
+     "secret": false
+    },
+    {
+     "nom": "Lien vital",
+     "img": "wiki/img/eldoria/ic_soin_9980ff.png",
+     "badge": "Lien",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Soin",
+       "20 % de la vie"
+      ]
+     ],
+     "texte": "Rend de la vie à celui que tu joues.",
+     "secret": false
+    },
+    {
+     "nom": "Communion",
+     "img": "wiki/img/eldoria/ic_sablier_9980ff.png",
+     "badge": "Lien · passif",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Recharge par rang",
+       "−6 %"
+      ]
+     ],
+     "texte": "Les compétences reviennent plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Instinct partagé",
+     "img": "wiki/img/eldoria/ic_critique_9980ff.png",
+     "badge": "Lien · passif",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Critique par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de coups critiques.",
+     "secret": false
+    },
+    {
+     "nom": "Pacte",
+     "img": "wiki/img/eldoria/ic_vie_9980ff.png",
+     "badge": "Lien · passif",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Vol de vie par rang",
+       "+3 %"
+      ]
+     ],
+     "texte": "Chaque coup rend un peu de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Direct",
+     "img": "wiki/img/eldoria/ic_coupepee_ff9e33.png",
+     "badge": "Poing",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "1,5 s"
+      ],
+      [
+       "Dégâts",
+       "×1"
+      ]
+     ],
+     "texte": "Ouvre la posture du POING.",
+     "secret": false
+    },
+    {
+     "nom": "Uppercut",
+     "img": "wiki/img/eldoria/ic_etourdi_ff9e33.png",
+     "badge": "Poing",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×2,4"
+      ],
+      [
+       "Étourdit",
+       "1 s"
+      ]
+     ],
+     "texte": "Suite du poing : un coup qui étourdit.",
+     "secret": false
+    },
+    {
+     "nom": "Rafale",
+     "img": "wiki/img/eldoria/ic_tourbillon_ff9e33.png",
+     "badge": "Poing",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "7 s"
+      ],
+      [
+       "Dégâts",
+       "×2,2"
+      ]
+     ],
+     "texte": "Suite du poing : une volée de coups tout autour.",
+     "secret": false
+    },
+    {
+     "nom": "Poing du dragon",
+     "img": "wiki/img/eldoria/ic_boss_ff9e33.png",
+     "badge": "Poing",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×3,8"
+      ],
+      [
+       "Sous 35 % de vie",
+       "×6,1"
+      ]
+     ],
+     "texte": "Suite du poing : un coup terrible, plus fort sur un ennemi affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Paume",
+     "img": "wiki/img/eldoria/ic_brisegarde_ff9e33.png",
+     "badge": "Paume",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "1,5 s"
+      ],
+      [
+       "Dégâts",
+       "×0,9"
+      ],
+      [
+       "Affaiblit",
+       "2 s"
+      ]
+     ],
+     "texte": "Ouvre la posture de la PAUME.",
+     "secret": false
+    },
+    {
+     "nom": "Onde de chi",
+     "img": "wiki/img/eldoria/ic_complameenergie_ff9e33.png",
+     "badge": "Paume",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "7 s"
+      ],
+      [
+       "Dégâts",
+       "×2"
+      ]
+     ],
+     "texte": "Suite de la paume : une onde qui traverse tout.",
+     "secret": false
+    },
+    {
+     "nom": "Souffle intérieur",
+     "img": "wiki/img/eldoria/ic_soin_ff9e33.png",
+     "badge": "Paume",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "16 s"
+      ],
+      [
+       "Soin",
+       "18 % de la vie"
+      ]
+     ],
+     "texte": "Suite de la paume : rend de la vie.",
+     "secret": false
+    },
+    {
+     "nom": "Paume du vide",
+     "img": "wiki/img/eldoria/ic_compondechoc_ff9e33.png",
+     "badge": "Paume",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×3,4"
+      ],
+      [
+       "Délai",
+       "0,6 s"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Suite de la paume : une explosion là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Balayage",
+     "img": "wiki/img/eldoria/ic_gel_ff9e33.png",
+     "badge": "Pied",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "1,5 s"
+      ],
+      [
+       "Dégâts",
+       "×0,9"
+      ],
+      [
+       "Ralentit",
+       "2 s"
+      ]
+     ],
+     "texte": "Ouvre la posture du PIED.",
+     "secret": false
+    },
+    {
+     "nom": "Coup de pied sauté",
+     "img": "wiki/img/eldoria/ic_compcharge_ff9e33.png",
+     "badge": "Pied",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×1,7"
+      ]
+     ],
+     "texte": "Suite du pied : traverse les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Pas du vent",
+     "img": "wiki/img/eldoria/ic_compteleportation_ff9e33.png",
+     "badge": "Pied",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Distance",
+       "6 m"
+      ]
+     ],
+     "texte": "Suite du pied : un pas vif dans la direction visée.",
+     "secret": false
+    },
+    {
+     "nom": "Tornade",
+     "img": "wiki/img/eldoria/ic_tourbillon_ff9e33.png",
+     "badge": "Pied",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ],
+      [
+       "Étourdit",
+       "1,5 s"
+      ]
+     ],
+     "texte": "Suite du pied : un tourbillon qui étourdit autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Épine",
+     "img": "wiki/img/eldoria/ic_compfleche_80eb4c.png",
+     "badge": "Ronces",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "3 s"
+      ],
+      [
+       "Dégâts",
+       "×1,8"
+      ],
+      [
+       "Ralentit",
+       "2 s"
+      ]
+     ],
+     "texte": "Forme humaine. Une épine qui ralentit.",
+     "secret": false
+    },
+    {
+     "nom": "Roncier",
+     "img": "wiki/img/eldoria/ic_compchaine_80eb4c.png",
+     "badge": "Ronces",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×0,45 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "5 s"
+      ],
+      [
+       "Effet",
+       "Ralentit"
+      ]
+     ],
+     "texte": "Forme humaine. Des ronces sortent du sol là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Sève amère",
+     "img": "wiki/img/eldoria/ic_poison_80eb4c.png",
+     "badge": "Ronces · passif",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Par rang",
+       "+10 % du coup"
+      ],
+      [
+       "Sur",
+       "4 s"
+      ]
+     ],
+     "texte": "Chaque coup empoisonne.",
+     "secret": false
+    },
+    {
+     "nom": "Éclosion",
+     "img": "wiki/img/eldoria/ic_compondechoc_80eb4c.png",
+     "badge": "Ronces",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Dégâts",
+       "×3,6"
+      ],
+      [
+       "Délai",
+       "0,8 s"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Forme humaine. Une fleur géante éclate là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Lacération",
+     "img": "wiki/img/eldoria/ic_compgriffe_80eb4c.png",
+     "badge": "Bête",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "4 s"
+      ],
+      [
+       "Dégâts",
+       "×2,1"
+      ],
+      [
+       "Saigne",
+       "5 s"
+      ]
+     ],
+     "texte": "Forme de bête. Un coup de griffes qui fait saigner.",
+     "secret": false
+    },
+    {
+     "nom": "Bond",
+     "img": "wiki/img/eldoria/ic_compcharge_80eb4c.png",
+     "badge": "Bête",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×1,5"
+      ]
+     ],
+     "texte": "Forme de bête. Bondit à travers les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Instinct",
+     "img": "wiki/img/eldoria/ic_vie_80eb4c.png",
+     "badge": "Bête · passif",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Vol de vie par rang",
+       "+3 %"
+      ]
+     ],
+     "texte": "Chaque coup rend un peu de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Mise à mort",
+     "img": "wiki/img/eldoria/ic_compmorsure_80eb4c.png",
+     "badge": "Bête",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "10 s"
+      ],
+      [
+       "Dégâts",
+       "×3,6"
+      ],
+      [
+       "Sous 35 % de vie",
+       "×5,8"
+      ]
+     ],
+     "texte": "Forme de bête. Bond et morsure, plus forte sur un ennemi affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Renouveau",
+     "img": "wiki/img/eldoria/ic_soin_80eb4c.png",
+     "badge": "Sève",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Soin",
+       "22 % de la vie"
+      ]
+     ],
+     "texte": "Les deux formes. Rend de la vie.",
+     "secret": false
+    },
+    {
+     "nom": "Écorce",
+     "img": "wiki/img/eldoria/ic_defense_80eb4c.png",
+     "badge": "Sève · passif",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Vie par rang",
+       "+8 %"
+      ]
+     ],
+     "texte": "Plus de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Cycle",
+     "img": "wiki/img/eldoria/ic_sablier_80eb4c.png",
+     "badge": "Sève · passif",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Recharge par rang",
+       "−6 %"
+      ]
+     ],
+     "texte": "Les compétences reviennent plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Prédateur",
+     "img": "wiki/img/eldoria/ic_critique_80eb4c.png",
+     "badge": "Sève · passif",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Critique par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de coups critiques.",
+     "secret": false
+    },
+    {
+     "nom": "Botte",
+     "img": "wiki/img/eldoria/ic_coupepee_bfe6ff.png",
+     "badge": "Estoc",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "3,5 s"
+      ],
+      [
+       "Dégâts",
+       "×2,1"
+      ]
+     ],
+     "texte": "Un estoc rapide et précis.",
+     "secret": false
+    },
+    {
+     "nom": "Flèche",
+     "img": "wiki/img/eldoria/ic_compcharge_bfe6ff.png",
+     "badge": "Estoc",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ]
+     ],
+     "texte": "Une fente qui traverse les ennemis.",
+     "secret": false
+    },
+    {
+     "nom": "Pointe",
+     "img": "wiki/img/eldoria/ic_attaque_bfe6ff.png",
+     "badge": "Estoc · passif",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Attaque par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus d'attaque.",
+     "secret": false
+    },
+    {
+     "nom": "Coup de grâce",
+     "img": "wiki/img/eldoria/ic_boss_bfe6ff.png",
+     "badge": "Estoc",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "11 s"
+      ],
+      [
+       "Dégâts",
+       "×3,8"
+      ],
+      [
+       "Sous 35 % de vie",
+       "×6,5"
+      ]
+     ],
+     "texte": "Un estoc décisif, bien plus fort sur un ennemi affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Contre-temps",
+     "img": "wiki/img/eldoria/ic_brisegarde_bfe6ff.png",
+     "badge": "Garde",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Dégâts",
+       "×1,6"
+      ],
+      [
+       "Affaiblit",
+       "3 s"
+      ]
+     ],
+     "texte": "Frappe la garde : l'ennemi est affaibli.",
+     "secret": false
+    },
+    {
+     "nom": "Riposte",
+     "img": "wiki/img/eldoria/ic_critique_bfe6ff.png",
+     "badge": "Garde · passif",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Riposte par rang",
+       "+15 %"
+      ]
+     ],
+     "texte": "Après une parade réussie, la compétence suivante frappe encore plus fort.",
+     "secret": false
+    },
+    {
+     "nom": "Garde haute",
+     "img": "wiki/img/eldoria/ic_compboucliermagique_bfe6ff.png",
+     "badge": "Garde",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Bouclier",
+       "20 % de la vie"
+      ],
+      [
+       "Durée",
+       "4 s"
+      ]
+     ],
+     "texte": "Un bouclier bref.",
+     "secret": false
+    },
+    {
+     "nom": "Désarmement",
+     "img": "wiki/img/eldoria/ic_etourdi_bfe6ff.png",
+     "badge": "Garde",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "13 s"
+      ],
+      [
+       "Dégâts",
+       "×1,3"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "Un moulinet qui étourdit autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Pas de côté",
+     "img": "wiki/img/eldoria/ic_compteleportation_bfe6ff.png",
+     "badge": "Panache",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Distance",
+       "6 m"
+      ]
+     ],
+     "texte": "Un pas vif dans la direction visée.",
+     "secret": false
+    },
+    {
+     "nom": "Élégance",
+     "img": "wiki/img/eldoria/ic_sablier_bfe6ff.png",
+     "badge": "Panache · passif",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge par rang",
+       "−6 %"
+      ]
+     ],
+     "texte": "Les compétences reviennent plus vite.",
+     "secret": false
+    },
+    {
+     "nom": "Œil du bretteur",
+     "img": "wiki/img/eldoria/ic_critique_bfe6ff.png",
+     "badge": "Panache · passif",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Critique par rang",
+       "+6 %"
+      ]
+     ],
+     "texte": "Plus de coups critiques.",
+     "secret": false
+    },
+    {
+     "nom": "Florilège",
+     "img": "wiki/img/eldoria/ic_tourbillon_bfe6ff.png",
+     "badge": "Panache",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ]
+     ],
+     "texte": "Une volée d'estocs tout autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Accord brisant",
+     "img": "wiki/img/eldoria/ic_complameenergie_ff8cd9.png",
+     "badge": "Fracas",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "2 s"
+      ],
+      [
+       "Dégâts",
+       "×2,4"
+      ]
+     ],
+     "texte": "DO · DO · SOL — un trait sonore droit devant.",
+     "secret": false
+    },
+    {
+     "nom": "Crescendo",
+     "img": "wiki/img/eldoria/ic_compondechoc_ff8cd9.png",
+     "badge": "Fracas",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ]
+     ],
+     "texte": "DO · MI · SOL — une onde qui traverse tout.",
+     "secret": false
+    },
+    {
+     "nom": "Staccato",
+     "img": "wiki/img/eldoria/ic_compfleche_ff8cd9.png",
+     "badge": "Fracas",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "6 s"
+      ],
+      [
+       "Dégâts",
+       "×0,9"
+      ],
+      [
+       "Projectiles",
+       "5"
+      ]
+     ],
+     "texte": "SOL · SOL · SOL — cinq notes en éventail.",
+     "secret": false
+    },
+    {
+     "nom": "Fortissimo",
+     "img": "wiki/img/eldoria/ic_boss_ff8cd9.png",
+     "badge": "Fracas",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "10 s"
+      ],
+      [
+       "Dégâts",
+       "×4,2"
+      ],
+      [
+       "Délai",
+       "0,7 s"
+      ],
+      [
+       "Étourdit",
+       "2 s"
+      ]
+     ],
+     "texte": "SOL · MI · DO — une explosion là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Berceuse",
+     "img": "wiki/img/eldoria/ic_soin_ff8cd9.png",
+     "badge": "Harmonie",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "12 s"
+      ],
+      [
+       "Soin",
+       "15 % de la vie"
+      ]
+     ],
+     "texte": "MI · RÉ · DO — rend de la vie.",
+     "secret": false
+    },
+    {
+     "nom": "Hymne",
+     "img": "wiki/img/eldoria/ic_attaque_ff8cd9.png",
+     "badge": "Harmonie",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Dégâts",
+       "+25 %"
+      ],
+      [
+       "Durée",
+       "8 s"
+      ]
+     ],
+     "texte": "DO · RÉ · MI — frappe plus fort pendant 8 secondes.",
+     "secret": false
+    },
+    {
+     "nom": "Choral",
+     "img": "wiki/img/eldoria/ic_compboucliermagique_ff8cd9.png",
+     "badge": "Harmonie",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "14 s"
+      ],
+      [
+       "Bouclier",
+       "25 % de la vie"
+      ],
+      [
+       "Durée",
+       "6 s"
+      ]
+     ],
+     "texte": "RÉ · FA · RÉ — un bouclier.",
+     "secret": false
+    },
+    {
+     "nom": "Requiem",
+     "img": "wiki/img/eldoria/ic_vie_ff8cd9.png",
+     "badge": "Harmonie",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "25 s"
+      ],
+      [
+       "Soin",
+       "35 % de la vie"
+      ]
+     ],
+     "texte": "MI · MI · MI — rend beaucoup de vie.",
+     "secret": false
+    },
+    {
+     "nom": "Dissonance",
+     "img": "wiki/img/eldoria/ic_etourdi_ff8cd9.png",
+     "badge": "Cadence",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "8 s"
+      ],
+      [
+       "Dégâts",
+       "×1,2"
+      ],
+      [
+       "Étourdit",
+       "1,5 s"
+      ]
+     ],
+     "texte": "FA · FA · FA — étourdit autour de soi.",
+     "secret": false
+    },
+    {
+     "nom": "Ritournelle",
+     "img": "wiki/img/eldoria/ic_gel_ff8cd9.png",
+     "badge": "Cadence",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "9 s"
+      ],
+      [
+       "Dégâts",
+       "×0,4 / 0,5 s"
+      ],
+      [
+       "Durée",
+       "5 s"
+      ],
+      [
+       "Effet",
+       "Ralentit"
+      ]
+     ],
+     "texte": "RÉ · MI · FA — une zone qui ralentit là où tu vises.",
+     "secret": false
+    },
+    {
+     "nom": "Tempo",
+     "img": "wiki/img/eldoria/ic_comphorloge_ff8cd9.png",
+     "badge": "Cadence",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "18 s"
+      ],
+      [
+       "Vitesse ennemie",
+       "×0,5"
+      ],
+      [
+       "Durée",
+       "5 s"
+      ]
+     ],
+     "texte": "FA · RÉ · FA — les ennemis vivent au ralenti.",
+     "secret": false
+    },
+    {
+     "nom": "Fugue",
+     "img": "wiki/img/eldoria/ic_compteleportation_ff8cd9.png",
+     "badge": "Cadence",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Recharge",
+       "5 s"
+      ],
+      [
+       "Distance",
+       "7 m"
+      ]
+     ],
+     "texte": "SOL · FA · MI — un bond dans la direction visée.",
+     "secret": false
+    }
+   ]
+  },
+  {
+   "id": "evolutions",
+   "titre": "Évolutions",
+   "cartes": [
+    {
+     "nom": "Deux évolutions",
+     "img": "wiki/img/eldoria/cap2_evo_arbre.jpg",
+     "groupe": "Comment évoluer",
+     "chiffres": [
+      [
+       "1re",
+       "niveau 100"
+      ],
+      [
+       "2e",
+       "niveau 500"
+      ],
+      [
+       "Par classe",
+       "6"
+      ]
+     ],
+     "texte": "À chaque fois, deux voies au choix : une claire, une sombre.",
+     "secret": false
+    },
+    {
+     "nom": "Battre l'instructeur",
+     "img": "wiki/img/eldoria/cap2_evo_duel_1.jpg",
+     "badge": "Duel",
+     "groupe": "Comment évoluer",
+     "chiffres": [
+      [
+       "Vie",
+       "10 % au moins"
+      ],
+      [
+       "Niveau 100",
+       "élite de l'étage 40"
+      ],
+      [
+       "Niveau 500",
+       "élite de l'étage 999"
+      ]
+     ],
+     "texte": "Il porte la tenue et l'arme de la voie qu'il enseigne.",
+     "secret": false
+    },
+    {
+     "nom": "Trois instructeurs à part",
+     "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
+     "badge": "Duel",
+     "groupe": "Comment évoluer",
+     "chiffres": [
+      [
+       "Duelliste",
+       "pare 20 % des coups"
+      ],
+      [
+       "Druide",
+       "bête sous 50 % de vie"
+      ],
+      [
+       "Moine",
+       "jusqu'à 3 coups de plus"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Ce qu'on gagne",
+     "img": "wiki/img/eldoria/ic_plus_33eb9e.png",
+     "groupe": "Comment évoluer",
+     "chiffres": [
+      [
+       "Cases d'arbre",
+       "3"
+      ],
+      [
+       "Compétence transformée",
+       "1"
+      ],
+      [
+       "Bonus",
+       "vie, attaque…"
+      ]
+     ],
+     "texte": "Les bonus d'une évolution comptent en permanence.",
+     "secret": false
+    },
+    {
+     "nom": "Chevalier",
+     "img": "wiki/img/eldoria/evo_0_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Guerrier. Cases : Estoc loyal, Bouclier levé, Honneur. Transforme « Rempart ».",
+     "secret": false
+    },
+    {
+     "nom": "Berserker",
+     "img": "wiki/img/eldoria/evo_0_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Guerrier. Cases : Coup sauvage, Hurlement de rage, Furie. Transforme « Charge ».",
+     "secret": false
+    },
+    {
+     "nom": "Samouraï",
+     "img": "wiki/img/eldoria/evo_0_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Chevalier. Cases : Coupe du vent, Garde du lotus, Voie droite. Transforme « Exécution ».",
+     "secret": false
+    },
+    {
+     "nom": "Ronin",
+     "img": "wiki/img/eldoria/evo_0_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Chevalier. Cases : Dégaine, Sans maître, Deux sabres. Transforme « Coup lourd ».",
+     "secret": false
+    },
+    {
+     "nom": "Gladiateur",
+     "img": "wiki/img/eldoria/evo_0_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Berserker. Cases : Trident, Faveur du public, Gloire. Transforme « Tourbillon ».",
+     "secret": false
+    },
+    {
+     "nom": "Ravageur",
+     "img": "wiki/img/eldoria/evo_0_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Guerrier",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Berserker. Cases : Boucherie, Terre brûlée, Carnassier. Transforme « Onde de choc ».",
+     "secret": false
+    },
+    {
+     "nom": "Rôdeur",
+     "img": "wiki/img/eldoria/evo_1_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Archer. Cases : Flèche de lierre, Camouflage, Endurance. Transforme « Piège ».",
+     "secret": false
+    },
+    {
+     "nom": "Hors-la-loi",
+     "img": "wiki/img/eldoria/evo_1_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Archer. Cases : Tir dans le dos, Bombe fumigène, Mains lestes. Transforme « Roulade ».",
+     "secret": false
+    },
+    {
+     "nom": "Archer céleste",
+     "img": "wiki/img/eldoria/evo_1_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Rôdeur. Cases : Flèche d'étoile, Halo, Souffle du ciel. Transforme « Pluie de flèches ».",
+     "secret": false
+    },
+    {
+     "nom": "Maître des bêtes",
+     "img": "wiki/img/eldoria/evo_1_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Rôdeur. Cases : Vol du faucon, Croc du loup, Meute. Transforme « Frénésie ».",
+     "secret": false
+    },
+    {
+     "nom": "Chasseur de primes",
+     "img": "wiki/img/eldoria/evo_1_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Hors-la-loi. Cases : Tir à la tête, Chaînes, Prime. Transforme « Tir paralysant ».",
+     "secret": false
+    },
+    {
+     "nom": "Flèche-noire",
+     "img": "wiki/img/eldoria/evo_1_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Archer",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Hors-la-loi. Cases : Nuée noire, Marécage, Dernier souffle. Transforme « Flèche empoisonnée ».",
+     "secret": false
+    },
+    {
+     "nom": "Enchanteur",
+     "img": "wiki/img/eldoria/evo_2_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Mage. Cases : Lanternes, Voile de givre, Sagesse. Transforme « Éclat de glace ».",
+     "secret": false
+    },
+    {
+     "nom": "Sorcier",
+     "img": "wiki/img/eldoria/evo_2_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Mage. Cases : Flamme noire, Mauvais œil, Soif de pouvoir. Transforme « Transfert ».",
+     "secret": false
+    },
+    {
+     "nom": "Archimage",
+     "img": "wiki/img/eldoria/evo_2_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Enchanteur. Cases : Petit soleil, Barrière absolue, Clarté. Transforme « Éclair ».",
+     "secret": false
+    },
+    {
+     "nom": "Chronomage",
+     "img": "wiki/img/eldoria/evo_2_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Enchanteur. Cases : Horloge interne, Temps suspendu, Rembobinage. Transforme « Blizzard ».",
+     "secret": false
+    },
+    {
+     "nom": "Illusionniste",
+     "img": "wiki/img/eldoria/evo_2_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Sorcier. Cases : Faux reflets, Corps de fumée, Trompe-l'œil. Transforme « Pilier de feu ».",
+     "secret": false
+    },
+    {
+     "nom": "Mage du néant",
+     "img": "wiki/img/eldoria/evo_2_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Mage",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Sorcier. Cases : Trou noir, Vol d'âme, Appel du vide. Transforme « Météore ».",
+     "secret": false
+    },
+    {
+     "nom": "Justicier",
+     "img": "wiki/img/eldoria/evo_3_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Assassin. Cases : Sentence, Lame engourdissante, Cause juste. Transforme « Pas de l'ombre ».",
+     "secret": false
+    },
+    {
+     "nom": "Tueur",
+     "img": "wiki/img/eldoria/evo_3_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Assassin. Cases : Coup dans les reins, Contrat, Sans remords. Transforme « Coup bas ».",
+     "secret": false
+    },
+    {
+     "nom": "Lame de l'aube",
+     "img": "wiki/img/eldoria/evo_3_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Justicier. Cases : Premier rayon, Rosée du matin, Jour levé. Transforme « Danse des lames ».",
+     "secret": false
+    },
+    {
+     "nom": "Ninja",
+     "img": "wiki/img/eldoria/evo_3_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Justicier. Cases : Mille ombres, Écran de fumée, Pas légers. Transforme « Éventail de lames ».",
+     "secret": false
+    },
+    {
+     "nom": "Empoisonneur",
+     "img": "wiki/img/eldoria/evo_3_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Tueur. Cases : Dernier repas, Brume verte, Dose parfaite. Transforme « Lame empoisonnée ».",
+     "secret": false
+    },
+    {
+     "nom": "Faucheur",
+     "img": "wiki/img/eldoria/evo_3_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Assassin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Tueur. Cases : Grande faux, Âme cueillie, Heure dernière. Transforme « Assassinat ».",
+     "secret": false
+    },
+    {
+     "nom": "Croisé",
+     "img": "wiki/img/eldoria/evo_4_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Paladin. Cases : Marteau lancé, Prière, Foi. Transforme « Bouclier divin ».",
+     "secret": false
+    },
+    {
+     "nom": "Parjure",
+     "img": "wiki/img/eldoria/evo_4_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Paladin. Cases : Serment brisé, Dîme de sang, Rancune. Transforme « Charge sainte ».",
+     "secret": false
+    },
+    {
+     "nom": "Séraphin",
+     "img": "wiki/img/eldoria/evo_4_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Croisé. Cases : Épées célestes, Grâce, Ailes de lumière. Transforme « Éclat sacré ».",
+     "secret": false
+    },
+    {
+     "nom": "Inquisiteur",
+     "img": "wiki/img/eldoria/evo_4_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Croisé. Cases : Bûcher, Aveux, Fers de vérité. Transforme « Châtiment ».",
+     "secret": false
+    },
+    {
+     "nom": "Templier noir",
+     "img": "wiki/img/eldoria/evo_4_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Parjure. Cases : Marteau de suie, Vœu noir, Armure maudite. Transforme « Consécration ».",
+     "secret": false
+    },
+    {
+     "nom": "Chevalier de l'abîme",
+     "img": "wiki/img/eldoria/evo_4_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Paladin",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Parjure. Cases : Gouffre, Faim de l'abîme, Cœur éteint. Transforme « Jugement ».",
+     "secret": false
+    },
+    {
+     "nom": "Chaman",
+     "img": "wiki/img/eldoria/evo_5_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Invocateur. Cases : Totem des ancêtres, Garde de l'esprit, Souffle des anciens. Transforme « Lien vital ».",
+     "secret": false
+    },
+    {
+     "nom": "Occultiste",
+     "img": "wiki/img/eldoria/evo_5_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Invocateur. Cases : Malédiction, Dévorer, Tribut de sang. Transforme « Éclat d'esprit ».",
+     "secret": false
+    },
+    {
+     "nom": "Gardien des esprits",
+     "img": "wiki/img/eldoria/evo_5_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Chaman. Cases : Ronde des esprits, Hurlement clair, Âme sereine. Transforme « Éclat d'esprit ».",
+     "secret": false
+    },
+    {
+     "nom": "Maître des golems",
+     "img": "wiki/img/eldoria/evo_5_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Chaman. Cases : Peau de pierre, Poing de pierre, Noyau du golem. Transforme « Fracas ».",
+     "secret": false
+    },
+    {
+     "nom": "Nécromancien",
+     "img": "wiki/img/eldoria/evo_5_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Occultiste. Cases : Armée d'âmes, Fauche d'os, Moisson. Transforme « Griffe spectrale ».",
+     "secret": false
+    },
+    {
+     "nom": "Démoniste",
+     "img": "wiki/img/eldoria/evo_5_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Invocateur",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Occultiste. Cases : Pluie de soufre, Fureur infernale, Prix du sang. Transforme « Griffe spectrale ».",
+     "secret": false
+    },
+    {
+     "nom": "Sage",
+     "img": "wiki/img/eldoria/evo_6_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Moine. Cases : Discipline, Paume apaisante, Cercle de calme. Transforme « Souffle intérieur ».",
+     "secret": false
+    },
+    {
+     "nom": "Renégat",
+     "img": "wiki/img/eldoria/evo_6_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Moine. Cases : Coup interdit, Rage froide, Coup de tête. Transforme « Rafale ».",
+     "secret": false
+    },
+    {
+     "nom": "Éveillé",
+     "img": "wiki/img/eldoria/evo_6_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Sage. Cases : Mille poings, Paix intérieure, Vol de la grue. Transforme « Paume du vide ».",
+     "secret": false
+    },
+    {
+     "nom": "Danse-vent",
+     "img": "wiki/img/eldoria/evo_6_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Sage. Cases : Lame de vent, Légèreté, Corps de brise. Transforme « Pas du vent ».",
+     "secret": false
+    },
+    {
+     "nom": "Colosse",
+     "img": "wiki/img/eldoria/evo_6_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Renégat. Cases : Corps de fer, Mur de chair, Pied de montagne. Transforme « Uppercut ».",
+     "secret": false
+    },
+    {
+     "nom": "Poing du démon",
+     "img": "wiki/img/eldoria/evo_6_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Moine",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Renégat. Cases : Faim du démon, Paume dévorante, Talon infernal. Transforme « Poing du dragon ».",
+     "secret": false
+    },
+    {
+     "nom": "Gardien de la sylve",
+     "img": "wiki/img/eldoria/evo_7_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Druide. Cases : Pluie de pollen, Carapace d'écorce, Sève douce. Transforme « Renouveau ».",
+     "secret": false
+    },
+    {
+     "nom": "Corrompu",
+     "img": "wiki/img/eldoria/evo_7_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Druide. Cases : Spores, Morsure putride, Sève noire. Transforme « Épine ».",
+     "secret": false
+    },
+    {
+     "nom": "Esprit de la forêt",
+     "img": "wiki/img/eldoria/evo_7_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Gardien de la sylve. Cases : Éveil des arbres, Course du cerf blanc, Racines profondes. Transforme « Épine ».",
+     "secret": false
+    },
+    {
+     "nom": "Métamorphe",
+     "img": "wiki/img/eldoria/evo_7_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Gardien de la sylve. Cases : Nuée d'oiseaux, Forme ancienne, Deux natures. Transforme « Mise à mort ».",
+     "secret": false
+    },
+    {
+     "nom": "Maître des ronces",
+     "img": "wiki/img/eldoria/evo_7_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Corrompu. Cases : Forêt d'épines, Étreinte de lianes, Épines vives. Transforme « Mise à mort ».",
+     "secret": false
+    },
+    {
+     "nom": "Fléau",
+     "img": "wiki/img/eldoria/evo_7_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Druide",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Corrompu. Cases : Peste, Curée, Contagion. Transforme « Mise à mort ».",
+     "secret": false
+    },
+    {
+     "nom": "Bretteur",
+     "img": "wiki/img/eldoria/evo_8_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Duelliste. Cases : Double botte, Garde d'honneur, Prestance. Transforme « Pas de côté ».",
+     "secret": false
+    },
+    {
+     "nom": "Sang-noble",
+     "img": "wiki/img/eldoria/evo_8_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Duelliste. Cases : Entaille rouge, Baiser d'acier, Soif ancienne. Transforme « Botte ».",
+     "secret": false
+    },
+    {
+     "nom": "Mousquetaire",
+     "img": "wiki/img/eldoria/evo_8_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Bretteur. Cases : Coup de pistolet, Un pour tous, Bravoure. Transforme « Florilège ».",
+     "secret": false
+    },
+    {
+     "nom": "Danselame",
+     "img": "wiki/img/eldoria/evo_8_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Bretteur. Cases : Valse des lames, Contre parfait, Pas fantôme. Transforme « Flèche ».",
+     "secret": false
+    },
+    {
+     "nom": "Vampire",
+     "img": "wiki/img/eldoria/evo_8_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Sang-noble. Cases : Morsure, Nuée de chauves-souris, Sens nocturnes. Transforme « Garde haute ».",
+     "secret": false
+    },
+    {
+     "nom": "Seigneur de sang",
+     "img": "wiki/img/eldoria/evo_8_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Duelliste",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Sang-noble. Cases : Marée rouge, Domaine de sang, Royauté de sang. Transforme « Coup de grâce ».",
+     "secret": false
+    },
+    {
+     "nom": "Ménestrel",
+     "img": "wiki/img/eldoria/evo_9_1.jpg",
+     "badge": "Gentille",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Vie",
+       "+10 %"
+      ],
+      [
+       "Attaque",
+       "+5 %"
+      ]
+     ],
+     "texte": "Après Barde. Cases : Voix claire, Refrain, Ronde. Transforme « Berceuse ».",
+     "secret": false
+    },
+    {
+     "nom": "Enjôleur",
+     "img": "wiki/img/eldoria/evo_9_2.jpg",
+     "badge": "Méchante",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Niveau",
+       "100"
+      ],
+      [
+       "Attaque",
+       "+12 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Barde. Cases : Sérénade vénéneuse, Charme, Murmure. Transforme « Dissonance ».",
+     "secret": false
+    },
+    {
+     "nom": "Virtuose",
+     "img": "wiki/img/eldoria/evo_9_3.jpg",
+     "badge": "Très gentille",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+20 %"
+      ],
+      [
+       "Attaque",
+       "+10 %"
+      ]
+     ],
+     "texte": "Après Ménestrel. Cases : Symphonie, Ode à la vie, Oreille absolue. Transforme « Hymne ».",
+     "secret": false
+    },
+    {
+     "nom": "Chantelame",
+     "img": "wiki/img/eldoria/evo_9_4.jpg",
+     "badge": "Mitigée",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+14 %"
+      ],
+      [
+       "Attaque",
+       "+16 %"
+      ]
+     ],
+     "texte": "Après Ménestrel. Cases : Chant d'acier, Mesure vive, Pas de danse. Transforme « Accord brisant ».",
+     "secret": false
+    },
+    {
+     "nom": "Envoûteur",
+     "img": "wiki/img/eldoria/evo_9_5.jpg",
+     "badge": "Mitigée",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Vie",
+       "+8 %"
+      ],
+      [
+       "Attaque",
+       "+20 %"
+      ],
+      [
+       "Vol de vie",
+       "+2 %"
+      ]
+     ],
+     "texte": "Après Enjôleur. Cases : Valse des pantins, Emprise, Transe. Transforme « Ritournelle ».",
+     "secret": false
+    },
+    {
+     "nom": "Banshee",
+     "img": "wiki/img/eldoria/evo_9_6.jpg",
+     "badge": "Très méchante",
+     "groupe": "Barde",
+     "chiffres": [
+      [
+       "Niveau",
+       "500"
+      ],
+      [
+       "Attaque",
+       "+28 %"
+      ],
+      [
+       "Vol de vie",
+       "+4 %"
+      ]
+     ],
+     "texte": "Après Enjôleur. Cases : Cri de la banshee, Deuil, Glas. Transforme « Crescendo ».",
+     "secret": false
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Bonus des voies",
+     "colonnes": [
+      "Voie",
+      "Niveau",
+      "Vie",
+      "Attaque",
+      "Vol de vie"
+     ],
+     "lignes": [
+      [
+       "Gentille",
+       "100",
+       "+10 %",
+       "+5 %",
+       "—"
+      ],
+      [
+       "Méchante",
+       "100",
+       "—",
+       "+12 %",
+       "+2 %"
+      ],
+      [
+       "Très gentille",
+       "500",
+       "+20 %",
+       "+10 %",
+       "—"
+      ],
+      [
+       "Mitigée (après la gentille)",
+       "500",
+       "+14 %",
+       "+16 %",
+       "—"
+      ],
+      [
+       "Mitigée (après la méchante)",
+       "500",
+       "+8 %",
+       "+20 %",
+       "+2 %"
+      ],
+      [
+       "Très méchante",
+       "500",
+       "—",
+       "+28 %",
+       "+4 %"
+      ]
+     ]
+    },
+    {
+     "titre": "Guerrier : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Chevalier",
+       "Estoc loyal",
+       "Un coup franc qui affaiblit l'ennemi.",
+       "6 s · dégâts ×3, affaiblit 3 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Bouclier levé",
+       "Un bouclier absorbe les coups.",
+       "14 s · bouclier 30 % de la vie, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Honneur",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Rempart → Grand rempart",
+       "Le rempart absorbe bien plus.",
+       "16 s · bouclier 35 % de la vie, durée 6 s",
+       "Compétence transformée"
+      ],
+      [
+       "Berserker",
+       "Coup sauvage",
+       "Un coup brutal qui fait saigner.",
+       "6 s · dégâts ×3,4, saigne 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Hurlement de rage",
+       "Un cri qui frappe et affaiblit autour de soi.",
+       "12 s · dégâts ×2,4, affaiblit 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Furie",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Charge → Charge furieuse",
+       "La charge frappe bien plus fort.",
+       "8 s · dégâts ×2,1",
+       "Compétence transformée"
+      ],
+      [
+       "Samouraï",
+       "Coupe du vent",
+       "Une lame d'air qui traverse tout.",
+       "8 s · dégâts ×4,4",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Garde du lotus",
+       "Un énorme bouclier.",
+       "15 s · bouclier 40 % de la vie, durée 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Voie droite",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Exécution → Coupe parfaite",
+       "Le coup fatal ne rate plus.",
+       "10 s · dégâts ×4,8, sous 35 % de vie ×7,2",
+       "Compétence transformée"
+      ],
+      [
+       "Ronin",
+       "Dégaine",
+       "Traverse les ennemis en dégainant.",
+       "7 s · dégâts ×3",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Sans maître",
+       "Les compétences reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Deux sabres",
+       "Les deux lames frappent tout autour.",
+       "8 s · dégâts ×3,6",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Coup lourd → Coup de sabre",
+       "Le grand coup frappe bien plus fort.",
+       "2,5 s · dégâts ×3,4",
+       "Compétence transformée"
+      ],
+      [
+       "Gladiateur",
+       "Trident",
+       "Un trident lancé qui traverse et ralentit.",
+       "9 s · dégâts ×3,4, traverse oui, ralentit 4 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Faveur du public",
+       "Un bouclier absorbe les coups.",
+       "16 s · bouclier 35 % de la vie, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Gloire",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Tourbillon → Tourbillon d'arène",
+       "Le tourbillon balaie tout autour.",
+       "7 s · dégâts ×3",
+       "Compétence transformée"
+      ],
+      [
+       "Ravageur",
+       "Boucherie",
+       "Frappe terriblement tout autour de soi.",
+       "9 s · dégâts ×4,4",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Terre brûlée",
+       "Le sol brûle là où tu vises.",
+       "15 s · dégâts ×1 / 0,5 s, durée 6 s, effet Brûle",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Carnassier",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Onde de choc → Cataclysme",
+       "Le sol entier se soulève.",
+       "14 s · dégâts ×3,4, étourdit 1,6 s",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Archer : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Rôdeur",
+       "Flèche de lierre",
+       "Traverse tout et ralentit.",
+       "7 s · dégâts ×2,6, traverse oui, ralentit 4 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Camouflage",
+       "Le feuillage absorbe les coups.",
+       "14 s · bouclier 26 % de la vie, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Endurance",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Piège → Grand piège",
+       "Le piège dure plus longtemps et blesse plus.",
+       "14 s · dégâts ×0,6 / 0,5 s, durée 8 s, effet Ralentit",
+       "Compétence transformée"
+      ],
+      [
+       "Hors-la-loi",
+       "Tir dans le dos",
+       "Une flèche lâche qui fait saigner.",
+       "8 s · dégâts ×3,4, saigne 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Bombe fumigène",
+       "Une fumée qui affaiblit là où tu vises.",
+       "13 s · dégâts ×0,7 / 0,5 s, durée 5 s, effet Affaiblit",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Mains lestes",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Roulade → Fuite",
+       "Le bond va plus loin et revient plus vite.",
+       "4 s · distance 8,5 m",
+       "Compétence transformée"
+      ],
+      [
+       "Archer céleste",
+       "Flèche d'étoile",
+       "Une étoile tombe là où tu vises.",
+       "13 s · dégâts ×5,2, délai 0,8 s, étourdit 2 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Halo",
+       "Un grand bouclier de lumière.",
+       "15 s · bouclier 38 % de la vie, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Souffle du ciel",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Pluie de flèches → Pluie d'étoiles",
+       "La pluie dure plus longtemps et frappe plus fort.",
+       "12 s · dégâts ×1 / 0,5 s, durée 5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Maître des bêtes",
+       "Vol du faucon",
+       "Six faucons fondent un à un sur l'ennemi.",
+       "18 s · projectiles 6, dégâts ×0,95",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Croc du loup",
+       "Le loup bondit et fait saigner.",
+       "9 s · dégâts ×3,8, saigne 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
        "Meute",
-       "Bête"
+       "Les compétences reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Frénésie → Appel de la meute",
+       "La meute frappe bien plus fort.",
+       "18 s · dégâts +42 %, durée 8 s",
+       "Compétence transformée"
+      ],
+      [
+       "Chasseur de primes",
+       "Tir à la tête",
+       "Une flèche terrible qui traverse tout.",
+       "10 s · dégâts ×4,8, traverse oui",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Chaînes",
+       "Des chaînes retiennent là où tu vises.",
+       "14 s · dégâts ×0,8 / 0,5 s, durée 6 s, effet Ralentit",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Prime",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Tir paralysant → Tir de capture",
+       "Le tir étourdit plus longtemps.",
+       "14 s · dégâts ×2,2, étourdit 3 s",
+       "Compétence transformée"
+      ],
+      [
+       "Flèche-noire",
+       "Nuée noire",
+       "Sept flèches noires partent en éventail.",
+       "9 s · dégâts ×1,3, projectiles 7",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Marécage",
+       "Le sol pourrit là où tu vises.",
+       "15 s · dégâts ×1 / 0,5 s, durée 7 s, effet Empoisonne",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Dernier souffle",
+       "Chaque flèche rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Flèche empoisonnée → Flèche maudite",
+       "La flèche frappe bien plus fort.",
+       "8 s · dégâts ×2,8, empoisonne 6 s",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Mage : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Enchanteur",
+       "Lanternes",
+       "Des lanternes brûlent là où tu vises.",
+       "11 s · dégâts ×0,7 / 0,5 s, durée 5 s, effet Brûle",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Voile de givre",
+       "Un voile absorbe les coups.",
+       "14 s · bouclier 30 % de la vie, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Sagesse",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Éclat de glace → Éclat enchanté",
+       "L'éclat frappe plus fort et ralentit plus longtemps.",
+       "5 s · dégâts ×2,2, ralentit 5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Sorcier",
+       "Flamme noire",
+       "Une flamme noire qui brûle longtemps.",
+       "7 s · dégâts ×3,2, brûle 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Mauvais œil",
+       "Un regard qui affaiblit autour de soi.",
+       "11 s · dégâts ×2, affaiblit 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Soif de pouvoir",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Transfert → Passage d'ombre",
+       "Le passage va plus loin et revient plus vite.",
+       "5 s · distance 10,5 m",
+       "Compétence transformée"
+      ],
+      [
+       "Archimage",
+       "Petit soleil",
+       "Un soleil éclate là où tu vises.",
+       "15 s · dégâts ×5,4, délai 1 s, brûle 2 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Barrière absolue",
+       "Un énorme bouclier.",
+       "16 s · bouclier 42 % de la vie, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Clarté",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Éclair → Foudre souveraine",
+       "Le trait de foudre frappe bien plus fort.",
+       "9 s · dégâts ×4,6, traverse oui, étourdit 0,6 s",
+       "Compétence transformée"
       ],
       [
        "Chronomage",
-       "Sceptre",
-       "Distance",
-       "Éclat",
-       "Arrêt",
-       "Flux"
+       "Horloge interne",
+       "Les sorts reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
       ],
       [
-       "Spectre",
-       "Lame spectrale",
-       "Mêlée",
-       "Faux",
-       "Voile",
-       "Effroi"
+       "",
+       "Temps suspendu",
+       "Les ennemis ne bougent presque plus.",
+       "22 s · vitesse ennemie ×0,35, durée 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Rembobinage",
+       "Reprend la vie qu'il avait il y a cinq secondes.",
+       "24 s · retour 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Blizzard → Blizzard sans fin",
+       "La tempête dure plus longtemps et frappe plus fort.",
+       "18 s · dégâts ×0,75 / 0,5 s, durée 8 s, effet Ralentit",
+       "Compétence transformée"
+      ],
+      [
+       "Illusionniste",
+       "Faux reflets",
+       "Sept reflets partent en éventail.",
+       "8 s · dégâts ×1,2, projectiles 7",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Corps de fumée",
+       "Les coups le traversent un instant.",
+       "16 s · intangible 1,8 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Trompe-l'œil",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Pilier de feu → Feux follets",
+       "Les feux durent plus longtemps et frappent plus fort.",
+       "12 s · dégâts ×1,1 / 0,5 s, durée 6 s, effet Brûle",
+       "Compétence transformée"
+      ],
+      [
+       "Mage du néant",
+       "Trou noir",
+       "Un vide qui retient et broie là où tu vises.",
+       "16 s · dégâts ×1,1 / 0,5 s, durée 6 s, effet Ralentit",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Vol d'âme",
+       "Arrache la vie de l'ennemi visé.",
+       "9 s · dégâts ×3,4, vie rendue 10 %",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Appel du vide",
+       "Chaque sort rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Météore → Effondrement",
+       "Le ciel entier tombe.",
+       "16 s · dégâts ×5,6, délai 0,9 s, étourdit 2 s",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Assassin : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Justicier",
+       "Sentence",
+       "Un coup net, plus fort sur un ennemi affaibli.",
+       "8 s · dégâts ×3,2, sous 35 % de vie ×4,8",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Lame engourdissante",
+       "Une dague lancée qui ralentit longtemps.",
+       "10 s · dégâts ×2,2, ralentit 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Cause juste",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Pas de l'ombre → Pas du juste",
+       "Le pas va plus loin et revient plus vite.",
+       "4 s · distance 9 m",
+       "Compétence transformée"
+      ],
+      [
+       "Tueur",
+       "Coup dans les reins",
+       "Un coup vif qui fait saigner longtemps.",
+       "6 s · dégâts ×3,2, saigne 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Contrat",
+       "Une dague qui marque et affaiblit.",
+       "11 s · dégâts ×2,4, affaiblit 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Sans remords",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Coup bas → Coup vicieux",
+       "Le coup vif frappe plus fort.",
+       "3 s · dégâts ×2,9, sous 35 % de vie ×4,6",
+       "Compétence transformée"
+      ],
+      [
+       "Lame de l'aube",
+       "Premier rayon",
+       "Un trait de lumière traverse les ennemis.",
+       "8 s · dégâts ×3,6",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Rosée du matin",
+       "Rend beaucoup de vie.",
+       "22 s · soin 32 % de la vie",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Jour levé",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Danse des lames → Danse de l'aube",
+       "La danse frappe bien plus fort.",
+       "9 s · dégâts ×3,6",
+       "Compétence transformée"
+      ],
+      [
+       "Ninja",
+       "Mille ombres",
+       "Six ombres filent une à une vers l'ennemi.",
+       "18 s · projectiles 6, dégâts ×0,95",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Écran de fumée",
+       "Les coups le traversent un instant.",
+       "15 s · intangible 2 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Pas légers",
+       "Les compétences reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Éventail de lames → Éventail d'acier",
+       "Sept lames au lieu de cinq.",
+       "7 s · dégâts ×1,1, projectiles 7",
+       "Compétence transformée"
+      ],
+      [
+       "Empoisonneur",
+       "Dernier repas",
+       "Une fiole éclate là où tu vises.",
+       "12 s · dégâts ×4,6, délai 0,8 s, empoisonne 2 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Brume verte",
+       "Une brume épaisse qui empoisonne.",
+       "14 s · dégâts ×1 / 0,5 s, durée 7 s, effet Empoisonne",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Dose parfaite",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Lame empoisonnée → Lame venimeuse",
+       "Le poison frappe plus fort et dure plus longtemps.",
+       "8 s · dégâts ×2,4, empoisonne 8 s",
+       "Compétence transformée"
+      ],
+      [
+       "Faucheur",
+       "Grande faux",
+       "La faux passe tout autour de soi.",
+       "9 s · dégâts ×4,4",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Âme cueillie",
+       "Prend la vie de l'ennemi visé.",
+       "9 s · dégâts ×3,4, vie rendue 10 %",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Heure dernière",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Assassinat → Fauchaison",
+       "Le coup mortel achève presque à coup sûr.",
+       "12 s · dégâts ×5,2, sous 35 % de vie ×10,4",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Paladin : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Croisé",
+       "Marteau lancé",
+       "Un marteau lancé qui étourdit.",
+       "7 s · dégâts ×3, étourdit 0,8 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Prière",
+       "Rend de la vie.",
+       "20 s · soin 26 % de la vie",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Foi",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Bouclier divin → Bouclier du croisé",
+       "Le bouclier absorbe bien plus.",
+       "16 s · bouclier 38 % de la vie, durée 6 s",
+       "Compétence transformée"
+      ],
+      [
+       "Parjure",
+       "Serment brisé",
+       "Un coup amer qui affaiblit.",
+       "7 s · dégâts ×3,4, affaiblit 4 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Dîme de sang",
+       "Prend un peu de vie à l'ennemi visé.",
+       "10 s · dégâts ×2,4, vie rendue 8 %",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Rancune",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Charge sainte → Charge impie",
+       "La charge frappe bien plus fort.",
+       "9 s · dégâts ×2,3",
+       "Compétence transformée"
+      ],
+      [
+       "Séraphin",
+       "Épées célestes",
+       "Six épées de lumière filent vers l'ennemi.",
+       "20 s · projectiles 6, dégâts ×1",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Grâce",
+       "Rend énormément de vie.",
+       "24 s · soin 42 % de la vie",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Ailes de lumière",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Éclat sacré → Éclat du séraphin",
+       "L'onde de lumière frappe et étourdit plus.",
+       "14 s · dégâts ×3, étourdit 2,5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Inquisiteur",
+       "Bûcher",
+       "Un bûcher s'allume là où tu vises.",
+       "14 s · dégâts ×1 / 0,5 s, durée 6 s, effet Brûle",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Aveux",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Fers de vérité",
+       "Des fers frappent et étourdissent autour de soi.",
+       "13 s · dégâts ×3,2, étourdit 2 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Châtiment → Grand châtiment",
+       "Le châtiment frappe bien plus fort.",
+       "12 s · dégâts ×2,8, affaiblit 6 s",
+       "Compétence transformée"
+      ],
+      [
+       "Templier noir",
+       "Marteau de suie",
+       "Un coup énorme qui étourdit.",
+       "8 s · dégâts ×4,6, étourdit 1 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Vœu noir",
+       "Frappe bien plus fort pendant 8 secondes.",
+       "18 s · dégâts +45 %, durée 8 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Armure maudite",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Consécration → Profanation",
+       "Le sol brûle plus longtemps et plus fort.",
+       "12 s · dégâts ×1,05 / 0,5 s, durée 6 s, effet Brûle",
+       "Compétence transformée"
+      ],
+      [
+       "Chevalier de l'abîme",
+       "Gouffre",
+       "Un gouffre s'ouvre là où tu vises.",
+       "14 s · dégâts ×5,2, délai 0,9 s, étourdit 2 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Faim de l'abîme",
+       "Dévore la vie de l'ennemi visé.",
+       "9 s · dégâts ×3,4, vie rendue 10 %",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Cœur éteint",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Jugement → Jugement inversé",
+       "La foudre vient d'en bas.",
+       "16 s · dégâts ×5,4, délai 0,8 s, étourdit 2 s",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Invocateur : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Chaman",
+       "Totem des ancêtres",
+       "Invocateur. Un totem qui ralentit et blesse autour de lui.",
+       "12 s · dégâts ×0,6 / 0,5 s, durée 6 s, effet Ralentit",
+       "Remplace « Cercle d'invocation »"
+      ],
+      [
+       "",
+       "Garde de l'esprit",
+       "Créature. Un bouclier absorbe les coups.",
+       "14 s · bouclier 28 % de la vie, durée 6 s",
+       "Remplace « Charge »"
+      ],
+      [
+       "",
+       "Souffle des anciens",
+       "Plus de vie, pour lui et sa créature.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Lien vital → Lien ancestral",
+       "Le lien rend plus de vie, plus souvent.",
+       "16 s · soin 28 % de la vie",
+       "Compétence transformée"
+      ],
+      [
+       "Occultiste",
+       "Malédiction",
+       "Invocateur. Un trait qui traverse et affaiblit.",
+       "10 s · dégâts ×1,8, traverse oui, affaiblit 6 s",
+       "Remplace « Cercle d'invocation »"
+      ],
+      [
+       "",
+       "Dévorer",
+       "Créature. Aspire la vie de l'ennemi visé.",
+       "10 s · dégâts ×2,4, vie rendue 8 %",
+       "Remplace « Charge »"
+      ],
+      [
+       "",
+       "Tribut de sang",
+       "Chaque coup rend un peu de vie.",
+       "vol de vie par rang +3 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Éclat d'esprit → Éclat maudit",
+       "Le trait d'esprit empoisonne.",
+       "3 s · dégâts ×2, empoisonne 4 s",
+       "Compétence transformée"
+      ],
+      [
+       "Gardien des esprits",
+       "Ronde des esprits",
+       "Invocateur. Six esprits filent un à un vers l'ennemi.",
+       "20 s · projectiles 6, dégâts ×0,9",
+       "Remplace « Déchirure »"
+      ],
+      [
+       "",
+       "Hurlement clair",
+       "Créature. Un cri qui étourdit autour d'elle.",
+       "13 s · dégâts ×3,2, étourdit 2 s",
+       "Remplace « Fracas »"
+      ],
+      [
+       "",
+       "Âme sereine",
+       "Beaucoup plus de vie, pour lui et sa créature.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Éclat d'esprit → Éclat pur",
+       "Le trait d'esprit traverse tout.",
+       "3 s · dégâts ×2,5, traverse oui",
+       "Compétence transformée"
+      ],
+      [
+       "Maître des golems",
+       "Peau de pierre",
+       "Invocateur. La pierre absorbe les coups à sa place.",
+       "16 s · bouclier 38 % de la vie, durée 7 s",
+       "Remplace « Déchirure »"
+      ],
+      [
+       "",
+       "Poing de pierre",
+       "Créature. Un coup de golem qui étourdit.",
+       "8 s · dégâts ×4,4, étourdit 1,2 s",
+       "Remplace « Griffe spectrale »"
+      ],
+      [
+       "",
+       "Noyau du golem",
+       "Plus d'attaque, pour lui et son golem.",
+       "attaque par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Fracas → Éboulement",
+       "Le golem fait trembler tout le sol.",
+       "10 s · dégâts ×3,8, étourdit 1,5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Nécromancien",
+       "Armée d'âmes",
+       "Invocateur. Huit âmes captives filent vers l'ennemi.",
+       "20 s · projectiles 8, dégâts ×0,85",
+       "Remplace « Déchirure »"
+      ],
+      [
+       "",
+       "Fauche d'os",
+       "Créature. Frappe tout autour d'elle.",
+       "8 s · dégâts ×3,2",
+       "Remplace « Fracas »"
+      ],
+      [
+       "",
+       "Moisson",
+       "Chaque coup rend de la vie.",
+       "vol de vie par rang +4 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Griffe spectrale → Griffe d'os",
+       "La griffe fait saigner.",
+       "3,5 s · dégâts ×2,8, saigne 5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Démoniste",
+       "Pluie de soufre",
+       "Invocateur. Le feu tombe là où tu vises.",
+       "14 s · dégâts ×1 / 0,5 s, durée 5 s, effet Brûle",
+       "Remplace « Déchirure »"
+      ],
+      [
+       "",
+       "Fureur infernale",
+       "Créature. Frappe bien plus fort pendant 8 secondes.",
+       "18 s · dégâts +50 %, durée 8 s",
+       "Remplace « Fracas »"
+      ],
+      [
+       "",
+       "Prix du sang",
+       "Plus d'attaque, pour lui et son démon.",
+       "attaque par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Griffe spectrale → Griffe infernale",
+       "La griffe brûle.",
+       "3,5 s · dégâts ×2,7, brûle 4 s",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Moine : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Sage",
+       "Discipline",
+       "Les compétences reviennent plus vite.",
+       "recharge par rang −6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Paume apaisante",
+       "Suite de la paume : un bouclier absorbe les coups.",
+       "14 s · bouclier 28 % de la vie, durée 6 s",
+       "Clic droit, posture de la paume"
+      ],
+      [
+       "",
+       "Cercle de calme",
+       "Hors posture : une zone qui ralentit.",
+       "12 s · dégâts ×0,6 / 0,5 s, durée 5 s, effet Ralentit",
+       "Clic droit, hors posture"
+      ],
+      [
+       "",
+       "Souffle intérieur → Souffle profond",
+       "Le souffle rend plus de vie.",
+       "16 s · soin 26 % de la vie",
+       "Compétence transformée"
+      ],
+      [
+       "Renégat",
+       "Coup interdit",
+       "Suite du poing : fait saigner, plus fort sur un ennemi affaibli.",
+       "9 s · dégâts ×3,2, sous 35 % de vie ×5,1, saigne 5 s",
+       "Clic droit, posture du poing"
+      ],
+      [
+       "",
+       "Rage froide",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Coup de tête",
+       "Hors posture : un coup brutal qui étourdit.",
+       "7 s · dégâts ×2,4, étourdit 1,2 s",
+       "Clic droit, hors posture"
+      ],
+      [
+       "",
+       "Rafale → Rafale sauvage",
+       "La volée de coups frappe plus fort.",
+       "7 s · dégâts ×2,9",
+       "Compétence transformée"
+      ],
+      [
+       "Éveillé",
+       "Mille poings",
+       "Suite du poing : mille coups de lumière tout autour.",
+       "10 s · dégâts ×3,8",
+       "Clic droit, posture du poing"
+      ],
+      [
+       "",
+       "Paix intérieure",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Vol de la grue",
+       "Suite du pied : retombe et étourdit autour de soi.",
+       "13 s · dégâts ×3,2, étourdit 2 s",
+       "Clic droit, posture du pied"
+      ],
+      [
+       "",
+       "Paume du vide → Paume de l'infini",
+       "L'explosion est bien plus forte.",
+       "12 s · dégâts ×4,6, délai 0,6 s, étourdit 2 s",
+       "Compétence transformée"
+      ],
+      [
+       "Danse-vent",
+       "Lame de vent",
+       "Suite du poing : une lame d'air qui traverse tout.",
+       "8 s · dégâts ×3,4",
+       "Clic droit, posture du poing"
+      ],
+      [
+       "",
+       "Légèreté",
+       "Les compétences reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Corps de brise",
+       "Suite du pied : les coups le traversent un instant.",
+       "16 s · intangible 1,8 s",
+       "Clic droit, posture du pied"
+      ],
+      [
+       "",
+       "Pas du vent → Pas de tempête",
+       "Le pas va plus loin et revient plus vite.",
+       "4 s · distance 9 m",
+       "Compétence transformée"
+      ],
+      [
+       "Colosse",
+       "Corps de fer",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Mur de chair",
+       "Suite de la paume : un énorme bouclier.",
+       "16 s · bouclier 40 % de la vie, durée 6 s",
+       "Clic droit, posture de la paume"
+      ],
+      [
+       "",
+       "Pied de montagne",
+       "Suite du pied : le sol tremble et étourdit.",
+       "13 s · dégâts ×3,6, étourdit 1,6 s",
+       "Clic droit, posture du pied"
+      ],
+      [
+       "",
+       "Uppercut → Marteau humain",
+       "L'uppercut frappe et étourdit bien plus.",
+       "6 s · dégâts ×3,4, étourdit 1,6 s",
+       "Compétence transformée"
+      ],
+      [
+       "Poing du démon",
+       "Faim du démon",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Paume dévorante",
+       "Suite de la paume : arrache la vie de l'ennemi visé.",
+       "9 s · dégâts ×3,2, vie rendue 10 %",
+       "Clic droit, posture de la paume"
+      ],
+      [
+       "",
+       "Talon infernal",
+       "Suite du pied : le sol explose là où tu vises.",
+       "12 s · dégâts ×4,8, délai 0,6 s, brûle 2 s",
+       "Clic droit, posture du pied"
+      ],
+      [
+       "",
+       "Poing du dragon → Poing d'enfer",
+       "Le coup terrible brûle ce qu'il touche.",
+       "12 s · dégâts ×5, sous 35 % de vie ×8, brûle 4 s",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Druide : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Gardien de la sylve",
+       "Pluie de pollen",
+       "Forme humaine. Un nuage doré qui ralentit.",
+       "12 s · dégâts ×0,7 / 0,5 s, durée 5 s, effet Ralentit",
+       "Remplace « Roncier »"
+      ],
+      [
+       "",
+       "Carapace d'écorce",
+       "Forme de bête. L'écorce absorbe les coups.",
+       "14 s · bouclier 30 % de la vie, durée 6 s",
+       "Remplace « Bond »"
+      ],
+      [
+       "",
+       "Sève douce",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Renouveau → Grand renouveau",
+       "Le renouveau rend plus de vie.",
+       "18 s · soin 30 % de la vie",
+       "Compétence transformée"
+      ],
+      [
+       "Corrompu",
+       "Spores",
+       "Forme humaine. Un champ de spores qui empoisonne.",
+       "11 s · dégâts ×0,75 / 0,5 s, durée 6 s, effet Empoisonne",
+       "Remplace « Roncier »"
+      ],
+      [
+       "",
+       "Morsure putride",
+       "Forme de bête. Une morsure qui empoisonne.",
+       "8 s · dégâts ×2,8, empoisonne 6 s",
+       "Remplace « Lacération »"
+      ],
+      [
+       "",
+       "Sève noire",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Épine → Épine noire",
+       "L'épine n'entrave plus : elle empoisonne.",
+       "3 s · dégâts ×2,2, empoisonne 5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Esprit de la forêt",
+       "Éveil des arbres",
+       "Forme humaine. Un arbre jaillit là où tu vises.",
+       "14 s · dégâts ×5,2, délai 0,9 s, étourdit 2 s",
+       "Remplace « Éclosion »"
+      ],
+      [
+       "",
+       "Course du cerf blanc",
+       "Forme de bête. Traverse tout, en lumière.",
+       "9 s · dégâts ×2,8",
+       "Remplace « Lacération »"
+      ],
+      [
+       "",
+       "Racines profondes",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Épine → Épine vive",
+       "L'épine traverse tout.",
+       "3 s · dégâts ×2,7, traverse oui, ralentit 2 s",
+       "Compétence transformée"
+      ],
+      [
+       "Métamorphe",
+       "Nuée d'oiseaux",
+       "Forme humaine. Sept oiseaux partent en éventail.",
+       "8 s · dégâts ×1,1, projectiles 7",
+       "Remplace « Éclosion »"
+      ],
+      [
+       "",
+       "Forme ancienne",
+       "Forme de bête. Une bête plus grande pendant 10 secondes.",
+       "24 s · dégâts +40 %, durée 10 s",
+       "Remplace « Lacération »"
+      ],
+      [
+       "",
+       "Deux natures",
+       "Les compétences reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Mise à mort → Crocs du fauve",
+       "La morsure frappe plus fort et revient plus vite.",
+       "8 s · dégâts ×4,6, sous 35 % de vie ×7,4",
+       "Compétence transformée"
+      ],
+      [
+       "Maître des ronces",
+       "Forêt d'épines",
+       "Forme humaine. Une forêt d'épines qui fait saigner.",
+       "14 s · dégâts ×0,9 / 0,5 s, durée 7 s, effet Saigne",
+       "Remplace « Éclosion »"
+      ],
+      [
+       "",
+       "Étreinte de lianes",
+       "Forme de bête. Des lianes frappent et retiennent autour de soi.",
+       "12 s · dégâts ×3,2, ralentit 4 s",
+       "Remplace « Bond »"
+      ],
+      [
+       "",
+       "Épines vives",
+       "Plus de dégâts.",
+       "attaque par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Mise à mort → Mise en pièces",
+       "La morsure fait saigner.",
+       "10 s · dégâts ×4,6, sous 35 % de vie ×7,4, saigne 5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Fléau",
+       "Peste",
+       "Forme humaine. Un air noir qui ronge tout.",
+       "15 s · dégâts ×1 / 0,5 s, durée 7 s, effet Empoisonne",
+       "Remplace « Éclosion »"
+      ],
+      [
+       "",
+       "Curée",
+       "Forme de bête. Dévore l'ennemi visé.",
+       "9 s · dégâts ×3,4, vie rendue 10 %",
+       "Remplace « Bond »"
+      ],
+      [
+       "",
+       "Contagion",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Mise à mort → Carnage",
+       "La morsure achève presque à coup sûr.",
+       "10 s · dégâts ×4,8, sous 35 % de vie ×8,6",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Duelliste : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Bretteur",
+       "Double botte",
+       "Deux estocs en un seul geste.",
+       "6 s · dégâts ×3",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Garde d'honneur",
+       "Un bouclier solide.",
+       "14 s · bouclier 30 % de la vie, durée 5 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Prestance",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Pas de côté → Pas d'escrime",
+       "Le pas va plus loin et revient plus vite.",
+       "4 s · distance 8 m",
+       "Compétence transformée"
+      ],
+      [
+       "Sang-noble",
+       "Entaille rouge",
+       "Un coup de taille qui fait saigner longtemps.",
+       "7 s · dégâts ×2,6, saigne 6 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Baiser d'acier",
+       "Touche et prend un peu de vie.",
+       "10 s · dégâts ×2,4, vie rendue 8 %",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Soif ancienne",
+       "Chaque coup rend un peu de vie.",
+       "vol de vie par rang +3 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Botte → Botte cruelle",
+       "L'estoc fait saigner.",
+       "3,5 s · dégâts ×2,5, saigne 4 s",
+       "Compétence transformée"
+      ],
+      [
+       "Mousquetaire",
+       "Coup de pistolet",
+       "Une balle qui traverse tout.",
+       "8 s · dégâts ×4,4, traverse oui",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Un pour tous",
+       "Frappe bien plus fort pendant 8 secondes.",
+       "18 s · dégâts +42 %, durée 8 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Bravoure",
+       "Beaucoup plus de vie.",
+       "vie par rang +12 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Florilège → Grand florilège",
+       "La volée d'estocs frappe bien plus fort.",
+       "9 s · dégâts ×3,6",
+       "Compétence transformée"
+      ],
+      [
+       "Danselame",
+       "Valse des lames",
+       "Tourne et frappe tout autour de soi.",
+       "8 s · dégâts ×3,4",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Contre parfait",
+       "Après une parade, la compétence suivante frappe encore plus fort.",
+       "riposte par rang +20 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Pas fantôme",
+       "Les coups le traversent un instant.",
+       "15 s · intangible 1,8 s",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Flèche → Flèche tournante",
+       "La fente frappe plus fort et revient plus vite.",
+       "5 s · dégâts ×2,4",
+       "Compétence transformée"
+      ],
+      [
+       "Vampire",
+       "Morsure",
+       "Aspire la vie de l'ennemi visé.",
+       "8 s · dégâts ×3, vie rendue 10 %",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Nuée de chauves-souris",
+       "Sept chauves-souris partent en éventail.",
+       "9 s · dégâts ×1,1, projectiles 7",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Sens nocturnes",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Garde haute → Cape de nuit",
+       "Au lieu d'un bouclier, les coups le traversent.",
+       "14 s · intangible 1,5 s",
+       "Compétence transformée"
+      ],
+      [
+       "Seigneur de sang",
+       "Marée rouge",
+       "Une vague de sang qui traverse tout.",
+       "9 s · dégâts ×4,4",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Domaine de sang",
+       "Le sol devient rouge là où tu vises.",
+       "15 s · dégâts ×1 / 0,5 s, durée 6 s, effet Saigne",
+       "Touche au choix"
+      ],
+      [
+       "",
+       "Royauté de sang",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Coup de grâce → Exécution royale",
+       "L'estoc décisif achève presque à coup sûr.",
+       "11 s · dégâts ×5, sous 35 % de vie ×9,5",
+       "Compétence transformée"
+      ]
+     ]
+    },
+    {
+     "titre": "Barde : toutes les cases",
+     "colonnes": [
+      "Évolution",
+      "Case",
+      "Effet",
+      "Chiffres (rang 1)",
+      "Où"
+     ],
+     "lignes": [
+      [
+       "Ménestrel",
+       "Voix claire",
+       "Plus de vie.",
+       "vie par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Refrain",
+       "DO · MI · DO — un bouclier solide.",
+       "14 s · bouclier 30 % de la vie, durée 6 s",
+       "DO · MI · DO"
+      ],
+      [
+       "",
+       "Ronde",
+       "MI · FA · MI — une ronde qui ralentit là où tu vises.",
+       "10 s · dégâts ×0,6 / 0,5 s, durée 5 s, effet Ralentit",
+       "MI · FA · MI"
+      ],
+      [
+       "",
+       "Berceuse → Berceuse étoilée",
+       "La berceuse rend plus de vie.",
+       "12 s · soin 22 % de la vie",
+       "Compétence transformée"
+      ],
+      [
+       "Enjôleur",
+       "Sérénade vénéneuse",
+       "FA · RÉ · DO — un trait sonore qui empoisonne.",
+       "7 s · dégâts ×2,6, empoisonne 6 s",
+       "FA · RÉ · DO"
+      ],
+      [
+       "",
+       "Charme",
+       "Plus de dégâts.",
+       "attaque par rang +6 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Murmure",
+       "RÉ · DO · RÉ — affaiblit autour de soi.",
+       "10 s · dégâts ×1,8, affaiblit 5 s",
+       "RÉ · DO · RÉ"
+      ],
+      [
+       "",
+       "Dissonance → Dissonance malsaine",
+       "L'accord faux étourdit plus longtemps.",
+       "8 s · dégâts ×1,8, étourdit 2,2 s",
+       "Compétence transformée"
+      ],
+      [
+       "Virtuose",
+       "Symphonie",
+       "DO · FA · SOL — une explosion immense là où tu vises.",
+       "14 s · dégâts ×5,4, délai 0,8 s, étourdit 2 s",
+       "DO · FA · SOL"
+      ],
+      [
+       "",
+       "Ode à la vie",
+       "DO · SOL · MI — rend énormément de vie.",
+       "24 s · soin 42 % de la vie",
+       "DO · SOL · MI"
+      ],
+      [
+       "",
+       "Oreille absolue",
+       "Les morceaux reviennent bien plus vite.",
+       "recharge par rang −8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Hymne → Grand hymne",
+       "L'hymne renforce bien plus.",
+       "14 s · dégâts +38 %, durée 8 s",
+       "Compétence transformée"
+      ],
+      [
+       "Chantelame",
+       "Chant d'acier",
+       "SOL · DO · SOL — frappe tout autour de soi.",
+       "8 s · dégâts ×3,4",
+       "SOL · DO · SOL"
+      ],
+      [
+       "",
+       "Mesure vive",
+       "Plus de coups critiques.",
+       "critique par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Pas de danse",
+       "MI · SOL · MI — traverse les ennemis.",
+       "7 s · dégâts ×2,6",
+       "MI · SOL · MI"
+      ],
+      [
+       "",
+       "Accord brisant → Accord tranchant",
+       "Le trait sonore traverse tout.",
+       "2 s · dégâts ×3, traverse oui",
+       "Compétence transformée"
+      ],
+      [
+       "Envoûteur",
+       "Valse des pantins",
+       "FA · MI · RÉ — sept pantins filent vers l'ennemi.",
+       "20 s · projectiles 7, dégâts ×0,9",
+       "FA · MI · RÉ"
+      ],
+      [
+       "",
+       "Emprise",
+       "Plus de dégâts.",
+       "attaque par rang +8 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Transe",
+       "RÉ · SOL · RÉ — les ennemis ne bougent presque plus.",
+       "20 s · vitesse ennemie ×0,35, durée 6 s",
+       "RÉ · SOL · RÉ"
+      ],
+      [
+       "",
+       "Ritournelle → Ritournelle entêtante",
+       "La zone dure plus longtemps et frappe plus fort.",
+       "9 s · dégâts ×0,7 / 0,5 s, durée 7 s, effet Ralentit",
+       "Compétence transformée"
+      ],
+      [
+       "Banshee",
+       "Cri de la banshee",
+       "SOL · FA · SOL — un cri qui déchire tout autour.",
+       "14 s · dégâts ×4,4, étourdit 2 s",
+       "SOL · FA · SOL"
+      ],
+      [
+       "",
+       "Deuil",
+       "Chaque coup rend beaucoup de vie.",
+       "vol de vie par rang +5 %",
+       "Passif"
+      ],
+      [
+       "",
+       "Glas",
+       "FA · DO · FA — le glas sonne là où tu vises.",
+       "16 s · dégâts ×1 / 0,5 s, durée 6 s, effet Saigne",
+       "FA · DO · FA"
+      ],
+      [
+       "",
+       "Crescendo → Hurlement",
+       "L'onde devient un hurlement.",
+       "5 s · dégâts ×3,8",
+       "Compétence transformée"
       ]
      ]
     }
@@ -575,18 +6875,18 @@ window.WIKI["eldoria"] = {
      "chiffres": [
       [
        "Maximum",
-       "100"
+       "1 000"
       ],
       [
        "Par niveau",
-       "+6 %"
+       "+0,6 %"
       ],
       [
        "Pour monter",
-       "40 × niveau²"
+       "60 + niveau³ ÷ 700"
       ]
      ],
-     "texte": "Chaque niveau donne +6 % de vie et d'attaque, équipement compris.",
+     "texte": "Vie et attaque montent, équipement compris.",
      "secret": false
     },
     {
@@ -594,15 +6894,15 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_vie_ff4c3d.png",
      "chiffres": [
       [
-       "Au niveau 1",
+       "Niveau 1",
        "1 000"
       ],
       [
-       "Au niveau 100",
-       "6 940"
+       "Niveau 1000",
+       "6 994"
       ]
      ],
-     "texte": "Sans équipement. Les objets et l'arbre s'ajoutent.",
+     "texte": "Sans équipement. Objets, arbre et évolution s'ajoutent.",
      "secret": false
     },
     {
@@ -610,15 +6910,15 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_attaque_ffb85c.png",
      "chiffres": [
       [
-       "Au niveau 1",
+       "Niveau 1",
        "100"
       ],
       [
-       "Au niveau 100",
-       "694"
+       "Niveau 1000",
+       "699"
       ]
      ],
-     "texte": "Sans équipement. Les compétences frappent en multiples de l'attaque.",
+     "texte": "Sans équipement. Les compétences sont des multiples de l'attaque.",
      "secret": false
     },
     {
@@ -645,11 +6945,11 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_personnage_33eb9e.png",
      "chiffres": [
       [
-       "Par niveau",
-       "1"
+       "Un point tous les",
+       "10 niveaux"
       ],
       [
-       "Rangs",
+       "Rangs par case",
        "3"
       ],
       [
@@ -661,8 +6961,8 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Arbre de compétences",
-     "img": "wiki/img/eldoria/cap_arbre.jpg",
+     "nom": "L'arbre",
+     "img": "wiki/img/eldoria/ic_carte_33eb9e.png",
      "chiffres": [
       [
        "Branches",
@@ -670,21 +6970,28 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Lignes",
-       "4"
+       "4 puis 6"
       ],
       [
-       "Cases",
-       "12"
+       "Arbre de base plein",
+       "niveau 321"
       ]
      ],
-     "texte": "La première case de chaque branche est connue dès le départ.",
+     "texte": "Les trois cases du haut sont offertes. Chaque évolution ajoute une ligne.",
      "secret": false
     },
     {
      "nom": "Changer de classe",
      "img": "wiki/img/eldoria/ic_retour_40d9ff.png",
      "chiffres": [],
-     "texte": "Le niveau est commun aux dix classes ; chaque classe garde son arbre et ses touches.",
+     "texte": "Le niveau est commun aux dix classes ; chacune garde son arbre, ses touches et son évolution.",
+     "secret": false
+    },
+    {
+     "nom": "Réinitialiser l'arbre",
+     "img": "wiki/img/eldoria/ic_retour_ffb85c.png",
+     "chiffres": [],
+     "texte": "Il ne reste que les trois cases de départ ; tous les points reviennent.",
      "secret": false
     },
     {
@@ -708,7 +7015,19 @@ window.WIKI["eldoria"] = {
        "×40"
       ]
      ],
-     "texte": "Mini-boss : ×6. Le niveau 100 est attendu vers l'étage 1 000.",
+     "texte": "Mini-boss : ×6. Le niveau 1 000 est attendu vers l'étage 4 000.",
+     "secret": false
+    },
+    {
+     "nom": "Monter de niveau",
+     "img": "wiki/img/eldoria/ic_soin_33eb9e.png",
+     "chiffres": [
+      [
+       "Vie",
+       "100 %"
+      ]
+     ],
+     "texte": "Un niveau gagné en combat rend toute la vie.",
      "secret": false
     },
     {
@@ -720,23 +7039,19 @@ window.WIKI["eldoria"] = {
        "60 %"
       ]
      ],
-     "texte": "Passifs, ailes et lignes de hâte raccourcissent les recharges.",
+     "texte": "Passifs, ailes et lignes de hâte s'additionnent.",
      "secret": false
     },
     {
-     "nom": "Monter de niveau",
-     "img": "wiki/img/eldoria/ic_soin_33eb9e.png",
+     "nom": "Vitesse d'action",
+     "img": "wiki/img/eldoria/ic_vitesse_40d9ff.png",
      "chiffres": [
       [
-       "Vie",
-       "100 %"
-      ],
-      [
-       "Point",
-       "+1"
+       "Plafond",
+       "20 %"
       ]
      ],
-     "texte": "Un niveau gagné en combat rend toute la vie et donne un point de compétence.",
+     "texte": "Des gestes plus courts, grâce aux chaussures et aux lignes « vitesse ».",
      "secret": false
     },
     {
@@ -748,143 +7063,132 @@ window.WIKI["eldoria"] = {
        "−6 % à +6 %"
       ]
      ],
-     "texte": "Attaque × force de la compétence × bonus en cours, avec un petit hasard. Un critique s'affiche en or.",
+     "texte": "Attaque × compétence × bonus en cours. Un critique s'affiche en or.",
      "secret": false
     },
     {
      "nom": "Vol de vie",
      "img": "wiki/img/eldoria/ic_vie_33eb9e.png",
      "chiffres": [],
-     "texte": "Chaque coup rend en vie une part des dégâts : passifs de l'arbre et lignes « vol de vie » s'additionnent.",
+     "texte": "Chaque coup rend une part des dégâts : arbre, évolution et lignes s'additionnent.",
      "secret": false
     },
     {
      "nom": "Bouclier",
      "img": "wiki/img/eldoria/ic_defense_40d9ff.png",
      "chiffres": [],
-     "texte": "Un bouclier encaisse les coups en premier, jusqu'à épuisement ou à la fin de sa durée.",
+     "texte": "Il encaisse les coups en premier, jusqu'à épuisement ou à la fin de sa durée.",
      "secret": false
-    },
-    {
-     "nom": "Réinitialiser l'arbre",
-     "img": "wiki/img/eldoria/ic_retour_ffb85c.png",
-     "chiffres": [],
-     "texte": "L'arbre d'une classe peut être remis à zéro : il ne reste que les trois cases de départ.",
-     "secret": false
-    },
-    {
-     "nom": "Forme de bête",
-     "img": "wiki/img/eldoria/ic_complune_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+40 %"
-      ],
-      [
-       "Coups",
-       "30 % plus rapides"
-      ],
-      [
-       "Vol de vie",
-       "+6 %"
-      ],
-      [
-       "Durée",
-       "10 s"
-      ]
-     ],
-     "texte": "La Pleine lune du Lycan.",
-     "secret": true
     }
    ],
    "tableaux": [
     {
-     "titre": "Héros sans équipement, par niveau (+6 % par niveau ; expérience pour monter = 40 × niveau²)",
+     "titre": "Le héros sans équipement",
      "colonnes": [
       "Niveau",
       "Vie",
       "Attaque",
-      "Expérience pour monter"
+      "Expérience pour monter",
+      "Points gagnés en tout"
      ],
      "lignes": [
       [
        "1",
        "1 000",
        "100",
-       "40"
-      ],
-      [
-       "2",
-       "1 060",
-       "106",
-       "160"
-      ],
-      [
-       "5",
-       "1 240",
-       "124",
-       "1 000"
+       "60",
+       "1"
       ],
       [
        "10",
-       "1 540",
-       "154",
-       "4 000"
+       "1 054",
+       "105",
+       "61",
+       "1"
       ],
       [
-       "20",
-       "2 140",
-       "214",
-       "16 000"
-      ],
-      [
-       "30",
-       "2 740",
-       "274",
-       "36 000"
-      ],
-      [
-       "40",
-       "3 340",
-       "334",
-       "64 000"
+       "25",
+       "1 144",
+       "114",
+       "82",
+       "3"
       ],
       [
        "50",
-       "3 940",
-       "394",
-       "100 000"
-      ],
-      [
-       "60",
-       "4 540",
-       "454",
-       "144 000"
-      ],
-      [
-       "70",
-       "5 140",
-       "514",
-       "196 000"
-      ],
-      [
-       "80",
-       "5 740",
-       "574",
-       "256 000"
-      ],
-      [
-       "90",
-       "6 340",
-       "634",
-       "324 000"
+       "1 294",
+       "129",
+       "238",
+       "5"
       ],
       [
        "100",
-       "6 940",
-       "694",
-       "—"
+       "1 594",
+       "159",
+       "1 488",
+       "10"
+      ],
+      [
+       "200",
+       "2 194",
+       "219",
+       "11 488",
+       "20"
+      ],
+      [
+       "300",
+       "2 794",
+       "279",
+       "38 631",
+       "30"
+      ],
+      [
+       "400",
+       "3 394",
+       "339",
+       "91 488",
+       "40"
+      ],
+      [
+       "500",
+       "3 994",
+       "399",
+       "178 631",
+       "50"
+      ],
+      [
+       "600",
+       "4 594",
+       "459",
+       "308 631",
+       "60"
+      ],
+      [
+       "700",
+       "5 194",
+       "519",
+       "490 060",
+       "70"
+      ],
+      [
+       "800",
+       "5 794",
+       "579",
+       "731 488",
+       "80"
+      ],
+      [
+       "900",
+       "6 394",
+       "639",
+       "1 041 488",
+       "90"
+      ],
+      [
+       "1 000",
+       "6 994",
+       "699",
+       "—",
+       "100"
       ]
      ]
     },
@@ -914,7 +7218,7 @@ window.WIKI["eldoria"] = {
      ]
     },
     {
-     "titre": "Expérience d'une pièce vaincue (46 × √étage × rang)",
+     "titre": "Expérience d'une pièce vaincue",
      "colonnes": [
       "Étage",
       "Monstre",
@@ -1006,14 +7310,14 @@ window.WIKI["eldoria"] = {
        "+30 %"
       ]
      ],
-     "texte": "L'ennemi encaisse plus et se déplace moins vite.",
+     "texte": "L'ennemi encaisse plus et ralentit.",
      "secret": false
     },
     {
      "nom": "Étourdi",
      "img": "wiki/img/eldoria/ic_etourdi_40d9ff.png",
      "chiffres": [],
-     "texte": "L'ennemi ne fait plus rien. Dure moitié moins sur un élite ou plus fort.",
+     "texte": "L'ennemi ne fait plus rien. Moitié moins long sur un élite ou plus fort.",
      "secret": false
     },
     {
@@ -1033,22 +7337,37 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Saignement",
      "img": "wiki/img/eldoria/ic_saignement_ff4c3d.png",
-     "chiffres": [],
+     "chiffres": [
+      [
+       "Par une compétence",
+       "60 % du coup"
+      ]
+     ],
      "texte": "Des dégâts répartis dans le temps, qui se cumulent.",
      "secret": false
     },
     {
      "nom": "Brûlure",
      "img": "wiki/img/eldoria/ic_brulure_ffb85c.png",
-     "chiffres": [],
-     "texte": "Des dégâts de feu répartis dans le temps.",
+     "chiffres": [
+      [
+       "Par une compétence",
+       "60 % du coup"
+      ]
+     ],
+     "texte": "Des dégâts répartis dans le temps, qui se cumulent.",
      "secret": false
     },
     {
      "nom": "Poison",
      "img": "wiki/img/eldoria/ic_poison_73ff59.png",
-     "chiffres": [],
-     "texte": "Des dégâts de poison répartis dans le temps.",
+     "chiffres": [
+      [
+       "Par une compétence",
+       "60 % du coup"
+      ]
+     ],
+     "texte": "Des dégâts répartis dans le temps, qui se cumulent.",
      "secret": false
     },
     {
@@ -1060,2805 +7379,7 @@ window.WIKI["eldoria"] = {
        "35 % de vie"
       ]
      ],
-     "texte": "Certains coups frappent bien plus fort un ennemi sous 35 % de vie.",
-     "secret": false
-    }
-   ]
-  },
-  {
-   "id": "competences",
-   "titre": "Compétences",
-   "cartes": [
-    {
-     "nom": "Coup lourd",
-     "img": "wiki/img/eldoria/ic_couplourd_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Lame"
-      ],
-      [
-       "Recharge",
-       "2,5 s"
-      ],
-      [
-       "Dégâts",
-       "×2,6"
-      ]
-     ],
-     "texte": "Grand coup qui interrompt l'ennemi.",
-     "secret": false
-    },
-    {
-     "nom": "Tourbillon",
-     "img": "wiki/img/eldoria/ic_tourbillon_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Lame"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×1,8"
-      ]
-     ],
-     "texte": "Frappe tout autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Saignée",
-     "img": "wiki/img/eldoria/ic_saignement_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Lame"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+10 % du coup"
-      ],
-      [
-       "Sur",
-       "4 s"
-      ]
-     ],
-     "texte": "Chaque coup fait saigner l'ennemi.",
-     "secret": false
-    },
-    {
-     "nom": "Exécution",
-     "img": "wiki/img/eldoria/ic_critique_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Lame"
-      ],
-      [
-       "Recharge",
-       "10 s"
-      ],
-      [
-       "Dégâts",
-       "×3,4"
-      ],
-      [
-       "Sous 35 % de vie",
-       "×1,5"
-      ]
-     ],
-     "texte": "Bond et coup fatal, plus fort sur un ennemi affaibli.",
-     "secret": false
-    },
-    {
-     "nom": "Brise-garde",
-     "img": "wiki/img/eldoria/ic_brisegarde_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Garde"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×0,9"
-      ],
-      [
-       "Affaiblit",
-       "6 s"
-      ]
-     ],
-     "texte": "L'ennemi encaisse plus et ralentit.",
-     "secret": false
-    },
-    {
-     "nom": "Peau de fer",
-     "img": "wiki/img/eldoria/ic_defense_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Garde"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vie par rang",
-       "+8 %"
-      ]
-     ],
-     "texte": "Plus de vie.",
-     "secret": false
-    },
-    {
-     "nom": "Rempart",
-     "img": "wiki/img/eldoria/ic_invulnerable_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Garde"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Bouclier",
-       "25 % de la vie"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un bouclier absorbe les coups.",
-     "secret": false
-    },
-    {
-     "nom": "Onde de choc",
-     "img": "wiki/img/eldoria/ic_compondechoc_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Garde"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1,6"
-      ],
-      [
-       "Étourdit",
-       "1,6 s"
-      ]
-     ],
-     "texte": "Frappe le sol : étourdit autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Cri de guerre",
-     "img": "wiki/img/eldoria/ic_crideguerre_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Fureur"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Dégâts",
-       "+35 %"
-      ],
-      [
-       "Durée",
-       "8 s"
-      ]
-     ],
-     "texte": "Plus de dégâts pendant un moment.",
-     "secret": false
-    },
-    {
-     "nom": "Charge",
-     "img": "wiki/img/eldoria/ic_compcharge_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Fureur"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×1,5"
-      ]
-     ],
-     "texte": "Fonce à travers les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Soif de sang",
-     "img": "wiki/img/eldoria/ic_soin_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Fureur"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vol de vie par rang",
-       "4 %"
-      ]
-     ],
-     "texte": "Chaque coup rend un peu de vie.",
-     "secret": false
-    },
-    {
-     "nom": "Lame d'énergie",
-     "img": "wiki/img/eldoria/ic_complameenergie_33eb9e.png",
-     "badge": "Guerrier",
-     "chiffres": [
-      [
-       "Branche",
-       "Fureur"
-      ],
-      [
-       "Recharge",
-       "6 s"
-      ],
-      [
-       "Dégâts",
-       "×2,2"
-      ]
-     ],
-     "texte": "Lance une lame qui traverse tout, au loin.",
-     "secret": false
-    },
-    {
-     "nom": "Tir puissant",
-     "img": "wiki/img/eldoria/ic_compfleche_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Tir"
-      ],
-      [
-       "Recharge",
-       "3 s"
-      ],
-      [
-       "Dégâts",
-       "×2,4"
-      ]
-     ],
-     "texte": "Une flèche qui traverse tous les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Pluie de flèches",
-     "img": "wiki/img/eldoria/ic_comppluiefleches_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Tir"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×0,6 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "4 s"
-      ]
-     ],
-     "texte": "Des flèches tombent là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Œil de lynx",
-     "img": "wiki/img/eldoria/ic_critique_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Tir"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Critique par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de coups critiques.",
-     "secret": false
-    },
-    {
-     "nom": "Éventail",
-     "img": "wiki/img/eldoria/ic_arme_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Tir"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Projectiles",
-       "5"
-      ]
-     ],
-     "texte": "Cinq flèches d'un coup, en éventail.",
-     "secret": false
-    },
-    {
-     "nom": "Flèche empoisonnée",
-     "img": "wiki/img/eldoria/ic_poison_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Piège"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Empoisonne",
-       "6 s"
-      ]
-     ],
-     "texte": "Empoisonne l'ennemi touché.",
-     "secret": false
-    },
-    {
-     "nom": "Piège",
-     "img": "wiki/img/eldoria/ic_comppiege_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Piège"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×0,4 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Une zone qui ralentit et blesse.",
-     "secret": false
-    },
-    {
-     "nom": "Venin",
-     "img": "wiki/img/eldoria/ic_poison_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Piège"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+8 % du coup"
-      ],
-      [
-       "Sur",
-       "5 s"
-      ]
-     ],
-     "texte": "Chaque flèche empoisonne un peu.",
-     "secret": false
-    },
-    {
-     "nom": "Tir paralysant",
-     "img": "wiki/img/eldoria/ic_etourdi_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Piège"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Étourdit l'ennemi touché.",
-     "secret": false
-    },
-    {
-     "nom": "Roulade",
-     "img": "wiki/img/eldoria/ic_esquive_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Agilité"
-      ],
-      [
-       "Recharge",
-       "5 s"
-      ],
-      [
-       "Distance",
-       "6,5 m"
-      ]
-     ],
-     "texte": "Un bond rapide dans la direction visée.",
-     "secret": false
-    },
-    {
-     "nom": "Main sûre",
-     "img": "wiki/img/eldoria/ic_attaque_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Agilité"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Attaque par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de dégâts.",
-     "secret": false
-    },
-    {
-     "nom": "Instinct",
-     "img": "wiki/img/eldoria/ic_sablier_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Agilité"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Recharge par rang",
-       "−6 %"
-      ]
-     ],
-     "texte": "Les compétences reviennent plus vite.",
-     "secret": false
-    },
-    {
-     "nom": "Frénésie",
-     "img": "wiki/img/eldoria/ic_bonusdegats_ffb85c.png",
-     "badge": "Archer",
-     "chiffres": [
-      [
-       "Branche",
-       "Agilité"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Dégâts",
-       "+30 %"
-      ],
-      [
-       "Durée",
-       "8 s"
-      ]
-     ],
-     "texte": "Plus de dégâts pendant un moment.",
-     "secret": false
-    },
-    {
-     "nom": "Boule de feu",
-     "img": "wiki/img/eldoria/ic_compboulefeu_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Feu"
-      ],
-      [
-       "Recharge",
-       "3 s"
-      ],
-      [
-       "Dégâts",
-       "×2,6"
-      ],
-      [
-       "Brûle",
-       "4 s"
-      ]
-     ],
-     "texte": "Brûle l'ennemi touché.",
-     "secret": false
-    },
-    {
-     "nom": "Pilier de feu",
-     "img": "wiki/img/eldoria/ic_brulure_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Feu"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×0,8 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "5 s"
-      ]
-     ],
-     "texte": "Le sol brûle là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Embrasement",
-     "img": "wiki/img/eldoria/ic_brulure_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Feu"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+10 % du coup"
-      ],
-      [
-       "Sur",
-       "4 s"
-      ]
-     ],
-     "texte": "Chaque sort laisse une brûlure.",
-     "secret": false
-    },
-    {
-     "nom": "Météore",
-     "img": "wiki/img/eldoria/ic_compboulefeu_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Feu"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×4,2"
-      ],
-      [
-       "Délai",
-       "0,9 s"
-      ]
-     ],
-     "texte": "Une explosion tombe là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Éclat de glace",
-     "img": "wiki/img/eldoria/ic_compeclatglace_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Glace"
-      ],
-      [
-       "Recharge",
-       "5 s"
-      ],
-      [
-       "Dégâts",
-       "×1,6"
-      ],
-      [
-       "Ralentit",
-       "4 s"
-      ]
-     ],
-     "texte": "Ralentit l'ennemi touché.",
-     "secret": false
-    },
-    {
-     "nom": "Nova de givre",
-     "img": "wiki/img/eldoria/ic_gel_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Glace"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Gèle",
-       "2 s"
-      ]
-     ],
-     "texte": "Gèle les ennemis autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Armure de givre",
-     "img": "wiki/img/eldoria/ic_compboucliermagique_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Glace"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Bouclier",
-       "30 % de la vie"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un bouclier absorbe les coups.",
-     "secret": false
-    },
-    {
-     "nom": "Blizzard",
-     "img": "wiki/img/eldoria/ic_gel_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Glace"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Dégâts",
-       "×0,5 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Une tempête qui ralentit et blesse.",
-     "secret": false
-    },
-    {
-     "nom": "Transfert",
-     "img": "wiki/img/eldoria/ic_compteleportation_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arcane"
-      ],
-      [
-       "Recharge",
-       "6 s"
-      ],
-      [
-       "Distance",
-       "8,5 m"
-      ]
-     ],
-     "texte": "Se téléporte dans la direction visée.",
-     "secret": false
-    },
-    {
-     "nom": "Esprit vif",
-     "img": "wiki/img/eldoria/ic_sablier_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arcane"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Recharge par rang",
-       "−6 %"
-      ]
-     ],
-     "texte": "Les sorts reviennent plus vite.",
-     "secret": false
-    },
-    {
-     "nom": "Puissance",
-     "img": "wiki/img/eldoria/ic_attaque_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arcane"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Attaque par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de dégâts.",
-     "secret": false
-    },
-    {
-     "nom": "Éclair",
-     "img": "wiki/img/eldoria/ic_compeclair_40d9ff.png",
-     "badge": "Mage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arcane"
-      ],
-      [
-       "Recharge",
-       "9 s"
-      ],
-      [
-       "Dégâts",
-       "×3,4"
-      ],
-      [
-       "Étourdit",
-       "0,6 s"
-      ]
-     ],
-     "texte": "Un trait de foudre qui traverse tout.",
-     "secret": false
-    },
-    {
-     "nom": "Coup bas",
-     "img": "wiki/img/eldoria/ic_compdague_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Ombre"
-      ],
-      [
-       "Recharge",
-       "3 s"
-      ],
-      [
-       "Dégâts",
-       "×2,4"
-      ],
-      [
-       "Sous 35 % de vie",
-       "×1,6"
-      ]
-     ],
-     "texte": "Un coup vif, bien plus fort sur un ennemi affaibli.",
-     "secret": false
-    },
-    {
-     "nom": "Éventail de lames",
-     "img": "wiki/img/eldoria/ic_arme_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Ombre"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×0,9"
-      ],
-      [
-       "Projectiles",
-       "5"
-      ]
-     ],
-     "texte": "Cinq dagues lancées en éventail.",
-     "secret": false
-    },
-    {
-     "nom": "Point faible",
-     "img": "wiki/img/eldoria/ic_critique_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Ombre"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Critique par rang",
-       "+8 %"
-      ]
-     ],
-     "texte": "Plus de coups critiques.",
-     "secret": false
-    },
-    {
-     "nom": "Assassinat",
-     "img": "wiki/img/eldoria/ic_boss_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Ombre"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×4"
-      ],
-      [
-       "Sous 35 % de vie",
-       "×1,8"
-      ]
-     ],
-     "texte": "Bond et coup mortel sur un ennemi affaibli.",
-     "secret": false
-    },
-    {
-     "nom": "Lame empoisonnée",
-     "img": "wiki/img/eldoria/ic_poison_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Poison"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Empoisonne",
-       "6 s"
-      ]
-     ],
-     "texte": "Un coup qui empoisonne.",
-     "secret": false
-    },
-    {
-     "nom": "Nuage toxique",
-     "img": "wiki/img/eldoria/ic_compfumee_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Poison"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×0,5 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un nuage de poison là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Venin",
-     "img": "wiki/img/eldoria/ic_poison_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Poison"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+10 % du coup"
-      ],
-      [
-       "Sur",
-       "5 s"
-      ]
-     ],
-     "texte": "Chaque coup empoisonne un peu.",
-     "secret": false
-    },
-    {
-     "nom": "Dague paralysante",
-     "img": "wiki/img/eldoria/ic_etourdi_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Poison"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Une dague lancée qui étourdit.",
-     "secret": false
-    },
-    {
-     "nom": "Pas de l'ombre",
-     "img": "wiki/img/eldoria/ic_compteleportation_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Fuite"
-      ],
-      [
-       "Recharge",
-       "5 s"
-      ],
-      [
-       "Distance",
-       "7 m"
-      ]
-     ],
-     "texte": "Se glisse à travers l'ennemi.",
-     "secret": false
-    },
-    {
-     "nom": "Réflexes",
-     "img": "wiki/img/eldoria/ic_sablier_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Fuite"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Recharge par rang",
-       "−6 %"
-      ]
-     ],
-     "texte": "Les compétences reviennent plus vite.",
-     "secret": false
-    },
-    {
-     "nom": "Sang-froid",
-     "img": "wiki/img/eldoria/ic_attaque_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Fuite"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Attaque par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de dégâts.",
-     "secret": false
-    },
-    {
-     "nom": "Danse des lames",
-     "img": "wiki/img/eldoria/ic_tourbillon_bf73ff.png",
-     "badge": "Assassin",
-     "chiffres": [
-      [
-       "Branche",
-       "Fuite"
-      ],
-      [
-       "Recharge",
-       "9 s"
-      ],
-      [
-       "Dégâts",
-       "×2,2"
-      ]
-     ],
-     "texte": "Frappe tout autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Marteau du juste",
-     "img": "wiki/img/eldoria/ic_compmarteau_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Jugement"
-      ],
-      [
-       "Recharge",
-       "3 s"
-      ],
-      [
-       "Dégâts",
-       "×2,8"
-      ]
-     ],
-     "texte": "Un grand coup de marteau.",
-     "secret": false
-    },
-    {
-     "nom": "Consécration",
-     "img": "wiki/img/eldoria/ic_compaurasacree_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Jugement"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×0,7 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "5 s"
-      ]
-     ],
-     "texte": "Le sol sacré brûle les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Zèle",
-     "img": "wiki/img/eldoria/ic_attaque_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Jugement"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Attaque par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de dégâts.",
-     "secret": false
-    },
-    {
-     "nom": "Jugement",
-     "img": "wiki/img/eldoria/ic_compeclair_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Jugement"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×4"
-      ],
-      [
-       "Délai",
-       "0,8 s"
-      ]
-     ],
-     "texte": "La foudre tombe là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Lumière",
-     "img": "wiki/img/eldoria/ic_soin_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Lumière"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Soin",
-       "25 % de la vie"
-      ]
-     ],
-     "texte": "Rend de la vie.",
-     "secret": false
-    },
-    {
-     "nom": "Ferveur",
-     "img": "wiki/img/eldoria/ic_vie_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Lumière"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vol de vie par rang",
-       "3 %"
-      ]
-     ],
-     "texte": "Chaque coup rend un peu de vie.",
-     "secret": false
-    },
-    {
-     "nom": "Bénédiction",
-     "img": "wiki/img/eldoria/ic_bonusdegats_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Lumière"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Dégâts",
-       "+30 %"
-      ],
-      [
-       "Durée",
-       "8 s"
-      ]
-     ],
-     "texte": "Plus de dégâts pendant un moment.",
-     "secret": false
-    },
-    {
-     "nom": "Éclat sacré",
-     "img": "wiki/img/eldoria/ic_compondechoc_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Lumière"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1,6"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Une onde de lumière étourdit autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Bouclier divin",
-     "img": "wiki/img/eldoria/ic_compboucliermagique_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Bastion"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Bouclier",
-       "30 % de la vie"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un bouclier absorbe les coups.",
-     "secret": false
-    },
-    {
-     "nom": "Armure bénie",
-     "img": "wiki/img/eldoria/ic_defense_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Bastion"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vie par rang",
-       "+10 %"
-      ]
-     ],
-     "texte": "Plus de vie.",
-     "secret": false
-    },
-    {
-     "nom": "Charge sainte",
-     "img": "wiki/img/eldoria/ic_compcharge_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Bastion"
-      ],
-      [
-       "Recharge",
-       "9 s"
-      ],
-      [
-       "Dégâts",
-       "×1,6"
-      ]
-     ],
-     "texte": "Fonce à travers les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Châtiment",
-     "img": "wiki/img/eldoria/ic_brisegarde_ffe699.png",
-     "badge": "Paladin",
-     "chiffres": [
-      [
-       "Branche",
-       "Bastion"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Affaiblit",
-       "6 s"
-      ]
-     ],
-     "texte": "L'ennemi encaisse plus et ralentit.",
-     "secret": false
-    },
-    {
-     "nom": "Morsure",
-     "img": "wiki/img/eldoria/ic_compmorsure_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Sang"
-      ],
-      [
-       "Recharge",
-       "4 s"
-      ],
-      [
-       "Dégâts",
-       "×2,2"
-      ],
-      [
-       "Sous 35 % de vie",
-       "×1,5"
-      ]
-     ],
-     "texte": "Un coup avide, plus fort sur un ennemi affaibli.",
-     "secret": false
-    },
-    {
-     "nom": "Soif",
-     "img": "wiki/img/eldoria/ic_vie_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Sang"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vol de vie par rang",
-       "6 %"
-      ]
-     ],
-     "texte": "Chaque coup rend de la vie.",
-     "secret": false
-    },
-    {
-     "nom": "Lance de sang",
-     "img": "wiki/img/eldoria/ic_saignement_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Sang"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×2,4"
-      ],
-      [
-       "Saigne",
-       "5 s"
-      ]
-     ],
-     "texte": "Un trait de sang qui traverse et fait saigner.",
-     "secret": false
-    },
-    {
-     "nom": "Festin",
-     "img": "wiki/img/eldoria/ic_compmorsure_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Sang"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×2,6"
-      ],
-      [
-       "Vie rendue",
-       "100 %"
-      ]
-     ],
-     "texte": "Aspire la vie de l'ennemi visé.",
-     "secret": false
-    },
-    {
-     "nom": "Nuée",
-     "img": "wiki/img/eldoria/ic_compchauvesouris_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Nuit"
-      ],
-      [
-       "Recharge",
-       "5 s"
-      ],
-      [
-       "Distance",
-       "7,5 m"
-      ]
-     ],
-     "texte": "Se change en chauves-souris et réapparaît plus loin.",
-     "secret": false
-    },
-    {
-     "nom": "Prédateur",
-     "img": "wiki/img/eldoria/ic_critique_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Nuit"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Critique par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de coups critiques.",
-     "secret": false
-    },
-    {
-     "nom": "Vol nocturne",
-     "img": "wiki/img/eldoria/ic_compcharge_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Nuit"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×1,6"
-      ]
-     ],
-     "texte": "Fonce à travers les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Tourbillon de nuit",
-     "img": "wiki/img/eldoria/ic_tourbillon_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Nuit"
-      ],
-      [
-       "Recharge",
-       "9 s"
-      ],
-      [
-       "Dégâts",
-       "×2"
-      ]
-     ],
-     "texte": "Frappe tout autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Hémorragie",
-     "img": "wiki/img/eldoria/ic_saignement_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Malédiction"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Saigne",
-       "6 s"
-      ]
-     ],
-     "texte": "Un coup qui fait saigner longtemps.",
-     "secret": false
-    },
-    {
-     "nom": "Sang vicié",
-     "img": "wiki/img/eldoria/ic_saignement_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Malédiction"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+10 % du coup"
-      ],
-      [
-       "Sur",
-       "5 s"
-      ]
-     ],
-     "texte": "Chaque coup fait saigner.",
-     "secret": false
-    },
-    {
-     "nom": "Regard glaçant",
-     "img": "wiki/img/eldoria/ic_etourdi_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Malédiction"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Fige les ennemis autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Mare de sang",
-     "img": "wiki/img/eldoria/ic_poison_f23833.png",
-     "badge": "Vampire",
-     "chiffres": [
-      [
-       "Branche",
-       "Malédiction"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×0,7 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Une mare qui ralentit et blesse.",
-     "secret": false
-    },
-    {
-     "nom": "Lance d'os",
-     "img": "wiki/img/eldoria/ic_compsquelette_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Os"
-      ],
-      [
-       "Recharge",
-       "3 s"
-      ],
-      [
-       "Dégâts",
-       "×2,4"
-      ]
-     ],
-     "texte": "Un os lancé qui traverse tout.",
-     "secret": false
-    },
-    {
-     "nom": "Pluie d'os",
-     "img": "wiki/img/eldoria/ic_comppluiefleches_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Os"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×0,7 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "5 s"
-      ]
-     ],
-     "texte": "Des os tombent là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Moisson",
-     "img": "wiki/img/eldoria/ic_attaque_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Os"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Attaque par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de dégâts.",
-     "secret": false
-    },
-    {
-     "nom": "Fauchage",
-     "img": "wiki/img/eldoria/ic_tourbillon_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Os"
-      ],
-      [
-       "Recharge",
-       "9 s"
-      ],
-      [
-       "Dégâts",
-       "×2,4"
-      ]
-     ],
-     "texte": "Un grand coup de faux tout autour.",
-     "secret": false
-    },
-    {
-     "nom": "Peste",
-     "img": "wiki/img/eldoria/ic_poison_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Peste"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Empoisonne",
-       "6 s"
-      ]
-     ],
-     "texte": "Empoisonne l'ennemi touché.",
-     "secret": false
-    },
-    {
-     "nom": "Miasme",
-     "img": "wiki/img/eldoria/ic_compfumee_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Peste"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×0,5 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un nuage de poison là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Contagion",
-     "img": "wiki/img/eldoria/ic_poison_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Peste"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+10 % du coup"
-      ],
-      [
-       "Sur",
-       "5 s"
-      ]
-     ],
-     "texte": "Chaque coup empoisonne un peu.",
-     "secret": false
-    },
-    {
-     "nom": "Âmes captives",
-     "img": "wiki/img/eldoria/ic_compfantome_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Peste"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Âmes",
-       "6"
-      ],
-      [
-       "Dégâts",
-       "×0,9"
-      ]
-     ],
-     "texte": "Six âmes filent frapper les ennemis, une par seconde.",
-     "secret": false
-    },
-    {
-     "nom": "Emprise",
-     "img": "wiki/img/eldoria/ic_compchaine_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Tombe"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Des chaînes figent les ennemis autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Armure d'os",
-     "img": "wiki/img/eldoria/ic_compboucliermagique_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Tombe"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Bouclier",
-       "30 % de la vie"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un bouclier absorbe les coups.",
-     "secret": false
-    },
-    {
-     "nom": "Terre maudite",
-     "img": "wiki/img/eldoria/ic_gel_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Tombe"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×0,4 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "7 s"
-      ]
-     ],
-     "texte": "Une zone qui ralentit et blesse.",
-     "secret": false
-    },
-    {
-     "nom": "Glas",
-     "img": "wiki/img/eldoria/ic_compfantome_73ff73.png",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Branche",
-       "Tombe"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×4,2"
-      ],
-      [
-       "Délai",
-       "0,9 s"
-      ]
-     ],
-     "texte": "Une explosion d'âmes là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Lacération",
-     "img": "wiki/img/eldoria/ic_compgriffe_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Griffes"
-      ],
-      [
-       "Recharge",
-       "4 s"
-      ],
-      [
-       "Dégâts",
-       "×2"
-      ],
-      [
-       "Saigne",
-       "5 s"
-      ]
-     ],
-     "texte": "Un coup de griffes qui fait saigner.",
-     "secret": false
-    },
-    {
-     "nom": "Déchaînement",
-     "img": "wiki/img/eldoria/ic_tourbillon_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Griffes"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×2"
-      ]
-     ],
-     "texte": "Frappe tout autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Crocs",
-     "img": "wiki/img/eldoria/ic_saignement_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Griffes"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+12 % du coup"
-      ],
-      [
-       "Sur",
-       "4 s"
-      ]
-     ],
-     "texte": "Chaque coup fait saigner.",
-     "secret": false
-    },
-    {
-     "nom": "Mise à mort",
-     "img": "wiki/img/eldoria/ic_compmorsure_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Griffes"
-      ],
-      [
-       "Recharge",
-       "10 s"
-      ],
-      [
-       "Dégâts",
-       "×3,6"
-      ],
-      [
-       "Sous 35 % de vie",
-       "×1,6"
-      ]
-     ],
-     "texte": "Bond et morsure, plus forte sur un ennemi affaibli.",
-     "secret": false
-    },
-    {
-     "nom": "Bond",
-     "img": "wiki/img/eldoria/ic_compcharge_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Meute"
-      ],
-      [
-       "Recharge",
-       "6 s"
-      ],
-      [
-       "Dégâts",
-       "×1,4"
-      ]
-     ],
-     "texte": "Bondit à travers les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Instinct",
-     "img": "wiki/img/eldoria/ic_sablier_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Meute"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Recharge par rang",
-       "−6 %"
-      ]
-     ],
-     "texte": "Les compétences reviennent plus vite.",
-     "secret": false
-    },
-    {
-     "nom": "Traque",
-     "img": "wiki/img/eldoria/ic_critique_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Meute"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Critique par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de coups critiques.",
-     "secret": false
-    },
-    {
-     "nom": "Hurlement",
-     "img": "wiki/img/eldoria/ic_comploup_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Meute"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Un hurlement qui étourdit autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Pleine lune",
-     "img": "wiki/img/eldoria/ic_complune_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Bête"
-      ],
-      [
-       "Recharge",
-       "20 s"
-      ],
-      [
-       "Dégâts",
-       "+40 %"
-      ],
-      [
-       "Durée",
-       "10 s"
-      ]
-     ],
-     "texte": "Forme de bête : coups plus forts, plus rapides, qui rendent de la vie.",
-     "secret": false
-    },
-    {
-     "nom": "Peau épaisse",
-     "img": "wiki/img/eldoria/ic_defense_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Bête"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vie par rang",
-       "+8 %"
-      ]
-     ],
-     "texte": "Plus de vie.",
-     "secret": false
-    },
-    {
-     "nom": "Fringale",
-     "img": "wiki/img/eldoria/ic_vie_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Bête"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Vol de vie par rang",
-       "4 %"
-      ]
-     ],
-     "texte": "Chaque coup rend un peu de vie.",
-     "secret": false
-    },
-    {
-     "nom": "Régénération",
-     "img": "wiki/img/eldoria/ic_soin_ff6b29.png",
-     "badge": "Lycan",
-     "chiffres": [
-      [
-       "Branche",
-       "Bête"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Soin",
-       "30 % de la vie"
-      ]
-     ],
-     "texte": "Rend de la vie.",
-     "secret": false
-    },
-    {
-     "nom": "Éclat de temps",
-     "img": "wiki/img/eldoria/ic_comphorloge_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Éclat"
-      ],
-      [
-       "Recharge",
-       "3 s"
-      ],
-      [
-       "Dégâts",
-       "×2,4"
-      ],
-      [
-       "Ralentit",
-       "3 s"
-      ]
-     ],
-     "texte": "Ralentit l'ennemi touché.",
-     "secret": false
-    },
-    {
-     "nom": "Faille",
-     "img": "wiki/img/eldoria/ic_compeclair_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Éclat"
-      ],
-      [
-       "Recharge",
-       "8 s"
-      ],
-      [
-       "Dégâts",
-       "×3"
-      ]
-     ],
-     "texte": "Un trait qui traverse tout.",
-     "secret": false
-    },
-    {
-     "nom": "Savoir",
-     "img": "wiki/img/eldoria/ic_attaque_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Éclat"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Attaque par rang",
-       "+6 %"
-      ]
-     ],
-     "texte": "Plus de dégâts.",
-     "secret": false
-    },
-    {
-     "nom": "Effondrement",
-     "img": "wiki/img/eldoria/ic_compondechoc_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Éclat"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×4,4"
-      ],
-      [
-       "Délai",
-       "1 s"
-      ]
-     ],
-     "texte": "Le temps s'effondre là où tu vises.",
-     "secret": false
-    },
-    {
-     "nom": "Temps ralenti",
-     "img": "wiki/img/eldoria/ic_comphorloge_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arrêt"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Vitesse ennemie",
-       "×0,3"
-      ],
-      [
-       "Durée",
-       "5 s"
-      ]
-     ],
-     "texte": "Les ennemis vivent au ralenti.",
-     "secret": false
-    },
-    {
-     "nom": "Champ lent",
-     "img": "wiki/img/eldoria/ic_sablier_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arrêt"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Dégâts",
-       "×0,4 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "7 s"
-      ]
-     ],
-     "texte": "Une zone où tout ralentit.",
-     "secret": false
-    },
-    {
-     "nom": "Stase",
-     "img": "wiki/img/eldoria/ic_compboucliermagique_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arrêt"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Bouclier",
-       "30 % de la vie"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Un bouclier absorbe les coups.",
-     "secret": false
-    },
-    {
-     "nom": "Paradoxe",
-     "img": "wiki/img/eldoria/ic_malusdefense_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Arrêt"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Affaiblit",
-       "6 s"
-      ]
-     ],
-     "texte": "L'ennemi touché encaisse plus.",
-     "secret": false
-    },
-    {
-     "nom": "Saut temporel",
-     "img": "wiki/img/eldoria/ic_compteleportation_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Flux"
-      ],
-      [
-       "Recharge",
-       "5 s"
-      ],
-      [
-       "Distance",
-       "8,5 m"
-      ]
-     ],
-     "texte": "Se déplace d'un coup dans la direction visée.",
-     "secret": false
-    },
-    {
-     "nom": "Accélération",
-     "img": "wiki/img/eldoria/ic_sablier_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Flux"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Recharge par rang",
-       "−8 %"
-      ]
-     ],
-     "texte": "Les sorts reviennent plus vite.",
-     "secret": false
-    },
-    {
-     "nom": "Heure de gloire",
-     "img": "wiki/img/eldoria/ic_bonusdegats_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Flux"
-      ],
-      [
-       "Recharge",
-       "18 s"
-      ],
-      [
-       "Dégâts",
-       "+30 %"
-      ],
-      [
-       "Durée",
-       "8 s"
-      ]
-     ],
-     "texte": "Plus de dégâts pendant un moment.",
-     "secret": false
-    },
-    {
-     "nom": "Retour",
-     "img": "wiki/img/eldoria/ic_sablier_ff40bf.png",
-     "badge": "Chronomage",
-     "chiffres": [
-      [
-       "Branche",
-       "Flux"
-      ],
-      [
-       "Recharge",
-       "20 s"
-      ],
-      [
-       "Retour",
-       "5 s"
-      ]
-     ],
-     "texte": "Remonte le temps : retrouve la vie d'il y a un instant.",
-     "secret": false
-    },
-    {
-     "nom": "Entaille spectrale",
-     "img": "wiki/img/eldoria/ic_complameenergie_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Faux"
-      ],
-      [
-       "Recharge",
-       "4 s"
-      ],
-      [
-       "Dégâts",
-       "×2"
-      ]
-     ],
-     "texte": "Une lame fantôme qui traverse tout.",
-     "secret": false
-    },
-    {
-     "nom": "Danse macabre",
-     "img": "wiki/img/eldoria/ic_tourbillon_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Faux"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×2"
-      ]
-     ],
-     "texte": "Frappe tout autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Tranchant",
-     "img": "wiki/img/eldoria/ic_critique_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Faux"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Critique par rang",
-       "+8 %"
-      ]
-     ],
-     "texte": "Plus de coups critiques.",
-     "secret": false
-    },
-    {
-     "nom": "Faucheuse",
-     "img": "wiki/img/eldoria/ic_boss_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Faux"
-      ],
-      [
-       "Recharge",
-       "10 s"
-      ],
-      [
-       "Dégâts",
-       "×3,6"
-      ],
-      [
-       "Sous 35 % de vie",
-       "×1,6"
-      ]
-     ],
-     "texte": "Bond et coup fatal sur un ennemi affaibli.",
-     "secret": false
-    },
-    {
-     "nom": "Traversée",
-     "img": "wiki/img/eldoria/ic_compfantome_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Voile"
-      ],
-      [
-       "Recharge",
-       "4 s"
-      ],
-      [
-       "Distance",
-       "7,5 m"
-      ]
-     ],
-     "texte": "Passe à travers tout, ennemis compris.",
-     "secret": false
-    },
-    {
-     "nom": "Intangible",
-     "img": "wiki/img/eldoria/ic_invulnerable_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Voile"
-      ],
-      [
-       "Recharge",
-       "14 s"
-      ],
-      [
-       "Durée",
-       "3 s"
-      ]
-     ],
-     "texte": "Les coups te traversent un moment.",
-     "secret": false
-    },
-    {
-     "nom": "Brume",
-     "img": "wiki/img/eldoria/ic_sablier_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Voile"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Recharge par rang",
-       "−6 %"
-      ]
-     ],
-     "texte": "Les compétences reviennent plus vite.",
-     "secret": false
-    },
-    {
-     "nom": "Ruée d'outre-tombe",
-     "img": "wiki/img/eldoria/ic_compcharge_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Voile"
-      ],
-      [
-       "Recharge",
-       "7 s"
-      ],
-      [
-       "Dégâts",
-       "×1,8"
-      ]
-     ],
-     "texte": "Fonce à travers les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Effroi",
-     "img": "wiki/img/eldoria/ic_etourdi_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Effroi"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Étourdit",
-       "2 s"
-      ]
-     ],
-     "texte": "Glace d'effroi les ennemis autour de soi.",
-     "secret": false
-    },
-    {
-     "nom": "Toucher glacial",
-     "img": "wiki/img/eldoria/ic_gel_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Effroi"
-      ],
-      [
-       "Type",
-       "Passif"
-      ],
-      [
-       "Par rang",
-       "+8 % du coup"
-      ],
-      [
-       "Sur",
-       "4 s"
-      ]
-     ],
-     "texte": "Chaque coup laisse une brûlure froide.",
-     "secret": false
-    },
-    {
-     "nom": "Malédiction",
-     "img": "wiki/img/eldoria/ic_malusdefense_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Effroi"
-      ],
-      [
-       "Recharge",
-       "12 s"
-      ],
-      [
-       "Dégâts",
-       "×1,2"
-      ],
-      [
-       "Affaiblit",
-       "6 s"
-      ]
-     ],
-     "texte": "L'ennemi touché encaisse plus.",
-     "secret": false
-    },
-    {
-     "nom": "Chaînes",
-     "img": "wiki/img/eldoria/ic_compchaine_99ccff.png",
-     "badge": "Spectre",
-     "chiffres": [
-      [
-       "Branche",
-       "Effroi"
-      ],
-      [
-       "Recharge",
-       "16 s"
-      ],
-      [
-       "Dégâts",
-       "×0,5 / 0,5 s"
-      ],
-      [
-       "Durée",
-       "6 s"
-      ]
-     ],
-     "texte": "Des chaînes ralentissent et blessent.",
+     "texte": "Certains coups frappent bien plus fort un ennemi affaibli.",
      "secret": false
     }
    ]
@@ -3869,8 +7390,8 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Monstre",
-     "img": "wiki/img/eldoria/ic_monstre_eb4c3d.png",
-     "badge": "Rang",
+     "img": "wiki/img/eldoria/ic_monstre_ff4c3d.png",
+     "groupe": "Les rangs",
      "chiffres": [
       [
        "Vie",
@@ -3895,7 +7416,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Élite",
      "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
-     "badge": "Rang",
+     "groupe": "Les rangs",
      "chiffres": [
       [
        "Vie",
@@ -3903,7 +7424,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Dégâts",
-       "×1,2"
+       "×1,25"
       ],
       [
        "Expérience",
@@ -3914,13 +7435,13 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Gardien de l'étage : la 11e pièce.",
+     "texte": "Le gardien : 11e pièce de l'étage.",
      "secret": false
     },
     {
      "nom": "Mini-boss",
-     "img": "wiki/img/eldoria/ic_miniboss_ff6b29.png",
-     "badge": "Rang",
+     "img": "wiki/img/eldoria/ic_miniboss_ff7326.png",
+     "groupe": "Les rangs",
      "chiffres": [
       [
        "Vie",
@@ -3939,13 +7460,13 @@ window.WIKI["eldoria"] = {
        "5"
       ]
      ],
-     "texte": "Champion de la tour : tous les 10 étages.",
+     "texte": "Champion de la tour, tous les 10 étages.",
      "secret": false
     },
     {
      "nom": "Boss",
      "img": "wiki/img/eldoria/ic_boss_ff40bf.png",
-     "badge": "Rang",
+     "groupe": "Les rangs",
      "chiffres": [
       [
        "Vie",
@@ -3964,13 +7485,13 @@ window.WIKI["eldoria"] = {
        "8"
       ]
      ],
-     "texte": "Seigneur de la tour : tous les 100 étages.",
+     "texte": "Seigneur de la tour, tous les 100 étages.",
      "secret": false
     },
     {
      "nom": "Titan",
      "img": "wiki/img/eldoria/ic_titan_bf73ff.png",
-     "badge": "Rang",
+     "groupe": "Les rangs",
      "chiffres": [
       [
        "Vie",
@@ -3994,8 +7515,9 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Brute",
-     "img": "wiki/img/eldoria/monstre_0_brute.jpg",
+     "img": "wiki/img/eldoria/foe_0.jpg",
      "badge": "Guerrier",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4004,19 +7526,16 @@ window.WIKI["eldoria"] = {
       [
        "Combat",
        "Mêlée"
-      ],
-      [
-       "Arme",
-       "Épée"
       ]
      ],
-     "texte": "En boss, il ignore 35 % des dégâts pendant qu'il prépare un coup.",
+     "texte": "En champion ou en boss, il ignore 35 % des dégâts pendant qu'il prépare un coup.",
      "secret": false
     },
     {
      "nom": "Tireur",
-     "img": "wiki/img/eldoria/monstre_1_tireur.jpg",
+     "img": "wiki/img/eldoria/foe_1.jpg",
      "badge": "Archer",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4025,19 +7544,16 @@ window.WIKI["eldoria"] = {
       [
        "Combat",
        "Distance"
-      ],
-      [
-       "Arme",
-       "Arc"
       ]
      ],
-     "texte": "En boss, il prépare ses tirs 20 % plus vite.",
+     "texte": "En champion ou en boss, il prépare ses attaques 20 % plus vite.",
      "secret": false
     },
     {
      "nom": "Sorcier",
-     "img": "wiki/img/eldoria/monstre_2_sorcier.jpg",
+     "img": "wiki/img/eldoria/foe_2.jpg",
      "badge": "Mage",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4046,19 +7562,16 @@ window.WIKI["eldoria"] = {
       [
        "Combat",
        "Distance"
-      ],
-      [
-       "Arme",
-       "Bâton"
       ]
      ],
-     "texte": "En boss, il frappe 20 % plus fort.",
+     "texte": "En champion ou en boss, il frappe 20 % plus fort.",
      "secret": false
     },
     {
      "nom": "Rôdeur",
-     "img": "wiki/img/eldoria/monstre_3_rodeur.jpg",
+     "img": "wiki/img/eldoria/foe_3.jpg",
      "badge": "Assassin",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4067,19 +7580,16 @@ window.WIKI["eldoria"] = {
       [
        "Combat",
        "Mêlée"
-      ],
-      [
-       "Arme",
-       "Dague"
       ]
      ],
-     "texte": "En boss, il réapparaît dans ton dos après une attaque.",
+     "texte": "En champion ou en boss, il réapparaît dans ton dos.",
      "secret": false
     },
     {
      "nom": "Gardien",
-     "img": "wiki/img/eldoria/monstre_4_gardien.jpg",
+     "img": "wiki/img/eldoria/foe_4.jpg",
      "badge": "Paladin",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4088,19 +7598,34 @@ window.WIKI["eldoria"] = {
       [
        "Combat",
        "Mêlée"
-      ],
-      [
-       "Arme",
-       "Marteau"
       ]
      ],
-     "texte": "En boss, il se soigne sans arrêt : 0,6 % de sa vie par seconde.",
+     "texte": "En champion ou en boss, il se soigne de 0,6 % de sa vie par seconde.",
      "secret": false
     },
     {
-     "nom": "Sangsue",
-     "img": "wiki/img/eldoria/monstre_5_sangsue.jpg",
-     "badge": "Vampire",
+     "nom": "Appeleur",
+     "img": "wiki/img/eldoria/foe_5.jpg",
+     "badge": "Invocateur",
+     "groupe": "Les dix monstres de la tour",
+     "chiffres": [
+      [
+       "Famille",
+       "Squelette"
+      ],
+      [
+       "Combat",
+       "Distance"
+      ]
+     ],
+     "texte": "En champion ou en boss, il se soigne de 0,5 % de sa vie par seconde.",
+     "secret": false
+    },
+    {
+     "nom": "Pugiliste",
+     "img": "wiki/img/eldoria/foe_6.jpg",
+     "badge": "Moine",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4109,40 +7634,16 @@ window.WIKI["eldoria"] = {
       [
        "Combat",
        "Mêlée"
-      ],
-      [
-       "Arme",
-       "Rapière"
       ]
      ],
-     "texte": "En boss, il chaque coup qui touche lui rend 5 % de sa vie.",
+     "texte": "En champion ou en boss, il enchaîne 20 % plus vite.",
      "secret": false
     },
     {
-     "nom": "Fossoyeur",
-     "img": "wiki/img/eldoria/monstre_6_fossoyeur.jpg",
-     "badge": "Nécromancien",
-     "chiffres": [
-      [
-       "Famille",
-       "Squelette"
-      ],
-      [
-       "Combat",
-       "Mêlée"
-      ],
-      [
-       "Arme",
-       "Faux"
-      ]
-     ],
-     "texte": "En boss, il se régénère et ignore 20 % des dégâts en préparant un coup.",
-     "secret": false
-    },
-    {
-     "nom": "Bête",
-     "img": "wiki/img/eldoria/monstre_7_bete.jpg",
-     "badge": "Lycan",
+     "nom": "Sauvage",
+     "img": "wiki/img/eldoria/foe_7.jpg",
+     "badge": "Druide",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4150,20 +7651,17 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Combat",
-       "Mêlée"
-      ],
-      [
-       "Arme",
-       "Griffes"
+       "Distance"
       ]
      ],
-     "texte": "En boss, il sous la moitié de sa vie, attaque 35 % plus vite.",
+     "texte": "En champion ou en boss, il attaque 35 % plus vite sous la moitié de sa vie.",
      "secret": false
     },
     {
-     "nom": "Horloger",
-     "img": "wiki/img/eldoria/monstre_8_horloger.jpg",
-     "badge": "Chronomage",
+     "nom": "Escrimeur",
+     "img": "wiki/img/eldoria/foe_8.jpg",
+     "badge": "Duelliste",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4171,20 +7669,17 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Combat",
-       "Distance"
-      ],
-      [
-       "Arme",
-       "Sceptre"
+       "Mêlée"
       ]
      ],
-     "texte": "En boss, il prépare ses coups 15 % plus vite et se déplace plus vite.",
+     "texte": "En champion ou en boss, il prépare ses coups 15 % plus vite et court plus vite.",
      "secret": false
     },
     {
-     "nom": "Ombre",
-     "img": "wiki/img/eldoria/monstre_9_ombre.jpg",
-     "badge": "Spectre",
+     "nom": "Chanteur",
+     "img": "wiki/img/eldoria/foe_9.jpg",
+     "badge": "Barde",
+     "groupe": "Les dix monstres de la tour",
      "chiffres": [
       [
        "Famille",
@@ -4192,40 +7687,114 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Combat",
-       "Mêlée"
-      ],
-      [
-       "Arme",
-       "Lame spectrale"
+       "Distance"
       ]
      ],
-     "texte": "En boss, il surgit dans ton dos et se soigne à chaque coup.",
+     "texte": "En champion ou en boss, il frappe 10 % plus fort et chaque coup lui rend 3 % de vie.",
      "secret": false
     },
     {
-     "nom": "Force de départ",
-     "img": "wiki/img/eldoria/ic_monstre_ff4c3d.png",
-     "badge": "Étage 1",
+     "nom": "Coup simple",
+     "img": "wiki/img/eldoria/ic_coupepee_ff4c3d.png",
+     "groupe": "Leurs attaques",
      "chiffres": [
       [
-       "Vie",
-       "4 700"
-      ],
-      [
        "Dégâts",
-       "100"
+       "×1"
       ],
       [
-       "Grand coup",
-       "×1,7"
+       "Préparation",
+       "0,62 s"
       ]
      ],
-     "texte": "Vie et dégâts grandissent avec l'étage, sur une seule courbe pour tout le jeu.",
+     "texte": "Un cône rouge devant lui.",
+     "secret": false
+    },
+    {
+     "nom": "Grand coup",
+     "img": "wiki/img/eldoria/ic_couplourd_ff4c3d.png",
+     "groupe": "Leurs attaques",
+     "chiffres": [
+      [
+       "Dégâts",
+       "×1,7"
+      ],
+      [
+       "Préparation",
+       "1,15 s"
+      ]
+     ],
+     "texte": "Un disque rouge autour de lui, une attaque sur trois.",
+     "secret": false
+    },
+    {
+     "nom": "Tir",
+     "img": "wiki/img/eldoria/ic_compfleche_ff4c3d.png",
+     "groupe": "Leurs attaques",
+     "chiffres": [
+      [
+       "Portée",
+       "17 m"
+      ],
+      [
+       "Préparation",
+       "0,95 s"
+      ]
+     ],
+     "texte": "En ligne droite, pour les monstres à distance.",
+     "secret": false
+    },
+    {
+     "nom": "Bond",
+     "img": "wiki/img/eldoria/ic_compcharge_ff4c3d.png",
+     "groupe": "Leurs attaques",
+     "chiffres": [
+      [
+       "Dégâts",
+       "×1,5"
+      ],
+      [
+       "Préparation",
+       "1,25 s"
+      ]
+     ],
+     "texte": "Champions, boss et titans sautent là où tu te trouves.",
+     "secret": true
+    },
+    {
+     "nom": "Double coup",
+     "img": "wiki/img/eldoria/ic_elite_ff4c3d.png",
+     "groupe": "Leurs attaques",
+     "chiffres": [
+      [
+       "Chance",
+       "50 %"
+      ]
+     ],
+     "texte": "Un élite ou plus fort enchaîne parfois un second coup.",
+     "secret": false
+    },
+    {
+     "nom": "À découvert",
+     "img": "wiki/img/eldoria/ic_malusdefense_ffb85c.png",
+     "groupe": "Leurs attaques",
+     "chiffres": [
+      [
+       "Après un coup",
+       "0,85 s"
+      ],
+      [
+       "Après un grand coup",
+       "1,25 s"
+      ]
+     ],
+     "texte": "Un instant sans défense : frappe. 20 % plus court dès l'élite.",
      "secret": false
     },
     {
      "nom": "De plus en plus vifs",
      "img": "wiki/img/eldoria/ic_vitesse_ffb85c.png",
+     "groupe": "Bon à savoir",
      "chiffres": [
       [
        "Préparations",
@@ -4238,269 +7807,28 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Tempéraments",
      "img": "wiki/img/eldoria/ic_monstre_40d9ff.png",
+     "groupe": "Bon à savoir",
      "chiffres": [],
-     "texte": "Rôdeur, Bête et Ombre sont vifs ; Brute et Gardien sont lourds et plus gros.",
+     "texte": "Rôdeur, Pugiliste et Escrimeur sont vifs ; Brute et Gardien sont lourds et plus gros.",
      "secret": false
     },
     {
-     "nom": "Enchaînements",
+     "nom": "Impossible à interrompre",
      "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
+     "groupe": "Bon à savoir",
      "chiffres": [],
-     "texte": "Un élite ou plus fort ne se laisse pas interrompre par tes coups.",
-     "secret": false
-    },
-    {
-     "nom": "Coup simple",
-     "img": "wiki/img/eldoria/ic_coupepee_ff4c3d.png",
-     "badge": "Attaque",
-     "chiffres": [
-      [
-       "Dégâts",
-       "×1"
-      ],
-      [
-       "Préparation",
-       "0,62 s"
-      ]
-     ],
-     "texte": "Un cône rouge devant lui se remplit, puis il frappe.",
-     "secret": false
-    },
-    {
-     "nom": "Grand coup",
-     "img": "wiki/img/eldoria/ic_couplourd_ff4c3d.png",
-     "badge": "Attaque",
-     "chiffres": [
-      [
-       "Dégâts",
-       "×1,7"
-      ],
-      [
-       "Préparation",
-       "1,15 s"
-      ]
-     ],
-     "texte": "Une attaque sur trois : un disque rouge tout autour de lui. Il te projette en l'air.",
-     "secret": false
-    },
-    {
-     "nom": "Tir",
-     "img": "wiki/img/eldoria/ic_compfleche_ff4c3d.png",
-     "badge": "Attaque",
-     "chiffres": [
-      [
-       "Portée",
-       "17 m"
-      ],
-      [
-       "Préparation",
-       "0,95 s"
-      ]
-     ],
-     "texte": "Les monstres à distance (Tireur, Sorcier, Horloger) tirent en ligne droite au lieu de venir au contact.",
-     "secret": false
-    },
-    {
-     "nom": "Bond",
-     "img": "wiki/img/eldoria/ic_compcharge_ff4c3d.png",
-     "badge": "Attaque",
-     "chiffres": [
-      [
-       "Dégâts",
-       "×1,5"
-      ],
-      [
-       "Préparation",
-       "1,25 s"
-      ]
-     ],
-     "texte": "Champions, boss et titans : une attaque sur quatre est un bond là où tu te trouves.",
-     "secret": true
-    },
-    {
-     "nom": "Double coup",
-     "img": "wiki/img/eldoria/ic_elite_ff4c3d.png",
-     "badge": "Attaque",
-     "chiffres": [
-      [
-       "Chance",
-       "50 %"
-      ]
-     ],
-     "texte": "Un élite ou plus fort enchaîne une fois sur deux un second coup, plus rapide.",
-     "secret": false
-    },
-    {
-     "nom": "À découvert",
-     "img": "wiki/img/eldoria/ic_malusdefense_ffb85c.png",
-     "chiffres": [
-      [
-       "Après un coup",
-       "0,85 s"
-      ],
-      [
-       "Après un grand coup",
-       "1,25 s"
-      ]
-     ],
-     "texte": "Après son attaque, l'ennemi reste un instant sans défense. 20 % plus court pour un élite ou plus fort.",
+     "texte": "Tes coups n'arrêtent pas un élite ou plus fort.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Rangs des ennemis",
-     "colonnes": [
-      "Rang",
-      "Vie",
-      "Dégâts",
-      "Expérience",
-      "Énergie",
-      "Supremium",
-      "Objets sûrs",
-      "Bonus de rareté"
-     ],
-     "lignes": [
-      [
-       "Monstre",
-       "×1",
-       "×1",
-       "×1",
-       "2",
-       "×1",
-       "0 (35 % d'un objet)",
-       "—"
-      ],
-      [
-       "Élite",
-       "×2,4",
-       "×1,25",
-       "×3",
-       "3",
-       "×1,8",
-       "1",
-       "+5"
-      ],
-      [
-       "Mini-boss",
-       "×4,4",
-       "×1,6",
-       "×6",
-       "5",
-       "×3,5",
-       "2",
-       "+10"
-      ],
-      [
-       "Boss",
-       "×8,6",
-       "×2",
-       "×15",
-       "8",
-       "×6",
-       "3",
-       "+16"
-      ],
-      [
-       "Titan",
-       "×14,5",
-       "×2,2",
-       "×40",
-       "15",
-       "×12",
-       "5",
-       "+24"
-      ]
-     ]
-    },
-    {
-     "titre": "Les dix monstres de la tour",
-     "colonnes": [
-      "Monstre",
-      "Classe",
-      "Famille",
-      "Combat",
-      "En champion ou en boss"
-     ],
-     "lignes": [
-      [
-       "Brute",
-       "Guerrier",
-       "Orc",
-       "Mêlée",
-       "Il ignore 35 % des dégâts pendant qu'il prépare un coup."
-      ],
-      [
-       "Tireur",
-       "Archer",
-       "Gobelin",
-       "Distance",
-       "Il prépare ses tirs 20 % plus vite."
-      ],
-      [
-       "Sorcier",
-       "Mage",
-       "Golem",
-       "Distance",
-       "Il frappe 20 % plus fort."
-      ],
-      [
-       "Rôdeur",
-       "Assassin",
-       "Gobelin",
-       "Mêlée",
-       "Il réapparaît dans ton dos après une attaque."
-      ],
-      [
-       "Gardien",
-       "Paladin",
-       "Orc",
-       "Mêlée",
-       "Il se soigne sans arrêt : 0,6 % de sa vie par seconde."
-      ],
-      [
-       "Sangsue",
-       "Vampire",
-       "Squelette",
-       "Mêlée",
-       "Il chaque coup qui touche lui rend 5 % de sa vie."
-      ],
-      [
-       "Fossoyeur",
-       "Nécromancien",
-       "Squelette",
-       "Mêlée",
-       "Il se régénère et ignore 20 % des dégâts en préparant un coup."
-      ],
-      [
-       "Bête",
-       "Lycan",
-       "Troll",
-       "Mêlée",
-       "Il sous la moitié de sa vie, attaque 35 % plus vite."
-      ],
-      [
-       "Horloger",
-       "Chronomage",
-       "Golem",
-       "Distance",
-       "Il prépare ses coups 15 % plus vite et se déplace plus vite."
-      ],
-      [
-       "Ombre",
-       "Spectre",
-       "Troll",
-       "Mêlée",
-       "Il surgit dans ton dos et se soigne à chaque coup."
-      ]
-     ]
-    },
-    {
-     "titre": "Force des ennemis par étage (une seule courbe pour tout le jeu)",
+     "titre": "Force des ennemis par étage",
      "colonnes": [
       "Étage",
       "Vie monstre",
       "Vie élite",
+      "Vie mini-boss",
       "Vie boss",
       "Vie titan",
       "Dégâts monstre",
@@ -4511,6 +7839,7 @@ window.WIKI["eldoria"] = {
        "1",
        "4 700",
        "11 280",
+       "20 680",
        "40 420",
        "68 150",
        "100",
@@ -4518,102 +7847,113 @@ window.WIKI["eldoria"] = {
       ],
       [
        "5",
-       "9 062",
-       "21 749",
-       "77 934",
-       "131 400",
-       "177",
-       "389"
+       "7 546",
+       "18 112",
+       "33 205",
+       "64 900",
+       "109 424",
+       "153",
+       "337"
       ],
       [
        "10",
-       "12 764",
-       "30 633",
-       "109 769",
-       "185 075",
-       "239",
-       "527"
+       "9 927",
+       "23 824",
+       "43 678",
+       "85 370",
+       "143 937",
+       "197",
+       "433"
       ],
       [
        "25",
-       "23 120",
-       "55 487",
-       "198 829",
-       "335 234",
-       "403",
-       "888"
+       "16 206",
+       "38 894",
+       "71 305",
+       "139 369",
+       "234 983",
+       "308",
+       "677"
       ],
       [
        "50",
-       "41 309",
-       "99 141",
-       "355 257",
-       "598 979",
-       "669",
-       "1 472"
+       "26 503",
+       "63 607",
+       "116 613",
+       "227 926",
+       "384 294",
+       "481",
+       "1 058"
       ],
       [
        "100",
-       "84 119",
-       "201 886",
-       "723 424",
-       "1,22 millions",
-       "1 238",
-       "2 724"
+       "49 087",
+       "117 809",
+       "215 983",
+       "422 149",
+       "711 762",
+       "838",
+       "1 845"
       ],
       [
        "250",
-       "236 717",
-       "568 122",
-       "2,04 millions",
-       "3,43 millions",
-       "3 358",
-       "7 387"
+       "138 002",
+       "331 205",
+       "607 210",
+       "1,19 millions",
+       "2 millions",
+       "2 113",
+       "4 649"
       ],
       [
        "500",
-       "585 265",
-       "1,4 millions",
-       "5,03 millions",
-       "8,49 millions",
-       "8 302",
-       "18 264"
+       "350 988",
+       "842 370",
+       "1,54 millions",
+       "3,02 millions",
+       "5,09 millions",
+       "4 979",
+       "10 953"
       ],
       [
        "1 000",
-       "1,67 millions",
-       "4 millions",
-       "14,4 millions",
-       "24,2 millions",
-       "23 670",
-       "52 073"
+       "960 806",
+       "2,31 millions",
+       "4,23 millions",
+       "8,26 millions",
+       "13,9 millions",
+       "13 628",
+       "29 983"
       ],
       [
        "2 500",
-       "5,72 millions",
-       "13,7 millions",
-       "49,2 millions",
-       "83 millions",
-       "81 191",
-       "178 620"
+       "4,73 millions",
+       "11,4 millions",
+       "20,8 millions",
+       "40,7 millions",
+       "68,6 millions",
+       "67 132",
+       "147 691"
       ],
       [
        "5 000",
-       "18,1 millions",
-       "43,5 millions",
-       "155,7 millions",
-       "262,5 millions",
-       "256 826",
-       "565 017"
+       "18,2 millions",
+       "43,8 millions",
+       "80,3 millions",
+       "156,9 millions",
+       "264,6 millions",
+       "258 824",
+       "569 414"
       ],
       [
        "10 000",
-       "73,4 millions",
-       "176,2 millions",
-       "631,5 millions",
-       "1,06 milliards",
-       "1,04 millions",
-       "2,29 millions"
+       "74 millions",
+       "177,6 millions",
+       "325,6 millions",
+       "636,4 millions",
+       "1,07 milliards",
+       "1,05 millions",
+       "2,31 millions"
       ]
      ]
     }
@@ -4625,7 +7965,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "La tour d'aventure",
-     "img": "wiki/img/eldoria/cap_tour.jpg",
+     "img": "wiki/img/eldoria/cap2_tour.jpg",
      "chiffres": [
       [
        "Étages",
@@ -4634,34 +7974,25 @@ window.WIKI["eldoria"] = {
       [
        "Pièces par étage",
        "11"
-      ]
-     ],
-     "texte": "Dix monstres, un par pièce, puis le gardien de l'étage.",
-     "secret": false
-    },
-    {
-     "nom": "Un étage",
-     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "chiffres": [
-      [
-       "Monstres",
-       "10"
       ],
       [
-       "Gardien",
-       "1"
-      ],
-      [
-       "Énergie",
+       "Énergie par étage",
        "23"
       ]
      ],
+     "texte": "Dix monstres, un par pièce, puis le gardien.",
+     "secret": false
+    },
+    {
+     "nom": "En combat",
+     "img": "wiki/img/eldoria/cap2_niv1000.jpg",
+     "chiffres": [],
      "texte": "Les dix monstres sont des dix classes, dans un ordre propre à l'étage, le même pour tous.",
      "secret": false
     },
     {
      "nom": "Tous les 10 étages",
-     "img": "wiki/img/eldoria/ic_miniboss_ff6b29.png",
+     "img": "wiki/img/eldoria/ic_miniboss_ff7326.png",
      "badge": "Mini-boss",
      "chiffres": [
       [
@@ -4670,10 +8001,14 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Objets",
-       "2"
+       "2, et 50 % d'un de plus"
+      ],
+      [
+       "Supremium",
+       "×3,5"
       ]
      ],
-     "texte": "Le Champion de la tour remplace le gardien.",
+     "texte": "Le Champion remplace le gardien. Il a une compétence de boss.",
      "secret": false
     },
     {
@@ -4687,10 +8022,14 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Objets",
-       "3"
+       "3, et 50 % d'un de plus"
+      ],
+      [
+       "Supremium",
+       "×6"
       ]
      ],
-     "texte": "Le Seigneur de la tour remplace le gardien.",
+     "texte": "Le Seigneur remplace le gardien. Une compétence de boss.",
      "secret": false
     },
     {
@@ -4704,59 +8043,75 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Objets",
-       "5"
+       "5, et 50 % d'un de plus"
+      ],
+      [
+       "Supremium",
+       "×12"
       ]
      ],
-     "texte": "Dix titans jusqu'au sommet.",
-     "secret": true
+     "texte": "Dix titans jusqu'au sommet. Deux compétences de boss.",
+     "secret": false
+    },
+    {
+     "nom": "Avancer",
+     "img": "wiki/img/eldoria/ic_portail_33eb9e.png",
+     "chiffres": [],
+     "texte": "Pièce vaincue : la porte du fond s'ouvre. Sans assez d'énergie, retour au bâtiment.",
+     "secret": false
     },
     {
      "nom": "Mode rapide",
      "img": "wiki/img/eldoria/ic_rejouerrapide_40d9ff.png",
-     "chiffres": [],
-     "texte": "Rejoue une pièce déjà vaincue : même énergie, mêmes gains, sans avancer.",
+     "chiffres": [
+      [
+       "Énergie et gains",
+       "les mêmes"
+      ]
+     ],
+     "texte": "Refait une pièce déjà vaincue, sans avancer.",
      "secret": false
     },
     {
-     "nom": "Supremium gagné",
+     "nom": "Supremium",
      "img": "wiki/img/eldoria/ic_supremium_ffb85c.png",
-     "badge": "Par pièce",
+     "badge": "Gain",
      "chiffres": [
       [
        "Monstre, étage 1",
        "1 050"
       ],
       [
-       "Élite",
-       "×1,8"
+       "Par étage",
+       "+1 %"
       ],
       [
-       "Boss",
-       "×6"
-      ],
-      [
-       "Titan",
-       "×12"
+       "Étage 10 000",
+       "×101"
       ]
      ],
-     "texte": "Mini-boss : ×3,5. Le gain monte avec l'étage : ×1,84 à l'étage 100, ×4,14 au sommet.",
+     "texte": "Hasard de −10 % à +10 %.",
      "secret": false
     },
     {
-     "nom": "Éclats gagnés",
+     "nom": "Éclats",
      "img": "wiki/img/eldoria/ic_eclats_40d9ff.png",
-     "badge": "Par pièce",
+     "badge": "Gain",
      "chiffres": [
       [
        "Monstre, étage 1",
        "40"
+      ],
+      [
+       "Par étage",
+       "+1 %"
       ]
      ],
-     "texte": "Mêmes bonus que le Supremium selon le rang et l'étage.",
+     "texte": "Hasard de −20 % à +20 %.",
      "secret": false
     },
     {
-     "nom": "Nombre d'objets",
+     "nom": "Équipement",
      "img": "wiki/img/eldoria/ic_coffre_ffb85c.png",
      "badge": "Butin",
      "chiffres": [
@@ -4777,31 +8132,32 @@ window.WIKI["eldoria"] = {
        "5"
       ]
      ],
-     "texte": "Mini-boss : 2. Du gardien au titan : 50 % de chance d'un objet en plus.",
+     "texte": "Un des dix emplacements au hasard. Ni potion, ni rune, ni pain : ils se fabriquent.",
      "secret": false
     },
     {
-     "nom": "Ce qu'on trouve",
-     "img": "wiki/img/eldoria/ic_sac_33eb9e.png",
+     "nom": "Essences",
+     "img": "wiki/img/eldoria/ic_matessence_ff40bf.png",
      "badge": "Butin",
      "chiffres": [
       [
-       "Équipement",
-       "79 %"
+       "Élite",
+       "1"
       ],
       [
-       "Potion",
-       "12 %"
+       "Mini-boss",
+       "2"
       ],
       [
-       "Rune",
-       "8 %"
+       "Boss",
+       "5"
       ],
       [
-       "Pain",
-       "1 %"
+       "Titan",
+       "12"
       ]
      ],
+     "texte": "Et 10 % de chance d'une matière au hasard.",
      "secret": false
     },
     {
@@ -4811,35 +8167,46 @@ window.WIKI["eldoria"] = {
      "chiffres": [
       [
        "Étage 100",
-       "niveau 10"
+       "10"
       ],
       [
        "Étage 2 500",
-       "niveau 50"
+       "50"
       ],
       [
        "Étage 10 000",
-       "niveau 100"
+       "100"
       ]
      ],
-     "texte": "Racine de l'étage. +1 sur un mini-boss, +2 sur un boss, +3 sur un titan.",
+     "texte": "La racine de l'étage. Mieux sur un mini-boss, un boss ou un titan.",
      "secret": false
     },
     {
-     "nom": "Chance de rareté",
+     "nom": "Le meilleur objet",
      "img": "wiki/img/eldoria/ic_rarete_ff40bf.png",
-     "badge": "Butin",
+     "badge": "Suprême",
      "chiffres": [
       [
-       "Suprême, étage 1",
-       "1 sur 800 000"
+       "Monstre, étage 1",
+       "0,0001 %"
       ],
       [
-       "Suprême, titan 10 000",
-       "1 %"
+       "Boss, étage 100",
+       "0,0047 %"
+      ],
+      [
+       "Titan, étage 10 000",
+       "0,13 %"
       ]
      ],
-     "texte": "Monstre de l'étage 1 : 78 % commun. Plus l'étage et le rang montent, plus c'est rare.",
+     "texte": "Étage et rang rendent le butin plus rare.",
+     "secret": false
+    },
+    {
+     "nom": "Gardien jamais deux fois pareil",
+     "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
+     "chiffres": [],
+     "texte": "Deux gardiens qui se suivent n'ont jamais la même classe.",
      "secret": false
     },
     {
@@ -4847,44 +8214,13 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_titan_ffb85c.png",
      "badge": "Étage 10 000",
      "chiffres": [],
-     "texte": "Au sommet, le dernier étage se rejoue autant de fois qu'on veut.",
+     "texte": "Le dernier étage se refait autant de fois qu'on veut.",
      "secret": true
-    },
-    {
-     "nom": "Avancer",
-     "img": "wiki/img/eldoria/ic_portail_33eb9e.png",
-     "chiffres": [],
-     "texte": "Pièce vaincue : la porte du fond s'ouvre sur la suivante. Sans assez d'énergie pour continuer, retour au hub.",
-     "secret": false
-    },
-    {
-     "nom": "Trois potions par étage",
-     "img": "wiki/img/eldoria/ic_potion_ff4c3d.png",
-     "badge": "Hors ligne",
-     "chiffres": [
-      [
-       "Potions",
-       "3"
-      ],
-      [
-       "Vie rendue",
-       "35 %"
-      ]
-     ],
-     "texte": "En jeu hors ligne, trois potions reviennent au début de l'étage et juste avant son gardien.",
-     "secret": false
-    },
-    {
-     "nom": "Gardien jamais deux fois pareil",
-     "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
-     "chiffres": [],
-     "texte": "Deux gardiens d'étage qui se suivent n'ont jamais la même classe. Pareil entre mini-boss, entre boss et entre titans.",
-     "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Supremium par pièce (1 050 × bonus d'étage × rang, hasard de −10 % à +10 %)",
+     "titre": "Supremium par pièce",
      "colonnes": [
       "Étage",
       "Bonus",
@@ -4933,71 +8269,71 @@ window.WIKI["eldoria"] = {
       ],
       [
        "100",
-       "×1,84",
-       "1 928",
-       "3 471",
-       "6 749",
-       "11 570",
-       "23 141"
+       "×1,99",
+       "2 090",
+       "3 761",
+       "7 313",
+       "12 537",
+       "25 074"
       ],
       [
        "250",
-       "×2,29",
-       "2 409",
-       "4 337",
-       "8 433",
-       "14 457",
-       "28 913"
+       "×3,49",
+       "3 664",
+       "6 596",
+       "12 826",
+       "21 987",
+       "43 974"
       ],
       [
        "500",
-       "×2,64",
-       "2 773",
-       "4 992",
-       "9 707",
-       "16 640",
-       "33 280"
+       "×5,99",
+       "6 290",
+       "11 321",
+       "22 013",
+       "37 737",
+       "75 474"
       ],
       [
        "1 000",
-       "×2,99",
-       "3 137",
-       "5 647",
-       "10 980",
-       "18 824",
-       "37 647"
+       "×10,99",
+       "11 540",
+       "20 771",
+       "40 388",
+       "69 237",
+       "138 474"
       ],
       [
        "2 500",
-       "×3,45",
-       "3 618",
-       "6 513",
-       "12 664",
-       "21 710",
-       "43 420"
+       "×25,99",
+       "27 290",
+       "49 121",
+       "95 513",
+       "163 737",
+       "327 474"
       ],
       [
        "5 000",
-       "×3,79",
-       "3 982",
-       "7 168",
-       "13 938",
-       "23 893",
-       "47 787"
+       "×50,99",
+       "53 540",
+       "96 371",
+       "187 388",
+       "321 237",
+       "642 474"
       ],
       [
        "10 000",
-       "×4,14",
-       "4 346",
-       "7 823",
-       "15 211",
-       "26 077",
-       "52 153"
+       "×100,99",
+       "106 040",
+       "190 871",
+       "371 138",
+       "636 237",
+       "1 272 474"
       ]
      ]
     },
     {
-     "titre": "Éclats par pièce (40 × bonus d'étage × rang, hasard de −20 % à +20 %)",
+     "titre": "Éclats par pièce",
      "colonnes": [
       "Étage",
       "Monstre",
@@ -5024,6 +8360,14 @@ window.WIKI["eldoria"] = {
        "523"
       ],
       [
+       "25",
+       "50",
+       "89",
+       "174",
+       "298",
+       "595"
+      ],
+      [
        "50",
        "60",
        "107",
@@ -5033,57 +8377,75 @@ window.WIKI["eldoria"] = {
       ],
       [
        "100",
-       "73",
-       "132",
-       "257",
-       "441",
-       "882"
+       "80",
+       "143",
+       "279",
+       "478",
+       "955"
+      ],
+      [
+       "250",
+       "140",
+       "251",
+       "489",
+       "838",
+       "1 675"
       ],
       [
        "500",
-       "106",
-       "190",
-       "370",
-       "634",
-       "1 268"
+       "240",
+       "431",
+       "839",
+       "1 438",
+       "2 875"
       ],
       [
        "1 000",
-       "120",
-       "215",
-       "418",
-       "717",
-       "1 434"
+       "440",
+       "791",
+       "1 539",
+       "2 638",
+       "5 275"
+      ],
+      [
+       "2 500",
+       "1 040",
+       "1 871",
+       "3 639",
+       "6 238",
+       "12 475"
       ],
       [
        "5 000",
-       "152",
-       "273",
-       "531",
-       "910",
-       "1 820"
+       "2 040",
+       "3 671",
+       "7 139",
+       "12 238",
+       "24 475"
       ],
       [
        "10 000",
-       "166",
-       "298",
-       "579",
-       "993",
-       "1 987"
+       "4 040",
+       "7 271",
+       "14 139",
+       "24 238",
+       "48 475"
       ]
      ]
     },
     {
-     "titre": "Niveau des objets trouvés (racine de l'étage, arrondie au-dessus)",
+     "titre": "Niveau des objets trouvés",
      "colonnes": [
       "Étage",
-      "Monstre et élite",
+      "Monstre",
+      "Élite",
       "Mini-boss",
       "Boss",
       "Titan"
      ],
      "lignes": [
       [
+       "1",
        "1",
        "1",
        "2",
@@ -5093,12 +8455,22 @@ window.WIKI["eldoria"] = {
       [
        "10",
        "4",
+       "4",
        "5",
        "6",
        "7"
       ],
       [
+       "25",
+       "5",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      [
        "50",
+       "8",
        "8",
        "9",
        "10",
@@ -5107,12 +8479,22 @@ window.WIKI["eldoria"] = {
       [
        "100",
        "10",
+       "10",
        "11",
        "12",
        "13"
       ],
       [
+       "250",
+       "16",
+       "16",
+       "17",
+       "18",
+       "19"
+      ],
+      [
        "500",
+       "23",
        "23",
        "24",
        "25",
@@ -5121,6 +8503,7 @@ window.WIKI["eldoria"] = {
       [
        "1 000",
        "32",
+       "32",
        "33",
        "34",
        "35"
@@ -5128,12 +8511,14 @@ window.WIKI["eldoria"] = {
       [
        "2 500",
        "50",
+       "50",
        "51",
        "52",
        "53"
       ],
       [
        "5 000",
+       "71",
        "71",
        "72",
        "73",
@@ -5144,12 +8529,13 @@ window.WIKI["eldoria"] = {
        "100",
        "100",
        "100",
+       "100",
        "100"
       ]
      ]
     },
     {
-     "titre": "Chances de rareté d'un objet dans la tour",
+     "titre": "Chances de rareté dans la tour",
      "colonnes": [
       "Ennemi",
       "Commun",
@@ -5179,42 +8565,42 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Élite, étage 1",
-       "73 %",
-       "20 %",
-       "5,3 %",
-       "1,4 %",
-       "0,39 %",
-       "0,11 %",
-       "0,03 %",
-       "0,0077 %",
-       "0,0021 %",
-       "0,0008 %"
+       "75 %",
+       "19 %",
+       "4,7 %",
+       "1,2 %",
+       "0,29 %",
+       "0,07 %",
+       "0,02 %",
+       "0,0046 %",
+       "0,0012 %",
+       "0,0004 %"
       ],
       [
        "Mini-boss, étage 10",
-       "68 %",
-       "22 %",
-       "7,1 %",
-       "2,3 %",
-       "0,74 %",
-       "0,24 %",
-       "0,08 %",
-       "0,02 %",
-       "0,008 %",
-       "0,0038 %"
+       "72 %",
+       "20 %",
+       "5,7 %",
+       "1,6 %",
+       "0,46 %",
+       "0,13 %",
+       "0,04 %",
+       "0,01 %",
+       "0,0029 %",
+       "0,0012 %"
       ],
       [
        "Boss, étage 100",
-       "60 %",
-       "24 %",
-       "9,6 %",
-       "3,9 %",
-       "1,5 %",
-       "0,62 %",
-       "0,25 %",
-       "0,1 %",
-       "0,04 %",
-       "0,03 %"
+       "67 %",
+       "22 %",
+       "7,3 %",
+       "2,4 %",
+       "0,8 %",
+       "0,27 %",
+       "0,09 %",
+       "0,03 %",
+       "0,0096 %",
+       "0,0047 %"
       ],
       [
        "Monstre, étage 1 000",
@@ -5231,16 +8617,16 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Titan, étage 1 000",
-       "47 %",
-       "25 %",
-       "13 %",
-       "7 %",
-       "3,7 %",
-       "2 %",
-       "1,1 %",
-       "0,56 %",
-       "0,3 %",
-       "0,34 %"
+       "59 %",
+       "24 %",
+       "10 %",
+       "4,1 %",
+       "1,7 %",
+       "0,7 %",
+       "0,29 %",
+       "0,12 %",
+       "0,05 %",
+       "0,03 %"
       ],
       [
        "Monstre, étage 10 000",
@@ -5257,41 +8643,117 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Titan, étage 10 000",
-       "40 %",
-       "24 %",
-       "14 %",
-       "8,6 %",
-       "5,2 %",
-       "3,1 %",
-       "1,8 %",
-       "1,1 %",
-       "0,66 %",
-       "0,98 %"
+       "52 %",
+       "25 %",
+       "12 %",
+       "5,7 %",
+       "2,7 %",
+       "1,3 %",
+       "0,63 %",
+       "0,3 %",
+       "0,14 %",
+       "0,13 %"
       ]
      ]
     },
     {
-     "titre": "Contenu du butin de la tour",
+     "titre": "Palier des matières gagnées en combat",
      "colonnes": [
-      "Objet",
-      "Chance"
+      "Étage (ou étage égal)",
+      "Palier",
+      "Matières"
      ],
      "lignes": [
       [
-       "Équipement (7,9 % par emplacement)",
-       "79 %"
+       "1 à 100",
+       "1",
+       "de la Sylve"
       ],
       [
-       "Potion",
-       "12 %"
+       "101 à 400",
+       "2",
+       "des Cimes"
       ],
       [
-       "Rune",
-       "8 %"
+       "401 à 900",
+       "3",
+       "d'Ambre"
       ],
       [
-       "Pain",
-       "1 %"
+       "901 à 1 600",
+       "4",
+       "de Fangecrose"
+      ],
+      [
+       "1 601 à 2 500",
+       "5",
+       "de la Toundra"
+      ],
+      [
+       "2 501 à 3 600",
+       "6",
+       "de la Nécropole"
+      ],
+      [
+       "3 601 à 4 900",
+       "7",
+       "des Pics"
+      ],
+      [
+       "4 901 à 6 400",
+       "8",
+       "de Ronce-Noire"
+      ],
+      [
+       "6 401 à 8 100",
+       "9",
+       "des Cendres"
+      ],
+      [
+       "8 101 à 10 000",
+       "10",
+       "des Abysses"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets et essences par rang",
+     "colonnes": [
+      "Rang",
+      "Objets sûrs",
+      "Chance d'un de plus",
+      "Essences"
+     ],
+     "lignes": [
+      [
+       "Monstre",
+       "0",
+       "35 %",
+       "0"
+      ],
+      [
+       "Élite",
+       "1",
+       "50 %",
+       "1"
+      ],
+      [
+       "Mini-boss",
+       "2",
+       "50 %",
+       "2"
+      ],
+      [
+       "Boss",
+       "3",
+       "50 %",
+       "5"
+      ],
+      [
+       "Titan",
+       "5",
+       "50 %",
+       "12"
       ]
      ]
     }
@@ -5303,7 +8765,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Les donjons",
-     "img": "wiki/img/eldoria/cap_donjon.jpg",
+     "img": "wiki/img/eldoria/cap2_portdiff.jpg",
      "chiffres": [
       [
        "Boss",
@@ -5318,19 +8780,31 @@ window.WIKI["eldoria"] = {
        "100"
       ]
      ],
-     "texte": "Chaque boss se monte à part, dans chaque difficulté. Tout est ouvert dès le début.",
+     "texte": "Un boss, une difficulté, un niveau. Tout est ouvert dès le début.",
      "secret": false
     },
     {
-     "nom": "Choisir son combat",
-     "img": "wiki/img/eldoria/cap_donjons_choix.jpg",
+     "nom": "Enchaîner",
+     "img": "wiki/img/eldoria/ic_portail_ffb85c.png",
      "chiffres": [],
-     "texte": "Un boss, une difficulté, un niveau. Un niveau vaincu se rejoue pour les mêmes gains.",
+     "texte": "Boss vaincu : la porte mène au niveau suivant. Un niveau vaincu se refait pour les mêmes gains.",
      "secret": false
     },
     {
-     "nom": "Butin de donjon",
-     "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
+     "nom": "Force d'un donjon",
+     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
+     "chiffres": [
+      [
+       "Vaut l'étage",
+       "difficulté × 10 × niveau"
+      ]
+     ],
+     "texte": "Un repère, pas une condition d'entrée.",
+     "secret": false
+    },
+    {
+     "nom": "Butin",
+     "img": "wiki/img/eldoria/ic_coffre_ffb85c.png",
      "chiffres": [
       [
        "Objet sûr",
@@ -5339,42 +8813,40 @@ window.WIKI["eldoria"] = {
       [
        "Second objet",
        "35 %"
+      ],
+      [
+       "Essences",
+       "1 à 10"
+      ],
+      [
+       "Autres matières",
+       "35 %"
       ]
      ],
-     "texte": "Le boss donne toujours l'objet de son emplacement, un niveau au-dessus de la tour.",
+     "texte": "L'objet sûr est celui du boss. Une essence de plus par difficulté.",
      "secret": false
     },
     {
-     "nom": "Supremium de donjon",
-     "img": "wiki/img/eldoria/ic_supremium_ffb85c.png",
+     "nom": "Suprême en donjon",
+     "img": "wiki/img/eldoria/ic_rarete_ff40bf.png",
      "chiffres": [
       [
        "Égouts, niveau 1",
-       "≈ 1 960"
+       "0,0008 %"
       ],
       [
        "Galaxie, niveau 100",
-       "≈ 12 420"
+       "1,6 %"
       ]
      ],
-     "secret": false
-    },
-    {
-     "nom": "Force d'un donjon",
-     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
-     "chiffres": [
-      [
-       "Étage égal",
-       "difficulté × 10 × niveau"
-      ]
-     ],
-     "texte": "Un repère de force, pas une condition d'entrée.",
+     "texte": "La difficulté compte plus que le niveau.",
      "secret": false
     },
     {
      "nom": "Égouts",
-     "img": "wiki/img/eldoria/diff_0.png",
+     "img": "wiki/img/eldoria/decor_0.jpg",
      "badge": "Difficulté 1",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5383,15 +8855,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 1 000"
+      ],
+      [
+       "Compétences du boss",
+       "0"
+      ],
+      [
+       "Essences",
+       "1"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn des Égouts ».",
+     "texte": "Le boss devient « Karn des Égouts ».",
      "secret": false
     },
     {
      "nom": "Catacombes",
-     "img": "wiki/img/eldoria/diff_1.png",
+     "img": "wiki/img/eldoria/decor_1.jpg",
      "badge": "Difficulté 2",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5400,15 +8881,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 2 000"
+      ],
+      [
+       "Compétences du boss",
+       "0"
+      ],
+      [
+       "Essences",
+       "2"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn des Catacombes ».",
+     "texte": "Le boss devient « Karn des Catacombes ».",
      "secret": false
     },
     {
      "nom": "Bas-Fonds",
-     "img": "wiki/img/eldoria/diff_2.png",
+     "img": "wiki/img/eldoria/decor_2.jpg",
      "badge": "Difficulté 3",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5417,15 +8907,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 3 000"
+      ],
+      [
+       "Compétences du boss",
+       "1"
+      ],
+      [
+       "Essences",
+       "3"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn des Bas-Fonds ».",
+     "texte": "Le boss devient « Karn des Bas-Fonds ».",
      "secret": false
     },
     {
      "nom": "Citadelle",
-     "img": "wiki/img/eldoria/diff_3.png",
+     "img": "wiki/img/eldoria/decor_3.jpg",
      "badge": "Difficulté 4",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5434,15 +8933,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 4 000"
+      ],
+      [
+       "Compétences du boss",
+       "1"
+      ],
+      [
+       "Essences",
+       "4"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn de la Citadelle ».",
+     "texte": "Le boss devient « Karn de la Citadelle ».",
      "secret": false
     },
     {
      "nom": "Cimes",
-     "img": "wiki/img/eldoria/diff_4.png",
+     "img": "wiki/img/eldoria/decor_4.jpg",
      "badge": "Difficulté 5",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5451,15 +8959,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 5 000"
+      ],
+      [
+       "Compétences du boss",
+       "1"
+      ],
+      [
+       "Essences",
+       "5"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn des Cimes ».",
+     "texte": "Le boss devient « Karn des Cimes ».",
      "secret": false
     },
     {
      "nom": "Tempête",
-     "img": "wiki/img/eldoria/diff_5.png",
+     "img": "wiki/img/eldoria/decor_5.jpg",
      "badge": "Difficulté 6",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5468,15 +8985,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 6 000"
+      ],
+      [
+       "Compétences du boss",
+       "2"
+      ],
+      [
+       "Essences",
+       "6"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn des Tempêtes ».",
+     "texte": "Le boss devient « Karn des Tempêtes ».",
      "secret": false
     },
     {
      "nom": "Orbite",
-     "img": "wiki/img/eldoria/diff_6.png",
+     "img": "wiki/img/eldoria/decor_6.jpg",
      "badge": "Difficulté 7",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5485,15 +9011,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 7 000"
+      ],
+      [
+       "Compétences du boss",
+       "2"
+      ],
+      [
+       "Essences",
+       "7"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn orbital ».",
+     "texte": "Le boss devient « Karn orbital ».",
      "secret": false
     },
     {
      "nom": "Éclipse",
-     "img": "wiki/img/eldoria/diff_7.png",
+     "img": "wiki/img/eldoria/decor_7.jpg",
      "badge": "Difficulté 8",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5502,15 +9037,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 8 000"
+      ],
+      [
+       "Compétences du boss",
+       "2"
+      ],
+      [
+       "Essences",
+       "8"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn de l'Éclipse ».",
+     "texte": "Le boss devient « Karn de l'Éclipse ».",
      "secret": false
     },
     {
      "nom": "Supernova",
-     "img": "wiki/img/eldoria/diff_8.png",
+     "img": "wiki/img/eldoria/decor_8.jpg",
      "badge": "Difficulté 9",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5519,15 +9063,24 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 9 000"
+      ],
+      [
+       "Compétences du boss",
+       "3"
+      ],
+      [
+       "Essences",
+       "9"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn supernova ».",
+     "texte": "Le boss devient « Karn supernova ».",
      "secret": false
     },
     {
      "nom": "Galaxie",
-     "img": "wiki/img/eldoria/diff_9.png",
+     "img": "wiki/img/eldoria/decor_9.jpg",
      "badge": "Difficulté 10",
+     "groupe": "Les dix difficultés",
      "chiffres": [
       [
        "Énergie",
@@ -5536,27 +9089,32 @@ window.WIKI["eldoria"] = {
       [
        "Niveau 100",
        "étage 10 000"
+      ],
+      [
+       "Compétences du boss",
+       "3"
+      ],
+      [
+       "Essences",
+       "10"
       ]
      ],
-     "texte": "Le boss s'appelle alors « Karn, Dévoreur de Galaxies ».",
+     "texte": "Le boss devient « Karn, Dévoreur de Galaxies ».",
      "secret": true
     },
     {
      "nom": "Karn",
-     "img": "wiki/img/eldoria/boss_0.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_0.jpg",
+     "badge": "Guerrier",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Guerrier"
-      ],
       [
        "Donne",
        "Casque"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Onde, souffle"
       ]
      ],
      "texte": "Il ignore 35 % des dégâts pendant qu'il prépare un coup.",
@@ -5564,41 +9122,35 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Sylène",
-     "img": "wiki/img/eldoria/boss_1.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_1.jpg",
+     "badge": "Archer",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Archer"
-      ],
       [
        "Donne",
        "Plastron"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Pluie, souffle"
       ]
      ],
-     "texte": "Il prépare ses tirs 20 % plus vite.",
+     "texte": "Il prépare ses attaques 20 % plus vite.",
      "secret": false
     },
     {
      "nom": "Orvax",
-     "img": "wiki/img/eldoria/boss_2.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_2.jpg",
+     "badge": "Mage",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Mage"
-      ],
       [
        "Donne",
        "Ceinture"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Pluie, onde"
       ]
      ],
      "texte": "Il frappe 20 % plus fort.",
@@ -5606,387 +9158,293 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Vesper",
-     "img": "wiki/img/eldoria/boss_3.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_3.jpg",
+     "badge": "Assassin",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Assassin"
-      ],
       [
        "Donne",
        "Jambières"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Poursuite, souffle"
       ]
      ],
-     "texte": "Il réapparaît dans ton dos après une attaque.",
+     "texte": "Il réapparaît dans ton dos.",
      "secret": false
     },
     {
      "nom": "Aurel",
-     "img": "wiki/img/eldoria/boss_4.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_4.jpg",
+     "badge": "Paladin",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Paladin"
-      ],
       [
        "Donne",
        "Chaussures"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Sanctuaire, onde"
       ]
      ],
-     "texte": "Il se soigne sans arrêt : 0,6 % de sa vie par seconde.",
+     "texte": "Il se soigne de 0,6 % de sa vie par seconde.",
      "secret": false
     },
     {
      "nom": "Morvane",
-     "img": "wiki/img/eldoria/boss_5.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_5.jpg",
+     "badge": "Invocateur",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Vampire"
-      ],
       [
        "Donne",
        "Arme principale"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Poursuite, invocation"
       ]
      ],
-     "texte": "Il chaque coup qui touche lui rend 5 % de sa vie.",
+     "texte": "Il se soigne de 0,5 % de sa vie par seconde.",
      "secret": false
     },
     {
      "nom": "Thanor",
-     "img": "wiki/img/eldoria/boss_6.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_6.jpg",
+     "badge": "Moine",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Nécromancien"
-      ],
       [
        "Donne",
        "Arme secondaire"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Invocation, pluie"
       ]
      ],
-     "texte": "Il se régénère et ignore 20 % des dégâts en préparant un coup.",
+     "texte": "Il enchaîne 20 % plus vite.",
      "secret": false
     },
     {
      "nom": "Fenrak",
-     "img": "wiki/img/eldoria/boss_7.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_7.jpg",
+     "badge": "Druide",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Lycan"
-      ],
       [
        "Donne",
        "Amulette"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Poursuite, onde"
       ]
      ],
-     "texte": "Il sous la moitié de sa vie, attaque 35 % plus vite.",
+     "texte": "Il attaque 35 % plus vite sous la moitié de sa vie.",
      "secret": false
     },
     {
      "nom": "Horéon",
-     "img": "wiki/img/eldoria/boss_8.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_8.jpg",
+     "badge": "Duelliste",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Chronomage"
-      ],
       [
        "Donne",
        "Anneau"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Sanctuaire, pluie"
       ]
      ],
-     "texte": "Il prépare ses coups 15 % plus vite et se déplace plus vite.",
+     "texte": "Il prépare ses coups 15 % plus vite et court plus vite.",
      "secret": false
     },
     {
      "nom": "Nébuleth",
-     "img": "wiki/img/eldoria/boss_9.jpg",
-     "badge": "Boss",
+     "img": "wiki/img/eldoria/bossd_9.jpg",
+     "badge": "Barde",
+     "groupe": "Les dix boss",
      "chiffres": [
-      [
-       "Classe",
-       "Spectre"
-      ],
       [
        "Donne",
        "Ailes"
       ],
       [
-       "Taille",
-       "×1,7"
+       "Compétences",
+       "Souffle, poursuite"
       ]
      ],
-     "texte": "Il surgit dans ton dos et se soigne à chaque coup.",
+     "texte": "Il frappe 10 % plus fort et chaque coup lui rend 3 % de vie.",
      "secret": false
     },
     {
-     "nom": "Enchaîner les niveaux",
-     "img": "wiki/img/eldoria/ic_portail_ffb85c.png",
-     "chiffres": [],
-     "texte": "Boss vaincu : la porte derrière le trône mène au niveau suivant du même boss. Après le niveau 100, retour au hub.",
-     "secret": false
-    },
-    {
-     "nom": "Éclats de donjon",
-     "img": "wiki/img/eldoria/ic_eclats_40d9ff.png",
-     "chiffres": [
-      [
-       "Égouts, niveau 1",
-       "≈ 78"
-      ],
-      [
-       "Galaxie, niveau 100",
-       "≈ 497"
-      ]
-     ],
-     "texte": "Énergie × 12 × bonus de l'étage égal.",
-     "secret": false
-    },
-    {
-     "nom": "Boss plus vifs",
+     "nom": "Plus vifs",
      "img": "wiki/img/eldoria/ic_vitesse_ffb85c.png",
+     "groupe": "Difficulté et rythme",
      "chiffres": [
       [
        "Par difficulté",
        "−3 %"
-      ],
-      [
-       "Au plus",
-       "−30 %"
       ]
      ],
-     "texte": "Chaque difficulté raccourcit les préparations d'attaque du boss.",
+     "texte": "Chaque difficulté raccourcit les préparations du boss.",
      "secret": false
     },
     {
-     "nom": "Expérience de donjon",
-     "img": "wiki/img/eldoria/ic_niveau_33eb9e.png",
+     "nom": "Compétences du boss",
+     "img": "wiki/img/eldoria/ic_compondechoc_ff7326.png",
+     "groupe": "Difficulté et rythme",
      "chiffres": [
       [
-       "Rang",
-       "Boss (×15)"
+       "Difficultés 1 et 2",
+       "0"
+      ],
+      [
+       "3 à 5",
+       "1"
+      ],
+      [
+       "6 à 8",
+       "2"
+      ],
+      [
+       "9 et 10",
+       "3"
       ]
      ],
-     "texte": "Un boss de donjon donne l'expérience d'un boss de la tour à étage égal.",
+     "texte": "Et 25 % plus souvent sous la moitié de sa vie.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Les dix difficultés (étage égal = difficulté × 10 × niveau ; Supremium = énergie × 300 × bonus d'étage)",
+     "titre": "Les dix difficultés",
      "colonnes": [
       "Difficulté",
       "Énergie",
-      "Étage égal niveau 1",
-      "Niveau 50",
-      "Niveau 100",
-      "Supremium niveau 1",
-      "Supremium niveau 100",
-      "Niveau d'objet niveau 100"
+      "Étage, niveau 1",
+      "Étage, niveau 100",
+      "Supremium, niveau 1",
+      "Supremium, niveau 100",
+      "Éclats, niveau 1",
+      "Éclats, niveau 100",
+      "Objet, niveau 100"
      ],
      "lignes": [
       [
        "1 · Égouts",
        "6",
        "10",
-       "500",
        "1 000",
-       "≈ 1 962",
-       "≈ 5 378",
-       "33"
+       "1 962",
+       "19 782",
+       "78",
+       "791",
+       "niveau 33"
       ],
       [
        "2 · Catacombes",
        "6",
        "20",
-       "1 000",
        "2 000",
-       "≈ 2 142",
-       "≈ 6 002",
-       "46"
+       "2 142",
+       "37 782",
+       "86",
+       "1 511",
+       "niveau 46"
       ],
       [
        "3 · Bas-Fonds",
        "7",
        "30",
-       "1 500",
        "3 000",
-       "≈ 2 709",
-       "≈ 7 428",
-       "56"
+       "2 709",
+       "65 079",
+       "108",
+       "2 603",
+       "niveau 56"
       ],
       [
        "4 · Citadelle",
        "7",
        "40",
-       "2 000",
        "4 000",
-       "≈ 2 919",
-       "≈ 7 730",
-       "65"
+       "2 919",
+       "86 079",
+       "117",
+       "3 443",
+       "niveau 65"
       ],
       [
        "5 · Cimes",
        "8",
        "50",
-       "2 500",
        "5 000",
-       "≈ 3 576",
-       "≈ 9 102",
-       "72"
+       "3 576",
+       "122 376",
+       "143",
+       "4 895",
+       "niveau 72"
       ],
       [
        "6 · Tempête",
        "8",
        "60",
-       "3 000",
        "6 000",
-       "≈ 3 795",
-       "≈ 9 321",
-       "79"
+       "3 816",
+       "146 376",
+       "153",
+       "5 855",
+       "niveau 79"
       ],
       [
        "7 · Orbite",
        "9",
        "70",
-       "3 500",
        "7 000",
-       "≈ 4 477",
-       "≈ 10 694",
-       "85"
+       "4 563",
+       "191 673",
+       "183",
+       "7 667",
+       "niveau 85"
       ],
       [
        "8 · Éclipse",
        "9",
        "80",
-       "4 000",
        "8 000",
-       "≈ 4 658",
-       "≈ 10 874",
-       "91"
+       "4 833",
+       "218 673",
+       "193",
+       "8 747",
+       "niveau 91"
       ],
       [
        "9 · Supernova",
        "10",
        "90",
-       "4 500",
        "9 000",
-       "≈ 5 352",
-       "≈ 12 259",
-       "96"
+       "5 670",
+       "272 970",
+       "227",
+       "10 919",
+       "niveau 96"
       ],
       [
        "10 · Galaxie",
        "10",
        "100",
-       "5 000",
        "10 000",
-       "≈ 5 510",
-       "≈ 12 417",
-       "100"
-      ]
-     ]
-    },
-    {
-     "titre": "Les dix boss",
-     "colonnes": [
-      "Boss",
-      "Classe",
-      "Objet donné",
-      "Passif"
-     ],
-     "lignes": [
-      [
-       "Karn",
-       "Guerrier",
-       "Casque",
-       "Il ignore 35 % des dégâts pendant qu'il prépare un coup."
-      ],
-      [
-       "Sylène",
-       "Archer",
-       "Plastron",
-       "Il prépare ses tirs 20 % plus vite."
-      ],
-      [
-       "Orvax",
-       "Mage",
-       "Ceinture",
-       "Il frappe 20 % plus fort."
-      ],
-      [
-       "Vesper",
-       "Assassin",
-       "Jambières",
-       "Il réapparaît dans ton dos après une attaque."
-      ],
-      [
-       "Aurel",
-       "Paladin",
-       "Chaussures",
-       "Il se soigne sans arrêt : 0,6 % de sa vie par seconde."
-      ],
-      [
-       "Morvane",
-       "Vampire",
-       "Arme principale",
-       "Il chaque coup qui touche lui rend 5 % de sa vie."
-      ],
-      [
-       "Thanor",
-       "Nécromancien",
-       "Arme secondaire",
-       "Il se régénère et ignore 20 % des dégâts en préparant un coup."
-      ],
-      [
-       "Fenrak",
-       "Lycan",
-       "Amulette",
-       "Il sous la moitié de sa vie, attaque 35 % plus vite."
-      ],
-      [
-       "Horéon",
-       "Chronomage",
-       "Anneau",
-       "Il prépare ses coups 15 % plus vite et se déplace plus vite."
-      ],
-      [
-       "Nébuleth",
-       "Spectre",
-       "Ailes",
-       "Il surgit dans ton dos et se soigne à chaque coup."
+       "5 970",
+       "302 970",
+       "239",
+       "12 119",
+       "niveau 100"
       ]
      ]
     },
@@ -5996,85 +9454,85 @@ window.WIKI["eldoria"] = {
       "Combat",
       "Étage égal",
       "Vie",
-      "Dégâts du coup simple"
+      "Coup simple"
      ],
      "lignes": [
       [
        "Égouts, niveau 1",
        "10",
-       "109 769",
-       "479"
+       "85 370",
+       "393"
       ],
       [
        "Égouts, niveau 10",
        "100",
-       "723 424",
-       "2 477"
+       "422 149",
+       "1 677"
       ],
       [
        "Égouts, niveau 50",
        "500",
-       "5,03 millions",
-       "16 603"
+       "3,02 millions",
+       "9 957"
       ],
       [
        "Égouts, niveau 100",
        "1 000",
-       "14,4 millions",
-       "47 340"
+       "8,26 millions",
+       "27 257"
       ],
       [
        "Bas-Fonds, niveau 50",
        "1 500",
-       "23,9 millions",
-       "78 822"
+       "16,1 millions",
+       "53 038"
       ],
       [
        "Cimes, niveau 50",
        "2 500",
-       "49,2 millions",
-       "162 382"
+       "40,7 millions",
+       "134 265"
       ],
       [
        "Cimes, niveau 100",
        "5 000",
-       "155,7 millions",
-       "513 652"
+       "156,9 millions",
+       "517 649"
       ],
       [
        "Orbite, niveau 100",
        "7 000",
-       "296,6 millions",
-       "978 341"
+       "298,9 millions",
+       "985 953"
       ],
       [
        "Supernova, niveau 100",
        "9 000",
-       "500,9 millions",
-       "1,65 millions"
+       "504,8 millions",
+       "1,67 millions"
       ],
       [
        "Galaxie, niveau 1",
        "100",
-       "723 424",
-       "2 477"
+       "422 149",
+       "1 677"
       ],
       [
        "Galaxie, niveau 50",
        "5 000",
-       "155,7 millions",
-       "513 652"
+       "156,9 millions",
+       "517 649"
       ],
       [
        "Galaxie, niveau 100",
        "10 000",
-       "631,5 millions",
-       "2,08 millions"
+       "636,4 millions",
+       "2,1 millions"
       ]
      ]
     },
     {
-     "titre": "Chances de rareté en donjon (un cran de mieux qu'un monstre)",
+     "titre": "Chances de rareté en donjon",
      "colonnes": [
       "Combat",
       "Commun",
@@ -6091,55 +9549,81 @@ window.WIKI["eldoria"] = {
      "lignes": [
       [
        "Égouts, niveau 1",
-       "68 %",
-       "22 %",
-       "7,1 %",
-       "2,3 %",
-       "0,74 %",
-       "0,24 %",
-       "0,08 %",
-       "0,02 %",
-       "0,008 %",
-       "0,0038 %"
+       "73 %",
+       "20 %",
+       "5,4 %",
+       "1,5 %",
+       "0,4 %",
+       "0,11 %",
+       "0,03 %",
+       "0,0082 %",
+       "0,0022 %",
+       "0,0008 %"
       ],
       [
        "Égouts, niveau 100",
-       "61 %",
+       "66 %",
+       "23 %",
+       "7,7 %",
+       "2,6 %",
+       "0,9 %",
+       "0,31 %",
+       "0,11 %",
+       "0,04 %",
+       "0,01 %",
+       "0,0064 %"
+      ],
+      [
+       "Cimes, niveau 1",
+       "62 %",
        "24 %",
-       "9,3 %",
-       "3,7 %",
-       "1,4 %",
-       "0,56 %",
-       "0,22 %",
-       "0,09 %",
+       "9 %",
+       "3,4 %",
+       "1,3 %",
+       "0,5 %",
+       "0,19 %",
+       "0,07 %",
        "0,03 %",
        "0,02 %"
       ],
       [
        "Cimes, niveau 100",
-       "56 %",
+       "51 %",
        "25 %",
-       "11 %",
-       "4,7 %",
-       "2,1 %",
+       "12 %",
+       "5,9 %",
+       "2,9 %",
+       "1,4 %",
+       "0,69 %",
+       "0,34 %",
+       "0,16 %",
+       "0,16 %"
+      ],
+      [
+       "Galaxie, niveau 1",
+       "48 %",
+       "25 %",
+       "13 %",
+       "6,6 %",
+       "3,4 %",
+       "1,8 %",
        "0,91 %",
-       "0,4 %",
-       "0,17 %",
-       "0,08 %",
-       "0,06 %"
+       "0,47 %",
+       "0,24 %",
+       "0,26 %"
       ],
       [
        "Galaxie, niveau 100",
-       "54 %",
-       "25 %",
-       "11 %",
-       "5,2 %",
+       "37 %",
+       "23 %",
+       "15 %",
+       "9,3 %",
+       "5,9 %",
+       "3,7 %",
        "2,4 %",
-       "1,1 %",
-       "0,5 %",
-       "0,23 %",
-       "0,11 %",
-       "0,09 %"
+       "1,5 %",
+       "0,95 %",
+       "1,6 %"
       ]
      ]
     }
@@ -6151,7 +9635,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "La zone des âmes",
-     "img": "wiki/img/eldoria/cap_raid.jpg",
+     "img": "wiki/img/eldoria/cap2_cnx_raid_1.jpg",
      "chiffres": [
       [
        "Raids",
@@ -6166,13 +9650,13 @@ window.WIKI["eldoria"] = {
        "25"
       ]
      ],
-     "texte": "Cent boss énormes, l'un après l'autre. Cinq boss qui reviennent de cercle en cercle.",
+     "texte": "Cinq boss énormes, qui reviennent plus forts de cercle en cercle.",
      "secret": false
     },
     {
      "nom": "Colosse de racines",
      "img": "wiki/img/eldoria/raid_1.jpg",
-     "badge": "Boss de raid",
+     "groupe": "Les cinq boss",
      "chiffres": [
       [
        "Raids",
@@ -6181,15 +9665,18 @@ window.WIKI["eldoria"] = {
       [
        "Taille",
        "×4"
+      ],
+      [
+       "Compétences",
+       "Pluie, onde"
       ]
      ],
-     "texte": "Compétences : racines jaillissantes et onde.",
      "secret": false
     },
     {
      "nom": "Hydre de pierre",
      "img": "wiki/img/eldoria/raid_2.jpg",
-     "badge": "Boss de raid",
+     "groupe": "Les cinq boss",
      "chiffres": [
       [
        "Raids",
@@ -6198,15 +9685,18 @@ window.WIKI["eldoria"] = {
       [
        "Taille",
        "×3,5"
+      ],
+      [
+       "Compétences",
+       "Souffle, poursuite"
       ]
      ],
-     "texte": "Compétences : souffle et poursuite.",
      "secret": false
     },
     {
      "nom": "Roi-liche",
      "img": "wiki/img/eldoria/raid_3.jpg",
-     "badge": "Boss de raid",
+     "groupe": "Les cinq boss",
      "chiffres": [
       [
        "Raids",
@@ -6215,15 +9705,18 @@ window.WIKI["eldoria"] = {
       [
        "Taille",
        "×3,2"
+      ],
+      [
+       "Compétences",
+       "Invocation, onde"
       ]
      ],
-     "texte": "Compétences : levée des morts et jugement.",
      "secret": false
     },
     {
      "nom": "Dragon des âmes",
      "img": "wiki/img/eldoria/raid_4.jpg",
-     "badge": "Boss de raid",
+     "groupe": "Les cinq boss",
      "chiffres": [
       [
        "Raids",
@@ -6232,15 +9725,18 @@ window.WIKI["eldoria"] = {
       [
        "Taille",
        "×3,5"
+      ],
+      [
+       "Compétences",
+       "Souffle, sanctuaire"
       ]
      ],
-     "texte": "Compétences : souffle et sanctuaire.",
      "secret": false
     },
     {
      "nom": "Titan de cristal",
      "img": "wiki/img/eldoria/raid_5.jpg",
-     "badge": "Boss de raid",
+     "groupe": "Les cinq boss",
      "chiffres": [
       [
        "Raids",
@@ -6249,19 +9745,30 @@ window.WIKI["eldoria"] = {
       [
        "Taille",
        "×4"
+      ],
+      [
+       "Compétences",
+       "Pluie, sanctuaire"
       ]
      ],
-     "texte": "Compétences : éclats et sanctuaire.",
      "secret": false
     },
     {
      "nom": "Pluie",
      "img": "wiki/img/eldoria/ic_comppluiefleches_ff331a.png",
-     "badge": "Compétence",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
        "Disques",
        "5"
+      ],
+      [
+       "Dégâts",
+       "×0,9"
+      ],
+      [
+       "Délai",
+       "1,4 à 2 s"
       ],
       [
        "Toutes les",
@@ -6274,11 +9781,19 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Onde",
      "img": "wiki/img/eldoria/ic_compondechoc_ff331a.png",
-     "badge": "Compétence",
+     "groupe": "Compétences de boss",
      "chiffres": [
+      [
+       "Rayon",
+       "9,5 m"
+      ],
       [
        "Dégâts",
        "×1,6"
+      ],
+      [
+       "Délai",
+       "2 s"
       ],
       [
        "Toutes les",
@@ -6291,28 +9806,44 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Poursuite",
      "img": "wiki/img/eldoria/ic_vitesse_ff331a.png",
-     "badge": "Compétence",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
        "Disques",
        "5"
       ],
       [
+       "Dégâts",
+       "×0,8"
+      ],
+      [
+       "Délai",
+       "1 s"
+      ],
+      [
        "Toutes les",
        "8 s"
       ]
      ],
-     "texte": "Les disques se posent un à un sous tes pas.",
+     "texte": "Ils se posent un à un sous tes pas : ne t'arrête pas.",
      "secret": false
     },
     {
      "nom": "Souffle",
      "img": "wiki/img/eldoria/ic_complameenergie_ff331a.png",
-     "badge": "Compétence",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
        "Disques",
        "7"
+      ],
+      [
+       "Dégâts",
+       "×1"
+      ],
+      [
+       "Délai",
+       "0,9 à 1,6 s"
       ],
       [
        "Toutes les",
@@ -6325,7 +9856,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Invocation",
      "img": "wiki/img/eldoria/ic_monstre_ff331a.png",
-     "badge": "Compétence",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
        "Renforts",
@@ -6342,11 +9873,15 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Sanctuaire",
      "img": "wiki/img/eldoria/ic_invulnerable_ffb85c.png",
-     "badge": "Compétence",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
        "Dégâts dehors",
        "×1,8"
+      ],
+      [
+       "Délai",
+       "3,4 s"
       ],
       [
        "Toutes les",
@@ -6357,150 +9892,112 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Sous la moitié de sa vie",
+     "nom": "Plus vite",
      "img": "wiki/img/eldoria/ic_bonusdegats_ff331a.png",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
-       "Rythme",
+       "Sous la moitié de sa vie",
        "+35 %"
+      ],
+      [
+       "Par raid",
+       "+0,4 %"
       ]
      ],
-     "texte": "Toutes les compétences du boss s'enchaînent plus vite.",
+     "texte": "Les compétences s'enchaînent de plus en plus.",
      "secret": false
     },
     {
      "nom": "Troisième compétence",
      "img": "wiki/img/eldoria/ic_cadenas_bf73ff.png",
      "badge": "Cercle 5",
+     "groupe": "Compétences de boss",
      "chiffres": [
       [
        "À partir du",
        "raid 21"
       ]
      ],
-     "texte": "Dès le cercle 5, chaque boss gagne une troisième compétence.",
      "secret": true
     },
     {
-     "nom": "Âmes gagnées",
+     "nom": "Âmes",
      "img": "wiki/img/eldoria/ic_ame_bf73ff.png",
-     "badge": "Récompense",
+     "groupe": "Récompenses",
      "chiffres": [
       [
-       "Raids 1 à 4",
+       "Raid 1",
        "1"
       ],
       [
-       "Raids 5 à 14",
-       "2"
+       "Raid 50",
+       "6"
       ],
       [
-       "Raids 95 à 100",
+       "Raid 100",
        "11"
       ]
      ],
-     "texte": "Une âme de plus tous les dix raids.",
+     "texte": "Elles servent à retirer les lignes secondaires d'un objet.",
      "secret": false
     },
     {
-     "nom": "Butin de raid",
+     "nom": "Objets",
      "img": "wiki/img/eldoria/ic_coffre_ffb85c.png",
-     "badge": "Récompense",
+     "groupe": "Récompenses",
      "chiffres": [
       [
        "Objets",
-       "2"
-      ],
-      [
-       "Rareté",
-       "Rare au moins"
+       "3"
       ],
       [
        "Niveau",
        "+3"
+      ],
+      [
+       "Suprême, raid 1",
+       "1 %"
+      ],
+      [
+       "Suprême, raid 100",
+       "5,1 %"
       ]
      ],
-     "texte": "Suprême : 0,33 % au raid 1, 1,7 % au raid 100.",
      "secret": false
     },
     {
-     "nom": "Supremium de raid",
+     "nom": "Matières",
+     "img": "wiki/img/eldoria/ic_matessence_ff40bf.png",
+     "groupe": "Récompenses",
+     "chiffres": [
+      [
+       "Essences",
+       "20 + raid ÷ 2"
+      ],
+      [
+       "Chaque autre sorte",
+       "2 + raid ÷ 10"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Supremium",
      "img": "wiki/img/eldoria/ic_supremium_ffb85c.png",
-     "badge": "Récompense",
+     "groupe": "Récompenses",
      "chiffres": [
       [
        "Raid 1",
-       "≈ 16 100"
+       "17 412"
       ],
       [
        "Raid 50",
-       "≈ 33 200"
+       "446 162"
       ],
       [
        "Raid 100",
-       "≈ 36 200"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Force d'un raid",
-     "img": "wiki/img/eldoria/ic_raid_40d9ff.png",
-     "chiffres": [
-      [
-       "Raid 1",
-       "étage 100"
-      ],
-      [
-       "Raid 100",
-       "étage 10 000"
-      ]
-     ],
-     "texte": "Chaque boss a la force d'un titan. Un raid vaincu se rejoue pour les mêmes gains.",
-     "secret": false
-    },
-    {
-     "nom": "Rythme des compétences",
-     "img": "wiki/img/eldoria/ic_sablier_ff331a.png",
-     "chiffres": [
-      [
-       "Par raid",
-       "+0,4 %"
-      ],
-      [
-       "Au raid 100",
-       "+40 %"
-      ]
-     ],
-     "texte": "Plus le raid est haut, plus les compétences du boss reviennent vite.",
-     "secret": false
-    },
-    {
-     "nom": "Toujours au contact",
-     "img": "wiki/img/eldoria/ic_monstre_bf73ff.png",
-     "chiffres": [],
-     "texte": "Un boss de raid vient toujours au corps à corps : ses attaques à distance sont ses zones au sol. Trop gros pour surgir dans ton dos.",
-     "secret": false
-    },
-    {
-     "nom": "Retour par le portail",
-     "img": "wiki/img/eldoria/ic_portail_bf73ff.png",
-     "chiffres": [],
-     "texte": "Raid vaincu : les âmes et le butin tombent, puis on repart par le portail.",
-     "secret": false
-    },
-    {
-     "nom": "Éclats de raid",
-     "img": "wiki/img/eldoria/ic_eclats_40d9ff.png",
-     "badge": "Récompense",
-     "chiffres": [
-      [
-       "Raid 1",
-       "≈ 644"
-      ],
-      [
-       "Raid 100",
-       "≈ 1 449"
+       "883 663"
       ]
      ],
      "secret": false
@@ -6508,18 +10005,20 @@ window.WIKI["eldoria"] = {
    ],
    "tableaux": [
     {
-     "titre": "Les 100 raids (étage égal = 100 × raid ; Supremium = 25 × 350 × bonus ; éclats = 25 × 14 × bonus ; âmes = 1 + raid ÷ 10)",
+     "titre": "Les raids",
      "colonnes": [
       "Raid",
       "Boss",
       "Cercle",
       "Étage égal",
-      "Vie du boss",
-      "Dégâts",
+      "Vie",
+      "Coup simple",
       "Âmes",
+      "Essences",
+      "Autres matières",
       "Supremium",
       "Éclats",
-      "Niveau des objets"
+      "Objets"
      ],
      "lignes": [
       [
@@ -6527,336 +10026,275 @@ window.WIKI["eldoria"] = {
        "Colosse de racines",
        "1",
        "100",
-       "1,22 millions",
-       "2 724",
+       "711 762",
+       "1 845",
        "1",
-       "≈ 16 070",
-       "≈ 643",
-       "13"
+       "20",
+       "2",
+       "17 412",
+       "696",
+       "niveau 13"
       ],
       [
        "2",
        "Hydre de pierre",
        "1",
        "200",
-       "2,64 millions",
-       "5 678",
+       "1,52 millions",
+       "3 634",
        "1",
-       "≈ 19 103",
-       "≈ 764",
-       "18"
+       "21",
+       "2",
+       "26 163",
+       "1 046",
+       "niveau 18"
       ],
       [
        "3",
        "Roi-liche",
        "1",
        "300",
-       "4,3 millions",
-       "9 251",
+       "2,54 millions",
+       "5 745",
        "1",
-       "≈ 20 876",
-       "≈ 835",
-       "21"
+       "21",
+       "2",
+       "34 912",
+       "1 396",
+       "niveau 21"
       ],
       [
        "4",
        "Dragon des âmes",
        "1",
        "400",
-       "6,25 millions",
-       "13 445",
+       "3,78 millions",
+       "8 183",
        "1",
-       "≈ 22 135",
-       "≈ 885",
-       "23"
+       "22",
+       "2",
+       "43 662",
+       "1 746",
+       "niveau 23"
       ],
       [
        "5",
        "Titan de cristal",
        "1",
        "500",
-       "8,49 millions",
-       "18 264",
+       "5,09 millions",
+       "10 953",
        "2",
-       "≈ 23 111",
-       "≈ 924",
-       "26"
+       "22",
+       "2",
+       "52 412",
+       "2 096",
+       "niveau 26"
       ],
       [
        "10",
        "Titan de cristal",
        "2",
        "1 000",
-       "24,2 millions",
-       "52 073",
+       "13,9 millions",
+       "29 983",
        "2",
-       "≈ 26 144",
-       "≈ 1 046",
-       "35"
+       "25",
+       "3",
+       "96 162",
+       "3 846",
+       "niveau 35"
       ],
       [
        "15",
        "Titan de cristal",
        "3",
        "1 500",
-       "40,3 millions",
-       "86 705",
+       "27,1 millions",
+       "58 342",
        "3",
-       "≈ 27 918",
-       "≈ 1 117",
-       "42"
+       "27",
+       "3",
+       "139 912",
+       "5 596",
+       "niveau 42"
       ],
       [
        "20",
        "Titan de cristal",
        "4",
        "2 000",
-       "59,8 millions",
-       "128 730",
+       "45,1 millions",
+       "97 157",
        "3",
-       "≈ 29 176",
-       "≈ 1 167",
-       "48"
+       "30",
+       "4",
+       "183 663",
+       "7 347",
+       "niveau 48"
       ],
       [
        "21",
        "Colosse de racines",
        "5",
        "2 100",
-       "64,2 millions",
-       "138 063",
+       "49,4 millions",
+       "106 284",
        "3",
-       "≈ 29 390",
-       "≈ 1 176",
-       "49"
+       "30",
+       "4",
+       "192 413",
+       "7 697",
+       "niveau 49"
       ],
       [
        "25",
        "Titan de cristal",
        "5",
        "2 500",
-       "83 millions",
-       "178 620",
+       "68,6 millions",
+       "147 691",
        "4",
-       "≈ 30 153",
-       "≈ 1 206",
-       "53"
+       "32",
+       "4",
+       "227 413",
+       "9 096",
+       "niveau 53"
       ],
       [
        "30",
        "Titan de cristal",
        "6",
        "3 000",
-       "110,1 millions",
-       "236 882",
+       "98,2 millions",
+       "211 308",
        "4",
-       "≈ 30 950",
-       "≈ 1 238",
-       "58"
+       "35",
+       "5",
+       "271 162",
+       "10 846",
+       "niveau 58"
       ],
       [
        "40",
        "Titan de cristal",
        "8",
        "4 000",
-       "176,9 millions",
-       "380 733",
+       "178,3 millions",
+       "383 696",
        "5",
-       "≈ 32 209",
-       "≈ 1 288",
-       "67"
+       "40",
+       "6",
+       "358 662",
+       "14 346",
+       "niveau 67"
       ],
       [
        "50",
        "Titan de cristal",
        "10",
        "5 000",
-       "262,5 millions",
-       "565 017",
+       "264,6 millions",
+       "569 414",
        "6",
-       "≈ 33 185",
-       "≈ 1 327",
-       "74"
+       "45",
+       "7",
+       "446 162",
+       "17 846",
+       "niveau 74"
       ],
       [
        "60",
        "Titan de cristal",
        "12",
        "6 000",
-       "369,4 millions",
-       "794 942",
+       "372,3 millions",
+       "801 128",
        "7",
-       "≈ 33 983",
-       "≈ 1 359",
-       "81"
+       "50",
+       "8",
+       "533 662",
+       "21 346",
+       "niveau 81"
       ],
       [
        "70",
        "Titan de cristal",
        "14",
        "7 000",
-       "500,1 millions",
+       "503,9 millions",
        "1,08 millions",
        "8",
-       "≈ 34 657",
-       "≈ 1 386",
-       "87"
+       "55",
+       "9",
+       "621 162",
+       "24 846",
+       "niveau 87"
       ],
       [
        "80",
        "Titan de cristal",
        "16",
        "8 000",
-       "657,4 millions",
-       "1,41 millions",
+       "662,5 millions",
+       "1,43 millions",
        "9",
-       "≈ 35 241",
-       "≈ 1 410",
-       "93"
+       "60",
+       "10",
+       "708 662",
+       "28 346",
+       "niveau 93"
       ],
       [
        "90",
        "Titan de cristal",
        "18",
        "9 000",
-       "844,5 millions",
-       "1,82 millions",
+       "851,1 millions",
+       "1,83 millions",
        "10",
-       "≈ 35 757",
-       "≈ 1 430",
-       "98"
+       "65",
+       "11",
+       "796 162",
+       "31 846",
+       "niveau 98"
       ],
       [
        "95",
        "Titan de cristal",
        "19",
        "9 500",
-       "950,3 millions",
-       "2,05 millions",
+       "957,7 millions",
+       "2,06 millions",
        "11",
-       "≈ 35 993",
-       "≈ 1 440",
-       "100"
+       "67",
+       "11",
+       "839 912",
+       "33 596",
+       "niveau 100"
       ],
       [
        "100",
        "Titan de cristal",
        "20",
        "10 000",
-       "1,06 milliards",
-       "2,29 millions",
+       "1,07 milliards",
+       "2,31 millions",
        "11",
-       "≈ 36 218",
-       "≈ 1 449",
-       "100"
+       "70",
+       "12",
+       "883 663",
+       "35 346",
+       "niveau 100"
       ]
      ]
     },
     {
-     "titre": "Les cinq boss de raid",
-     "colonnes": [
-      "Boss",
-      "Raids",
-      "Taille",
-      "Compétence 1",
-      "Compétence 2"
-     ],
-     "lignes": [
-      [
-       "Colosse de racines",
-       "1, 6, 11… 96",
-       "×4",
-       "Pluie (racines jaillissantes)",
-       "Onde"
-      ],
-      [
-       "Hydre de pierre",
-       "2, 7, 12… 97",
-       "×3,5",
-       "Souffle",
-       "Poursuite"
-      ],
-      [
-       "Roi-liche",
-       "3, 8, 13… 98",
-       "×3,2",
-       "Invocation (levée des morts)",
-       "Onde (jugement)"
-      ],
-      [
-       "Dragon des âmes",
-       "4, 9, 14… 99",
-       "×3,5",
-       "Souffle",
-       "Sanctuaire"
-      ],
-      [
-       "Titan de cristal",
-       "5, 10, 15… 100",
-       "×4",
-       "Pluie (éclats)",
-       "Sanctuaire"
-      ]
-     ]
-    },
-    {
-     "titre": "Compétences des boss de raid et du Bot Suprême",
-     "colonnes": [
-      "Compétence",
-      "Ce qui se passe",
-      "Dégâts",
-      "Délai avant le coup",
-      "Revient toutes les"
-     ],
-     "lignes": [
-      [
-       "Pluie",
-       "5 disques autour du héros",
-       "×0,9 chacun",
-       "1,4 à 2 s",
-       "6 s"
-      ],
-      [
-       "Onde",
-       "1 grand disque autour du boss (9,5 m)",
-       "×1,6",
-       "2 s",
-       "9 s"
-      ],
-      [
-       "Poursuite",
-       "5 disques posés un à un sous les pas",
-       "×0,8 chacun",
-       "1 s",
-       "8 s"
-      ],
-      [
-       "Souffle",
-       "7 disques en ligne du boss vers le héros",
-       "×1",
-       "0,9 à 1,6 s",
-       "7 s"
-      ],
-      [
-       "Invocation",
-       "un monstre de la tour en renfort (3 au plus)",
-       "—",
-       "—",
-       "18 s"
-      ],
-      [
-       "Sanctuaire",
-       "cercle d'or où il faut entrer",
-       "×1,8 dehors",
-       "3,4 s",
-       "14 s"
-      ]
-     ]
-    },
-    {
-     "titre": "Chances de rareté du butin de raid (Rare au moins)",
+     "titre": "Chances de rareté en raid",
      "colonnes": [
       "Raid",
+      "Commun",
+      "Inhabituel",
       "Rare",
       "Épique",
       "Légendaire",
@@ -6869,58 +10307,68 @@ window.WIKI["eldoria"] = {
      "lignes": [
       [
        "Raid 1",
-       "56 %",
-       "25 %",
-       "11 %",
-       "4,8 %",
-       "2,1 %",
-       "0,93 %",
-       "0,41 %",
-       "0,32 %"
-      ],
-      [
-       "Raid 10",
-       "51 %",
-       "25 %",
-       "12 %",
-       "6 %",
-       "3 %",
-       "1,5 %",
-       "0,72 %",
-       "0,7 %"
-      ],
-      [
-       "Raid 25",
-       "48 %",
-       "25 %",
-       "13 %",
-       "6,7 %",
-       "3,5 %",
-       "1,8 %",
-       "0,93 %",
+       "40 %",
+       "24 %",
+       "14 %",
+       "8,7 %",
+       "5,2 %",
+       "3,1 %",
+       "1,9 %",
+       "1,1 %",
+       "0,68 %",
        "1 %"
       ],
       [
-       "Raid 50",
-       "46 %",
-       "25 %",
-       "13 %",
-       "7,2 %",
-       "3,9 %",
-       "2,1 %",
+       "Raid 10",
+       "35 %",
+       "23 %",
+       "15 %",
+       "9,6 %",
+       "6,3 %",
+       "4,1 %",
+       "2,7 %",
+       "1,7 %",
        "1,1 %",
-       "1,3 %"
+       "2,1 %"
+      ],
+      [
+       "Raid 25",
+       "32 %",
+       "22 %",
+       "15 %",
+       "10 %",
+       "6,8 %",
+       "4,6 %",
+       "3,1 %",
+       "2,1 %",
+       "1,4 %",
+       "3 %"
+      ],
+      [
+       "Raid 50",
+       "30 %",
+       "21 %",
+       "15 %",
+       "10 %",
+       "7,2 %",
+       "5 %",
+       "3,5 %",
+       "2,4 %",
+       "1,7 %",
+       "3,9 %"
       ],
       [
        "Raid 100",
-       "44 %",
-       "25 %",
-       "14 %",
-       "7,7 %",
-       "4,3 %",
-       "2,4 %",
-       "1,3 %",
-       "1,7 %"
+       "28 %",
+       "20 %",
+       "15 %",
+       "10 %",
+       "7,5 %",
+       "5,4 %",
+       "3,9 %",
+       "2,8 %",
+       "2 %",
+       "5,1 %"
       ]
      ]
     }
@@ -6932,7 +10380,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Bot Suprême",
-     "img": "wiki/img/eldoria/bot_supreme.jpg",
+     "img": "wiki/img/eldoria/bot2_pose.jpg",
      "badge": "Évènement",
      "chiffres": [
       [
@@ -6944,27 +10392,23 @@ window.WIKI["eldoria"] = {
        "+1 000 étages"
       ],
       [
-       "Taille",
-       "×4,5"
-      ],
-      [
        "Énergie",
        "20"
       ]
      ],
-     "texte": "Un essai de durée : tenir le plus longtemps possible.",
+     "texte": "Tenir le plus longtemps possible : sa force ne cesse de monter.",
      "secret": false
     },
     {
-     "nom": "L'arène du Bot",
-     "img": "wiki/img/eldoria/cap_bot.jpg",
+     "nom": "De près",
+     "img": "wiki/img/eldoria/bot2_buste.jpg",
      "chiffres": [
       [
        "Plafond",
        "étage 1 000 000"
       ]
      ],
-     "texte": "Sa force ne cesse de monter pendant le combat.",
+     "texte": "Pas d'arme : ses poings suffisent. Il bondit comme un titan.",
      "secret": false
     },
     {
@@ -6972,7 +10416,7 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_botphase1_ff40bf.png",
      "badge": "0 à 30 s",
      "chiffres": [],
-     "texte": "Le Bot se bat à mains nues, au contact.",
+     "texte": "Au contact, à mains nues.",
      "secret": false
     },
     {
@@ -6998,7 +10442,7 @@ window.WIKI["eldoria"] = {
        "+30 %"
       ]
      ],
-     "texte": "La poursuite et l'onde s'ajoutent à la pluie.",
+     "texte": "La poursuite et l'onde s'ajoutent.",
      "secret": true
     },
     {
@@ -7007,19 +10451,15 @@ window.WIKI["eldoria"] = {
      "badge": "1er essai",
      "chiffres": [
       [
-       "Supremium",
+       "Étage 1",
        "102 500 à 205 000"
       ],
       [
-       "Objets",
-       "3"
-      ],
-      [
-       "Âme",
-       "1"
+       "Par étage de tour",
+       "+1 %"
       ]
      ],
-     "texte": "Versée même sans victoire. Chiffres pour l'étage 1 : ça monte avec ton étage dans la tour.",
+     "texte": "Versée même sans victoire.",
      "secret": false
     },
     {
@@ -7039,27 +10479,46 @@ window.WIKI["eldoria"] = {
        "100 %"
       ]
      ],
-     "texte": "La récompense grandit avec le temps tenu, jusqu'à 120 secondes.",
+     "texte": "La récompense grandit avec le temps tenu.",
      "secret": false
     },
     {
-     "nom": "Butin du Bot",
+     "nom": "Butin",
      "img": "wiki/img/eldoria/ic_coffre_ff40bf.png",
      "chiffres": [
       [
-       "Rareté",
-       "Épique au moins"
+       "Objets",
+       "5"
       ],
       [
        "Niveau",
        "+5"
       ],
       [
-       "Suprême",
-       "4,7 % par objet"
+       "Âmes",
+       "25"
+      ],
+      [
+       "Suprême, étage 1 000",
+       "12 %"
       ]
      ],
-     "texte": "Les meilleures récompenses du jeu.",
+     "texte": "Le butin le plus rare du jeu.",
+     "secret": false
+    },
+    {
+     "nom": "Matières",
+     "img": "wiki/img/eldoria/ic_matessence_ff40bf.png",
+     "chiffres": [
+      [
+       "Essences",
+       "200"
+      ],
+      [
+       "Chaque autre sorte",
+       "40"
+      ]
+     ],
      "secret": false
     },
     {
@@ -7071,7 +10530,7 @@ window.WIKI["eldoria"] = {
        "+10 %"
       ]
      ],
-     "texte": "Une fois par semaine, battre le Bot ajoute 10 % de la récompense pleine.",
+     "texte": "Une fois par semaine, le battre ajoute une part de la récompense pleine.",
      "secret": false
     },
     {
@@ -7088,97 +10547,67 @@ window.WIKI["eldoria"] = {
        "−30 % à +30 %"
       ]
      ],
-     "texte": "Si le meilleur joueur a tenu plus de 90 s, le Bot repart de plus haut ; sinon de plus bas.",
+     "texte": "Le meilleur temps de la semaine décide de sa force suivante.",
      "secret": false
     },
     {
      "nom": "Entraînement",
      "img": "wiki/img/eldoria/ic_rejouerrapide_d9e0eb.png",
-     "chiffres": [],
-     "texte": "Après le premier essai de la semaine, les suivants ne rapportent rien.",
-     "secret": false
-    },
-    {
-     "nom": "Sans arme",
-     "img": "wiki/img/eldoria/ic_evenement_ff40bf.png",
-     "chiffres": [],
-     "texte": "Le Bot Suprême n'a pas d'arme : ses poings suffisent. Il vient au contact et bondit comme un titan.",
-     "secret": false
-    },
-    {
-     "nom": "Durée d'un essai",
-     "img": "wiki/img/eldoria/ic_sablier_d9e0eb.png",
      "chiffres": [
       [
        "Au plus",
        "600 s"
-      ],
-      [
-       "Vie pour entrer",
-       "10 %"
       ]
      ],
-     "texte": "Les meilleurs temps et dégâts du joueur et du serveur sont gardés à chaque essai.",
-     "secret": false
-    },
-    {
-     "nom": "Sans joueurs la semaine passée",
-     "img": "wiki/img/eldoria/ic_evenement_d9e0eb.png",
-     "chiffres": [
-      [
-       "Rapprochement",
-       "30 % au plus"
-      ]
-     ],
-     "texte": "Si personne ne l'a affronté, sa force se rapproche de celle des joueurs actifs du serveur. Toujours entre l'étage 100 et 10 000.",
+     "texte": "Après le premier essai de la semaine, les suivants ne rapportent rien.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Force du Bot Suprême pendant le combat (étage 1 000 au départ, +1 000 toutes les 10 secondes)",
+     "titre": "Force du Bot pendant le combat",
      "colonnes": [
       "Temps",
       "Étage égal",
       "Phase",
-      "Dégâts du coup simple"
+      "Coup simple"
      ],
      "lignes": [
       [
        "0 s",
        "1 000",
        "1",
-       "52 073"
+       "29 983"
       ],
       [
        "10 s",
        "2 000",
        "1",
-       "128 730"
+       "97 157"
       ],
       [
        "20 s",
        "3 000",
        "1",
-       "236 882"
+       "211 308"
       ],
       [
        "30 s",
        "4 000",
        "2",
-       "380 733"
+       "383 696"
       ],
       [
        "40 s",
        "5 000",
        "2",
-       "565 017"
+       "569 414"
       ],
       [
        "50 s",
        "6 000",
        "2",
-       "794 942"
+       "801 128"
       ],
       [
        "60 s",
@@ -7190,42 +10619,43 @@ window.WIKI["eldoria"] = {
        "90 s",
        "10 000",
        "3",
-       "2,29 millions"
+       "2,31 millions"
       ],
       [
        "120 s",
        "13 000",
        "3",
-       "3,87 millions"
+       "3,9 millions"
       ],
       [
        "180 s",
        "19 000",
        "3",
-       "8,27 millions"
+       "8,34 millions"
       ],
       [
        "300 s",
        "31 000",
        "3",
-       "22 millions"
+       "22,2 millions"
       ],
       [
        "600 s",
        "61 000",
        "3",
-       "85,3 millions"
+       "85,9 millions"
       ]
      ]
     },
     {
-     "titre": "Récompense du premier essai de la semaine en Supremium (205 000 × bonus d'étage × part du temps)",
+     "titre": "Récompense du premier essai",
      "colonnes": [
-      "Ton étage dans la tour",
+      "Ton étage",
       "0 s",
       "60 s",
       "120 s et plus",
-      "Avec la victoire"
+      "Avec la victoire",
+      "Éclats, 120 s"
      ],
      "lignes": [
       [
@@ -7233,103 +10663,74 @@ window.WIKI["eldoria"] = {
        "102 500",
        "153 750",
        "205 000",
-       "225 500"
+       "225 500",
+       "8 000"
       ],
       [
        "10",
        "111 725",
        "167 587",
        "223 450",
-       "245 795"
+       "245 795",
+       "8 720"
       ],
       [
        "50",
        "152 725",
        "229 087",
        "305 450",
-       "335 995"
+       "335 995",
+       "11 920"
       ],
       [
        "100",
-       "188 248",
-       "282 373",
-       "376 497",
-       "414 147"
+       "203 975",
+       "305 962",
+       "407 950",
+       "448 745",
+       "15 920"
       ],
       [
        "500",
-       "270 732",
-       "406 098",
-       "541 464",
-       "595 611"
+       "613 975",
+       "920 962",
+       "1 227 950",
+       "1 350 745",
+       "47 920"
       ],
       [
        "1 000",
-       "306 256",
-       "459 384",
-       "612 512",
-       "673 763"
+       "1 126 475",
+       "1 689 712",
+       "2 252 950",
+       "2 478 245",
+       "87 920"
       ],
       [
        "5 000",
-       "388 739",
-       "583 109",
-       "777 479",
-       "855 227"
+       "5 226 475",
+       "7 839 712",
+       "10 452 950",
+       "11 498 245",
+       "407 920"
       ],
       [
        "10 000",
-       "424 263",
-       "636 395",
-       "848 527",
-       "933 380"
+       "10 351 475",
+       "15 527 212",
+       "20 702 950",
+       "22 773 245",
+       "807 920"
       ]
      ]
     },
     {
-     "titre": "Éclats du premier essai (8 000 × bonus d'étage × part du temps ; victoire : +800 × bonus)",
+     "titre": "Chances de rareté du Bot",
      "colonnes": [
       "Ton étage",
-      "0 s",
-      "120 s et plus",
-      "Bonus de victoire"
-     ],
-     "lignes": [
-      [
-       "1",
-       "4 000",
-       "8 000",
-       "800"
-      ],
-      [
-       "10",
-       "4 360",
-       "8 720",
-       "872"
-      ],
-      [
-       "100",
-       "7 346",
-       "14 693",
-       "1 469"
-      ],
-      [
-       "1 000",
-       "11 951",
-       "23 903",
-       "2 390"
-      ],
-      [
-       "10 000",
-       "16 557",
-       "33 113",
-       "3 311"
-      ]
-     ]
-    },
-    {
-     "titre": "Rareté des 3 objets du Bot",
-     "colonnes": [
+      "Commun",
+      "Inhabituel",
+      "Rare",
       "Épique",
       "Légendaire",
       "Mythique",
@@ -7340,13 +10741,56 @@ window.WIKI["eldoria"] = {
      ],
      "lignes": [
       [
-       "40 %",
-       "24 %",
-       "14,4 %",
-       "8,6 %",
+       "1",
+       "28 %",
+       "20 %",
+       "15 %",
+       "10 %",
+       "7,5 %",
+       "5,4 %",
+       "3,9 %",
+       "2,8 %",
+       "2 %",
+       "5,2 %"
+      ],
+      [
+       "100",
+       "26 %",
+       "19 %",
+       "14 %",
+       "11 %",
+       "7,8 %",
+       "5,8 %",
+       "4,3 %",
+       "3,2 %",
+       "2,4 %",
+       "6,7 %"
+      ],
+      [
+       "1 000",
+       "21 %",
+       "16 %",
+       "13 %",
+       "10 %",
+       "8,2 %",
+       "6,5 %",
+       "5,1 %",
+       "4,1 %",
+       "3,2 %",
+       "12 %"
+      ],
+      [
+       "10 000",
+       "20 %",
+       "16 %",
+       "13 %",
+       "10 %",
+       "8,2 %",
+       "6,6 %",
        "5,2 %",
-       "3,1 %",
-       "4,7 %"
+       "4,2 %",
+       "3,4 %",
+       "13 %"
       ]
      ]
     }
@@ -7358,7 +10802,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Une expédition",
-     "img": "wiki/img/eldoria/cap_exploration.jpg",
+     "img": "wiki/img/eldoria/cap2_cnx_zone_1.jpg",
      "chiffres": [
       [
        "Zones",
@@ -7373,7 +10817,7 @@ window.WIKI["eldoria"] = {
        "10 %"
       ]
      ],
-     "texte": "Une clairière à parcourir : récolte, stèles, gibier et campements.",
+     "texte": "Une clairière à parcourir. On repart par le portail, les matières restent.",
      "secret": false
     },
     {
@@ -7397,13 +10841,14 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Deux points de plus pour ta spécialité de récolte.",
+     "texte": "Deux points de plus pour ta spécialité.",
      "secret": false
     },
     {
      "nom": "Sylve d'Émeraude",
-     "img": "wiki/img/eldoria/zone_0.jpg",
+     "img": "wiki/img/eldoria/zone2_0.jpg",
      "badge": "Zone 1",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
@@ -7422,12 +10867,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Cimes de Gel",
-     "img": "wiki/img/eldoria/zone_1.jpg",
+     "img": "wiki/img/eldoria/zone2_1.jpg",
      "badge": "Zone 2",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 1 000"
+       "étage 101"
       ],
       [
        "Gibier",
@@ -7442,12 +10888,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Désert d'Ambre",
-     "img": "wiki/img/eldoria/zone_2.jpg",
+     "img": "wiki/img/eldoria/zone2_2.jpg",
      "badge": "Zone 3",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 2 000"
+       "étage 401"
       ],
       [
        "Gibier",
@@ -7462,12 +10909,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Marais de Fangecrose",
-     "img": "wiki/img/eldoria/zone_3.jpg",
+     "img": "wiki/img/eldoria/zone2_3.jpg",
      "badge": "Zone 4",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 3 000"
+       "étage 901"
       ],
       [
        "Gibier",
@@ -7482,12 +10930,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Toundra Sans-Fin",
-     "img": "wiki/img/eldoria/zone_4.jpg",
+     "img": "wiki/img/eldoria/zone2_4.jpg",
      "badge": "Zone 5",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 4 000"
+       "étage 1 601"
       ],
       [
        "Gibier",
@@ -7502,12 +10951,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Nécropole des Sables",
-     "img": "wiki/img/eldoria/zone_5.jpg",
+     "img": "wiki/img/eldoria/zone2_5.jpg",
      "badge": "Zone 6",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 5 000"
+       "étage 2 501"
       ],
       [
        "Gibier",
@@ -7522,12 +10972,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Pics Foudroyés",
-     "img": "wiki/img/eldoria/zone_6.jpg",
+     "img": "wiki/img/eldoria/zone2_6.jpg",
      "badge": "Zone 7",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 6 000"
+       "étage 3 601"
       ],
       [
        "Gibier",
@@ -7542,12 +10993,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Bois de Ronce-Noire",
-     "img": "wiki/img/eldoria/zone_7.jpg",
+     "img": "wiki/img/eldoria/zone2_7.jpg",
      "badge": "Zone 8",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 7 000"
+       "étage 4 901"
       ],
       [
        "Gibier",
@@ -7562,12 +11014,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Faille de Cendres",
-     "img": "wiki/img/eldoria/zone_8.jpg",
+     "img": "wiki/img/eldoria/zone2_8.jpg",
      "badge": "Zone 9",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 8 000"
+       "étage 6 401"
       ],
       [
        "Gibier",
@@ -7582,12 +11035,13 @@ window.WIKI["eldoria"] = {
     },
     {
      "nom": "Abysses Noyées",
-     "img": "wiki/img/eldoria/zone_9.jpg",
+     "img": "wiki/img/eldoria/zone2_9.jpg",
      "badge": "Zone 10",
+     "groupe": "Les dix zones",
      "chiffres": [
       [
        "Force",
-       "étage 9 000"
+       "étage 8 101"
       ],
       [
        "Gibier",
@@ -7601,51 +11055,182 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Bramesylve",
+     "img": "wiki/img/eldoria/zmonstre_0.jpg",
+     "badge": "Zone 1",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 5"
+      ]
+     ],
+     "texte": "Un homme-cerf couvert de feuilles.",
+     "secret": false
+    },
+    {
+     "nom": "Neigefauve",
+     "img": "wiki/img/eldoria/zmonstre_1.jpg",
+     "badge": "Zone 2",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 101"
+      ]
+     ],
+     "texte": "Un fauve de glace.",
+     "secret": false
+    },
+    {
+     "nom": "Dardesable",
+     "img": "wiki/img/eldoria/zmonstre_2.jpg",
+     "badge": "Zone 3",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 401"
+      ]
+     ],
+     "texte": "Un homme-scorpion.",
+     "secret": false
+    },
+    {
+     "nom": "Crapaudron",
+     "img": "wiki/img/eldoria/zmonstre_3.jpg",
+     "badge": "Zone 4",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 901"
+      ]
+     ],
+     "texte": "Un crapaud ventru.",
+     "secret": false
+    },
+    {
+     "nom": "Laineroc",
+     "img": "wiki/img/eldoria/zmonstre_4.jpg",
+     "badge": "Zone 5",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 1 601"
+      ]
+     ],
+     "texte": "Un colosse laineux.",
+     "secret": false
+    },
+    {
+     "nom": "Chacalombe",
+     "img": "wiki/img/eldoria/zmonstre_5.jpg",
+     "badge": "Zone 6",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 2 501"
+      ]
+     ],
+     "texte": "Un chacal embaumé.",
+     "secret": false
+    },
+    {
+     "nom": "Foudraile",
+     "img": "wiki/img/eldoria/zmonstre_6.jpg",
+     "badge": "Zone 7",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 3 601"
+      ]
+     ],
+     "texte": "Un rapace chargé de foudre.",
+     "secret": false
+    },
+    {
+     "nom": "Ronceux",
+     "img": "wiki/img/eldoria/zmonstre_7.jpg",
+     "badge": "Zone 8",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 4 901"
+      ]
+     ],
+     "texte": "Un corps de ronces.",
+     "secret": false
+    },
+    {
+     "nom": "Cendregueule",
+     "img": "wiki/img/eldoria/zmonstre_8.jpg",
+     "badge": "Zone 9",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 6 401"
+      ]
+     ],
+     "texte": "De la roche et de la braise.",
+     "secret": false
+    },
+    {
+     "nom": "Abyssard",
+     "img": "wiki/img/eldoria/zmonstre_9.jpg",
+     "badge": "Zone 10",
+     "groupe": "Les monstres des zones",
+     "chiffres": [
+      [
+       "Force",
+       "étage 8 101"
+      ]
+     ],
+     "texte": "Un poisson des profondeurs.",
+     "secret": false
+    },
+    {
      "nom": "Arbre",
      "img": "wiki/img/eldoria/rec_arbre.jpg",
      "badge": "Abattre",
+     "groupe": "Récolter",
      "chiffres": [
       [
        "Donne",
        "Bois"
-      ],
-      [
-       "Coups",
-       "3"
       ]
      ],
-     "texte": "Frappe quand le curseur passe dans la bonne zone.",
+     "texte": "3 coups : frappe quand le curseur passe dans la bonne zone.",
      "secret": false
     },
     {
      "nom": "Filon",
      "img": "wiki/img/eldoria/rec_filon.jpg",
      "badge": "Miner",
+     "groupe": "Récolter",
      "chiffres": [
       [
        "Donne",
        "Minerai"
-      ],
-      [
-       "Coups",
-       "3"
       ]
      ],
-     "texte": "Frappe quand le curseur passe dans la bonne zone.",
+     "texte": "3 coups : frappe quand le curseur passe dans la bonne zone.",
      "secret": false
     },
     {
      "nom": "Plante",
      "img": "wiki/img/eldoria/rec_plante.jpg",
      "badge": "Cueillir",
+     "groupe": "Récolter",
      "chiffres": [
       [
        "Donne",
        "Plante"
-      ],
-      [
-       "Coups",
-       "1"
       ]
      ],
      "texte": "Un seul geste, mais le curseur va plus vite.",
@@ -7655,22 +11240,20 @@ window.WIKI["eldoria"] = {
      "nom": "Trou d'eau",
      "img": "wiki/img/eldoria/rec_eau.jpg",
      "badge": "Pêcher",
+     "groupe": "Récolter",
      "chiffres": [
       [
        "Donne",
        "Poisson"
-      ],
-      [
-       "Parfait",
-       "moins de 0,45 s"
       ]
      ],
-     "texte": "Attends la touche, puis ferre vite.",
+     "texte": "Attends la touche (1,5 à 4 s), puis ferre : moins de 0,45 s, c'est parfait.",
      "secret": false
     },
     {
-     "nom": "Qualité de la récolte",
+     "nom": "Qualité",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
+     "groupe": "Récolter",
      "chiffres": [
       [
        "Récolté",
@@ -7683,15 +11266,27 @@ window.WIKI["eldoria"] = {
       [
        "Parfait",
        "×3"
+      ],
+      [
+       "Bon outil",
+       "×2"
       ]
      ],
-     "texte": "Un outil à la hauteur de la zone double la récolte et élargit la bonne zone.",
+     "texte": "L'outil élargit aussi la bonne zone : 30 % de la barre au lieu de 22 %.",
+     "secret": false
+    },
+    {
+     "nom": "Interrompue",
+     "img": "wiki/img/eldoria/ic_fermer_ff4c3d.png",
+     "groupe": "Récolter",
+     "chiffres": [],
+     "texte": "Esquiver, s'éloigner ou recevoir un coup annule la récolte. Impossible près d'un monstre éveillé.",
      "secret": false
     },
     {
      "nom": "Gibier",
      "img": "wiki/img/eldoria/ic_chasseur_f29e66.png",
-     "badge": "Chasser",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Donne",
@@ -7704,15 +11299,19 @@ window.WIKI["eldoria"] = {
       [
        "Moins de 12 s",
        "×2"
+      ],
+      [
+       "Fuit dès",
+       "13 m"
       ]
      ],
-     "texte": "Il détale au lieu de se battre : plus tu l'attrapes vite, plus tu gagnes.",
+     "texte": "Il détale : plus tu l'attrapes vite, plus tu gagnes.",
      "secret": false
     },
     {
      "nom": "Sanglier",
      "img": "wiki/img/eldoria/gibier_sanglier.jpg",
-     "badge": "Gibier",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Zones",
@@ -7724,7 +11323,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Loup",
      "img": "wiki/img/eldoria/gibier_loup.jpg",
-     "badge": "Gibier",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Zones",
@@ -7736,7 +11335,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Rapace",
      "img": "wiki/img/eldoria/gibier_rapace.jpg",
-     "badge": "Gibier",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Zones",
@@ -7748,7 +11347,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Serpent",
      "img": "wiki/img/eldoria/gibier_serpent.jpg",
-     "badge": "Gibier",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Zones",
@@ -7760,7 +11359,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Araignée",
      "img": "wiki/img/eldoria/gibier_araignee.jpg",
-     "badge": "Gibier",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Zones",
@@ -7772,7 +11371,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Lutin",
      "img": "wiki/img/eldoria/gibier_lutin.jpg",
-     "badge": "Gibier",
+     "groupe": "Chasser",
      "chiffres": [
       [
        "Zones",
@@ -7784,60 +11383,58 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Campement",
      "img": "wiki/img/eldoria/ic_monstre_ff4c3d.png",
+     "groupe": "Rencontres",
      "chiffres": [
       [
-       "Par expédition",
-       "3"
+       "Monstre",
+       "1 essence, 1 cuir"
       ],
       [
-       "Essence",
-       "1"
-      ],
-      [
-       "Cuir",
-       "1"
+       "Élite",
+       "4 essences, 2 cuirs"
       ]
      ],
-     "texte": "Un monstre de la zone y dort : l'approcher le réveille. Un élite donne 4 essences et 2 cuirs.",
+     "texte": "Un monstre y dort : l'approcher le réveille.",
      "secret": false
     },
     {
      "nom": "Stèle",
      "img": "wiki/img/eldoria/obj_stele.jpg",
-     "badge": "Rencontre",
+     "groupe": "Rencontres",
      "chiffres": [
       [
        "Par expédition",
        "3"
       ]
      ],
-     "texte": "Examine-la : la rencontre peut être bonne… ou mauvaise.",
+     "texte": "Examine-la : bonne ou mauvaise surprise.",
      "secret": false
     },
     {
      "nom": "Coffre oublié",
      "img": "wiki/img/eldoria/obj_coffre.jpg",
      "badge": "30 %",
+     "groupe": "Rencontres",
      "chiffres": [
       [
        "Lots de matières",
-       "3"
+       "3 de 2 à 4"
       ],
       [
        "Essences",
        "1 à 2"
       ]
      ],
-     "texte": "Le coffre apparaît au pied de la stèle.",
      "secret": true
     },
     {
      "nom": "Bénédiction",
      "img": "wiki/img/eldoria/ic_bonusdegats_ffb85c.png",
      "badge": "15 %",
+     "groupe": "Rencontres",
      "chiffres": [
       [
-       "Récolte",
+       "Récolte et butin",
        "×2"
       ],
       [
@@ -7851,6 +11448,7 @@ window.WIKI["eldoria"] = {
      "nom": "Source claire",
      "img": "wiki/img/eldoria/ic_soin_33eb9e.png",
      "badge": "15 %",
+     "groupe": "Rencontres",
      "chiffres": [
       [
        "Vie rendue",
@@ -7863,6 +11461,7 @@ window.WIKI["eldoria"] = {
      "nom": "Embuscade",
      "img": "wiki/img/eldoria/ic_monstre_ff4c3d.png",
      "badge": "20 %",
+     "groupe": "Rencontres",
      "chiffres": [
       [
        "Monstres",
@@ -7872,9 +11471,10 @@ window.WIKI["eldoria"] = {
      "secret": true
     },
     {
-     "nom": "Le gardien de la stèle",
+     "nom": "Gardien de la stèle",
      "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
      "badge": "12 %",
+     "groupe": "Rencontres",
      "chiffres": [
       [
        "Élite",
@@ -7887,6 +11487,7 @@ window.WIKI["eldoria"] = {
      "nom": "Piège",
      "img": "wiki/img/eldoria/ic_brulure_ff4c3d.png",
      "badge": "8 %",
+     "groupe": "Rencontres",
      "chiffres": [
       [
        "Vie perdue",
@@ -7898,7 +11499,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Bois",
      "img": "wiki/img/eldoria/ic_matbois_cc8c4c.png",
-     "badge": "Matière",
+     "groupe": "Les matières",
      "chiffres": [
       [
        "Paliers",
@@ -7915,7 +11516,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Minerai",
      "img": "wiki/img/eldoria/ic_matminerai_b2c7e6.png",
-     "badge": "Matière",
+     "groupe": "Les matières",
      "chiffres": [
       [
        "Paliers",
@@ -7932,7 +11533,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Plante",
      "img": "wiki/img/eldoria/ic_matplante_59eb80.png",
-     "badge": "Matière",
+     "groupe": "Les matières",
      "chiffres": [
       [
        "Paliers",
@@ -7949,7 +11550,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Poisson",
      "img": "wiki/img/eldoria/ic_matpoisson_4cbfff.png",
-     "badge": "Matière",
+     "groupe": "Les matières",
      "chiffres": [
       [
        "Paliers",
@@ -7966,7 +11567,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Cuir",
      "img": "wiki/img/eldoria/ic_matcuir_f29e66.png",
-     "badge": "Matière",
+     "groupe": "Les matières",
      "chiffres": [
       [
        "Paliers",
@@ -7974,7 +11575,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Vient de",
-       "Gibier et monstres"
+       "Gibier, monstres"
       ]
      ],
      "texte": "Un palier par zone : « Cuir de la Sylve », « Cuir des Cimes »…",
@@ -7983,7 +11584,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Essence",
      "img": "wiki/img/eldoria/ic_matessence_ff40bf.png",
-     "badge": "Matière",
+     "groupe": "Les matières",
      "chiffres": [
       [
        "Paliers",
@@ -7991,81 +11592,10 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Vient de",
-       "Monstres et coffres"
+       "Combats, coffres"
       ]
      ],
      "texte": "Un palier par zone : « Essence de la Sylve », « Essence des Cimes »…",
-     "secret": false
-    },
-    {
-     "nom": "Viser juste",
-     "img": "wiki/img/eldoria/ic_critique_ffb85c.png",
-     "badge": "Récolte",
-     "chiffres": [
-      [
-       "Bonne zone",
-       "22 % de la barre"
-      ],
-      [
-       "Avec l'outil",
-       "30 %"
-      ]
-     ],
-     "texte": "Arbre et filon : 3 coups réussis = parfait, 2 = bien. Plante : un seul coup, parfait au cœur de la zone.",
-     "secret": false
-    },
-    {
-     "nom": "Pêche",
-     "img": "wiki/img/eldoria/ic_outilcanne_4cbfff.png",
-     "badge": "Récolte",
-     "chiffres": [
-      [
-       "La touche arrive en",
-       "1,5 à 4 s"
-      ],
-      [
-       "Bien",
-       "moins de 0,9 s"
-      ]
-     ],
-     "texte": "Ferrer avant la touche ou après 0,9 s ne donne que le minimum. Sans réaction en 2 s, le poisson est quand même pris.",
-     "secret": false
-    },
-    {
-     "nom": "Récolte interrompue",
-     "img": "wiki/img/eldoria/ic_fermer_ff4c3d.png",
-     "chiffres": [],
-     "texte": "Esquiver, s'éloigner ou recevoir un coup annule la récolte en cours. Impossible de récolter tant qu'un monstre éveillé menace.",
-     "secret": false
-    },
-    {
-     "nom": "Gibier rapide",
-     "img": "wiki/img/eldoria/ic_vitesse_f29e66.png",
-     "chiffres": [
-      [
-       "Vitesse zone 1",
-       "5,4 m/s"
-      ],
-      [
-       "Par zone",
-       "+0,15 m/s"
-      ]
-     ],
-     "texte": "Il fuit dès qu'on s'approche à 13 m et s'arrête au-delà de 24 m.",
-     "secret": false
-    },
-    {
-     "nom": "Monstres des zones",
-     "img": "wiki/img/eldoria/ic_monstre_ff4c3d.png",
-     "chiffres": [],
-     "texte": "Campements, embuscades et gardiens ont la force de la zone : l'étage 5 dans la Sylve, puis 1 000 étages de plus par zone.",
-     "secret": false
-    },
-    {
-     "nom": "Retour au hub",
-     "img": "wiki/img/eldoria/ic_portail_33eb9e.png",
-     "chiffres": [],
-     "texte": "On repart par le portail derrière l'arrivée. Les matières trouvées restent dans le sac.",
      "secret": false
     }
    ],
@@ -8075,11 +11605,11 @@ window.WIKI["eldoria"] = {
      "colonnes": [
       "Zone",
       "Nom",
-      "Force des monstres",
+      "Force",
       "Gibier",
       "Matières",
       "Vitesse du curseur",
-      "Expérience de récolte (par qualité)"
+      "Expérience de récolte"
      ],
      "lignes": [
       [
@@ -8089,138 +11619,98 @@ window.WIKI["eldoria"] = {
        "Sanglier",
        "de la Sylve",
        "×1,05",
-       "12"
+       "12 × qualité"
       ],
       [
        "2",
        "Cimes de Gel",
-       "étage 1 000",
+       "étage 101",
        "Loup",
        "des Cimes",
        "×1,12",
-       "24"
+       "24 × qualité"
       ],
       [
        "3",
        "Désert d'Ambre",
-       "étage 2 000",
+       "étage 401",
        "Rapace",
        "d'Ambre",
        "×1,19",
-       "36"
+       "36 × qualité"
       ],
       [
        "4",
        "Marais de Fangecrose",
-       "étage 3 000",
+       "étage 901",
        "Serpent",
        "de Fangecrose",
        "×1,26",
-       "48"
+       "48 × qualité"
       ],
       [
        "5",
        "Toundra Sans-Fin",
-       "étage 4 000",
+       "étage 1 601",
        "Araignée",
        "de la Toundra",
        "×1,33",
-       "60"
+       "60 × qualité"
       ],
       [
        "6",
        "Nécropole des Sables",
-       "étage 5 000",
+       "étage 2 501",
        "Lutin",
        "de la Nécropole",
        "×1,4",
-       "72"
+       "72 × qualité"
       ],
       [
        "7",
        "Pics Foudroyés",
-       "étage 6 000",
+       "étage 3 601",
        "Sanglier",
        "des Pics",
        "×1,47",
-       "84"
+       "84 × qualité"
       ],
       [
        "8",
        "Bois de Ronce-Noire",
-       "étage 7 000",
+       "étage 4 901",
        "Loup",
        "de Ronce-Noire",
        "×1,54",
-       "96"
+       "96 × qualité"
       ],
       [
        "9",
        "Faille de Cendres",
-       "étage 8 000",
+       "étage 6 401",
        "Rapace",
        "des Cendres",
        "×1,61",
-       "108"
+       "108 × qualité"
       ],
       [
        "10",
        "Abysses Noyées",
-       "étage 9 000",
+       "étage 8 101",
        "Serpent",
        "des Abysses",
        "×1,68",
-       "120"
+       "120 × qualité"
       ]
      ]
     },
     {
-     "titre": "Rencontres des stèles",
-     "colonnes": [
-      "Rencontre",
-      "Chance",
-      "Effet"
-     ],
-     "lignes": [
-      [
-       "Coffre oublié",
-       "30 %",
-       "3 lots de 2 à 4 matières de récolte et 1 à 2 essences"
-      ],
-      [
-       "Bénédiction",
-       "15 %",
-       "récolte et butin d'exploration doublés pendant 90 s"
-      ],
-      [
-       "Source claire",
-       "15 %",
-       "rend 15 % de la vie"
-      ],
-      [
-       "Embuscade",
-       "20 %",
-       "2 monstres de la zone surgissent"
-      ],
-      [
-       "Le gardien de la stèle",
-       "12 %",
-       "un élite apparaît"
-      ],
-      [
-       "Piège",
-       "8 %",
-       "fait perdre 12 % de la vie"
-      ]
-     ]
-    },
-    {
-     "titre": "Quantité récoltée par point",
+     "titre": "Quantité par point",
      "colonnes": [
       "Qualité",
-      "Sans outil à la hauteur",
+      "Sans le bon outil",
       "Avec l'outil",
-      "Outil + bénédiction"
+      "Outil et bénédiction"
      ],
      "lignes": [
       [
@@ -8242,29 +11732,6 @@ window.WIKI["eldoria"] = {
        "12"
       ]
      ]
-    },
-    {
-     "titre": "Butin des monstres en exploration",
-     "colonnes": [
-      "Vaincu",
-      "Essence",
-      "Cuir",
-      "Avec bénédiction"
-     ],
-     "lignes": [
-      [
-       "Monstre",
-       "1",
-       "1",
-       "×2"
-      ],
-      [
-       "Élite",
-       "4",
-       "2",
-       "×2"
-      ]
-     ]
     }
    ]
   },
@@ -8274,14 +11741,14 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Les métiers",
-     "img": "wiki/img/eldoria/cap_metiers.jpg",
+     "img": "wiki/img/eldoria/cap2_metiers.jpg",
      "chiffres": [
       [
        "Récolte",
        "5"
       ],
       [
-       "Transformation",
+       "Fabrication",
        "5"
       ],
       [
@@ -8289,7 +11756,7 @@ window.WIKI["eldoria"] = {
        "100"
       ]
      ],
-     "texte": "Tout le monde peut tout faire ; la spécialité fait progresser dix fois plus vite.",
+     "texte": "Tout le monde peut tout faire.",
      "secret": false
     },
     {
@@ -8301,15 +11768,15 @@ window.WIKI["eldoria"] = {
        "1"
       ],
       [
-       "De transformation",
+       "De fabrication",
        "1"
       ],
       [
-       "Hors spécialité",
-       "XP ÷ 10"
+       "Ailleurs",
+       "expérience ÷ 10"
       ]
      ],
-     "texte": "On peut en changer : le métier quitté retombe au niveau 1.",
+     "texte": "On peut changer : le métier quitté retombe au niveau 1.",
      "secret": false
     },
     {
@@ -8319,15 +11786,19 @@ window.WIKI["eldoria"] = {
       [
        "Pour monter",
        "30 × niveau²"
+      ],
+      [
+       "Rareté max",
+       "niveau ÷ 10"
       ]
      ],
-     "texte": "Il fixe le niveau et la rareté de ce qu'on sait fabriquer.",
+     "texte": "Il fixe ce qu'on sait fabriquer.",
      "secret": false
     },
     {
      "nom": "Bûcheron",
      "img": "wiki/img/eldoria/ic_bucheron_cc8c4c.png",
-     "badge": "Récolte",
+     "groupe": "Récolte",
      "chiffres": [
       [
        "Récolte",
@@ -8338,13 +11809,12 @@ window.WIKI["eldoria"] = {
        "Hache"
       ]
      ],
-     "texte": "Se pratique en exploration.",
      "secret": false
     },
     {
      "nom": "Mineur",
      "img": "wiki/img/eldoria/ic_mineur_b2c7e6.png",
-     "badge": "Récolte",
+     "groupe": "Récolte",
      "chiffres": [
       [
        "Récolte",
@@ -8355,13 +11825,12 @@ window.WIKI["eldoria"] = {
        "Pioche"
       ]
      ],
-     "texte": "Se pratique en exploration.",
      "secret": false
     },
     {
      "nom": "Herboriste",
      "img": "wiki/img/eldoria/ic_herboriste_59eb80.png",
-     "badge": "Récolte",
+     "groupe": "Récolte",
      "chiffres": [
       [
        "Récolte",
@@ -8372,13 +11841,12 @@ window.WIKI["eldoria"] = {
        "Serpe"
       ]
      ],
-     "texte": "Se pratique en exploration.",
      "secret": false
     },
     {
      "nom": "Pêcheur",
      "img": "wiki/img/eldoria/ic_pecheur_4cbfff.png",
-     "badge": "Récolte",
+     "groupe": "Récolte",
      "chiffres": [
       [
        "Récolte",
@@ -8389,13 +11857,12 @@ window.WIKI["eldoria"] = {
        "Canne à pêche"
       ]
      ],
-     "texte": "Se pratique en exploration.",
      "secret": false
     },
     {
      "nom": "Chasseur",
      "img": "wiki/img/eldoria/ic_chasseur_f29e66.png",
-     "badge": "Récolte",
+     "groupe": "Récolte",
      "chiffres": [
       [
        "Récolte",
@@ -8406,13 +11873,12 @@ window.WIKI["eldoria"] = {
        "Couteau de chasse"
       ]
      ],
-     "texte": "Se pratique en exploration.",
      "secret": false
     },
     {
      "nom": "Forgeron",
      "img": "wiki/img/eldoria/ic_forgeron_ff7326.png",
-     "badge": "Transformation",
+     "groupe": "Fabrication",
      "chiffres": [
       [
        "Recettes",
@@ -8425,7 +11891,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Tailleur",
      "img": "wiki/img/eldoria/ic_tailleur_bf73ff.png",
-     "badge": "Transformation",
+     "groupe": "Fabrication",
      "chiffres": [
       [
        "Recettes",
@@ -8438,7 +11904,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Alchimiste",
      "img": "wiki/img/eldoria/ic_alchimiste_59eb80.png",
-     "badge": "Transformation",
+     "groupe": "Fabrication",
      "chiffres": [
       [
        "Recettes",
@@ -8451,20 +11917,20 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Cuisinier",
      "img": "wiki/img/eldoria/ic_cuisinier_ffb85c.png",
-     "badge": "Transformation",
+     "groupe": "Fabrication",
      "chiffres": [
       [
        "Recettes",
-       "2"
+       "3"
       ]
      ],
-     "texte": "Ragoût et festin.",
+     "texte": "Ragoût, festin et pain.",
      "secret": false
     },
     {
      "nom": "Graveur",
      "img": "wiki/img/eldoria/ic_graveur_40d9ff.png",
-     "badge": "Transformation",
+     "groupe": "Fabrication",
      "chiffres": [
       [
        "Recettes",
@@ -8477,7 +11943,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Hache",
      "img": "wiki/img/eldoria/ic_outilhache_cc8c4c.png",
-     "badge": "Outil",
+     "groupe": "Outils",
      "chiffres": [
       [
        "Paliers",
@@ -8496,13 +11962,13 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Chaque palier demande 10 niveaux de bûcheron. À la hauteur de la zone : récolte ×2.",
+     "texte": "10 niveaux de bûcheron par palier. Matières du palier d'avant.",
      "secret": false
     },
     {
      "nom": "Pioche",
      "img": "wiki/img/eldoria/ic_outilpioche_b2c7e6.png",
-     "badge": "Outil",
+     "groupe": "Outils",
      "chiffres": [
       [
        "Paliers",
@@ -8521,13 +11987,13 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Chaque palier demande 10 niveaux de mineur. À la hauteur de la zone : récolte ×2.",
+     "texte": "10 niveaux de mineur par palier. Matières du palier d'avant.",
      "secret": false
     },
     {
      "nom": "Serpe",
      "img": "wiki/img/eldoria/ic_outilserpe_59eb80.png",
-     "badge": "Outil",
+     "groupe": "Outils",
      "chiffres": [
       [
        "Paliers",
@@ -8546,13 +12012,13 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Chaque palier demande 10 niveaux de herboriste. À la hauteur de la zone : récolte ×2.",
+     "texte": "10 niveaux de herboriste par palier. Matières du palier d'avant.",
      "secret": false
     },
     {
      "nom": "Canne à pêche",
      "img": "wiki/img/eldoria/ic_outilcanne_4cbfff.png",
-     "badge": "Outil",
+     "groupe": "Outils",
      "chiffres": [
       [
        "Paliers",
@@ -8571,13 +12037,13 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Chaque palier demande 10 niveaux de pêcheur. À la hauteur de la zone : récolte ×2.",
+     "texte": "10 niveaux de pêcheur par palier. Matières du palier d'avant.",
      "secret": false
     },
     {
      "nom": "Couteau de chasse",
      "img": "wiki/img/eldoria/ic_outilcouteau_f29e66.png",
-     "badge": "Outil",
+     "groupe": "Outils",
      "chiffres": [
       [
        "Paliers",
@@ -8596,28 +12062,29 @@ window.WIKI["eldoria"] = {
        "3"
       ]
      ],
-     "texte": "Chaque palier demande 10 niveaux de chasseur. À la hauteur de la zone : récolte ×2.",
+     "texte": "10 niveaux de chasseur par palier. Matières du palier d'avant.",
      "secret": false
     },
     {
      "nom": "Outil bien au-dessus",
      "img": "wiki/img/eldoria/ic_flechehaut_ffb85c.png",
+     "groupe": "Outils",
      "chiffres": [
       [
        "Écart",
        "2 paliers"
       ]
      ],
-     "texte": "Avec un outil deux paliers au-dessus de la zone, un seul coup suffit.",
+     "texte": "Un seul coup suffit alors pour récolter.",
      "secret": true
     }
    ],
    "tableaux": [
     {
-     "titre": "Expérience de métier pour monter (30 × niveau²)",
+     "titre": "Expérience pour monter",
      "colonnes": [
       "Niveau",
-      "Pour monter"
+      "Expérience"
      ],
      "lignes": [
       [
@@ -8671,26 +12138,26 @@ window.WIKI["eldoria"] = {
      ]
     },
     {
-     "titre": "Expérience de métier gagnée (÷ 10 hors spécialité)",
+     "titre": "Expérience gagnée",
      "colonnes": [
       "Action",
-      "Expérience"
+      "Expérience (÷ 10 hors spécialité)"
      ],
      "lignes": [
       [
        "Récolter un point",
-       "12 × numéro de zone × qualité (1 à 3)"
+       "12 × zone × qualité (1 à 3)"
       ],
       [
-       "Fabriquer un objet d'équipement",
+       "Fabriquer un équipement",
        "20 × palier × (1 + cran de rareté)"
       ],
       [
        "Fabriquer un outil",
-       "60 × palier de l'outil"
+       "60 × palier"
       ],
       [
-       "Potion, élixir, ragoût, festin",
+       "Potion, élixir, ragoût, festin, pain",
        "10 × palier"
       ],
       [
@@ -8700,10 +12167,10 @@ window.WIKI["eldoria"] = {
      ]
     },
     {
-     "titre": "Paliers des outils (chaque palier : 8 minerais + 8 bois + 3 essences du palier précédent)",
+     "titre": "Paliers des outils",
      "colonnes": [
       "Palier",
-      "Niveau du métier de récolte",
+      "Niveau du métier",
       "Récolte ×2 jusqu'à",
       "Un seul coup jusqu'à"
      ],
@@ -8775,7 +12242,7 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "chiffres": [
       [
-       "Bonus",
+       "Puissance",
        "+15 %"
       ],
       [
@@ -8783,7 +12250,7 @@ window.WIKI["eldoria"] = {
        "1"
       ]
      ],
-     "texte": "Un objet fabriqué est meilleur que le même objet trouvé.",
+     "texte": "Meilleur que le même objet trouvé.",
      "secret": false
     },
     {
@@ -8792,44 +12259,20 @@ window.WIKI["eldoria"] = {
      "chiffres": [
       [
        "Niveau max",
-       "niveau du métier"
+       "celui du métier"
       ],
       [
        "Rareté max",
        "niveau ÷ 10"
       ]
      ],
-     "texte": "On choisit le niveau et la rareté de l'objet à fabriquer.",
-     "secret": false
-    },
-    {
-     "nom": "Essences par rareté",
-     "img": "wiki/img/eldoria/ic_matessence_ff40bf.png",
-     "chiffres": [
-      [
-       "Inhabituel",
-       "2"
-      ],
-      [
-       "Rare",
-       "6"
-      ],
-      [
-       "Légendaire",
-       "20"
-      ],
-      [
-       "Suprême",
-       "90"
-      ]
-     ],
-     "texte": "Rareté × rareté + rareté. Les matières sont celles du palier de l'objet.",
+     "texte": "On les choisit avant de fabriquer.",
      "secret": false
     },
     {
      "nom": "Casque",
      "img": "wiki/img/eldoria/ic_casque_ff7326.png",
-     "badge": "Forgeron",
+     "groupe": "Forgeron",
      "chiffres": [
       [
        "Minerai",
@@ -8840,13 +12283,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Plastron",
      "img": "wiki/img/eldoria/ic_plastron_ff7326.png",
-     "badge": "Forgeron",
+     "groupe": "Forgeron",
      "chiffres": [
       [
        "Minerai",
@@ -8857,13 +12300,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Arme principale",
      "img": "wiki/img/eldoria/ic_arme_ff7326.png",
-     "badge": "Forgeron",
+     "groupe": "Forgeron",
      "chiffres": [
       [
        "Minerai",
@@ -8874,13 +12317,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Arme secondaire",
      "img": "wiki/img/eldoria/ic_armesecondaire_ff7326.png",
-     "badge": "Forgeron",
+     "groupe": "Forgeron",
      "chiffres": [
       [
        "Minerai",
@@ -8891,13 +12334,34 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
+     "secret": false
+    },
+    {
+     "nom": "Les cinq outils",
+     "img": "wiki/img/eldoria/ic_outilpioche_ff7326.png",
+     "groupe": "Forgeron",
+     "chiffres": [
+      [
+       "Minerai",
+       "8"
+      ],
+      [
+       "Bois",
+       "8"
+      ],
+      [
+       "Essence",
+       "3"
+      ]
+     ],
+     "texte": "Hache, pioche, serpe, canne et couteau : neuf paliers.",
      "secret": false
     },
     {
      "nom": "Ceinture",
      "img": "wiki/img/eldoria/ic_ceinture_bf73ff.png",
-     "badge": "Tailleur",
+     "groupe": "Tailleur",
      "chiffres": [
       [
        "Cuir",
@@ -8908,13 +12372,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Jambières",
      "img": "wiki/img/eldoria/ic_jambieres_bf73ff.png",
-     "badge": "Tailleur",
+     "groupe": "Tailleur",
      "chiffres": [
       [
        "Cuir",
@@ -8925,13 +12389,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Chaussures",
      "img": "wiki/img/eldoria/ic_bottes_bf73ff.png",
-     "badge": "Tailleur",
+     "groupe": "Tailleur",
      "chiffres": [
       [
        "Cuir",
@@ -8942,13 +12406,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Ailes",
      "img": "wiki/img/eldoria/ic_ailes_bf73ff.png",
-     "badge": "Tailleur",
+     "groupe": "Tailleur",
      "chiffres": [
       [
        "Cuir",
@@ -8959,13 +12423,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Amulette",
      "img": "wiki/img/eldoria/ic_amulette_40d9ff.png",
-     "badge": "Graveur",
+     "groupe": "Graveur",
      "chiffres": [
       [
        "Minerai",
@@ -8976,13 +12440,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Anneau",
      "img": "wiki/img/eldoria/ic_anneau_40d9ff.png",
-     "badge": "Graveur",
+     "groupe": "Graveur",
      "chiffres": [
       [
        "Minerai",
@@ -8993,13 +12457,13 @@ window.WIKI["eldoria"] = {
        "2"
       ]
      ],
-     "texte": "En commun. Chaque cran de rareté : +2 et +1 matières, et des essences.",
+     "texte": "En commun. Par cran de rareté : +2 et +1, et des essences.",
      "secret": false
     },
     {
      "nom": "Rune",
      "img": "wiki/img/eldoria/ic_rune_40d9ff.png",
-     "badge": "Graveur",
+     "groupe": "Graveur",
      "chiffres": [
       [
        "Minerai",
@@ -9010,13 +12474,13 @@ window.WIKI["eldoria"] = {
        "4"
       ]
      ],
-     "texte": "Une rune pour renforcer l'équipement.",
+     "texte": "Renforce un objet porté.",
      "secret": false
     },
     {
      "nom": "Potion artisanale",
      "img": "wiki/img/eldoria/ic_potion_59eb80.png",
-     "badge": "Alchimiste",
+     "groupe": "Alchimiste",
      "chiffres": [
       [
        "Plante",
@@ -9028,16 +12492,16 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Vie rendue",
-       "20 à 47 %"
+       "20 % à 47 %"
       ]
      ],
-     "texte": "Se boit en combat. +3 % par palier de matières.",
+     "texte": "Se boit en combat, touche F : la meilleure d'abord.",
      "secret": false
     },
     {
      "nom": "Élixir de force",
      "img": "wiki/img/eldoria/ic_elixir_59eb80.png",
-     "badge": "Alchimiste",
+     "groupe": "Alchimiste",
      "chiffres": [
       [
        "Plante",
@@ -9049,7 +12513,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Attaque",
-       "+6 à +24 %"
+       "+6 % à +24 %"
       ],
       [
        "Durée",
@@ -9061,7 +12525,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Ragoût",
      "img": "wiki/img/eldoria/ic_ragout_ffb85c.png",
-     "badge": "Cuisinier",
+     "groupe": "Cuisinier",
      "chiffres": [
       [
        "Poisson",
@@ -9072,8 +12536,8 @@ window.WIKI["eldoria"] = {
        "2"
       ],
       [
-       "Vie max",
-       "+6 à +24 %"
+       "Vie",
+       "+6 % à +24 %"
       ],
       [
        "Durée",
@@ -9085,7 +12549,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Festin",
      "img": "wiki/img/eldoria/ic_festin_ffb85c.png",
-     "badge": "Cuisinier",
+     "groupe": "Cuisinier",
      "chiffres": [
       [
        "Poisson",
@@ -9101,66 +12565,60 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Expérience",
-       "+10 à +55 %"
+       "+10 % à +55 %"
       ]
      ],
      "texte": "Pendant 20 minutes.",
      "secret": false
     },
     {
-     "nom": "Outils de récolte",
-     "img": "wiki/img/eldoria/ic_outilpioche_ff7326.png",
-     "badge": "Forgeron",
+     "nom": "Pain",
+     "img": "wiki/img/eldoria/ic_pain_ffb85c.png",
+     "groupe": "Cuisinier",
      "chiffres": [
       [
-       "Minerai",
-       "8"
+       "Plante",
+       "4"
       ],
       [
        "Bois",
-       "8"
+       "1"
       ],
       [
-       "Essence",
-       "3"
+       "Pains",
+       "palier 1 : 1"
+      ],
+      [
+       "Énergie",
+       "+30"
       ]
      ],
-     "texte": "Hache, pioche, serpe, canne à pêche, couteau de chasse : cinq recettes, neuf paliers.",
+     "texte": "Un pain de plus par palier de matières.",
      "secret": false
     },
     {
-     "nom": "Bonus de 20 minutes",
+     "nom": "Bonus de nourriture",
      "img": "wiki/img/eldoria/ic_sablier_ffb85c.png",
+     "groupe": "Bonus",
      "chiffres": [
-      [
-       "Durée",
-       "20 min"
-      ],
       [
        "Sortes",
        "3"
       ]
      ],
-     "texte": "Élixir (attaque), ragoût (vie maximale) et festin (expérience) se cumulent entre eux. En reprendre un remplace le précédent de la même sorte.",
-     "secret": false
-    },
-    {
-     "nom": "Potion artisanale en combat",
-     "img": "wiki/img/eldoria/ic_potion_59eb80.png",
-     "chiffres": [],
-     "texte": "La touche de potion boit la meilleure potion artisanale de la réserve quand il n'y a plus de potion de butin.",
+     "texte": "Élixir, ragoût et festin se cumulent. En reprendre un remplace celui de la même sorte.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Coût d'un objet d'équipement selon la rareté (matières du palier de l'objet)",
+     "titre": "Coût d'un équipement selon la rareté",
      "colonnes": [
       "Rareté",
       "Matière principale",
       "Seconde matière",
       "Essences",
-      "Niveau de métier requis"
+      "Niveau de métier"
      ],
      "lignes": [
       [
@@ -9174,100 +12632,71 @@ window.WIKI["eldoria"] = {
        "Inhabituel",
        "6",
        "3",
-       "2",
+       "4",
        "10"
       ],
       [
        "Rare",
        "8",
        "4",
-       "6",
+       "14",
        "20"
       ],
       [
        "Épique",
        "10",
        "5",
-       "12",
+       "30",
        "30"
       ],
       [
        "Légendaire",
        "12",
        "6",
-       "20",
+       "52",
        "40"
       ],
       [
        "Mythique",
        "14",
        "7",
-       "30",
+       "80",
        "50"
       ],
       [
        "Antique",
        "16",
        "8",
-       "42",
+       "114",
        "60"
       ],
       [
        "Céleste",
        "18",
        "9",
-       "56",
+       "154",
        "70"
       ],
       [
        "Divin",
        "20",
        "10",
-       "72",
+       "200",
        "80"
       ],
       [
        "Suprême",
        "22",
        "11",
-       "90",
+       "252",
        "90"
       ]
      ]
     },
     {
-     "titre": "Matières par métier",
+     "titre": "Matières selon le niveau de l'objet",
      "colonnes": [
-      "Métier",
-      "Fabrique",
-      "Matière principale",
-      "Seconde matière"
-     ],
-     "lignes": [
-      [
-       "Forgeron",
-       "Casque, plastron, arme principale, arme secondaire",
-       "Minerai",
-       "Bois"
-      ],
-      [
-       "Tailleur",
-       "Ceinture, jambières, chaussures, ailes",
-       "Cuir",
-       "Plante"
-      ],
-      [
-       "Graveur",
-       "Amulette, anneau",
-       "Minerai",
-       "Poisson"
-      ]
-     ]
-    },
-    {
-     "titre": "Palier des matières selon le niveau de l'objet",
-     "colonnes": [
-      "Niveau de l'objet",
+      "Niveau",
       "Palier",
       "Matières"
      ],
@@ -9325,13 +12754,14 @@ window.WIKI["eldoria"] = {
      ]
     },
     {
-     "titre": "Consommables par palier",
+     "titre": "Nourriture et potions par palier",
      "colonnes": [
       "Palier",
-      "Potion artisanale (vie)",
-      "Élixir de force (attaque)",
-      "Ragoût (vie maximale)",
-      "Festin (expérience)"
+      "Potion",
+      "Élixir (attaque)",
+      "Ragoût (vie)",
+      "Festin (expérience)",
+      "Pains"
      ],
      "lignes": [
       [
@@ -9339,70 +12769,80 @@ window.WIKI["eldoria"] = {
        "20 %",
        "+6 %",
        "+6 %",
-       "+10 %"
+       "+10 %",
+       "1"
       ],
       [
        "2",
        "23 %",
        "+8 %",
        "+8 %",
-       "+15 %"
+       "+15 %",
+       "2"
       ],
       [
        "3",
        "26 %",
        "+10 %",
        "+10 %",
-       "+20 %"
+       "+20 %",
+       "3"
       ],
       [
        "4",
        "29 %",
        "+12 %",
        "+12 %",
-       "+25 %"
+       "+25 %",
+       "4"
       ],
       [
        "5",
        "32 %",
        "+14 %",
        "+14 %",
-       "+30 %"
+       "+30 %",
+       "5"
       ],
       [
        "6",
        "35 %",
        "+16 %",
        "+16 %",
-       "+35 %"
+       "+35 %",
+       "6"
       ],
       [
        "7",
        "38 %",
        "+18 %",
        "+18 %",
-       "+40 %"
+       "+40 %",
+       "7"
       ],
       [
        "8",
        "41 %",
        "+20 %",
        "+20 %",
-       "+45 %"
+       "+45 %",
+       "8"
       ],
       [
        "9",
        "44 %",
        "+22 %",
        "+22 %",
-       "+50 %"
+       "+50 %",
+       "9"
       ],
       [
        "10",
        "47 %",
        "+24 %",
        "+24 %",
-       "+55 %"
+       "+55 %",
+       "10"
       ]
      ]
     }
@@ -9414,7 +12854,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Le sac",
-     "img": "wiki/img/eldoria/cap_sac.jpg",
+     "img": "wiki/img/eldoria/ic_sac_ffb85c.png",
      "chiffres": [
       [
        "Emplacements",
@@ -9423,27 +12863,35 @@ window.WIKI["eldoria"] = {
       [
        "Places",
        "88"
+      ],
+      [
+       "Banque",
+       "90"
       ]
      ],
-     "texte": "Un objet trouvé est porté d'office si l'emplacement est vide.",
+     "texte": "Sac plein : le plus faible laisse sa place si le nouvel objet est meilleur.",
+     "secret": false
+    },
+    {
+     "nom": "Puissance d'un objet",
+     "img": "wiki/img/eldoria/ic_attaque_ffb85c.png",
+     "chiffres": [],
+     "texte": "Rareté × niveau × amélioration × rune.",
      "secret": false
     },
     {
      "nom": "Casque",
      "img": "wiki/img/eldoria/eq_0.jpg",
-     "badge": "Emplacement",
+     "badge": "Forgeron",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de la vie",
-       "18 %"
+       "Vie",
+       "18 % du total"
       ],
       [
        "Boss",
        "Karn"
-      ],
-      [
-       "Métier",
-       "Forgeron"
       ]
      ],
      "secret": false
@@ -9451,19 +12899,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Plastron",
      "img": "wiki/img/eldoria/eq_1.jpg",
-     "badge": "Emplacement",
+     "badge": "Forgeron",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de la vie",
-       "32 %"
+       "Vie",
+       "32 % du total"
       ],
       [
        "Boss",
        "Sylène"
-      ],
-      [
-       "Métier",
-       "Forgeron"
       ]
      ],
      "secret": false
@@ -9471,19 +12916,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Ceinture",
      "img": "wiki/img/eldoria/eq_2.jpg",
-     "badge": "Emplacement",
+     "badge": "Tailleur",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de la vie",
-       "13 %"
+       "Vie",
+       "13 % du total"
       ],
       [
        "Boss",
        "Orvax"
-      ],
-      [
-       "Métier",
-       "Tailleur"
       ]
      ],
      "secret": false
@@ -9491,19 +12933,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Jambières",
      "img": "wiki/img/eldoria/eq_3.jpg",
-     "badge": "Emplacement",
+     "badge": "Tailleur",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de la vie",
-       "18 %"
+       "Vie",
+       "18 % du total"
       ],
       [
        "Boss",
        "Vesper"
-      ],
-      [
-       "Métier",
-       "Tailleur"
       ]
      ],
      "secret": false
@@ -9511,23 +12950,20 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Chaussures",
      "img": "wiki/img/eldoria/eq_4.jpg",
-     "badge": "Emplacement",
+     "badge": "Tailleur",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de la vie",
-       "9 %"
+       "Vie",
+       "9 % du total"
       ],
       [
        "Vitesse",
-       "+2 à +20 %"
+       "+2 à +15 %"
       ],
       [
        "Boss",
        "Aurel"
-      ],
-      [
-       "Métier",
-       "Tailleur"
       ]
      ],
      "secret": false
@@ -9535,19 +12971,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Arme principale",
      "img": "wiki/img/eldoria/ic_arme_ffb85c.png",
-     "badge": "Emplacement",
+     "badge": "Forgeron",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de l'attaque",
-       "45 %"
+       "Attaque",
+       "45 % du total"
       ],
       [
        "Boss",
        "Morvane"
-      ],
-      [
-       "Métier",
-       "Forgeron"
       ]
      ],
      "secret": false
@@ -9555,19 +12988,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Arme secondaire",
      "img": "wiki/img/eldoria/ic_armesecondaire_ffb85c.png",
-     "badge": "Emplacement",
+     "badge": "Forgeron",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de l'attaque",
-       "18 %"
+       "Attaque",
+       "18 % du total"
       ],
       [
        "Boss",
        "Thanor"
-      ],
-      [
-       "Métier",
-       "Forgeron"
       ]
      ],
      "secret": false
@@ -9575,19 +13005,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Amulette",
      "img": "wiki/img/eldoria/eq_7.jpg",
-     "badge": "Emplacement",
+     "badge": "Graveur",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de l'attaque",
-       "14 %"
+       "Attaque",
+       "14 % du total"
       ],
       [
        "Boss",
        "Fenrak"
-      ],
-      [
-       "Métier",
-       "Graveur"
       ]
      ],
      "secret": false
@@ -9595,11 +13022,12 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Anneau",
      "img": "wiki/img/eldoria/ic_anneau_ffb85c.png",
-     "badge": "Emplacement",
+     "badge": "Graveur",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de l'attaque",
-       "13 %"
+       "Attaque",
+       "13 % du total"
       ],
       [
        "Critique",
@@ -9608,10 +13036,6 @@ window.WIKI["eldoria"] = {
       [
        "Boss",
        "Horéon"
-      ],
-      [
-       "Métier",
-       "Graveur"
       ]
      ],
      "secret": false
@@ -9619,15 +13043,16 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Ailes",
      "img": "wiki/img/eldoria/eq_9.jpg",
-     "badge": "Emplacement",
+     "badge": "Tailleur",
+     "groupe": "Les dix emplacements",
      "chiffres": [
       [
-       "Part de la vie",
-       "10 %"
+       "Vie",
+       "10 % du total"
       ],
       [
-       "Part de l'attaque",
-       "10 %"
+       "Attaque",
+       "10 % du total"
       ],
       [
        "Hâte",
@@ -9641,48 +13066,45 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Apparence · palier 1",
+     "nom": "Palier 1",
      "img": "wiki/img/eldoria/look_1.jpg",
-     "badge": "Tenue",
+     "groupe": "L'apparence",
      "chiffres": [
       [
        "Raretés",
        "Commun à Rare"
       ]
      ],
-     "texte": "Cuir et fer : l'équipement porté se voit sur le personnage.",
      "secret": false
     },
     {
-     "nom": "Apparence · palier 2",
+     "nom": "Palier 2",
      "img": "wiki/img/eldoria/look_2.jpg",
-     "badge": "Tenue",
+     "groupe": "L'apparence",
      "chiffres": [
       [
        "Raretés",
        "Épique à Antique"
       ]
      ],
-     "texte": "Fer et or.",
      "secret": false
     },
     {
-     "nom": "Apparence · palier 3",
+     "nom": "Palier 3",
      "img": "wiki/img/eldoria/look_3.jpg",
-     "badge": "Tenue",
+     "groupe": "L'apparence",
      "chiffres": [
       [
        "Raretés",
        "Céleste à Suprême"
       ]
      ],
-     "texte": "Or et cristaux lumineux.",
      "secret": true
     },
     {
      "nom": "Ailes de haut rang",
      "img": "wiki/img/eldoria/look_ailes.jpg",
-     "badge": "Tenue",
+     "groupe": "L'apparence",
      "chiffres": [
       [
        "Raretés",
@@ -9692,54 +13114,12 @@ window.WIKI["eldoria"] = {
      "secret": true
     },
     {
-     "nom": "Puissance d'un objet",
-     "img": "wiki/img/eldoria/ic_attaque_ffb85c.png",
-     "chiffres": [
-      [
-       "Dix objets communs niveau 1",
-       "+25 %"
-      ]
-     ],
-     "texte": "Rareté × niveau × amélioration × rune. Dix objets communs de niveau 1 donnent 250 de vie et 25 d'attaque.",
-     "secret": false
-    },
-    {
-     "nom": "Vitesse, critique, hâte",
-     "img": "wiki/img/eldoria/ic_vitesse_40d9ff.png",
-     "chiffres": [
-      [
-       "Rareté",
-       "30 %"
-      ],
-      [
-       "Niveau",
-       "30 %"
-      ],
-      [
-       "Amélioration",
-       "30 %"
-      ],
-      [
-       "Rune",
-       "10 %"
-      ]
-     ],
-     "texte": "Ces bonus en pourcentage vont du pire au meilleur objet selon sa qualité : rareté, niveau, amélioration et rune.",
-     "secret": false
-    },
-    {
-     "nom": "Comparer et jeter",
-     "img": "wiki/img/eldoria/ic_sac_d9e0eb.png",
-     "chiffres": [],
-     "texte": "Porter un objet du sac renvoie l'ancien dans le sac. Un objet peut être jeté. Sac plein : impossible de fabriquer un objet.",
-     "secret": false
-    },
-    {
      "nom": "Tenue visible",
      "img": "wiki/img/eldoria/ic_coche_33eb9e.png",
      "badge": "Option",
+     "groupe": "L'apparence",
      "chiffres": [],
-     "texte": "L'apparence de l'équipement sur le personnage peut être coupée dans le sac.",
+     "texte": "L'équipement se voit sur le personnage. Se coupe dans le sac.",
      "secret": false
     }
    ],
@@ -9748,8 +13128,8 @@ window.WIKI["eldoria"] = {
      "titre": "Les dix emplacements",
      "colonnes": [
       "Emplacement",
-      "Part de la vie",
-      "Part de l'attaque",
+      "Vie (commun, niveau 1)",
+      "Attaque (commun, niveau 1)",
       "Bonus propre",
       "Boss de donjon",
       "Métier"
@@ -9757,7 +13137,7 @@ window.WIKI["eldoria"] = {
      "lignes": [
       [
        "Casque",
-       "18 %",
+       "45",
        "—",
        "—",
        "Karn",
@@ -9765,7 +13145,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Plastron",
-       "32 %",
+       "80",
        "—",
        "—",
        "Sylène",
@@ -9773,7 +13153,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Ceinture",
-       "13 %",
+       "32,5",
        "—",
        "—",
        "Orvax",
@@ -9781,7 +13161,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Jambières",
-       "18 %",
+       "45",
        "—",
        "—",
        "Vesper",
@@ -9789,16 +13169,16 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Chaussures",
-       "9 %",
+       "22,5",
        "—",
-       "Vitesse +2 à +20 %",
+       "Vitesse +2 à +15 %",
        "Aurel",
        "Tailleur"
       ],
       [
        "Arme principale",
        "—",
-       "45 %",
+       "11,25",
        "—",
        "Morvane",
        "Forgeron"
@@ -9806,7 +13186,7 @@ window.WIKI["eldoria"] = {
       [
        "Arme secondaire",
        "—",
-       "18 %",
+       "4,5",
        "—",
        "Thanor",
        "Forgeron"
@@ -9814,7 +13194,7 @@ window.WIKI["eldoria"] = {
       [
        "Amulette",
        "—",
-       "14 %",
+       "3,5",
        "—",
        "Fenrak",
        "Graveur"
@@ -9822,78 +13202,18 @@ window.WIKI["eldoria"] = {
       [
        "Anneau",
        "—",
-       "13 %",
+       "3,25",
        "Critique +2 à +20 %",
        "Horéon",
        "Graveur"
       ],
       [
        "Ailes",
-       "10 %",
-       "10 %",
+       "25",
+       "2,5",
        "Hâte +2 à +15 %",
        "Nébuleth",
        "Tailleur"
-      ]
-     ]
-    },
-    {
-     "titre": "Vie et attaque d'un objet commun de niveau 1 (× puissance de l'objet, puis × niveau du héros)",
-     "colonnes": [
-      "Emplacement",
-      "Vie",
-      "Attaque"
-     ],
-     "lignes": [
-      [
-       "Casque",
-       "45",
-       "—"
-      ],
-      [
-       "Plastron",
-       "80",
-       "—"
-      ],
-      [
-       "Ceinture",
-       "32,5",
-       "—"
-      ],
-      [
-       "Jambières",
-       "45",
-       "—"
-      ],
-      [
-       "Chaussures",
-       "22,5",
-       "—"
-      ],
-      [
-       "Arme principale",
-       "—",
-       "11,25"
-      ],
-      [
-       "Arme secondaire",
-       "—",
-       "4,5"
-      ],
-      [
-       "Amulette",
-       "—",
-       "3,5"
-      ],
-      [
-       "Anneau",
-       "—",
-       "3,25"
-      ],
-      [
-       "Ailes",
-       "25",
-       "2,5"
       ]
      ]
     }
@@ -9907,13 +13227,14 @@ window.WIKI["eldoria"] = {
      "nom": "Commun",
      "img": "wiki/img/eldoria/rarete_0.png",
      "badge": "Rareté 1",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×1"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "0"
       ]
      ],
@@ -9923,13 +13244,14 @@ window.WIKI["eldoria"] = {
      "nom": "Inhabituel",
      "img": "wiki/img/eldoria/rarete_1.png",
      "badge": "Rareté 2",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×1,3"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "0"
       ]
      ],
@@ -9939,13 +13261,14 @@ window.WIKI["eldoria"] = {
      "nom": "Rare",
      "img": "wiki/img/eldoria/rarete_2.png",
      "badge": "Rareté 3",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×1,7"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "1"
       ]
      ],
@@ -9955,13 +13278,14 @@ window.WIKI["eldoria"] = {
      "nom": "Épique",
      "img": "wiki/img/eldoria/rarete_3.png",
      "badge": "Rareté 4",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×2,2"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "1"
       ]
      ],
@@ -9971,13 +13295,14 @@ window.WIKI["eldoria"] = {
      "nom": "Légendaire",
      "img": "wiki/img/eldoria/rarete_4.png",
      "badge": "Rareté 5",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×2,8"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "2"
       ]
      ],
@@ -9987,13 +13312,14 @@ window.WIKI["eldoria"] = {
      "nom": "Mythique",
      "img": "wiki/img/eldoria/rarete_5.png",
      "badge": "Rareté 6",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×3,6"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "2"
       ]
      ],
@@ -10003,13 +13329,14 @@ window.WIKI["eldoria"] = {
      "nom": "Antique",
      "img": "wiki/img/eldoria/rarete_6.png",
      "badge": "Rareté 7",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×4,6"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "3"
       ]
      ],
@@ -10019,13 +13346,14 @@ window.WIKI["eldoria"] = {
      "nom": "Céleste",
      "img": "wiki/img/eldoria/rarete_7.png",
      "badge": "Rareté 8",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×6"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "3"
       ]
      ],
@@ -10035,13 +13363,14 @@ window.WIKI["eldoria"] = {
      "nom": "Divin",
      "img": "wiki/img/eldoria/rarete_8.png",
      "badge": "Rareté 9",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×7,7"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "4"
       ]
      ],
@@ -10051,38 +13380,24 @@ window.WIKI["eldoria"] = {
      "nom": "Suprême",
      "img": "wiki/img/eldoria/rarete_9.png",
      "badge": "Rareté 10",
+     "groupe": "Les dix raretés",
      "chiffres": [
       [
        "Puissance",
        "×10"
       ],
       [
-       "Lignes secondaires",
+       "Lignes",
        "4"
       ]
      ],
      "secret": true
     },
     {
-     "nom": "Niveau d'objet",
-     "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "chiffres": [
-      [
-       "De",
-       "1"
-      ],
-      [
-       "À",
-       "100"
-      ]
-     ],
-     "texte": "La puissance d'un objet grandit avec son niveau.",
-     "secret": false
-    },
-    {
      "nom": "Amélioration",
      "img": "wiki/img/eldoria/ic_flechehaut_33eb9e.png",
      "badge": "+0 à +100",
+     "groupe": "Renforcer un objet",
      "chiffres": [
       [
        "Par cran",
@@ -10101,9 +13416,10 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Coût d'amélioration",
+     "nom": "Son prix",
      "img": "wiki/img/eldoria/ic_eclats_40d9ff.png",
      "badge": "Éclats",
+     "groupe": "Renforcer un objet",
      "chiffres": [
       [
        "Cran 1",
@@ -10111,128 +13427,152 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Cran 10",
-       "632"
+       "1 507"
       ],
       [
        "Cran 50",
-       "7 071"
+       "71 726"
       ],
       [
        "Cran 100",
-       "20 000"
+       "378 574"
       ]
      ],
-     "texte": "20 × cran puissance 1,5.",
      "secret": false
     },
     {
      "nom": "Rune",
      "img": "wiki/img/eldoria/ic_rune_40d9ff.png",
      "badge": "0 à 10",
+     "groupe": "Renforcer un objet",
      "chiffres": [
       [
        "Par niveau",
        "+5 %"
       ],
       [
-       "Au niveau 10",
+       "À 10",
        "×1,5"
+      ],
+      [
+       "Prix du niveau 1",
+       "1 rune"
+      ],
+      [
+       "De 0 à 10",
+       "55 runes"
       ]
      ],
-     "texte": "Une rune de la réserve monte la rune de l'objet porté d'un niveau.",
+     "texte": "Le niveau 2 coûte 2 runes, le niveau 10 en coûte 10.",
      "secret": false
     },
     {
-     "nom": "Objet suprême parfait",
+     "nom": "Retirer les lignes",
+     "img": "wiki/img/eldoria/ic_ame_bf73ff.png",
+     "badge": "1 âme",
+     "groupe": "Renforcer un objet",
+     "chiffres": [],
+     "texte": "Même nombre de lignes, nouvelles sortes au hasard.",
+     "secret": false
+    },
+    {
+     "nom": "Objet parfait",
      "img": "wiki/img/eldoria/rarete_parfait.png",
+     "groupe": "Renforcer un objet",
      "chiffres": [
       [
        "Puissance",
        "×7 500"
       ]
      ],
-     "texte": "Suprême, niveau 100, +100, rune 10 : 7 500 fois un objet commun de niveau 1.",
+     "texte": "Suprême, niveau 100, +100, rune 10.",
      "secret": true
     },
     {
      "nom": "Dégâts critiques",
      "img": "wiki/img/eldoria/ic_critique_bf73ff.png",
-     "badge": "Ligne secondaire",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Maximum par ligne",
-       "2 %"
+       "Par ligne",
+       "0,8 à 2 %"
       ]
      ],
+     "texte": "S'ajoute au ×1,6 des critiques.",
      "secret": false
     },
     {
      "nom": "Vol de vie",
      "img": "wiki/img/eldoria/ic_vie_bf73ff.png",
-     "badge": "Ligne secondaire",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Maximum par ligne",
-       "0,2 %"
+       "Par ligne",
+       "0,08 à 0,2 %"
       ]
      ],
+     "texte": "Une part des dégâts rendue en vie.",
      "secret": false
     },
     {
      "nom": "Hâte",
      "img": "wiki/img/eldoria/ic_sablier_bf73ff.png",
-     "badge": "Ligne secondaire",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Maximum par ligne",
-       "0,5 %"
+       "Par ligne",
+       "0,2 à 0,5 %"
       ]
      ],
+     "texte": "Des recharges plus courtes.",
      "secret": false
     },
     {
-     "nom": "Vitesse",
+     "nom": "Vitesse d'action",
      "img": "wiki/img/eldoria/ic_vitesse_bf73ff.png",
-     "badge": "Ligne secondaire",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Maximum par ligne",
-       "0,5 %"
+       "Par ligne",
+       "0,2 à 0,5 %"
       ]
      ],
+     "texte": "Des gestes plus rapides.",
      "secret": false
     },
     {
      "nom": "Expérience",
      "img": "wiki/img/eldoria/ic_niveau_bf73ff.png",
-     "badge": "Ligne secondaire",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Maximum par ligne",
-       "1 %"
+       "Par ligne",
+       "0,4 à 1 %"
       ]
      ],
+     "texte": "Plus d'expérience gagnée.",
      "secret": false
     },
     {
      "nom": "Robustesse",
      "img": "wiki/img/eldoria/ic_defense_bf73ff.png",
-     "badge": "Ligne secondaire",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Maximum par ligne",
-       "0,5 %"
+       "Par ligne",
+       "0,2 à 0,5 %"
       ]
      ],
-     "texte": "Robustesse : dégâts reçus en moins, 50 % au plus.",
+     "texte": "Moins de dégâts reçus, 50 % au plus.",
      "secret": false
     },
     {
-     "nom": "Lignes secondaires",
+     "nom": "Combien de lignes",
      "img": "wiki/img/eldoria/ic_plus_bf73ff.png",
+     "groupe": "Les lignes secondaires",
      "chiffres": [
       [
-       "Par objet",
+       "Trouvé",
        "0 à 4"
       ],
       [
@@ -10240,97 +13580,18 @@ window.WIKI["eldoria"] = {
        "+1"
       ]
      ],
-     "texte": "Jamais deux fois la même sorte sur un objet. De 40 % à 100 % du maximum selon la qualité.",
-     "secret": false
-    },
-    {
-     "nom": "Relancer les lignes",
-     "img": "wiki/img/eldoria/ic_ame_bf73ff.png",
-     "badge": "1 âme",
-     "chiffres": [],
-     "texte": "Une âme retire au hasard les lignes secondaires de l'objet porté : même nombre, nouvelles sortes.",
+     "texte": "Jamais deux fois la même sorte sur un objet.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Les dix raretés",
-     "colonnes": [
-      "Rareté",
-      "Puissance",
-      "Lignes secondaires",
-      "Apparence"
-     ],
-     "lignes": [
-      [
-       "Commun",
-       "×1",
-       "0",
-       "Palier 1"
-      ],
-      [
-       "Inhabituel",
-       "×1,3",
-       "0",
-       "Palier 1"
-      ],
-      [
-       "Rare",
-       "×1,7",
-       "1",
-       "Palier 1"
-      ],
-      [
-       "Épique",
-       "×2,2",
-       "1",
-       "Palier 2"
-      ],
-      [
-       "Légendaire",
-       "×2,8",
-       "2",
-       "Palier 2"
-      ],
-      [
-       "Mythique",
-       "×3,6",
-       "2",
-       "Palier 2"
-      ],
-      [
-       "Antique",
-       "×4,6",
-       "3",
-       "Palier 2"
-      ],
-      [
-       "Céleste",
-       "×6",
-       "3",
-       "Palier 3"
-      ],
-      [
-       "Divin",
-       "×7,7",
-       "4",
-       "Palier 3"
-      ],
-      [
-       "Suprême",
-       "×10",
-       "4",
-       "Palier 3"
-      ]
-     ]
-    },
-    {
-     "titre": "Amélioration (+3 % par cran, +10 % tous les 10 crans ; coût du cran = 20 × cran puissance 1,5)",
+     "titre": "Amélioration",
      "colonnes": [
       "Cran",
       "Puissance",
-      "Coût du cran (éclats)",
-      "Coût total depuis +0"
+      "Prix du cran",
+      "Total depuis +0"
      ],
      "lignes": [
       [
@@ -10354,188 +13615,88 @@ window.WIKI["eldoria"] = {
       [
        "+5",
        "×1,15",
-       "224",
-       "565"
+       "286",
+       "634"
       ],
       [
        "+10",
        "×1,4",
-       "632",
-       "2 854"
+       "1 507",
+       "5 275"
       ],
       [
        "+20",
        "×1,8",
-       "1 789",
-       "15 216"
+       "7 955",
+       "50 907"
       ],
       [
        "+30",
        "×2,2",
-       "3 286",
-       "41 092"
+       "21 050",
+       "196 454"
       ],
       [
        "+40",
        "×2,6",
-       "5 060",
-       "83 498"
+       "41 985",
+       "515 203"
       ],
       [
        "+50",
        "×3",
-       "7 071",
-       "144 972"
+       "71 726",
+       "1 091 008"
       ],
       [
        "+60",
        "×3,4",
-       "9 295",
-       "227 748"
+       "111 100",
+       "2 016 568"
       ],
       [
        "+70",
        "×3,8",
-       "11 713",
-       "333 846"
+       "160 837",
+       "3 392 290"
       ],
       [
        "+80",
        "×4,2",
-       "14 311",
-       "465 121"
+       "221 599",
+       "5 325 499"
       ],
       [
        "+90",
        "×4,6",
-       "17 076",
-       "623 304"
+       "293 990",
+       "7 929 808"
       ],
       [
        "+100",
        "×5",
-       "20 000",
-       "810 021"
+       "378 574",
+       "11 324 644"
       ]
      ]
     },
     {
-     "titre": "Rune",
-     "colonnes": [
-      "Niveau de rune",
-      "Puissance"
-     ],
-     "lignes": [
-      [
-       "0",
-       "×1"
-      ],
-      [
-       "1",
-       "×1,05"
-      ],
-      [
-       "2",
-       "×1,1"
-      ],
-      [
-       "3",
-       "×1,15"
-      ],
-      [
-       "4",
-       "×1,2"
-      ],
-      [
-       "5",
-       "×1,25"
-      ],
-      [
-       "6",
-       "×1,3"
-      ],
-      [
-       "7",
-       "×1,35"
-      ],
-      [
-       "8",
-       "×1,4"
-      ],
-      [
-       "9",
-       "×1,45"
-      ],
-      [
-       "10",
-       "×1,5"
-      ]
-     ]
-    },
-    {
-     "titre": "Lignes secondaires (de 40 % à 100 % du maximum selon la qualité de l'objet)",
-     "colonnes": [
-      "Ligne",
-      "Effet",
-      "Minimum par ligne",
-      "Maximum par ligne"
-     ],
-     "lignes": [
-      [
-       "Dégâts critiques",
-       "s'ajoute au ×1,6 des critiques",
-       "0,8 %",
-       "2 %"
-      ],
-      [
-       "Vol de vie",
-       "part des dégâts rendue en vie",
-       "0,08 %",
-       "0,2 %"
-      ],
-      [
-       "Hâte",
-       "recharges plus courtes",
-       "0,2 %",
-       "0,5 %"
-      ],
-      [
-       "Vitesse",
-       "vitesse",
-       "0,2 %",
-       "0,5 %"
-      ],
-      [
-       "Expérience",
-       "expérience gagnée en plus",
-       "0,4 %",
-       "1 %"
-      ],
-      [
-       "Robustesse",
-       "dégâts reçus en moins (50 % au plus)",
-       "0,2 %",
-       "0,5 %"
-      ]
-     ]
-    },
-    {
-     "titre": "Exemples de puissance d'objet",
+     "titre": "Exemples de puissance",
      "colonnes": [
       "Objet",
       "Puissance"
      ],
      "lignes": [
       [
-       "Commun, niveau 1",
+       "Commun, niveau 1, +0, rune 0",
        "×1"
       ],
       [
-       "Rare, niveau 10",
+       "Rare, niveau 10, +0, rune 0",
        "×17"
       ],
       [
-       "Épique, niveau 30, +10",
+       "Épique, niveau 30, +10, rune 0",
        "×92"
       ],
       [
@@ -10549,12 +13710,414 @@ window.WIKI["eldoria"] = {
       [
        "Suprême, niveau 100, +100, rune 10",
        "×7 500"
-      ],
-      [
-       "Le même, fabriqué",
-       "×8 625"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "artefacts",
+   "titre": "Artéfacts",
+   "cartes": [
+    {
+     "nom": "Les artéfacts d'Eldoria",
+     "img": "wiki/img/eldoria/ic_rarete_ff40bf.png",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "28"
+      ],
+      [
+       "Raretés",
+       "10"
+      ]
+     ],
+     "texte": "Ils s'obtiennent au Portail et agissent tout seuls, sans les porter.",
+     "secret": false
+    },
+    {
+     "nom": "Gains",
+     "img": "wiki/img/eldoria/ic_supremium_ffb85c.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "5"
+      ],
+      [
+       "De",
+       "0,2 %"
+      ],
+      [
+       "À",
+       "2 %"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Expérience",
+     "img": "wiki/img/eldoria/ic_niveau_33eb9e.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "5"
+      ],
+      [
+       "De",
+       "0,2 %"
+      ],
+      [
+       "À",
+       "3 %"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Butin",
+     "img": "wiki/img/eldoria/ic_coffre_ff40bf.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "5"
+      ],
+      [
+       "De",
+       "0,2 %"
+      ],
+      [
+       "À",
+       "3 %"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Récolte",
+     "img": "wiki/img/eldoria/ic_exploration_59eb80.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "4"
+      ],
+      [
+       "De",
+       "0,2 %"
+      ],
+      [
+       "À",
+       "1,5 %"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Fabrication",
+     "img": "wiki/img/eldoria/ic_fabrication_ff7326.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "4"
+      ],
+      [
+       "De",
+       "0,3 %"
+      ],
+      [
+       "À",
+       "1,5 %"
+      ]
+     ],
+     "texte": "Des matières en moins à la fabrication (pas pour le pain).",
+     "secret": false
+    },
+    {
+     "nom": "Vie",
+     "img": "wiki/img/eldoria/ic_vie_ff4c3d.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Artéfacts",
+       "4"
+      ],
+      [
+       "De",
+       "0,3 %"
+      ],
+      [
+       "À",
+       "2 %"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Plafond",
+     "img": "wiki/img/eldoria/ic_cadenas_ffb85c.png",
+     "chiffres": [
+      [
+       "Gains et butin",
+       "10 % au plus"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Ration de voyage",
+     "img": "wiki/img/ville/art_eldoria_01.png",
+     "badge": "Commun",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,2 % de Supremium gagné à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Corde de fibre",
+     "img": "wiki/img/ville/art_eldoria_02.png",
+     "badge": "Commun",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,2 % d'expérience à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Fiole vide",
+     "img": "wiki/img/ville/art_eldoria_03.png",
+     "badge": "Commun",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,2 % de butin à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Galet runique",
+     "img": "wiki/img/ville/art_eldoria_04.png",
+     "badge": "Commun",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,2 % de matières récoltées",
+     "secret": false
+    },
+    {
+     "nom": "Dague émoussée",
+     "img": "wiki/img/ville/art_eldoria_05.png",
+     "badge": "Inhabituel",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "-0,3 % de matières à la fabrication",
+     "secret": false
+    },
+    {
+     "nom": "Besace synthétique",
+     "img": "wiki/img/ville/art_eldoria_06.png",
+     "badge": "Inhabituel",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,3 % de vie",
+     "secret": false
+    },
+    {
+     "nom": "Torche à plasma",
+     "img": "wiki/img/ville/art_eldoria_07.png",
+     "badge": "Inhabituel",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,3 % de Supremium gagné à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Herbe lyophilisée",
+     "img": "wiki/img/ville/art_eldoria_08.png",
+     "badge": "Inhabituel",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,3 % d'expérience à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Bouclier de bois",
+     "img": "wiki/img/ville/art_eldoria_09.png",
+     "badge": "Rare",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,4 % de butin à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Grimoire écorné",
+     "img": "wiki/img/ville/art_eldoria_10.png",
+     "badge": "Rare",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,4 % de matières récoltées",
+     "secret": false
+    },
+    {
+     "nom": "Amulette de fer",
+     "img": "wiki/img/ville/art_eldoria_11.png",
+     "badge": "Rare",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "-0,4 % de matières à la fabrication",
+     "secret": false
+    },
+    {
+     "nom": "Carte de la Sylve",
+     "img": "wiki/img/ville/art_eldoria_12.png",
+     "badge": "Rare",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,4 % de vie",
+     "secret": false
+    },
+    {
+     "nom": "Lame d'acier trempé",
+     "img": "wiki/img/ville/art_eldoria_13.png",
+     "badge": "Épique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,6 % de Supremium gagné à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Bâton d'apprenti",
+     "img": "wiki/img/ville/art_eldoria_14.png",
+     "badge": "Épique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,6 % d'expérience à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Clé d'étage",
+     "img": "wiki/img/ville/art_eldoria_15.png",
+     "badge": "Épique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,6 % de butin à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Armure gravée",
+     "img": "wiki/img/ville/art_eldoria_16.png",
+     "badge": "Légendaire",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,8 % de matières récoltées",
+     "secret": false
+    },
+    {
+     "nom": "Orbe de mana",
+     "img": "wiki/img/ville/art_eldoria_17.png",
+     "badge": "Légendaire",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "-0,8 % de matières à la fabrication",
+     "secret": false
+    },
+    {
+     "nom": "Corne de titan",
+     "img": "wiki/img/ville/art_eldoria_18.png",
+     "badge": "Légendaire",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+0,8 % de vie",
+     "secret": false
+    },
+    {
+     "nom": "Épée runique",
+     "img": "wiki/img/ville/art_eldoria_19.png",
+     "badge": "Mythique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+1 % de Supremium gagné à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Cape du héraut",
+     "img": "wiki/img/ville/art_eldoria_20.png",
+     "badge": "Mythique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+1 % d'expérience à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Sceau de la tour",
+     "img": "wiki/img/ville/art_eldoria_21.png",
+     "badge": "Mythique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+1 % de butin à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Cœur de titan",
+     "img": "wiki/img/ville/art_eldoria_22.png",
+     "badge": "Antique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+1,5 % de matières récoltées",
+     "secret": false
+    },
+    {
+     "nom": "Couronne de la Sylve",
+     "img": "wiki/img/ville/art_eldoria_23.png",
+     "badge": "Antique",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "-1,5 % de matières à la fabrication",
+     "secret": false
+    },
+    {
+     "nom": "Lame des dix mille étages",
+     "img": "wiki/img/ville/art_eldoria_24.png",
+     "badge": "Céleste",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+2 % de vie",
+     "secret": false
+    },
+    {
+     "nom": "Grimoire originel",
+     "img": "wiki/img/ville/art_eldoria_25.png",
+     "badge": "Céleste",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+2 % de Supremium gagné à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Œil du dernier titan",
+     "img": "wiki/img/ville/art_eldoria_26.png",
+     "badge": "Divin",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+3 % d'expérience à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "Trône d'Eldoria",
+     "img": "wiki/img/ville/art_eldoria_27.png",
+     "badge": "Divin",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "+3 % de butin à Eldoria",
+     "secret": false
+    },
+    {
+     "nom": "La Légende Absolue",
+     "img": "wiki/img/ville/art_eldoria_28.png",
+     "badge": "Suprême",
+     "groupe": "La collection",
+     "chiffres": [],
+     "texte": "x1,10 sur tous les autres artéfacts de cette catégorie",
+     "secret": true
     }
    ]
   },
@@ -10565,6 +14128,7 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Énergie",
      "img": "wiki/img/eldoria/ic_energie_40d9ff.png",
+     "groupe": "L'énergie",
      "chiffres": [
       [
        "Réserve",
@@ -10579,13 +14143,14 @@ window.WIKI["eldoria"] = {
        "5 heures"
       ]
      ],
-     "texte": "Chaque combat en coûte. Elle se recharge même jeu fermé.",
+     "texte": "Elle remonte même jeu fermé.",
      "secret": false
     },
     {
-     "nom": "Coût dans la tour",
+     "nom": "Dans la tour",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Énergie",
+     "badge": "Coût",
+     "groupe": "L'énergie",
      "chiffres": [
       [
        "Monstre",
@@ -10608,16 +14173,17 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Coût des autres modes",
+     "nom": "Ailleurs",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
-     "badge": "Énergie",
+     "badge": "Coût",
+     "groupe": "L'énergie",
      "chiffres": [
       [
        "Donjon",
        "6 à 10"
       ],
       [
-       "Expédition",
+       "Exploration",
        "10"
       ],
       [
@@ -10632,8 +14198,30 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Pain",
+     "img": "wiki/img/eldoria/ic_pain_ffb85c.png",
+     "groupe": "L'énergie",
+     "chiffres": [
+      [
+       "Énergie",
+       "+30"
+      ],
+      [
+       "Par jour",
+       "10"
+      ],
+      [
+       "Réserve",
+       "20"
+      ]
+     ],
+     "texte": "Cuit par le cuisinier. Se mange depuis l'onglet Vitalité.",
+     "secret": false
+    },
+    {
      "nom": "Vie",
      "img": "wiki/img/eldoria/ic_vie_ff4c3d.png",
+     "groupe": "La vie",
      "chiffres": [
       [
        "Recharge",
@@ -10648,75 +14236,67 @@ window.WIKI["eldoria"] = {
        "10 %"
       ]
      ],
-     "texte": "Comme l'énergie : elle ne revient pas entre deux pièces, elle remonte avec le temps.",
+     "texte": "Elle ne revient pas entre deux pièces : elle remonte avec le temps, même jeu fermé.",
      "secret": false
     },
     {
-     "nom": "Repos",
-     "img": "wiki/img/eldoria/ic_sablier_d9e0eb.png",
-     "chiffres": [],
-     "texte": "Après une défaite la vie tombe à zéro : il faut parfois se reposer avant de repartir.",
-     "secret": false
-    },
-    {
-     "nom": "Pain",
-     "img": "wiki/img/eldoria/ic_pain_ffb85c.png",
-     "badge": "Butin",
+     "nom": "Auberge",
+     "img": "wiki/img/eldoria/bat_lit.jpg",
+     "groupe": "La vie",
      "chiffres": [
       [
-       "Énergie",
-       "+30"
+       "Recharge",
+       "+1 % toutes les 5 s"
       ],
       [
-       "Dans le butin",
-       "1 %"
+       "De 0 à 100 %",
+       "8 min"
       ]
      ],
-     "texte": "Rare exprès. Refusé si la réserve est pleine.",
+     "texte": "4 fois plus vite, tant qu'on y reste.",
      "secret": false
     },
     {
-     "nom": "Potion",
+     "nom": "Potions",
      "img": "wiki/img/eldoria/ic_potion_ff4c3d.png",
-     "badge": "Butin",
+     "groupe": "La vie",
+     "chiffres": [],
+     "texte": "Les potions artisanales rendent de la vie en plein combat.",
+     "secret": false
+    },
+    {
+     "nom": "Défaite",
+     "img": "wiki/img/eldoria/ic_sablier_d9e0eb.png",
+     "groupe": "La vie",
      "chiffres": [
       [
        "Vie",
-       "+35 %"
-      ],
-      [
-       "Dans le butin",
-       "12 %"
+       "0 %"
       ]
      ],
-     "texte": "Refusée si la vie est pleine.",
+     "texte": "Repose-toi avant de repartir.",
      "secret": false
     },
     {
      "nom": "Supremium",
      "img": "wiki/img/eldoria/ic_supremium_ffb85c.png",
-     "badge": "Monnaie",
-     "chiffres": [
-      [
-       "Par heure de jeu",
-       "≈ 100 000"
-      ]
-     ],
-     "texte": "La monnaie de Supreme City. Repère au début de la tour ; ça monte avec l'étage.",
+     "groupe": "Les monnaies",
+     "chiffres": [],
+     "texte": "La monnaie de Supreme City.",
      "secret": false
     },
     {
      "nom": "Éclats",
      "img": "wiki/img/eldoria/ic_eclats_40d9ff.png",
-     "badge": "Monnaie",
+     "groupe": "Les monnaies",
      "chiffres": [],
-     "texte": "La monnaie d'Eldoria : améliorations et hôtel des ventes.",
+     "texte": "Améliorations et hôtel des ventes.",
      "secret": false
     },
     {
      "nom": "Âmes",
      "img": "wiki/img/eldoria/ic_ame_bf73ff.png",
-     "badge": "Monnaie",
+     "groupe": "Les monnaies",
      "chiffres": [
       [
        "Raid",
@@ -10724,55 +14304,16 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Bot Suprême",
-       "1 par semaine"
+       "25"
       ]
      ],
-     "texte": "Gagnées dans les raids et contre le Bot Suprême.",
-     "secret": false
-    },
-    {
-     "nom": "Une journée d'énergie",
-     "img": "wiki/img/eldoria/ic_energie_ffb85c.png",
-     "chiffres": [
-      [
-       "Réserve",
-       "300"
-      ],
-      [
-       "Rechargé en 24 h",
-       "1 440"
-      ],
-      [
-       "Total",
-       "1 740"
-      ]
-     ],
-     "texte": "C'est l'énergie, et elle seule, qui limite les gains d'une journée.",
-     "secret": false
-    },
-    {
-     "nom": "Jouer longtemps",
-     "img": "wiki/img/eldoria/ic_sablier_40d9ff.png",
-     "chiffres": [
-      [
-       "D'affilée",
-       "≈ 2 heures"
-      ]
-     ],
-     "texte": "Avec la réserve pleine, on joue environ deux heures de combats avant d'être freiné.",
-     "secret": false
-    },
-    {
-     "nom": "Vie en combat",
-     "img": "wiki/img/eldoria/ic_vie_33eb9e.png",
-     "chiffres": [],
-     "texte": "La vie remonte aussi pendant les combats, au même rythme lent. Une défaite la laisse à zéro.",
+     "texte": "Pour retirer les lignes secondaires.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Coût en énergie de chaque combat",
+     "titre": "Coût de chaque combat",
      "colonnes": [
       "Combat",
       "Énergie"
@@ -10783,19 +14324,19 @@ window.WIKI["eldoria"] = {
        "2"
       ],
       [
-       "Élite (gardien de l'étage)",
+       "Élite de la tour",
        "3"
       ],
       [
-       "Mini-boss",
+       "Mini-boss de la tour",
        "5"
       ],
       [
-       "Boss",
+       "Boss de la tour",
        "8"
       ],
       [
-       "Titan",
+       "Titan de la tour",
        "15"
       ],
       [
@@ -10803,27 +14344,47 @@ window.WIKI["eldoria"] = {
        "23"
       ],
       [
-       "Donjon Égouts, Catacombes",
+       "Donjon Égouts",
        "6"
       ],
       [
-       "Donjon Bas-Fonds, Citadelle",
+       "Donjon Catacombes",
+       "6"
+      ],
+      [
+       "Donjon Bas-Fonds",
        "7"
       ],
       [
-       "Donjon Cimes, Tempête",
+       "Donjon Citadelle",
+       "7"
+      ],
+      [
+       "Donjon Cimes",
        "8"
       ],
       [
-       "Donjon Orbite, Éclipse",
+       "Donjon Tempête",
+       "8"
+      ],
+      [
+       "Donjon Orbite",
        "9"
       ],
       [
-       "Donjon Supernova, Galaxie",
+       "Donjon Éclipse",
+       "9"
+      ],
+      [
+       "Donjon Supernova",
        "10"
       ],
       [
-       "Expédition",
+       "Donjon Galaxie",
+       "10"
+      ],
+      [
+       "Exploration",
        "10"
       ],
       [
@@ -10835,85 +14396,6 @@ window.WIKI["eldoria"] = {
        "25"
       ]
      ]
-    },
-    {
-     "titre": "Recharge avec le temps",
-     "colonnes": [
-      "",
-      "Par minute",
-      "Par heure",
-      "Par jour",
-      "De vide à plein"
-     ],
-     "lignes": [
-      [
-       "Énergie",
-       "+1",
-       "+60",
-       "+1 440",
-       "5 heures"
-      ],
-      [
-       "Vie",
-       "+3 %",
-       "100 %",
-       "—",
-       "33 minutes"
-      ]
-     ]
-    },
-    {
-     "titre": "Supremium par heure de jeu dans la tour (environ 90 pièces)",
-     "colonnes": [
-      "Étage",
-      "Par heure de jeu"
-     ],
-     "lignes": [
-      [
-       "1",
-       "≈ 103 000"
-      ],
-      [
-       "10",
-       "≈ 112 000"
-      ],
-      [
-       "25",
-       "≈ 128 000"
-      ],
-      [
-       "50",
-       "≈ 153 000"
-      ],
-      [
-       "100",
-       "≈ 189 000"
-      ],
-      [
-       "250",
-       "≈ 236 000"
-      ],
-      [
-       "500",
-       "≈ 272 000"
-      ],
-      [
-       "1 000",
-       "≈ 307 000"
-      ],
-      [
-       "2 500",
-       "≈ 354 000"
-      ],
-      [
-       "5 000",
-       "≈ 390 000"
-      ],
-      [
-       "10 000",
-       "≈ 426 000"
-      ]
-     ]
     }
    ]
   },
@@ -10923,7 +14405,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Hôtel des ventes",
-     "img": "wiki/img/eldoria/cap_hdv.jpg",
+     "img": "wiki/img/eldoria/cap2_bat_ventes.jpg",
      "chiffres": [
       [
        "Monnaie",
@@ -10942,40 +14424,14 @@ window.WIKI["eldoria"] = {
        "7 jours"
       ]
      ],
-     "texte": "L'entraide entre joueurs, sans avoir à jouer en même temps.",
+     "texte": "Entre joueurs, sans avoir à jouer en même temps.",
      "secret": false
     },
     {
      "nom": "L'étal",
-     "img": "wiki/img/eldoria/obj_etal.jpg",
+     "img": "wiki/img/eldoria/bat_etal.jpg",
      "chiffres": [],
-     "texte": "Dans le hub, sur la place.",
-     "secret": false
-    },
-    {
-     "nom": "Équipement",
-     "img": "wiki/img/eldoria/ic_plastron_ffb85c.png",
-     "badge": "Rayon",
-     "chiffres": [
-      [
-       "Par page",
-       "20"
-      ]
-     ],
-     "texte": "Les objets mis en vente par les autres joueurs.",
-     "secret": false
-    },
-    {
-     "nom": "Matières",
-     "img": "wiki/img/eldoria/ic_matminerai_b2c7e6.png",
-     "badge": "Rayon",
-     "chiffres": [
-      [
-       "Par page",
-       "20"
-      ]
-     ],
-     "texte": "Des lots de matières, au palier et à la quantité voulus.",
+     "texte": "Le crieur t'y attend.",
      "secret": false
     },
     {
@@ -10983,34 +14439,35 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_hoteldesventes_40d9ff.png",
      "chiffres": [
       [
-       "Prix mini",
-       "1"
-      ],
-      [
-       "Prix maxi",
-       "1 000 000 000"
+       "Prix",
+       "1 à 1 000 000 000"
       ]
      ],
-     "texte": "L'objet quitte le sac tout de suite. Le vendeur touche le prix moins 5 %.",
+     "texte": "Un équipement ou un lot de matières. Le vendeur touche le prix moins 5 %.",
      "secret": false
     },
     {
-     "nom": "Jamais de Supremium",
-     "img": "wiki/img/eldoria/ic_supremium_ff4c3d.png",
-     "chiffres": [],
-     "texte": "Les prix sont en éclats, jamais en Supremium. On ne peut pas acheter sa propre annonce.",
-     "secret": false
-    },
-    {
-     "nom": "Annonce expirée",
-     "img": "wiki/img/eldoria/ic_sablier_ffb85c.png",
+     "nom": "Acheter",
+     "img": "wiki/img/eldoria/ic_eclats_33eb9e.png",
      "chiffres": [
       [
-       "Objet gardé",
-       "14 jours"
+       "Par page",
+       "20"
       ]
      ],
-     "texte": "Retire tes annonces expirées : après 14 jours l'objet est perdu.",
+     "texte": "L'objet arrive aussitôt dans le sac.",
+     "secret": false
+    },
+    {
+     "nom": "Troc",
+     "img": "wiki/img/eldoria/ic_retour_ffb85c.png",
+     "chiffres": [
+      [
+       "Taxe",
+       "aucune"
+      ]
+     ],
+     "texte": "Propose un objet ou un lot de matières contre un équipement : tu choisis l'emplacement et la rareté minimale.",
      "secret": false
     },
     {
@@ -11022,58 +14479,27 @@ window.WIKI["eldoria"] = {
        "en cours, vendue, expirée"
       ]
      ],
-     "texte": "On y voit ce qui est vendu et les éclats reçus. Une annonce non vendue peut être retirée : l'objet revient dans le sac.",
+     "texte": "Une annonce non vendue peut être retirée : l'objet revient.",
      "secret": false
     },
     {
-     "nom": "Acheter",
-     "img": "wiki/img/eldoria/ic_eclats_33eb9e.png",
-     "chiffres": [],
-     "texte": "Les éclats sont retirés et l'objet arrive dans le sac. Si deux joueurs achètent en même temps, le second est refusé.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Règles de l'hôtel des ventes",
-     "colonnes": [
-      "Règle",
-      "Valeur"
-     ],
-     "lignes": [
+     "nom": "Annonce expirée",
+     "img": "wiki/img/eldoria/ic_sablier_ffb85c.png",
+     "chiffres": [
       [
-       "Monnaie",
-       "Éclats"
-      ],
-      [
-       "Taxe sur la vente",
-       "5 % (arrondie en dessous)"
-      ],
-      [
-       "Annonces en cours par joueur",
-       "20 au plus"
-      ],
-      [
-       "Durée d'une annonce",
-       "7 jours"
-      ],
-      [
-       "Prix",
-       "1 à 1 000 000 000"
-      ],
-      [
-       "Annonces par page",
-       "20"
-      ],
-      [
-       "Objet d'une annonce expirée",
-       "gardé 14 jours"
-      ],
-      [
-       "Historique de mes ventes",
-       "14 derniers jours"
+       "Objet gardé",
+       "14 jours"
       ]
-     ]
+     ],
+     "texte": "Récupère-le avant : ensuite il est perdu.",
+     "secret": false
+    },
+    {
+     "nom": "Jamais de Supremium",
+     "img": "wiki/img/eldoria/ic_supremium_ff4c3d.png",
+     "chiffres": [],
+     "texte": "Tout se règle en éclats ou par troc. On n'achète pas sa propre annonce.",
+     "secret": false
     }
    ]
   },
@@ -11083,7 +14509,7 @@ window.WIKI["eldoria"] = {
    "cartes": [
     {
      "nom": "Le guide",
-     "img": "wiki/img/eldoria/cap_quetes.jpg",
+     "img": "wiki/img/eldoria/ic_quete_ff40bf.png",
      "chiffres": [
       [
        "Étapes",
@@ -11094,7 +14520,7 @@ window.WIKI["eldoria"] = {
        "1"
       ]
      ],
-     "texte": "Il accompagne de la première pièce de la tour jusqu'à l'étage 10 000.",
+     "texte": "De la première pièce de la tour jusqu'à l'étage 10 000. L'habitant marqué d'un « ! » donne l'étape.",
      "secret": false
     },
     {
@@ -11106,7 +14532,7 @@ window.WIKI["eldoria"] = {
        "3"
       ],
       [
-       "XP",
+       "Expérience",
        "30 % d'un niveau"
       ],
       [
@@ -11114,28 +14540,95 @@ window.WIKI["eldoria"] = {
        "5"
       ]
      ],
-     "texte": "Les mêmes pour tous, changées à minuit (heure universelle). La troisième donne aussi une rune.",
+     "texte": "Les mêmes pour tous, changées à minuit (heure universelle). La troisième donne aussi 6 minerais et 4 essences.",
+     "secret": false
+    },
+    {
+     "nom": "À ta hauteur",
+     "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
+     "chiffres": [
+      [
+       "Palier",
+       "étage ÷ 1 000"
+      ]
+     ],
+     "texte": "Les matières gagnées suivent ton étage dans la tour.",
+     "secret": false
+    },
+    {
+     "nom": "Vaincre 20 pièces de la tour",
+     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Vaincre 3 boss de donjon",
+     "img": "wiki/img/eldoria/ic_donjon_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Récolter 12 points",
+     "img": "wiki/img/eldoria/ic_exploration_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Fabriquer 3 objets",
+     "img": "wiki/img/eldoria/ic_fabrication_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Partir 2 fois en exploration",
+     "img": "wiki/img/eldoria/ic_exploration_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Vaincre 6 monstres en exploration",
+     "img": "wiki/img/eldoria/ic_monstre_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
+     "secret": false
+    },
+    {
+     "nom": "Vaincre 40 pièces de la tour",
+     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
+     "groupe": "Les quêtes du jour",
+     "chiffres": [],
      "secret": false
     },
     {
      "nom": "Vaincre une pièce de la tour",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 1",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ]
      ],
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 2",
+     "nom": "Atteindre le niveau 20",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 2",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "Potions",
+       "Plante",
+       "6"
+      ],
+      [
+       "Poisson",
        "2"
       ]
      ],
@@ -11145,27 +14638,33 @@ window.WIKI["eldoria"] = {
      "nom": "Placer un point de compétence",
      "img": "wiki/img/eldoria/ic_personnage_ffb85c.png",
      "badge": "Étape 3",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "50 % d'un niveau"
       ]
      ],
-     "texte": "Au cristal, ou touche C entre deux pièces.",
+     "texte": "À la stèle des compétences, salle du héros.",
      "secret": false
     },
     {
      "nom": "Finir l'étage 1",
      "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
      "badge": "Étape 4",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "50 % d'un niveau"
       ],
       [
-       "Runes",
-       "1"
+       "Minerai",
+       "6"
+      ],
+      [
+       "Essence",
+       "4"
       ]
      ],
      "secret": false
@@ -11174,9 +14673,10 @@ window.WIKI["eldoria"] = {
      "nom": "Porter 3 objets",
      "img": "wiki/img/eldoria/ic_sac_ffb85c.png",
      "badge": "Étape 5",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "40 % d'un niveau"
       ]
      ],
@@ -11187,9 +14687,10 @@ window.WIKI["eldoria"] = {
      "nom": "Améliorer un objet porté",
      "img": "wiki/img/eldoria/ic_flechehaut_ffb85c.png",
      "badge": "Étape 6",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "40 % d'un niveau"
       ],
       [
@@ -11203,9 +14704,10 @@ window.WIKI["eldoria"] = {
      "nom": "Partir en exploration",
      "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
      "badge": "Étape 7",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "40 % d'un niveau"
       ],
       [
@@ -11220,9 +14722,10 @@ window.WIKI["eldoria"] = {
      "nom": "Récolter 5 points",
      "img": "wiki/img/eldoria/ic_bucheron_ffb85c.png",
      "badge": "Étape 8",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "40 % d'un niveau"
       ],
       [
@@ -11236,9 +14739,10 @@ window.WIKI["eldoria"] = {
      "nom": "Choisir une spécialité de récolte",
      "img": "wiki/img/eldoria/ic_mineur_ffb85c.png",
      "badge": "Étape 9",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "30 % d'un niveau"
       ],
       [
@@ -11252,9 +14756,10 @@ window.WIKI["eldoria"] = {
      "nom": "Choisir une spécialité de transformation",
      "img": "wiki/img/eldoria/ic_forgeron_ffb85c.png",
      "badge": "Étape 10",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "30 % d'un niveau"
       ],
       [
@@ -11268,9 +14773,10 @@ window.WIKI["eldoria"] = {
      "nom": "Fabriquer un objet",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 11",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "50 % d'un niveau"
       ],
       [
@@ -11284,14 +14790,19 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre un boss de donjon",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
      "badge": "Étape 12",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ],
       [
-       "Runes",
-       "1"
+       "Minerai",
+       "6"
+      ],
+      [
+       "Essence",
+       "4"
       ]
      ],
      "secret": false
@@ -11300,9 +14811,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 5",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 13",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ],
       [
@@ -11316,14 +14828,19 @@ window.WIKI["eldoria"] = {
      "nom": "Poser une rune sur un objet",
      "img": "wiki/img/eldoria/ic_rune_ffb85c.png",
      "badge": "Étape 14",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "40 % d'un niveau"
       ],
       [
-       "Runes",
-       "1"
+       "Minerai",
+       "6"
+      ],
+      [
+       "Essence",
+       "4"
       ]
      ],
      "secret": false
@@ -11332,9 +14849,10 @@ window.WIKI["eldoria"] = {
      "nom": "Affronter le Bot Suprême",
      "img": "wiki/img/eldoria/ic_evenement_ffb85c.png",
      "badge": "Étape 15",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "80 % d'un niveau"
       ],
       [
@@ -11346,20 +14864,25 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 10",
+     "nom": "Atteindre le niveau 100",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 16",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
        "Essence",
+       "10"
+      ],
+      [
+       "Minerai",
        "6"
       ],
       [
-       "Runes",
-       "1"
+       "Plante",
+       "6"
       ],
       [
-       "Potions",
+       "Poisson",
        "2"
       ]
      ],
@@ -11369,14 +14892,19 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre le mini-boss de l'étage 10",
      "img": "wiki/img/eldoria/ic_miniboss_ffb85c.png",
      "badge": "Étape 17",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "80 % d'un niveau"
       ],
       [
-       "Runes",
-       "2"
+       "Minerai",
+       "12"
+      ],
+      [
+       "Essence",
+       "8"
       ]
      ],
      "secret": false
@@ -11385,9 +14913,10 @@ window.WIKI["eldoria"] = {
      "nom": "Métier au niveau 5",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 18",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "50 % d'un niveau"
       ],
       [
@@ -11401,9 +14930,10 @@ window.WIKI["eldoria"] = {
      "nom": "Fabriquer 10 objets",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 19",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ],
       [
@@ -11417,14 +14947,19 @@ window.WIKI["eldoria"] = {
      "nom": "Porter 10 objets",
      "img": "wiki/img/eldoria/ic_plastron_ffb85c.png",
      "badge": "Étape 20",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ],
       [
-       "Runes",
-       "2"
+       "Minerai",
+       "12"
+      ],
+      [
+       "Essence",
+       "8"
       ]
      ],
      "secret": false
@@ -11433,14 +14968,19 @@ window.WIKI["eldoria"] = {
      "nom": "Donjons : 10 niveaux vaincus",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
      "badge": "Étape 21",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "80 % d'un niveau"
       ],
       [
-       "Runes",
-       "2"
+       "Minerai",
+       "12"
+      ],
+      [
+       "Essence",
+       "8"
       ]
      ],
      "secret": false
@@ -11449,9 +14989,10 @@ window.WIKI["eldoria"] = {
      "nom": "Fabriquer un outil de palier 1",
      "img": "wiki/img/eldoria/ic_forgeron_ffb85c.png",
      "badge": "Étape 22",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ],
       [
@@ -11465,9 +15006,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 25",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 23",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "80 % d'un niveau"
       ],
       [
@@ -11478,16 +15020,25 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 20",
+     "nom": "Atteindre le niveau 200",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 24",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "Runes",
-       "3"
+       "Minerai",
+       "18"
       ],
       [
-       "Potions",
+       "Essence",
+       "12"
+      ],
+      [
+       "Plante",
+       "9"
+      ],
+      [
+       "Poisson",
        "3"
       ]
      ],
@@ -11497,9 +15048,10 @@ window.WIKI["eldoria"] = {
      "nom": "Métier au niveau 10",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 25",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "60 % d'un niveau"
       ],
       [
@@ -11513,14 +15065,19 @@ window.WIKI["eldoria"] = {
      "nom": "Améliorations : +20 au total",
      "img": "wiki/img/eldoria/ic_flechehaut_ffb85c.png",
      "badge": "Étape 26",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "80 % d'un niveau"
       ],
       [
-       "Runes",
-       "3"
+       "Minerai",
+       "18"
+      ],
+      [
+       "Essence",
+       "12"
       ]
      ],
      "secret": false
@@ -11529,9 +15086,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 50",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 27",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "100 % d'un niveau"
       ],
       [
@@ -11545,14 +15103,19 @@ window.WIKI["eldoria"] = {
      "nom": "Donjons : 50 niveaux vaincus",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
      "badge": "Étape 28",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "100 % d'un niveau"
       ],
       [
-       "Runes",
-       "4"
+       "Minerai",
+       "24"
+      ],
+      [
+       "Essence",
+       "16"
       ]
      ],
      "secret": false
@@ -11561,9 +15124,10 @@ window.WIKI["eldoria"] = {
      "nom": "Récolter 100 points",
      "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
      "badge": "Étape 29",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "80 % d'un niveau"
       ],
       [
@@ -11577,14 +15141,19 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre le boss de l'étage 100",
      "img": "wiki/img/eldoria/ic_boss_ffb85c.png",
      "badge": "Étape 30",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "150 % d'un niveau"
       ],
       [
-       "Runes",
-       "5"
+       "Minerai",
+       "30"
+      ],
+      [
+       "Essence",
+       "20"
       ]
      ],
      "secret": false
@@ -11593,9 +15162,10 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre un raid",
      "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
      "badge": "Étape 31",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "150 % d'un niveau"
       ],
       [
@@ -11607,16 +15177,25 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 40",
+     "nom": "Atteindre le niveau 400",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 32",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "Runes",
-       "5"
+       "Minerai",
+       "30"
       ],
       [
-       "Potions",
+       "Essence",
+       "20"
+      ],
+      [
+       "Plante",
+       "15"
+      ],
+      [
+       "Poisson",
        "5"
       ]
      ],
@@ -11626,9 +15205,10 @@ window.WIKI["eldoria"] = {
      "nom": "Métier au niveau 25",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 33",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "100 % d'un niveau"
       ],
       [
@@ -11642,9 +15222,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 250",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 34",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "150 % d'un niveau"
       ],
       [
@@ -11658,14 +15239,19 @@ window.WIKI["eldoria"] = {
      "nom": "Donjons : 200 niveaux vaincus",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
      "badge": "Étape 35",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "150 % d'un niveau"
       ],
       [
-       "Runes",
-       "6"
+       "Minerai",
+       "36"
+      ],
+      [
+       "Essence",
+       "24"
       ]
      ],
      "secret": false
@@ -11674,9 +15260,10 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre 10 raids",
      "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
      "badge": "Étape 36",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "200 % d'un niveau"
       ],
       [
@@ -11690,9 +15277,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 500",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 37",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "200 % d'un niveau"
       ],
       [
@@ -11703,16 +15291,25 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 60",
+     "nom": "Atteindre le niveau 600",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 38",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "Runes",
-       "8"
+       "Minerai",
+       "48"
       ],
       [
-       "Potions",
+       "Essence",
+       "32"
+      ],
+      [
+       "Plante",
+       "15"
+      ],
+      [
+       "Poisson",
        "5"
       ]
      ],
@@ -11722,14 +15319,19 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre le titan de l'étage 1000",
      "img": "wiki/img/eldoria/ic_titan_ffb85c.png",
      "badge": "Étape 39",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "300 % d'un niveau"
       ],
       [
-       "Runes",
-       "10"
+       "Minerai",
+       "60"
+      ],
+      [
+       "Essence",
+       "40"
       ]
      ],
      "secret": false
@@ -11738,9 +15340,10 @@ window.WIKI["eldoria"] = {
      "nom": "Métier au niveau 50",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 40",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "200 % d'un niveau"
       ],
       [
@@ -11751,16 +15354,25 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 80",
+     "nom": "Atteindre le niveau 800",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 41",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "Runes",
-       "10"
+       "Minerai",
+       "60"
       ],
       [
-       "Potions",
+       "Essence",
+       "40"
+      ],
+      [
+       "Plante",
+       "15"
+      ],
+      [
+       "Poisson",
        "5"
       ]
      ],
@@ -11770,9 +15382,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 2500",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 42",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "300 % d'un niveau"
       ],
       [
@@ -11786,9 +15399,10 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre 50 raids",
      "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
      "badge": "Étape 43",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "300 % d'un niveau"
       ],
       [
@@ -11802,9 +15416,10 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre l'étage 5000",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
      "badge": "Étape 44",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "XP",
+       "Expérience",
        "300 % d'un niveau"
       ],
       [
@@ -11815,16 +15430,25 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 100",
+     "nom": "Atteindre le niveau 1000",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
      "badge": "Étape 45",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
-       "Runes",
-       "20"
+       "Minerai",
+       "120"
       ],
       [
-       "Potions",
+       "Essence",
+       "80"
+      ],
+      [
+       "Plante",
+       "30"
+      ],
+      [
+       "Poisson",
        "10"
       ]
      ],
@@ -11834,6 +15458,7 @@ window.WIKI["eldoria"] = {
      "nom": "Métier au niveau 100",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
      "badge": "Étape 46",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
        "Essence",
@@ -11846,6 +15471,7 @@ window.WIKI["eldoria"] = {
      "nom": "Vaincre les 100 raids",
      "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
      "badge": "Étape 47",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
        "Essence",
@@ -11858,400 +15484,18 @@ window.WIKI["eldoria"] = {
      "nom": "Atteindre le sommet : étage 10 000",
      "img": "wiki/img/eldoria/ic_titan_ff40bf.png",
      "badge": "Étape 48",
+     "groupe": "Le guide, étape par étape",
      "chiffres": [
       [
        "Essence",
-       "500"
+       "620"
       ],
       [
-       "Runes",
-       "30"
+       "Minerai",
+       "180"
       ]
      ],
      "secret": true
-    },
-    {
-     "nom": "Vaincre 20 pièces de la tour",
-     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Vaincre 3 boss de donjon",
-     "img": "wiki/img/eldoria/ic_donjon_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Récolter 12 points",
-     "img": "wiki/img/eldoria/ic_exploration_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Fabriquer 3 objets",
-     "img": "wiki/img/eldoria/ic_fabrication_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Partir 2 fois en exploration",
-     "img": "wiki/img/eldoria/ic_exploration_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Vaincre 6 monstres en exploration",
-     "img": "wiki/img/eldoria/ic_monstre_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Vaincre 40 pièces de la tour",
-     "img": "wiki/img/eldoria/ic_tour_40d9ff.png",
-     "badge": "Du jour",
-     "chiffres": [
-      [
-       "XP",
-       "30 % d'un niveau"
-      ],
-      [
-       "Essences",
-       "5"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Récompenses à ta hauteur",
-     "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
-     "chiffres": [
-      [
-       "Palier",
-       "étage ÷ 1 000"
-      ]
-     ],
-     "texte": "Les matières et potions gagnées sont du palier qui correspond à ton étage dans la tour.",
-     "secret": false
-    },
-    {
-     "nom": "Réclamer",
-     "img": "wiki/img/eldoria/ic_coche_33eb9e.png",
-     "chiffres": [],
-     "texte": "Une quête prête s'annonce à l'écran ; la récompense se réclame à la stèle des quêtes.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Le guide, étape par étape",
-     "colonnes": [
-      "Étape",
-      "Objectif",
-      "Récompense"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Vaincre une pièce de la tour",
-       "XP : 60 % d'un niveau"
-      ],
-      [
-       "2",
-       "Atteindre le niveau 2",
-       "2 Potions"
-      ],
-      [
-       "3",
-       "Placer un point de compétence",
-       "XP : 50 % d'un niveau"
-      ],
-      [
-       "4",
-       "Finir l'étage 1",
-       "XP : 50 % d'un niveau · 1 Runes"
-      ],
-      [
-       "5",
-       "Porter 3 objets",
-       "XP : 40 % d'un niveau"
-      ],
-      [
-       "6",
-       "Améliorer un objet porté",
-       "XP : 40 % d'un niveau · 6 Minerai"
-      ],
-      [
-       "7",
-       "Partir en exploration",
-       "XP : 40 % d'un niveau · 6 Bois"
-      ],
-      [
-       "8",
-       "Récolter 5 points",
-       "XP : 40 % d'un niveau · 6 Plante"
-      ],
-      [
-       "9",
-       "Choisir une spécialité de récolte",
-       "XP : 30 % d'un niveau · 3 Essence"
-      ],
-      [
-       "10",
-       "Choisir une spécialité de transformation",
-       "XP : 30 % d'un niveau · 3 Essence"
-      ],
-      [
-       "11",
-       "Fabriquer un objet",
-       "XP : 50 % d'un niveau · 8 Minerai"
-      ],
-      [
-       "12",
-       "Vaincre un boss de donjon",
-       "XP : 60 % d'un niveau · 1 Runes"
-      ],
-      [
-       "13",
-       "Atteindre l'étage 5",
-       "XP : 60 % d'un niveau · 8 Cuir"
-      ],
-      [
-       "14",
-       "Poser une rune sur un objet",
-       "XP : 40 % d'un niveau · 1 Runes"
-      ],
-      [
-       "15",
-       "Affronter le Bot Suprême",
-       "XP : 80 % d'un niveau · 5 Essence"
-      ],
-      [
-       "16",
-       "Atteindre le niveau 10",
-       "6 Essence · 1 Runes · 2 Potions"
-      ],
-      [
-       "17",
-       "Vaincre le mini-boss de l'étage 10",
-       "XP : 80 % d'un niveau · 2 Runes"
-      ],
-      [
-       "18",
-       "Métier au niveau 5",
-       "XP : 50 % d'un niveau · 10 Poisson"
-      ],
-      [
-       "19",
-       "Fabriquer 10 objets",
-       "XP : 60 % d'un niveau · 8 Essence"
-      ],
-      [
-       "20",
-       "Porter 10 objets",
-       "XP : 60 % d'un niveau · 2 Runes"
-      ],
-      [
-       "21",
-       "Donjons : 10 niveaux vaincus",
-       "XP : 80 % d'un niveau · 2 Runes"
-      ],
-      [
-       "22",
-       "Fabriquer un outil de palier 1",
-       "XP : 60 % d'un niveau · 10 Essence"
-      ],
-      [
-       "23",
-       "Atteindre l'étage 25",
-       "XP : 80 % d'un niveau · 10 Essence"
-      ],
-      [
-       "24",
-       "Atteindre le niveau 20",
-       "3 Runes · 3 Potions"
-      ],
-      [
-       "25",
-       "Métier au niveau 10",
-       "XP : 60 % d'un niveau · 12 Essence"
-      ],
-      [
-       "26",
-       "Améliorations : +20 au total",
-       "XP : 80 % d'un niveau · 3 Runes"
-      ],
-      [
-       "27",
-       "Atteindre l'étage 50",
-       "XP : 100 % d'un niveau · 15 Essence"
-      ],
-      [
-       "28",
-       "Donjons : 50 niveaux vaincus",
-       "XP : 100 % d'un niveau · 4 Runes"
-      ],
-      [
-       "29",
-       "Récolter 100 points",
-       "XP : 80 % d'un niveau · 20 Essence"
-      ],
-      [
-       "30",
-       "Vaincre le boss de l'étage 100",
-       "XP : 150 % d'un niveau · 5 Runes"
-      ],
-      [
-       "31",
-       "Vaincre un raid",
-       "XP : 150 % d'un niveau · 25 Essence"
-      ],
-      [
-       "32",
-       "Atteindre le niveau 40",
-       "5 Runes · 5 Potions"
-      ],
-      [
-       "33",
-       "Métier au niveau 25",
-       "XP : 100 % d'un niveau · 30 Essence"
-      ],
-      [
-       "34",
-       "Atteindre l'étage 250",
-       "XP : 150 % d'un niveau · 30 Essence"
-      ],
-      [
-       "35",
-       "Donjons : 200 niveaux vaincus",
-       "XP : 150 % d'un niveau · 6 Runes"
-      ],
-      [
-       "36",
-       "Vaincre 10 raids",
-       "XP : 200 % d'un niveau · 40 Essence"
-      ],
-      [
-       "37",
-       "Atteindre l'étage 500",
-       "XP : 200 % d'un niveau · 40 Essence"
-      ],
-      [
-       "38",
-       "Atteindre le niveau 60",
-       "8 Runes · 5 Potions"
-      ],
-      [
-       "39",
-       "Vaincre le titan de l'étage 1000",
-       "XP : 300 % d'un niveau · 10 Runes"
-      ],
-      [
-       "40",
-       "Métier au niveau 50",
-       "XP : 200 % d'un niveau · 60 Essence"
-      ],
-      [
-       "41",
-       "Atteindre le niveau 80",
-       "10 Runes · 5 Potions"
-      ],
-      [
-       "42",
-       "Atteindre l'étage 2500",
-       "XP : 300 % d'un niveau · 80 Essence"
-      ],
-      [
-       "43",
-       "Vaincre 50 raids",
-       "XP : 300 % d'un niveau · 100 Essence"
-      ],
-      [
-       "44",
-       "Atteindre l'étage 5000",
-       "XP : 300 % d'un niveau · 120 Essence"
-      ],
-      [
-       "45",
-       "Atteindre le niveau 100",
-       "20 Runes · 10 Potions"
-      ],
-      [
-       "46",
-       "Métier au niveau 100",
-       "200 Essence"
-      ],
-      [
-       "47",
-       "Vaincre les 100 raids",
-       "300 Essence"
-      ],
-      [
-       "48",
-       "Atteindre le sommet : étage 10 000",
-       "500 Essence · 30 Runes"
-      ]
-     ]
     }
    ]
   }

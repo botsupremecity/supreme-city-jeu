@@ -1,7 +1,7 @@
 window.WIKI = window.WIKI || {};
 window.WIKI["surge"] = {
  "titre": "Surge",
- "accroche": "Survis aux vagues dans l'arène : dix personnages, 150 compétences, cinq cartes.",
+ "accroche": "Survis dans l'arène : dix personnages, 150 compétences, 100 artéfacts, cinq cartes.",
  "couleur": "#4fd8ff",
  "onglets": [
   {
@@ -9,35 +9,51 @@ window.WIKI["surge"] = {
    "titre": "Aperçu",
    "cartes": [
     {
-     "nom": "Le hall de Surge",
+     "nom": "Les hologrammes",
      "img": "wiki/img/surge/cap_hall.jpg",
      "badge": "Hall",
      "chiffres": [],
-     "texte": "Deux hologrammes géants : le personnage et la carte choisis.",
+     "texte": "Ton personnage et ta carte, en géant. E pour changer.",
      "secret": false
     },
     {
-     "nom": "L'ordinateur des personnages",
+     "nom": "Le menu du personnage",
      "img": "wiki/img/surge/cap_console.jpg",
-     "badge": "Menu",
+     "badge": "Hall",
      "chiffres": [],
-     "texte": "Compétences par touche à gauche, améliorations permanentes à droite.",
+     "texte": "Compétences, évolutions, améliorations et artéfacts.",
      "secret": false
     },
     {
-     "nom": "Le choix de cartes",
-     "img": "wiki/img/surge/cap_cartes.jpg",
+     "nom": "Monter de niveau",
+     "img": "wiki/img/surge/cap_niveau.jpg",
      "badge": "En partie",
      "chiffres": [],
-     "texte": "À chaque niveau : une carte à choisir.",
+     "texte": "Fond bleu : une compétence à améliorer.",
      "secret": false
     },
     {
-     "nom": "Un Gardien de carte",
-     "img": "wiki/img/surge/cap_gardien.jpg",
+     "nom": "Ouvrir un coffre",
+     "img": "wiki/img/surge/cap_coffre.jpg",
      "badge": "En partie",
      "chiffres": [],
-     "texte": "Le Givreur, gardien du Glacier.",
+     "texte": "Fond violet : un objet pour un de tes sorts.",
+     "secret": false
+    },
+    {
+     "nom": "Un autel",
+     "img": "wiki/img/surge/cap_autel.jpg",
+     "badge": "En partie",
+     "chiffres": [],
+     "texte": "F au bon moment : un évènement au hasard.",
+     "secret": false
+    },
+    {
+     "nom": "Les deux grands boss",
+     "img": "wiki/img/surge/cap_legendaire.jpg",
+     "badge": "15:00 et 30:00",
+     "chiffres": [],
+     "texte": "Chacun garde un artéfact permanent.",
      "secret": false
     }
    ]
@@ -53,7 +69,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Vie",
-       "145"
+       "160"
       ],
       [
        "Vitesse",
@@ -91,7 +107,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "20 000"
+       "100 000"
       ]
      ],
      "texte": "Économie de bouclier : le Bouclier absorbe les coups, relance-le pour le faire exploser.",
@@ -105,7 +121,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Vie",
-       "150"
+       "195"
       ],
       [
        "Vitesse",
@@ -117,7 +133,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "20 000"
+       "100 000"
       ]
      ],
      "texte": "L'Ignition : tes flaques brûlent le sol, une Météorite tombée près d'elles les fait exploser.",
@@ -143,7 +159,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "20 000"
+       "100 000"
       ]
      ],
      "texte": "Fenêtre d'Ombre : après un Pas d'ombre, tout frappe 60 % plus fort pendant 1,7 s.",
@@ -157,7 +173,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Vie",
-       "165"
+       "195"
       ],
       [
        "Vitesse",
@@ -169,7 +185,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "20 000"
+       "100 000"
       ]
      ],
      "texte": "Le Réseau : jusqu'à 4 tourelles se battent pour toi. La géante double leur cadence.",
@@ -195,7 +211,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "60 000"
+       "500 000"
       ]
      ],
      "texte": "Pas d'ultime : R change de forme (Givre à distance, Glacier au corps à corps). 3 Givres = gel.",
@@ -221,7 +237,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "60 000"
+       "500 000"
       ]
      ],
      "texte": "Le clic droit vise et charge le tir. Les balles rebondissent, +20 % de dégâts par rebond.",
@@ -235,7 +251,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Vie",
-       "210"
+       "250"
       ],
       [
        "Vitesse",
@@ -247,7 +263,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "60 000"
+       "500 000"
       ]
      ],
      "texte": "Aucune recharge : tout se charge en maintenant la touche. La Masse (10 au plus) renforce les coups.",
@@ -261,7 +277,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Vie",
-       "165"
+       "205"
       ],
       [
        "Vitesse",
@@ -273,7 +289,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "60 000"
+       "500 000"
       ]
      ],
      "texte": "Cinq armes qui tournent par paires, 44 munitions chacune. A et E : coups spéciaux (8 munitions).",
@@ -299,7 +315,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Prix",
-       "60 000"
+       "500 000"
       ]
      ],
      "texte": "Neuf sorts en deux touches : A, E et R ouvrent une école, une seconde touche choisit le sort.",
@@ -330,7 +346,7 @@ window.WIKI["surge"] = {
        "75 %"
       ]
      ],
-     "texte": "L'armure retire une part de chaque coup reçu. Personnage, Cuirasse, passif Blindage et objet Blindage s'additionnent, sans dépasser 75 %.",
+     "texte": "Une part de chaque coup est retirée. Tout s'additionne, sans dépasser 75 %.",
      "secret": false,
      "groupe": "À savoir"
     },
@@ -344,7 +360,19 @@ window.WIKI["surge"] = {
        "6,2 m/s"
       ]
      ],
-     "texte": "La vitesse d'un personnage est un pourcentage de l'allure de base.",
+     "secret": false,
+     "groupe": "À savoir"
+    },
+    {
+     "nom": "Régénération",
+     "img": "wiki/img/surge/ico_08_or.png",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Pour tous",
+       "0,4 vie/s"
+      ]
+     ],
      "secret": false,
      "groupe": "À savoir"
     },
@@ -358,7 +386,7 @@ window.WIKI["surge"] = {
        "×1,8"
       ]
      ],
-     "texte": "Le Viseur tue de loin : ses gemmes viennent à lui de plus loin que pour les autres.",
+     "texte": "Ses gemmes viennent à lui de plus loin.",
      "secret": false,
      "groupe": "À savoir"
     },
@@ -372,7 +400,7 @@ window.WIKI["surge"] = {
        "+8 %"
       ]
      ],
-     "texte": "En forme Glacier, Cryo gagne 8 % d'armure et un bouclier au moment du changement.",
+     "texte": "Et un bouclier au moment du changement.",
      "secret": false,
      "groupe": "À savoir"
     },
@@ -390,7 +418,7 @@ window.WIKI["surge"] = {
        "+6 % dégâts"
       ]
      ],
-     "texte": "Chaque coup encaissé et chaque coup chargé à fond qui touche donne de la Masse. La Colère en consomme 10.",
+     "texte": "Coups encaissés et coups chargés à fond en donnent. La Colère en consomme 10.",
      "secret": false,
      "groupe": "À savoir"
     }
@@ -411,7 +439,7 @@ window.WIKI["surge"] = {
       [
        "VISEUR",
        "Tireur",
-       "145",
+       "160",
        "100 %",
        "0 %",
        "Offert",
@@ -423,16 +451,16 @@ window.WIKI["surge"] = {
        "150",
        "90 %",
        "6 %",
-       "20 000",
+       "100 000",
        "L'Économie de bouclier"
       ],
       [
        "PYRE",
        "Pyromane",
-       "150",
+       "195",
        "95 %",
        "4 %",
-       "20 000",
+       "100 000",
        "L'Ignition"
       ],
       [
@@ -441,16 +469,16 @@ window.WIKI["surge"] = {
        "105",
        "100 %",
        "0 %",
-       "20 000",
+       "100 000",
        "La Fenêtre d'Ombre"
       ],
       [
        "INGÉNIEUR",
        "Invocateur",
-       "165",
+       "195",
        "92 %",
        "8 %",
-       "20 000",
+       "100 000",
        "Le Réseau"
       ],
       [
@@ -459,7 +487,7 @@ window.WIKI["surge"] = {
        "155",
        "95 %",
        "8 %",
-       "60 000",
+       "500 000",
        "La Métamorphose"
       ],
       [
@@ -468,25 +496,25 @@ window.WIKI["surge"] = {
        "160",
        "100 %",
        "6 %",
-       "60 000",
+       "500 000",
        "Le Ricochet"
       ],
       [
        "COLOSSE",
        "Bastion",
-       "210",
+       "250",
        "85 %",
        "22 %",
-       "60 000",
+       "500 000",
        "La Masse"
       ],
       [
        "VÉGAPUNK",
        "Inventeur",
-       "165",
+       "205",
        "92 %",
        "10 %",
-       "60 000",
+       "500 000",
        "L'Arsenal"
       ],
       [
@@ -495,37 +523,8 @@ window.WIKI["surge"] = {
        "175",
        "97 %",
        "6 %",
-       "60 000",
+       "500 000",
        "L'Hémorragie"
-      ]
-     ]
-    },
-    {
-     "titre": "Ce que chaque personnage spécial change",
-     "colonnes": [
-      "Personnage",
-      "Particularité"
-     ],
-     "lignes": [
-      [
-       "CRYO",
-       "PAS D'ULTIME : R CHANGE DE FORME. Forme GIVRE, à distance (éclat, lance, brise-glace, glissade). Forme GLACIER, au corps à corps avec 8 % d'armure en plus (poing, fracas, carapace, charge). Chaque forme a ses propres recharges, et chaque changement lâche une onde de froid et un blizzard de 3 s : alterne sans arrêt."
-      ],
-      [
-       "BOOMERANG",
-       "LE CLIC DROIT NE TIRE PAS : IL VISE. Maintiens-le : tu avances lentement, la vue se resserre et le tir se charge. Le clic gauche tire : sans viser, une petite balle ; en visant, une balle lourde qui rebondit jusqu'à 5 fois. Tes Relais posés au sol renvoient et renforcent les balles qui les traversent."
-      ],
-      [
-       "COLOSSE",
-       "AUCUNE RECHARGE : TOUT SE CHARGE. Maintiens une touche, relâche pour frapper : plus tu charges, plus le coup est large et fort (un simple appui ne fait presque rien). Tu marches lentement pendant la charge. La Colère ne se lance qu'avec 10 Masses."
-      ],
-      [
-       "VÉGAPUNK",
-       "CINQ ARMES QUI TOURNENT PAR PAIRES. Clic gauche tire l'arme de gauche, clic droit celle de droite ; A et E lancent leur coup spécial (8 munitions). Chaque arme a 44 munitions : vide, elle part au bout de la file et la suivante arrive. À toi de vider la bonne arme au bon moment pour avoir la paire que tu veux."
-      ],
-      [
-       "CAUCHEMAR",
-       "NEUF SORTS EN DEUX TOUCHES. A, E et R n'attaquent pas : ils ouvrent une école (A le Sang, E la Peur, R la Faim). Une seconde touche choisit alors le sort : 3 écoles x 3 sorts. Clic droit annule. Lance un sort de chaque école et tout frappe 60 % plus fort pendant 5 s."
       ]
      ]
     },
@@ -588,6 +587,35 @@ window.WIKI["surge"] = {
        "Tes griffes font saigner, et le saignement se cumule. Quand un ennemi qui saigne meurt, son saignement saute sur son voisin."
       ]
      ]
+    },
+    {
+     "titre": "Ce que chaque personnage spécial change",
+     "colonnes": [
+      "Personnage",
+      "Particularité"
+     ],
+     "lignes": [
+      [
+       "CRYO",
+       "PAS D'ULTIME : R CHANGE DE FORME. Forme GIVRE, à distance (éclat, lance, brise-glace, glissade). Forme GLACIER, au corps à corps avec 8 % d'armure en plus (poing, fracas, carapace, charge). Chaque forme a ses propres recharges, et chaque changement lâche une onde de froid et un blizzard de 3 s : alterne sans arrêt."
+      ],
+      [
+       "BOOMERANG",
+       "LE CLIC DROIT NE TIRE PAS : IL VISE. Maintiens-le : tu avances lentement, la vue se resserre et le tir se charge. Le clic gauche tire : sans viser, une petite balle ; en visant, une balle lourde qui rebondit jusqu'à 5 fois. Tes Relais posés au sol renvoient et renforcent les balles qui les traversent."
+      ],
+      [
+       "COLOSSE",
+       "AUCUNE RECHARGE : TOUT SE CHARGE. Maintiens une touche, relâche pour frapper : plus tu charges, plus le coup est large et fort (un simple appui ne fait presque rien). Tu marches lentement pendant la charge. La Colère ne se lance qu'avec 10 Masses."
+      ],
+      [
+       "VÉGAPUNK",
+       "CINQ ARMES QUI TOURNENT PAR PAIRES. Clic gauche tire l'arme de gauche, clic droit celle de droite ; A et E lancent leur coup spécial (8 munitions). Chaque arme a 44 munitions : vide, elle part au bout de la file et la suivante arrive. À toi de vider la bonne arme au bon moment pour avoir la paire que tu veux."
+      ],
+      [
+       "CAUCHEMAR",
+       "NEUF SORTS EN DEUX TOUCHES. A, E et R n'attaquent pas : ils ouvrent une école (A le Sang, E la Peur, R la Faim). Une seconde touche choisit alors le sort : 3 écoles x 3 sorts. Clic droit annule. Lance un sort de chaque école et tout frappe 60 % plus fort pendant 5 s."
+      ]
+     ]
     }
    ]
   },
@@ -601,32 +629,41 @@ window.WIKI["surge"] = {
      "badge": "Règle",
      "chiffres": [
       [
-       "Touches",
-       "5"
-      ],
-      [
-       "Par touche",
-       "3"
-      ],
-      [
        "Par personnage",
        "15"
       ],
       [
        "En tout",
        "150"
+      ],
+      [
+       "À débloquer",
+       "600 XP"
       ]
      ],
-     "texte": "Clic gauche, clic droit, A, E, R : celle d'origine est offerte, les deux autres coûtent 600 d'expérience du personnage chacune. On en équipe une par touche.",
+     "texte": "Une est offerte, deux s'achètent avec l'expérience du personnage. On en équipe une par touche.",
      "secret": false,
      "groupe": "Règles"
     },
     {
-     "nom": "Compétence sans dégâts",
-     "img": "wiki/img/surge/ico_05_or.png",
-     "badge": "Règle",
-     "chiffres": [],
-     "texte": "Bond, bouclier, soin… : ses améliorations ne montent pas ses dégâts, elles raccourcissent sa recharge d'autant.",
+     "nom": "Niveau d'une attaque",
+     "img": "wiki/img/surge/ico_00_or.png",
+     "badge": "En partie",
+     "chiffres": [
+      [
+       "Niveaux",
+       "10"
+      ],
+      [
+       "Par niveau",
+       "+12 % dégâts"
+      ],
+      [
+       "Recharge",
+       "−3 % par niveau"
+      ]
+     ],
+     "texte": "Chaque partie recommence au niveau 1.",
      "secret": false,
      "groupe": "Règles"
     },
@@ -5603,199 +5640,41 @@ window.WIKI["surge"] = {
    "titre": "Évolutions",
    "cartes": [
     {
-     "nom": "Évolution en partie",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "nom": "Départ au kit de base",
+     "img": "wiki/img/surge/ico_00_or.png",
      "badge": "Règle",
+     "chiffres": [
+      [
+       "Chaque partie",
+       "Niveau 1"
+      ]
+     ],
+     "texte": "Rien n'est évolué au départ. Ce qu'on achète, c'est le droit de faire évoluer l'attaque pendant la partie.",
+     "secret": false,
+     "groupe": "La règle"
+    },
+    {
+     "nom": "Faire évoluer",
+     "img": "wiki/img/surge/ico_21_or.png",
+     "badge": "En partie",
      "chiffres": [
       [
        "Attaque",
        "Niveau 10"
       ],
       [
-       "Passif lié",
-       "Niveau 3"
-      ],
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
+       "Droit",
+       "Acheté au menu"
       ]
      ],
-     "texte": "Attaque au niveau 10 et son passif au niveau 3 : la carte d'évolution apparaît. L'attaque change de forme.",
+     "texte": "La carte d'évolution apparaît toujours quand les deux conditions sont remplies.",
      "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Évoluer : Clic gauche",
-     "img": "wiki/img/surge/ico_00_or.png",
-     "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Passif exigé",
-       "Surcharge"
-      ],
-      [
-       "Niveau",
-       "3"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Évoluer : Clic droit",
-     "img": "wiki/img/surge/ico_01_or.png",
-     "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Passif exigé",
-       "Critique"
-      ],
-      [
-       "Niveau",
-       "3"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Évoluer : A",
-     "img": "wiki/img/surge/ico_02_or.png",
-     "badge": "A",
-     "chiffres": [
-      [
-       "Passif exigé",
-       "Cadence"
-      ],
-      [
-       "Niveau",
-       "3"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Évoluer : E",
-     "img": "wiki/img/surge/ico_02_or.png",
-     "badge": "E",
-     "chiffres": [
-      [
-       "Passif exigé",
-       "Portée"
-      ],
-      [
-       "Niveau",
-       "3"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Évoluer : R",
-     "img": "wiki/img/surge/ico_03_or.png",
-     "badge": "R",
-     "chiffres": [
-      [
-       "Passif exigé",
-       "Célérité"
-      ],
-      [
-       "Niveau",
-       "3"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Amélioration de compétence",
-     "img": "wiki/img/surge/ico_04_or.png",
-     "badge": "Permanent",
-     "chiffres": [
-      [
-       "Crans",
-       "5"
-      ],
-      [
-       "Prix",
-       "100 à 300 XP"
-      ],
-      [
-       "Par cran",
-       "+6 % dégâts"
-      ]
-     ],
-     "texte": "Cinq crans par compétence : 100, 150, 200, 250 puis 300 d'expérience du personnage.",
-     "secret": false,
-     "groupe": "Entre les parties"
-    },
-    {
-     "nom": "Succès d'évolution",
-     "img": "wiki/img/surge/ico_21_or.png",
-     "badge": "Succès",
-     "chiffres": [],
-     "texte": "« Oméga » : faire évoluer une attaque. « Arsenal complet » : faire évoluer les cinq dans la même partie.",
-     "secret": false,
-     "groupe": "Dans une partie"
-    },
-    {
-     "nom": "Tout débloquer",
-     "img": "wiki/img/surge/ico_11_or.png",
-     "badge": "Total",
-     "chiffres": [
-      [
-       "Par compétence d'origine",
-       "3 300 XP"
-      ],
-      [
-       "Par compétence en plus",
-       "3 900 XP"
-      ],
-      [
-       "Par personnage",
-       "55 500 XP"
-      ]
-     ],
-     "texte": "Dix compétences à débloquer et quinze à monter jusqu'à la super évolution. À 1,25 XP par seconde : un peu plus de 12 heures de jeu par personnage.",
-     "secret": false,
-     "groupe": "Entre les parties"
-    },
-    {
-     "nom": "Onde de la méga évolution",
-     "img": "wiki/img/surge/ico_13_mega.png",
-     "badge": "Secret",
-     "chiffres": [
-      [
-       "Rayon",
-       "24 m"
-      ],
-      [
-       "Dégâts",
-       "240 + 35 % de la vie"
-      ],
-      [
-       "Sur un boss",
-       "6 % de sa vie"
-      ],
-      [
-       "Étourdit",
-       "3 s (boss : 1 s)"
-      ]
-     ],
-     "texte": "L'onde fragilise aussi les ennemis 6 s et renforce tes attaques 6 s. Elle part avec l'ultime, au plus toutes les 40 s.",
-     "secret": true,
-     "groupe": "Entre les parties"
+     "groupe": "La règle"
     },
     {
      "nom": "Évolution",
      "img": "wiki/img/surge/ico_21_or.png",
-     "badge": "Permanent",
+     "badge": "Une fois",
      "chiffres": [
       [
        "Prix",
@@ -5803,17 +5682,21 @@ window.WIKI["surge"] = {
       ],
       [
        "Dégâts",
-       "+15 %"
+       "×1,5"
+      ],
+      [
+       "Recharge",
+       "−20 %"
       ]
      ],
-     "texte": "S'achète après les cinq crans d'une compétence.",
+     "texte": "L'attaque change de forme.",
      "secret": false,
-     "groupe": "Entre les parties"
+     "groupe": "La règle"
     },
     {
      "nom": "Super évolution",
      "img": "wiki/img/surge/ico_03_or.png",
-     "badge": "Permanent",
+     "badge": "Deux fois",
      "chiffres": [
       [
        "Prix",
@@ -5821,53 +5704,180 @@ window.WIKI["surge"] = {
       ],
       [
        "Dégâts",
-       "+15 %"
+       "×2"
+      ],
+      [
+       "Recharge",
+       "−30 %"
       ]
      ],
-     "texte": "La compétence commence chaque partie déjà évoluée.",
      "secret": false,
-     "groupe": "Entre les parties"
+     "groupe": "La règle"
     },
     {
      "nom": "Méga évolution",
      "img": "wiki/img/surge/ico_03_mega.png",
-     "badge": "Secret",
+     "badge": "Trois fois",
      "chiffres": [
       [
        "Condition",
-       "15 compétences"
+       "Tout acheter"
+      ],
+      [
+       "Dégâts",
+       "×2,6"
+      ],
+      [
+       "Recharge",
+       "−40 %"
+      ]
+     ],
+     "texte": "Les quinze compétences du personnage débloquées, évoluées et super évoluées.",
+     "secret": true,
+     "groupe": "La règle"
+    },
+    {
+     "nom": "Tout acheter",
+     "img": "wiki/img/surge/ico_11_or.png",
+     "badge": "Total",
+     "chiffres": [
+      [
+       "Par personnage",
+       "40 500 XP"
+      ],
+      [
+       "Au rythme de",
+       "1,25 XP/s"
+      ],
+      [
+       "Soit",
+       "9 h de jeu"
+      ]
+     ],
+     "secret": false,
+     "groupe": "La règle"
+    },
+    {
+     "nom": "L'onde commune",
+     "img": "wiki/img/surge/ico_13_mega.png",
+     "badge": "Tous",
+     "chiffres": [
+      [
+       "Rayon",
+       "24 m"
+      ],
+      [
+       "Dégâts",
+       "240 + 35 % de vie"
+      ],
+      [
+       "Sur un boss",
+       "240 + 6 % de vie"
       ],
       [
        "Au plus",
        "Toutes les 40 s"
-      ],
-      [
-       "Soin",
-       "25 % de vie"
-      ],
-      [
-       "Intouchable",
-       "1,5 s"
       ]
      ],
-     "texte": "Les 15 compétences du personnage débloquées : son ultime lâche en plus une onde dévastatrice.",
+     "texte": "Part avec l'ultime. Étourdit 3 s (boss : 1 s), fragilise 6 s, rend 25 % de vie, 1,5 s intouchable, dégâts +60 % pendant 6 s.",
      "secret": true,
-     "groupe": "Entre les parties"
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "MILLE BALLES",
+     "img": "wiki/img/surge/ico_03_viseur.png",
+     "badge": "VISEUR",
+     "chiffres": [],
+     "texte": "36 balles perçantes dans toutes les directions.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "FORTERESSE",
+     "img": "wiki/img/surge/ico_03_vanguard.png",
+     "badge": "VANGUARD",
+     "chiffres": [],
+     "texte": "Bouclier de 60 % de la vie, 8 s. Tout est étourdi 5 s à 16 m (boss : 2 s).",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "TERRE BRÛLÉE",
+     "img": "wiki/img/surge/ico_03_pyre.png",
+     "badge": "PYRE",
+     "chiffres": [],
+     "texte": "Huit brasiers en couronne, 8 s.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "NUIT NOIRE",
+     "img": "wiki/img/surge/ico_03_spectre.png",
+     "badge": "SPECTRE",
+     "chiffres": [],
+     "texte": "4 s intouchable, Fenêtre d'Ombre de 12 s, plus rapide 6 s.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "ARSENAL DÉPLOYÉ",
+     "img": "wiki/img/surge/ico_03_ingenieur.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [],
+     "texte": "Trois tourelles géantes, 14 s, et tout le réseau en surcadence.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "ÈRE GLACIAIRE",
+     "img": "wiki/img/surge/ico_03_cryo.png",
+     "badge": "CRYO",
+     "chiffres": [],
+     "texte": "Tout gèle 6 s à 24 m (boss : 2 s), puis un blizzard te suit 10 s.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "TEMPÊTE DE RICOCHETS",
+     "img": "wiki/img/surge/ico_03_boomerang.png",
+     "badge": "BOOMERANG",
+     "chiffres": [],
+     "texte": "Cinq balles qui rebondissent 40 fois, +4 % par rebond.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "TITAN",
+     "img": "wiki/img/surge/ico_03_colosse.png",
+     "badge": "COLOSSE",
+     "chiffres": [],
+     "texte": "La Masse revient pleine, et une seconde onde frappe à 32 m.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "SURCHAUFFE",
+     "img": "wiki/img/surge/ico_03_bombardier.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [],
+     "texte": "Toutes les armes pleines, et cinq ondes : une par invention.",
+     "secret": true,
+     "groupe": "Méga évolutions"
+    },
+    {
+     "nom": "FESTIN",
+     "img": "wiki/img/surge/ico_03_vampire.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [],
+     "texte": "Tout saigne 8 s à 24 m, et 40 % de vie rendue.",
+     "secret": true,
+     "groupe": "Méga évolutions"
     },
     {
      "nom": "TIR +",
      "img": "wiki/img/surge/ico_00_viseur.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Trois balles au lieu de deux.",
      "secret": false,
      "groupe": "VISEUR"
@@ -5876,16 +5886,7 @@ window.WIKI["surge"] = {
      "nom": "PERCE-BLINDAGE +",
      "img": "wiki/img/surge/ico_01_viseur.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Trois tirs perçants en éventail.",
      "secret": false,
      "groupe": "VISEUR"
@@ -5894,16 +5895,7 @@ window.WIKI["surge"] = {
      "nom": "RAFALE +",
      "img": "wiki/img/surge/ico_02_viseur.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Rafale dure 2,4 s.",
      "secret": false,
      "groupe": "VISEUR"
@@ -5912,16 +5904,7 @@ window.WIKI["surge"] = {
      "nom": "ROULADE +",
      "img": "wiki/img/surge/ico_02_viseur.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Roulade laisse une explosion derrière toi.",
      "secret": false,
      "groupe": "VISEUR"
@@ -5930,16 +5913,7 @@ window.WIKI["surge"] = {
      "nom": "DÉLUGE +",
      "img": "wiki/img/surge/ico_03_viseur.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Déluge tire dans 9 directions.",
      "secret": false,
      "groupe": "VISEUR"
@@ -5948,16 +5922,7 @@ window.WIKI["surge"] = {
      "nom": "ONDE DE CHOC +",
      "img": "wiki/img/surge/ico_00_vanguard.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Cône plus large qui repousse.",
      "secret": false,
      "groupe": "VANGUARD"
@@ -5966,16 +5931,7 @@ window.WIKI["surge"] = {
      "nom": "COUP DE BOUCLIER +",
      "img": "wiki/img/surge/ico_01_vanguard.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Charge explose à l'arrivée.",
      "secret": false,
      "groupe": "VANGUARD"
@@ -5984,16 +5940,7 @@ window.WIKI["surge"] = {
      "nom": "BOUCLIER +",
      "img": "wiki/img/surge/ico_02_vanguard.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Bouclier de 30 % pendant 6 s.",
      "secret": false,
      "groupe": "VANGUARD"
@@ -6002,16 +5949,7 @@ window.WIKI["surge"] = {
      "nom": "ANCRAGE +",
      "img": "wiki/img/surge/ico_02_vanguard.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Grappin étourdit 1 s.",
      "secret": false,
      "groupe": "VANGUARD"
@@ -6020,16 +5958,7 @@ window.WIKI["surge"] = {
      "nom": "SÉISME +",
      "img": "wiki/img/surge/ico_03_vanguard.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Séisme porte 30 % plus loin.",
      "secret": false,
      "groupe": "VANGUARD"
@@ -6038,16 +5967,7 @@ window.WIKI["surge"] = {
      "nom": "BOULE DE FEU +",
      "img": "wiki/img/surge/ico_00_pyre.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Chaque boule laisse une flaque.",
      "secret": false,
      "groupe": "PYRE"
@@ -6056,16 +5976,7 @@ window.WIKI["surge"] = {
      "nom": "FLAQUE +",
      "img": "wiki/img/surge/ico_01_pyre.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Flaque plus large qui dure 7 s.",
      "secret": false,
      "groupe": "PYRE"
@@ -6074,16 +5985,7 @@ window.WIKI["surge"] = {
      "nom": "MÉTÉORITE +",
      "img": "wiki/img/surge/ico_02_pyre.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Trois météores au lieu d'un.",
      "secret": false,
      "groupe": "PYRE"
@@ -6092,16 +5994,7 @@ window.WIKI["surge"] = {
      "nom": "SOUFFLE +",
      "img": "wiki/img/surge/ico_02_pyre.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Souffle plus long et plus large.",
      "secret": false,
      "groupe": "PYRE"
@@ -6110,16 +6003,7 @@ window.WIKI["surge"] = {
      "nom": "PLUIE DE FEU +",
      "img": "wiki/img/surge/ico_03_pyre.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Une météorite de plus par seconde.",
      "secret": false,
      "groupe": "PYRE"
@@ -6128,16 +6012,7 @@ window.WIKI["surge"] = {
      "nom": "DAGUES +",
      "img": "wiki/img/surge/ico_00_spectre.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Trois dagues au lieu de deux.",
      "secret": false,
      "groupe": "SPECTRE"
@@ -6146,16 +6021,7 @@ window.WIKI["surge"] = {
      "nom": "ÉVENTAIL +",
      "img": "wiki/img/surge/ico_01_spectre.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Onze dagues au lieu de sept.",
      "secret": false,
      "groupe": "SPECTRE"
@@ -6164,16 +6030,7 @@ window.WIKI["surge"] = {
      "nom": "PAS D'OMBRE +",
      "img": "wiki/img/surge/ico_02_spectre.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Après la Traversée : dégâts +60 % pendant 3 s.",
      "secret": false,
      "groupe": "SPECTRE"
@@ -6182,16 +6039,7 @@ window.WIKI["surge"] = {
      "nom": "LEURRE +",
      "img": "wiki/img/surge/ico_02_spectre.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Leurre tient 5 s.",
      "secret": false,
      "groupe": "SPECTRE"
@@ -6200,16 +6048,7 @@ window.WIKI["surge"] = {
      "nom": "EXÉCUTION +",
      "img": "wiki/img/surge/ico_03_spectre.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "L'Exécution te rend 2 de vie par ennemi.",
      "secret": false,
      "groupe": "SPECTRE"
@@ -6218,16 +6057,7 @@ window.WIKI["surge"] = {
      "nom": "CLOUEUSE +",
      "img": "wiki/img/surge/ico_00_ingenieur.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Cinq clous au lieu de trois.",
      "secret": false,
      "groupe": "INGÉNIEUR"
@@ -6236,16 +6066,7 @@ window.WIKI["surge"] = {
      "nom": "MINE +",
      "img": "wiki/img/surge/ico_01_ingenieur.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Neuf mines, plus larges.",
      "secret": false,
      "groupe": "INGÉNIEUR"
@@ -6254,16 +6075,7 @@ window.WIKI["surge"] = {
      "nom": "TOURELLE +",
      "img": "wiki/img/surge/ico_02_ingenieur.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Six tourelles, 20 s chacune.",
      "secret": false,
      "groupe": "INGÉNIEUR"
@@ -6272,16 +6084,7 @@ window.WIKI["surge"] = {
      "nom": "RAPPEL +",
      "img": "wiki/img/surge/ico_02_ingenieur.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Rappel étourdit 1 s, plus large.",
      "secret": false,
      "groupe": "INGÉNIEUR"
@@ -6290,16 +6093,7 @@ window.WIKI["surge"] = {
      "nom": "TOURELLE GÉANTE +",
      "img": "wiki/img/surge/ico_03_ingenieur.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Tourelle géante dure 16 s.",
      "secret": false,
      "groupe": "INGÉNIEUR"
@@ -6308,16 +6102,7 @@ window.WIKI["surge"] = {
      "nom": "ÉCLAT DE GIVRE +",
      "img": "wiki/img/surge/ico_00_cryo.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "L'éclat traverse 4 ennemis et pose 2 Givres.",
      "secret": false,
      "groupe": "CRYO"
@@ -6326,16 +6111,7 @@ window.WIKI["surge"] = {
      "nom": "LANCE DE GLACE +",
      "img": "wiki/img/surge/ico_01_cryo.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Trois lances en éventail.",
      "secret": false,
      "groupe": "CRYO"
@@ -6344,16 +6120,7 @@ window.WIKI["surge"] = {
      "nom": "BRISE-GLACE +",
      "img": "wiki/img/surge/ico_02_cryo.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "L'Éclatement porte 35 % plus loin.",
      "secret": false,
      "groupe": "CRYO"
@@ -6362,16 +6129,7 @@ window.WIKI["surge"] = {
      "nom": "GLISSADE +",
      "img": "wiki/img/surge/ico_02_cryo.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La traînée de glace dure 6 s.",
      "secret": false,
      "groupe": "CRYO"
@@ -6380,16 +6138,7 @@ window.WIKI["surge"] = {
      "nom": "MÉTAMORPHOSE +",
      "img": "wiki/img/surge/ico_03_cryo.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le blizzard du changement dure 6 s.",
      "secret": false,
      "groupe": "CRYO"
@@ -6398,16 +6147,7 @@ window.WIKI["surge"] = {
      "nom": "TIR +",
      "img": "wiki/img/surge/ico_00_boomerang.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Sans viser : deux rebonds de plus.",
      "secret": false,
      "groupe": "BOOMERANG"
@@ -6416,16 +6156,7 @@ window.WIKI["surge"] = {
      "nom": "VISÉE +",
      "img": "wiki/img/surge/ico_01_boomerang.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Tir chargé : 3 rebonds de plus.",
      "secret": false,
      "groupe": "BOOMERANG"
@@ -6434,16 +6165,7 @@ window.WIKI["surge"] = {
      "nom": "RELAIS +",
      "img": "wiki/img/surge/ico_02_boomerang.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Cinq relais, 22 s chacun.",
      "secret": false,
      "groupe": "BOOMERANG"
@@ -6452,16 +6174,7 @@ window.WIKI["surge"] = {
      "nom": "DÉCROCHAGE +",
      "img": "wiki/img/surge/ico_02_boomerang.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Recul étourdit 1 s, plus large.",
      "secret": false,
      "groupe": "BOOMERANG"
@@ -6470,16 +6183,7 @@ window.WIKI["surge"] = {
      "nom": "RICOCHET TOTAL +",
      "img": "wiki/img/surge/ico_03_boomerang.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "40 rebonds au lieu de 24.",
      "secret": false,
      "groupe": "BOOMERANG"
@@ -6488,16 +6192,7 @@ window.WIKI["surge"] = {
      "nom": "FRACAS +",
      "img": "wiki/img/surge/ico_00_colosse.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Fracas frappe tout autour de toi.",
      "secret": false,
      "groupe": "COLOSSE"
@@ -6506,16 +6201,7 @@ window.WIKI["surge"] = {
      "nom": "ROCHER +",
      "img": "wiki/img/surge/ico_01_colosse.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Masse laisse un brasier.",
      "secret": false,
      "groupe": "COLOSSE"
@@ -6524,16 +6210,7 @@ window.WIKI["surge"] = {
      "nom": "BOND +",
      "img": "wiki/img/surge/ico_02_colosse.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Bond frappe 40 % plus large.",
      "secret": false,
      "groupe": "COLOSSE"
@@ -6542,16 +6219,7 @@ window.WIKI["surge"] = {
      "nom": "GARDE +",
      "img": "wiki/img/surge/ico_02_colosse.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Garde étourdit 1,5 s en se relâchant.",
      "secret": false,
      "groupe": "COLOSSE"
@@ -6560,16 +6228,7 @@ window.WIKI["surge"] = {
      "nom": "COLÈRE +",
      "img": "wiki/img/surge/ico_03_colosse.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La Colère laisse un brasier de 6 s.",
      "secret": false,
      "groupe": "COLOSSE"
@@ -6578,16 +6237,7 @@ window.WIKI["surge"] = {
      "nom": "MAIN GAUCHE +",
      "img": "wiki/img/surge/ico_00_bombardier.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "La main gauche tire deux fois.",
      "secret": false,
      "groupe": "VÉGAPUNK"
@@ -6596,16 +6246,7 @@ window.WIKI["surge"] = {
      "nom": "MAIN DROITE +",
      "img": "wiki/img/surge/ico_01_bombardier.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Main droite : une munition sur deux.",
      "secret": false,
      "groupe": "VÉGAPUNK"
@@ -6614,16 +6255,7 @@ window.WIKI["surge"] = {
      "nom": "SPÉCIAL GAUCHE +",
      "img": "wiki/img/surge/ico_02_bombardier.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Coup spécial gauche : 3 munitions.",
      "secret": false,
      "groupe": "VÉGAPUNK"
@@ -6632,16 +6264,7 @@ window.WIKI["surge"] = {
      "nom": "SPÉCIAL DROIT +",
      "img": "wiki/img/surge/ico_02_bombardier.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Coup spécial droit : recharge l'autre main.",
      "secret": false,
      "groupe": "VÉGAPUNK"
@@ -6650,16 +6273,7 @@ window.WIKI["surge"] = {
      "nom": "PROTOTYPE +",
      "img": "wiki/img/surge/ico_03_bombardier.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Le Prototype recharge tes armes sans les changer.",
      "secret": false,
      "groupe": "VÉGAPUNK"
@@ -6668,16 +6282,7 @@ window.WIKI["surge"] = {
      "nom": "GRIFFES +",
      "img": "wiki/img/surge/ico_00_vampire.png",
      "badge": "Clic gauche",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Les griffes traversent 3 ennemis.",
      "secret": false,
      "groupe": "CAUCHEMAR"
@@ -6686,16 +6291,7 @@ window.WIKI["surge"] = {
      "nom": "LACÉRATION +",
      "img": "wiki/img/surge/ico_01_vampire.png",
      "badge": "Clic droit",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Les Griffes portent plus loin, soin doublé.",
      "secret": false,
      "groupe": "CAUCHEMAR"
@@ -6704,16 +6300,7 @@ window.WIKI["surge"] = {
      "nom": "LE SANG +",
      "img": "wiki/img/surge/ico_02_vampire.png",
      "badge": "A",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Chaque sort du Sang rend 12 de vie.",
      "secret": false,
      "groupe": "CAUCHEMAR"
@@ -6722,16 +6309,7 @@ window.WIKI["surge"] = {
      "nom": "LA PEUR +",
      "img": "wiki/img/surge/ico_02_vampire.png",
      "badge": "E",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Chaque sort de la Peur : 0,8 s intouchable.",
      "secret": false,
      "groupe": "CAUCHEMAR"
@@ -6740,16 +6318,7 @@ window.WIKI["surge"] = {
      "nom": "LA FAIM +",
      "img": "wiki/img/surge/ico_03_vampire.png",
      "badge": "R",
-     "chiffres": [
-      [
-       "Dégâts",
-       "+50 %"
-      ],
-      [
-       "Recharge",
-       "−20 %"
-      ]
-     ],
+     "chiffres": [],
      "texte": "Les soins de la Faim sont doublés.",
      "secret": false,
      "groupe": "CAUCHEMAR"
@@ -6757,451 +6326,123 @@ window.WIKI["surge"] = {
    ],
    "tableaux": [
     {
-     "titre": "Progression permanente d'une compétence",
+     "titre": "Les trois évolutions d'une attaque",
      "colonnes": [
-      "Étape",
-      "Prix (XP du personnage)",
-      "Dégâts cumulés",
-      "Total dépensé"
+      "Évolution",
+      "Prix du droit",
+      "Dégâts",
+      "Recharge"
      ],
      "lignes": [
       [
-       "Déblocage (2 compétences en plus par touche)",
-       "600",
-       "—",
-       "600"
+       "Évolution (+)",
+       "800 XP",
+       "×1,5",
+       "−20 %"
       ],
       [
-       "Amélioration 1",
-       "100",
-       "+6 %",
-       "700"
+       "Super évolution (++)",
+       "1 500 XP",
+       "×2",
+       "−30 %"
       ],
       [
-       "Amélioration 2",
-       "150",
-       "+12 %",
-       "850"
-      ],
-      [
-       "Amélioration 3",
-       "200",
-       "+18 %",
-       "1 050"
-      ],
-      [
-       "Amélioration 4",
-       "250",
-       "+24 %",
-       "1 300"
-      ],
-      [
-       "Amélioration 5",
-       "300",
-       "+30 %",
-       "1 600"
-      ],
-      [
-       "Évolution",
-       "800",
-       "+45 %",
-       "2 400"
-      ],
-      [
-       "Super évolution (commence la partie évoluée)",
-       "1 500",
-       "+60 %",
-       "3 900"
+       "Méga évolution",
+       "Tout acheter pour ce personnage",
+       "×2,6",
+       "−40 %"
       ]
      ]
     },
     {
-     "titre": "Évoluer une attaque pendant la partie",
+     "titre": "Ce que change la première évolution (compétences d'origine)",
      "colonnes": [
-      "Touche",
-      "Attaque au niveau",
-      "Passif exigé au niveau 3",
-      "Effet"
+      "Personnage",
+      "Clic gauche",
+      "Clic droit",
+      "A",
+      "E",
+      "R"
      ],
      "lignes": [
       [
-       "Clic gauche",
-       "10",
-       "SURCHARGE",
-       "+50 % de dégâts, recharge −20 %, nouvelle forme"
-      ],
-      [
-       "Clic droit",
-       "10",
-       "CRITIQUE",
-       "+50 % de dégâts, recharge −20 %, nouvelle forme"
-      ],
-      [
-       "A",
-       "10",
-       "CADENCE",
-       "+50 % de dégâts, recharge −20 %, nouvelle forme"
-      ],
-      [
-       "E",
-       "10",
-       "PORTÉE",
-       "+50 % de dégâts, recharge −20 %, nouvelle forme"
-      ],
-      [
-       "R",
-       "10",
-       "CÉLÉRITÉ",
-       "+50 % de dégâts, recharge −20 %, nouvelle forme"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : VISEUR",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "TIR",
-       "Trois balles au lieu de deux"
-      ],
-      [
-       "Clic droit",
-       "PERCE-BLINDAGE",
-       "Trois tirs perçants en éventail"
-      ],
-      [
-       "A",
-       "RAFALE",
-       "La Rafale dure 2,4 s"
-      ],
-      [
-       "E",
-       "ROULADE",
-       "La Roulade laisse une explosion derrière toi"
-      ],
-      [
-       "R",
-       "DÉLUGE",
+       "VISEUR",
+       "Trois balles au lieu de deux",
+       "Trois tirs perçants en éventail",
+       "La Rafale dure 2,4 s",
+       "La Roulade laisse une explosion derrière toi",
        "Le Déluge tire dans 9 directions"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : VANGUARD",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "ONDE DE CHOC",
-       "Cône plus large qui repousse"
       ],
       [
-       "Clic droit",
-       "COUP DE BOUCLIER",
-       "La Charge explose à l'arrivée"
-      ],
-      [
-       "A",
-       "BOUCLIER",
-       "Bouclier de 30 % pendant 6 s"
-      ],
-      [
-       "E",
-       "ANCRAGE",
-       "Le Grappin étourdit 1 s"
-      ],
-      [
-       "R",
-       "SÉISME",
+       "VANGUARD",
+       "Cône plus large qui repousse",
+       "La Charge explose à l'arrivée",
+       "Bouclier de 30 % pendant 6 s",
+       "Le Grappin étourdit 1 s",
        "Le Séisme porte 30 % plus loin"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : PYRE",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "BOULE DE FEU",
-       "Chaque boule laisse une flaque"
       ],
       [
-       "Clic droit",
-       "FLAQUE",
-       "Flaque plus large qui dure 7 s"
-      ],
-      [
-       "A",
-       "MÉTÉORITE",
-       "Trois météores au lieu d'un"
-      ],
-      [
-       "E",
-       "SOUFFLE",
-       "Souffle plus long et plus large"
-      ],
-      [
-       "R",
-       "PLUIE DE FEU",
+       "PYRE",
+       "Chaque boule laisse une flaque",
+       "Flaque plus large qui dure 7 s",
+       "Trois météores au lieu d'un",
+       "Souffle plus long et plus large",
        "Une météorite de plus par seconde"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : SPECTRE",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "DAGUES",
-       "Trois dagues au lieu de deux"
       ],
       [
-       "Clic droit",
-       "ÉVENTAIL",
-       "Onze dagues au lieu de sept"
-      ],
-      [
-       "A",
-       "PAS D'OMBRE",
-       "Après la Traversée : dégâts +60 % pendant 3 s"
-      ],
-      [
-       "E",
-       "LEURRE",
-       "Le Leurre tient 5 s"
-      ],
-      [
-       "R",
-       "EXÉCUTION",
+       "SPECTRE",
+       "Trois dagues au lieu de deux",
+       "Onze dagues au lieu de sept",
+       "Après la Traversée : dégâts +60 % pendant 3 s",
+       "Le Leurre tient 5 s",
        "L'Exécution te rend 2 de vie par ennemi"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : INGÉNIEUR",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "CLOUEUSE",
-       "Cinq clous au lieu de trois"
       ],
       [
-       "Clic droit",
-       "MINE",
-       "Neuf mines, plus larges"
-      ],
-      [
-       "A",
-       "TOURELLE",
-       "Six tourelles, 20 s chacune"
-      ],
-      [
-       "E",
-       "RAPPEL",
-       "Le Rappel étourdit 1 s, plus large"
-      ],
-      [
-       "R",
-       "TOURELLE GÉANTE",
+       "INGÉNIEUR",
+       "Cinq clous au lieu de trois",
+       "Neuf mines, plus larges",
+       "Six tourelles, 20 s chacune",
+       "Le Rappel étourdit 1 s, plus large",
        "La Tourelle géante dure 16 s"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : CRYO",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "ÉCLAT DE GIVRE",
-       "L'éclat traverse 4 ennemis et pose 2 Givres"
       ],
       [
-       "Clic droit",
-       "LANCE DE GLACE",
-       "Trois lances en éventail"
-      ],
-      [
-       "A",
-       "BRISE-GLACE",
-       "L'Éclatement porte 35 % plus loin"
-      ],
-      [
-       "E",
-       "GLISSADE",
-       "La traînée de glace dure 6 s"
-      ],
-      [
-       "R",
-       "MÉTAMORPHOSE",
+       "CRYO",
+       "L'éclat traverse 4 ennemis et pose 2 Givres",
+       "Trois lances en éventail",
+       "L'Éclatement porte 35 % plus loin",
+       "La traînée de glace dure 6 s",
        "Le blizzard du changement dure 6 s"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : BOOMERANG",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "TIR",
-       "Sans viser : deux rebonds de plus"
       ],
       [
-       "Clic droit",
-       "VISÉE",
-       "Tir chargé : 3 rebonds de plus"
-      ],
-      [
-       "A",
-       "RELAIS",
-       "Cinq relais, 22 s chacun"
-      ],
-      [
-       "E",
-       "DÉCROCHAGE",
-       "Le Recul étourdit 1 s, plus large"
-      ],
-      [
-       "R",
-       "RICOCHET TOTAL",
+       "BOOMERANG",
+       "Sans viser : deux rebonds de plus",
+       "Tir chargé : 3 rebonds de plus",
+       "Cinq relais, 22 s chacun",
+       "Le Recul étourdit 1 s, plus large",
        "40 rebonds au lieu de 24"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : COLOSSE",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "FRACAS",
-       "Le Fracas frappe tout autour de toi"
       ],
       [
-       "Clic droit",
-       "ROCHER",
-       "La Masse laisse un brasier"
-      ],
-      [
-       "A",
-       "BOND",
-       "Le Bond frappe 40 % plus large"
-      ],
-      [
-       "E",
-       "GARDE",
-       "La Garde étourdit 1,5 s en se relâchant"
-      ],
-      [
-       "R",
-       "COLÈRE",
+       "COLOSSE",
+       "Le Fracas frappe tout autour de toi",
+       "La Masse laisse un brasier",
+       "Le Bond frappe 40 % plus large",
+       "La Garde étourdit 1,5 s en se relâchant",
        "La Colère laisse un brasier de 6 s"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : VÉGAPUNK",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "MAIN GAUCHE",
-       "La main gauche tire deux fois"
       ],
       [
-       "Clic droit",
-       "MAIN DROITE",
-       "Main droite : une munition sur deux"
-      ],
-      [
-       "A",
-       "SPÉCIAL GAUCHE",
-       "Coup spécial gauche : 3 munitions"
-      ],
-      [
-       "E",
-       "SPÉCIAL DROIT",
-       "Coup spécial droit : recharge l'autre main"
-      ],
-      [
-       "R",
-       "PROTOTYPE",
+       "VÉGAPUNK",
+       "La main gauche tire deux fois",
+       "Main droite : une munition sur deux",
+       "Coup spécial gauche : 3 munitions",
+       "Coup spécial droit : recharge l'autre main",
        "Le Prototype recharge tes armes sans les changer"
-      ]
-     ]
-    },
-    {
-     "titre": "Évolutions : CAUCHEMAR",
-     "colonnes": [
-      "Touche",
-      "Attaque",
-      "Ce qui change"
-     ],
-     "lignes": [
-      [
-       "Clic gauche",
-       "GRIFFES",
-       "Les griffes traversent 3 ennemis"
       ],
       [
-       "Clic droit",
-       "LACÉRATION",
-       "Les Griffes portent plus loin, soin doublé"
-      ],
-      [
-       "A",
-       "LE SANG",
-       "Chaque sort du Sang rend 12 de vie"
-      ],
-      [
-       "E",
-       "LA PEUR",
-       "Chaque sort de la Peur : 0,8 s intouchable"
-      ],
-      [
-       "R",
-       "LA FAIM",
+       "CAUCHEMAR",
+       "Les griffes traversent 3 ennemis",
+       "Les Griffes portent plus loin, soin doublé",
+       "Chaque sort du Sang rend 12 de vie",
+       "Chaque sort de la Peur : 0,8 s intouchable",
        "Les soins de la Faim sont doublés"
       ]
      ]
@@ -7219,24 +6460,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+3 % de dégâts"
+       "+0,5 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+30 % de dégâts"
+       "Au niveau 100",
+       "+50 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "PRÉCISION",
@@ -7245,24 +6485,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+2 % de critique"
+       "+0,3 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+20 % de critique"
+       "Au niveau 100",
+       "+30 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "FLUIDITÉ",
@@ -7271,24 +6510,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "Recharges −2 %"
+       "−0,25 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "Recharges −20 %"
+       "Au niveau 100",
+       "−25 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "VITALITÉ",
@@ -7297,24 +6535,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+3 % de vie"
+       "+0,5 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+30 % de vie"
+       "Au niveau 100",
+       "+50 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "CUIRASSE",
@@ -7323,24 +6560,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+2 % d'armure"
+       "+0,25 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+20 % d'armure"
+       "Au niveau 100",
+       "+25 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "RÉPARATION",
@@ -7349,24 +6585,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+0,2 vie par seconde"
+       "+0,03 vie/s"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+2 vie par seconde"
+       "Au niveau 100",
+       "+3 vie/s"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "CÉLÉRITÉ",
@@ -7375,24 +6610,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+1,5 % de vitesse"
+       "+0,2 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+15 % de vitesse"
+       "Au niveau 100",
+       "+20 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "ATTRACTION",
@@ -7401,24 +6635,23 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+8 % de ramassage"
+       "+1 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+80 % de ramassage"
+       "Au niveau 100",
+       "+100 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "ANALYSE",
@@ -7427,24 +6660,37 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+4 % d'expérience"
+       "+0,5 %"
       ],
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Au maximum",
-       "+40 % d'expérience"
+       "Au niveau 100",
+       "+50 %"
       ],
       [
        "Prix",
-       "5 000 à 50 000"
+       "5 000 à 1 000 000"
+      ],
+      [
+       "Les 100",
+       "33 829 600"
       ]
      ],
-     "texte": "Chaque niveau coûte 5 000 de plus que le précédent : 275 000 Supremium pour les dix.",
      "secret": false,
-     "groupe": "Améliorations"
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
+    },
+    {
+     "nom": "Plus tu montes, plus tu gagnes",
+     "img": "wiki/img/surge/ico_20_or.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Tout au maximum",
+       "Gains ×15"
+      ]
+     ],
+     "texte": "Chaque niveau acheté augmente aussi les Supremium gagnés en partie.",
+     "secret": false,
+     "groupe": "Neuf améliorations, 100 niveaux chacune"
     },
     {
      "nom": "Maîtrise : Attaque",
@@ -7453,14 +6699,13 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Condition",
-       "3 × niveau 5"
+       "3 × niveau 25"
       ],
       [
        "Bonus",
        "+5 % de dégâts"
       ]
      ],
-     "texte": "Les trois améliorations de la branche au niveau 5.",
      "secret": false,
      "groupe": "Maîtrises de branche"
     },
@@ -7471,14 +6716,13 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Condition",
-       "3 × niveau 5"
+       "3 × niveau 25"
       ],
       [
        "Bonus",
        "+10 % de vie"
       ]
      ],
-     "texte": "Les trois améliorations de la branche au niveau 5.",
      "secret": false,
      "groupe": "Maîtrises de branche"
     },
@@ -7489,29 +6733,24 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Condition",
-       "3 × niveau 5"
+       "3 × niveau 25"
       ],
       [
        "Bonus",
-       "Une relance de plus par partie"
+       "Une relance de plus"
       ]
      ],
-     "texte": "Les trois améliorations de la branche au niveau 5.",
      "secret": false,
      "groupe": "Maîtrises de branche"
     },
     {
-     "nom": "PUISSANCE · niveau 5",
+     "nom": "PUISSANCE · niveau 50",
      "img": "wiki/img/surge/ico_04_att.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Puissance"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Clic droit : +15 % de dégâts.",
@@ -7519,17 +6758,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "PUISSANCE · niveau 10",
+     "nom": "PUISSANCE · niveau 100",
      "img": "wiki/img/surge/ico_04_att.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Puissance"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "Élites et boss : +20 % de dégâts subis.",
@@ -7537,17 +6772,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "PRÉCISION · niveau 5",
+     "nom": "PRÉCISION · niveau 50",
      "img": "wiki/img/surge/ico_12_att.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Précision"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Critiques : ×2,3 (au lieu de ×2).",
@@ -7555,17 +6786,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "PRÉCISION · niveau 10",
+     "nom": "PRÉCISION · niveau 100",
      "img": "wiki/img/surge/ico_12_att.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Précision"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "Critiques : ×2,6.",
@@ -7573,17 +6800,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "FLUIDITÉ · niveau 5",
+     "nom": "FLUIDITÉ · niveau 50",
      "img": "wiki/img/surge/ico_05_att.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Fluidité"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Ultime : recharge −10 %.",
@@ -7591,17 +6814,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "FLUIDITÉ · niveau 10",
+     "nom": "FLUIDITÉ · niveau 100",
      "img": "wiki/img/surge/ico_05_att.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Fluidité"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "A et E : recharge −10 %.",
@@ -7609,35 +6828,27 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "VITALITÉ · niveau 5",
+     "nom": "VITALITÉ · niveau 50",
      "img": "wiki/img/surge/ico_07_def.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Vitalité"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
-     "texte": "Chaque niveau gagné rend 8 % de vie (au lieu de 5).",
+     "texte": "Chaque niveau gagné rend 11 % de vie (au lieu de 8).",
      "secret": true,
      "groupe": "Talents surprises"
     },
     {
-     "nom": "VITALITÉ · niveau 10",
+     "nom": "VITALITÉ · niveau 100",
      "img": "wiki/img/surge/ico_07_def.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Vitalité"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "Une fois par partie, tu te relèves à 30 % de vie.",
@@ -7645,17 +6856,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "CUIRASSE · niveau 5",
+     "nom": "CUIRASSE · niveau 50",
      "img": "wiki/img/surge/ico_06_def.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Cuirasse"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Bouclier de 20 au départ et après chaque boss.",
@@ -7663,17 +6870,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "CUIRASSE · niveau 10",
+     "nom": "CUIRASSE · niveau 100",
      "img": "wiki/img/surge/ico_06_def.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Cuirasse"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "Tirs ennemis et zones rouges : −25 % de dégâts.",
@@ -7681,17 +6884,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "RÉPARATION · niveau 5",
+     "nom": "RÉPARATION · niveau 50",
      "img": "wiki/img/surge/ico_08_def.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Réparation"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Les soins ramassés rendent 30 de vie (au lieu de 20).",
@@ -7699,17 +6898,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "RÉPARATION · niveau 10",
+     "nom": "RÉPARATION · niveau 100",
      "img": "wiki/img/surge/ico_08_def.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Réparation"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "Régénération doublée sous 40 % de vie.",
@@ -7717,17 +6912,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "CÉLÉRITÉ · niveau 5",
+     "nom": "CÉLÉRITÉ · niveau 50",
      "img": "wiki/img/surge/ico_09_tac.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Célérité"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Les ralentissements ennemis sont deux fois moins forts.",
@@ -7735,17 +6926,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "CÉLÉRITÉ · niveau 10",
+     "nom": "CÉLÉRITÉ · niveau 100",
      "img": "wiki/img/surge/ico_09_tac.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Célérité"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "+8 % de vitesse quand ta vie est pleine.",
@@ -7753,17 +6940,13 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "ATTRACTION · niveau 5",
+     "nom": "ATTRACTION · niveau 50",
      "img": "wiki/img/surge/ico_10_tac.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Attraction"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Chaque boss abattu lâche un aimant.",
@@ -7771,35 +6954,27 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "ATTRACTION · niveau 10",
+     "nom": "ATTRACTION · niveau 100",
      "img": "wiki/img/surge/ico_10_tac.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Attraction"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
-     "texte": "Les balises s'ouvrent 30 % plus vite.",
+     "texte": "Autels : cible 30 % plus large.",
      "secret": true,
      "groupe": "Talents surprises"
     },
     {
-     "nom": "ANALYSE · niveau 5",
+     "nom": "ANALYSE · niveau 50",
      "img": "wiki/img/surge/ico_11_tac.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Analyse"
-      ],
-      [
        "Niveau",
-       "5"
+       "50"
       ]
      ],
      "texte": "Une relance de plus par partie.",
@@ -7807,45 +6982,112 @@ window.WIKI["surge"] = {
      "groupe": "Talents surprises"
     },
     {
-     "nom": "ANALYSE · niveau 10",
+     "nom": "ANALYSE · niveau 100",
      "img": "wiki/img/surge/ico_11_tac.png",
      "badge": "Talent",
      "chiffres": [
       [
-       "Amélioration",
-       "Analyse"
-      ],
-      [
        "Niveau",
-       "10"
+       "100"
       ]
      ],
      "texte": "Tu commences au niveau 3.",
      "secret": true,
      "groupe": "Talents surprises"
-    },
-    {
-     "nom": "Plafond de gain",
-     "img": "wiki/img/surge/ico_20_or.png",
-     "badge": "Bonus",
-     "chiffres": [
-      [
-       "Par niveau acheté",
-       "+1,2 %"
-      ],
-      [
-       "Avec les 90",
-       "+108 %"
-      ]
-     ],
-     "texte": "Chaque niveau d'amélioration permanente relève aussi le plafond de Supremium gagné par seconde de partie.",
-     "secret": false,
-     "groupe": "Améliorations"
     }
    ],
    "tableaux": [
     {
-     "titre": "Prix d'un niveau (le même pour les neuf améliorations)",
+     "titre": "Effet total selon le niveau",
+     "colonnes": [
+      "Niveau",
+      "PUISSANCE",
+      "PRÉCISION",
+      "FLUIDITÉ",
+      "VITALITÉ",
+      "CUIRASSE",
+      "RÉPARATION",
+      "CÉLÉRITÉ",
+      "ATTRACTION",
+      "ANALYSE"
+     ],
+     "lignes": [
+      [
+       "1",
+       "+0,5 %",
+       "+0,3 %",
+       "−0,25 %",
+       "+0,5 %",
+       "+0,25 %",
+       "+0,03 vie/s",
+       "+0,2 %",
+       "+1 %",
+       "+0,5 %"
+      ],
+      [
+       "10",
+       "+5 %",
+       "+3 %",
+       "−2,5 %",
+       "+5 %",
+       "+2,5 %",
+       "+0,3 vie/s",
+       "+2 %",
+       "+10 %",
+       "+5 %"
+      ],
+      [
+       "25",
+       "+12,5 %",
+       "+7,5 %",
+       "−6,25 %",
+       "+12,5 %",
+       "+6,25 %",
+       "+0,75 vie/s",
+       "+5 %",
+       "+25 %",
+       "+12,5 %"
+      ],
+      [
+       "50",
+       "+25 %",
+       "+15 %",
+       "−12,5 %",
+       "+25 %",
+       "+12,5 %",
+       "+1,5 vie/s",
+       "+10 %",
+       "+50 %",
+       "+25 %"
+      ],
+      [
+       "75",
+       "+37,5 %",
+       "+22,5 %",
+       "−18,75 %",
+       "+37,5 %",
+       "+18,75 %",
+       "+2,25 vie/s",
+       "+15 %",
+       "+75 %",
+       "+37,5 %"
+      ],
+      [
+       "100",
+       "+50 %",
+       "+30 %",
+       "−25 %",
+       "+50 %",
+       "+25 %",
+       "+3 vie/s",
+       "+20 %",
+       "+100 %",
+       "+50 %"
+      ]
+     ]
+    },
+    {
+     "titre": "Prix d'un niveau (le même pour les neuf)",
      "colonnes": [
       "Niveau",
       "Prix (Supremium)",
@@ -7859,1744 +7101,1989 @@ window.WIKI["surge"] = {
       ],
       [
        "2",
-       "10 000",
-       "15 000"
+       "5 100",
+       "10 100"
       ],
       [
        "3",
-       "15 000",
-       "30 000"
+       "5 400",
+       "15 500"
       ],
       [
        "4",
-       "20 000",
-       "50 000"
+       "5 900",
+       "21 400"
       ],
       [
        "5",
-       "25 000",
-       "75 000"
+       "6 600",
+       "28 000"
       ],
       [
        "6",
-       "30 000",
-       "105 000"
+       "7 500",
+       "35 500"
       ],
       [
        "7",
-       "35 000",
-       "140 000"
+       "8 600",
+       "44 100"
       ],
       [
        "8",
-       "40 000",
-       "180 000"
+       "9 900",
+       "54 000"
       ],
       [
        "9",
-       "45 000",
-       "225 000"
+       "11 400",
+       "65 400"
       ],
       [
        "10",
-       "50 000",
-       "275 000"
+       "13 200",
+       "78 600"
+      ],
+      [
+       "15",
+       "24 800",
+       "177 400"
+      ],
+      [
+       "20",
+       "41 600",
+       "349 800"
+      ],
+      [
+       "25",
+       "63 400",
+       "621 300"
+      ],
+      [
+       "30",
+       "90 300",
+       "1 017 100"
+      ],
+      [
+       "35",
+       "122 300",
+       "1 562 600"
+      ],
+      [
+       "40",
+       "159 400",
+       "2 283 200"
+      ],
+      [
+       "45",
+       "201 500",
+       "3 204 400"
+      ],
+      [
+       "50",
+       "248 700",
+       "4 351 500"
+      ],
+      [
+       "55",
+       "301 000",
+       "5 749 900"
+      ],
+      [
+       "60",
+       "358 300",
+       "7 424 800"
+      ],
+      [
+       "65",
+       "420 800",
+       "9 401 800"
+      ],
+      [
+       "70",
+       "488 300",
+       "11 706 300"
+      ],
+      [
+       "75",
+       "560 900",
+       "14 363 500"
+      ],
+      [
+       "80",
+       "638 500",
+       "17 398 800"
+      ],
+      [
+       "85",
+       "721 300",
+       "20 837 700"
+      ],
+      [
+       "90",
+       "809 100",
+       "24 705 500"
+      ],
+      [
+       "95",
+       "902 000",
+       "29 027 600"
+      ],
+      [
+       "100",
+       "1 000 000",
+       "33 829 600"
       ]
      ]
     },
     {
-     "titre": "Branche Attaque : effet par niveau",
-     "colonnes": [
-      "Niveau",
-      "PUISSANCE",
-      "PRÉCISION",
-      "FLUIDITÉ"
-     ],
-     "lignes": [
-      [
-       "1",
-       "+3 %",
-       "+2 %",
-       "−2 %"
-      ],
-      [
-       "2",
-       "+6 %",
-       "+4 %",
-       "−4 %"
-      ],
-      [
-       "3",
-       "+9 %",
-       "+6 %",
-       "−6 %"
-      ],
-      [
-       "4",
-       "+12 %",
-       "+8 %",
-       "−8 %"
-      ],
-      [
-       "5",
-       "+15 %",
-       "+10 %",
-       "−10 %"
-      ],
-      [
-       "6",
-       "+18 %",
-       "+12 %",
-       "−12 %"
-      ],
-      [
-       "7",
-       "+21 %",
-       "+14 %",
-       "−14 %"
-      ],
-      [
-       "8",
-       "+24 %",
-       "+16 %",
-       "−16 %"
-      ],
-      [
-       "9",
-       "+27 %",
-       "+18 %",
-       "−18 %"
-      ],
-      [
-       "10",
-       "+30 %",
-       "+20 %",
-       "−20 %"
-      ]
-     ]
-    },
-    {
-     "titre": "Branche Défense : effet par niveau",
-     "colonnes": [
-      "Niveau",
-      "VITALITÉ",
-      "CUIRASSE",
-      "RÉPARATION"
-     ],
-     "lignes": [
-      [
-       "1",
-       "+3 %",
-       "+2 %",
-       "+0,2 vie/s"
-      ],
-      [
-       "2",
-       "+6 %",
-       "+4 %",
-       "+0,4 vie/s"
-      ],
-      [
-       "3",
-       "+9 %",
-       "+6 %",
-       "+0,6 vie/s"
-      ],
-      [
-       "4",
-       "+12 %",
-       "+8 %",
-       "+0,8 vie/s"
-      ],
-      [
-       "5",
-       "+15 %",
-       "+10 %",
-       "+1 vie/s"
-      ],
-      [
-       "6",
-       "+18 %",
-       "+12 %",
-       "+1,2 vie/s"
-      ],
-      [
-       "7",
-       "+21 %",
-       "+14 %",
-       "+1,4 vie/s"
-      ],
-      [
-       "8",
-       "+24 %",
-       "+16 %",
-       "+1,6 vie/s"
-      ],
-      [
-       "9",
-       "+27 %",
-       "+18 %",
-       "+1,8 vie/s"
-      ],
-      [
-       "10",
-       "+30 %",
-       "+20 %",
-       "+2 vie/s"
-      ]
-     ]
-    },
-    {
-     "titre": "Branche Tactique : effet par niveau",
-     "colonnes": [
-      "Niveau",
-      "CÉLÉRITÉ",
-      "ATTRACTION",
-      "ANALYSE"
-     ],
-     "lignes": [
-      [
-       "1",
-       "+1,5 %",
-       "+8 %",
-       "+4 %"
-      ],
-      [
-       "2",
-       "+3 %",
-       "+16 %",
-       "+8 %"
-      ],
-      [
-       "3",
-       "+4,5 %",
-       "+24 %",
-       "+12 %"
-      ],
-      [
-       "4",
-       "+6 %",
-       "+32 %",
-       "+16 %"
-      ],
-      [
-       "5",
-       "+7,5 %",
-       "+40 %",
-       "+20 %"
-      ],
-      [
-       "6",
-       "+9 %",
-       "+48 %",
-       "+24 %"
-      ],
-      [
-       "7",
-       "+10,5 %",
-       "+56 %",
-       "+28 %"
-      ],
-      [
-       "8",
-       "+12 %",
-       "+64 %",
-       "+32 %"
-      ],
-      [
-       "9",
-       "+13,5 %",
-       "+72 %",
-       "+36 %"
-      ],
-      [
-       "10",
-       "+15 %",
-       "+80 %",
-       "+40 %"
-      ]
-     ]
-    },
-    {
-     "titre": "Talents (niveau 5 et niveau 10)",
+     "titre": "Talents",
      "colonnes": [
       "Amélioration",
       "Branche",
-      "Talent au niveau 5",
-      "Talent au niveau 10"
+      "Niveau 50",
+      "Niveau 100"
      ],
      "lignes": [
       [
        "PUISSANCE",
        "Attaque",
-       "Clic droit : +15 % de dégâts.",
-       "Élites et boss : +20 % de dégâts subis."
+       "Clic droit : +15 % de dégâts",
+       "Élites et boss : +20 % de dégâts subis"
       ],
       [
        "PRÉCISION",
        "Attaque",
-       "Critiques : ×2,3 (au lieu de ×2).",
-       "Critiques : ×2,6."
+       "Critiques : ×2,3 (au lieu de ×2)",
+       "Critiques : ×2,6"
       ],
       [
        "FLUIDITÉ",
        "Attaque",
-       "Ultime : recharge −10 %.",
-       "A et E : recharge −10 %."
+       "Ultime : recharge −10 %",
+       "A et E : recharge −10 %"
       ],
       [
        "VITALITÉ",
        "Défense",
-       "Chaque niveau gagné rend 8 % de vie (au lieu de 5).",
-       "Une fois par partie, tu te relèves à 30 % de vie."
+       "Chaque niveau gagné rend 11 % de vie (au lieu de 8)",
+       "Une fois par partie, tu te relèves à 30 % de vie"
       ],
       [
        "CUIRASSE",
        "Défense",
-       "Bouclier de 20 au départ et après chaque boss.",
-       "Tirs ennemis et zones rouges : −25 % de dégâts."
+       "Bouclier de 20 au départ et après chaque boss",
+       "Tirs ennemis et zones rouges : −25 % de dégâts"
       ],
       [
        "RÉPARATION",
        "Défense",
-       "Les soins ramassés rendent 30 de vie (au lieu de 20).",
-       "Régénération doublée sous 40 % de vie."
+       "Les soins ramassés rendent 30 de vie (au lieu de 20)",
+       "Régénération doublée sous 40 % de vie"
       ],
       [
        "CÉLÉRITÉ",
        "Tactique",
-       "Les ralentissements ennemis sont deux fois moins forts.",
-       "+8 % de vitesse quand ta vie est pleine."
+       "Les ralentissements ennemis sont deux fois moins forts",
+       "+8 % de vitesse quand ta vie est pleine"
       ],
       [
        "ATTRACTION",
        "Tactique",
-       "Chaque boss abattu lâche un aimant.",
-       "Les balises s'ouvrent 30 % plus vite."
+       "Chaque boss abattu lâche un aimant",
+       "Autels : cible 30 % plus large"
       ],
       [
        "ANALYSE",
        "Tactique",
-       "Une relance de plus par partie.",
-       "Tu commences au niveau 3."
-      ]
-     ]
-    },
-    {
-     "titre": "Maîtrises de branche",
-     "colonnes": [
-      "Branche",
-      "Condition",
-      "Bonus"
-     ],
-     "lignes": [
-      [
-       "Attaque",
-       "Les trois améliorations de la branche au niveau 5",
-       "+5 % de dégâts"
-      ],
-      [
-       "Défense",
-       "Les trois améliorations de la branche au niveau 5",
-       "+10 % de vie"
-      ],
-      [
-       "Tactique",
-       "Les trois améliorations de la branche au niveau 5",
-       "Une relance de plus par partie"
+       "Une relance de plus par partie",
+       "Tu commences au niveau 3"
       ]
      ]
     }
    ]
   },
   {
-   "id": "cartes",
-   "titre": "Cartes",
+   "id": "artefacts",
+   "titre": "Artéfacts",
    "cartes": [
     {
-     "nom": "LES DUNES",
-     "img": "wiki/img/surge/carte1.jpg",
-     "badge": "Facile",
-     "chiffres": [
-      [
-       "Vie ennemis",
-       "×1"
-      ],
-      [
-       "Coups reçus",
-       "×1"
-      ],
-      [
-       "Apparitions",
-       "×1"
-      ],
-      [
-       "Score par ennemi",
-       "10"
-      ]
-     ],
-     "texte": "Dunes douces, buttes de grès et cactus. De la place pour apprendre.",
-     "secret": false,
-     "groupe": "Les cinq cartes"
-    },
-    {
-     "nom": "LE TEMPLE ENFOUI",
-     "img": "wiki/img/surge/carte2.jpg",
-     "badge": "Moyenne",
-     "chiffres": [
-      [
-       "Vie ennemis",
-       "×1,6"
-      ],
-      [
-       "Coups reçus",
-       "×1,4"
-      ],
-      [
-       "Apparitions",
-       "×1,12"
-      ],
-      [
-       "Score par ennemi",
-       "13"
-      ]
-     ],
-     "texte": "Un temple en gradins dans la jungle. Béliers en nombre, zones rouges dès le début.",
-     "secret": false,
-     "groupe": "Les cinq cartes"
-    },
-    {
-     "nom": "LE GLACIER",
-     "img": "wiki/img/surge/carte3.jpg",
-     "badge": "Difficile",
-     "chiffres": [
-      [
-       "Vie ennemis",
-       "×2,2"
-      ],
-      [
-       "Coups reçus",
-       "×1,8"
-      ],
-      [
-       "Apparitions",
-       "×1,24"
-      ],
-      [
-       "Score par ennemi",
-       "16"
-      ]
-     ],
-     "texte": "Une crête de glace coupe l'arène, un cratère au sud. Phaseurs, Artilleurs, rafales glaciales.",
-     "secret": false,
-     "groupe": "Les cinq cartes"
-    },
-    {
-     "nom": "LE VOLCAN",
-     "img": "wiki/img/surge/carte4.jpg",
-     "badge": "Très difficile",
-     "chiffres": [
-      [
-       "Vie ennemis",
-       "×2,8"
-      ],
-      [
-       "Coups reçus",
-       "×2,2"
-      ],
-      [
-       "Apparitions",
-       "×1,36"
-      ],
-      [
-       "Score par ennemi",
-       "19"
-      ]
-     ],
-     "texte": "Une faille de lave entre deux plateaux. Corrupteurs, Nexus et éruptions.",
-     "secret": false,
-     "groupe": "Les cinq cartes"
-    },
-    {
-     "nom": "LES RUES DE SUPREME CITY",
-     "img": "wiki/img/surge/carte5.jpg",
-     "badge": "Extrême",
-     "chiffres": [
-      [
-       "Vie ennemis",
-       "×3,4"
-      ],
-      [
-       "Coups reçus",
-       "×2,6"
-      ],
-      [
-       "Apparitions",
-       "×1,48"
-      ],
-      [
-       "Score par ennemi",
-       "22"
-      ]
-     ],
-     "texte": "Place, avenues et immeubles. Tous les ennemis, boss plus fréquents, rames qui traversent.",
-     "secret": false,
-     "groupe": "Les cinq cartes"
-    },
-    {
-     "nom": "Carte suivante",
-     "img": "wiki/img/surge/ico_20_or.png",
-     "badge": "Déblocage",
-     "chiffres": [
-      [
-       "Tenir",
-       "15:00"
-      ]
-     ],
-     "texte": "Tiens 15 minutes sur ta carte la plus haute : la suivante s'ouvre tout de suite.",
-     "secret": false,
-     "groupe": "Progression"
-    },
-    {
-     "nom": "Carte à 100 %",
-     "img": "wiki/img/surge/ico_21_or.png",
-     "badge": "Objectif",
-     "chiffres": [
-      [
-       "Tenir",
-       "30:00"
-      ]
-     ],
-     "texte": "À 30 minutes la carte est terminée. Le mode sans fin commence : la difficulté monte toujours.",
-     "secret": false,
-     "groupe": "Progression"
-    },
-    {
-     "nom": "Taille des cartes",
-     "img": "wiki/img/surge/ico_13_or.png",
-     "chiffres": [
-      [
-       "Largeur",
-       "1 km"
-      ],
-      [
-       "Balises",
-       "10"
-      ]
-     ],
-     "texte": "Chaque carte est une arène à relief, avec ses obstacles et ses dix balises toujours au même endroit.",
-     "secret": false,
-     "groupe": "Progression"
-    },
-    {
-     "nom": "Rafale glaciale",
-     "img": "wiki/img/surge/ico_18_glace.png",
-     "badge": "Le Glacier",
-     "chiffres": [
-      [
-       "Toutes les",
-       "40 s"
-      ],
-      [
-       "Ralenti",
-       "3 s"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Dangers de carte"
-    },
-    {
-     "nom": "Éruption",
-     "img": "wiki/img/surge/ico_17_feu.png",
-     "badge": "Le Volcan",
-     "chiffres": [
-      [
-       "Toutes les",
-       "35 s"
-      ],
-      [
-       "Zones rouges",
-       "5"
-      ]
-     ],
-     "texte": "Des bombes de lave tombent autour de toi : sors des cercles rouges.",
-     "secret": false,
-     "groupe": "Dangers de carte"
-    },
-    {
-     "nom": "Rame en approche",
-     "img": "wiki/img/surge/ico_01_rouge.png",
-     "badge": "Les Rues",
-     "chiffres": [
-      [
-       "Toutes les",
-       "28 s"
-      ],
-      [
-       "Zones rouges",
-       "9 en ligne"
-      ]
-     ],
-     "texte": "Quitte la ligne rouge avant qu'elle passe.",
-     "secret": false,
-     "groupe": "Dangers de carte"
-    },
-    {
-     "nom": "Zones rouges",
-     "img": "wiki/img/surge/ico_12_rouge.png",
-     "badge": "Partout",
-     "chiffres": [
-      [
-       "Dès",
-       "4:30"
-      ],
-      [
-       "Toutes les",
-       "9 s"
-      ],
-      [
-       "Au Temple",
-       "2:30, toutes les 7 s"
-      ]
-     ],
-     "texte": "Un cercle rouge sous tes pieds : sors-en avant qu'il éclate.",
-     "secret": false,
-     "groupe": "Dangers de carte"
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Les cinq cartes",
-     "colonnes": [
-      "Carte",
-      "Difficulté",
-      "Vie des ennemis",
-      "Coups reçus",
-      "Apparitions",
-      "Score par ennemi",
-      "Danger propre"
-     ],
-     "lignes": [
-      [
-       "LES DUNES",
-       "FACILE",
-       "×1",
-       "×1",
-       "×1",
-       "10",
-       "Aucun danger particulier."
-      ],
-      [
-       "LE TEMPLE ENFOUI",
-       "MOYENNE",
-       "×1,6",
-       "×1,4",
-       "×1,12",
-       "13",
-       "Béliers en nombre, zones rouges dès le début."
-      ],
-      [
-       "LE GLACIER",
-       "DIFFICILE",
-       "×2,2",
-       "×1,8",
-       "×1,24",
-       "16",
-       "Phaseurs et Artilleurs ; des rafales glaciales te ralentissent."
-      ],
-      [
-       "LE VOLCAN",
-       "TRÈS DIFFICILE",
-       "×2,8",
-       "×2,2",
-       "×1,36",
-       "19",
-       "Corrupteurs et Nexus : ralentissements et soins ennemis."
-      ],
-      [
-       "LES RUES DE SUPREME CITY",
-       "EXTRÊME",
-       "×3,4",
-       "×2,6",
-       "×1,48",
-       "22",
-       "Tous les ennemis, boss plus fréquents, rames qui traversent les avenues."
-      ]
-     ]
-    },
-    {
-     "titre": "Ennemis favoris de chaque carte (ils y arrivent plus tôt)",
-     "colonnes": [
-      "Carte",
-      "Ennemis",
-      "À partir de"
-     ],
-     "lignes": [
-      [
-       "LES DUNES",
-       "Aucun en particulier",
-       "—"
-      ],
-      [
-       "LE TEMPLE ENFOUI",
-       "Béliers",
-       "3:30"
-      ],
-      [
-       "LE GLACIER",
-       "Phaseurs, puis Artilleurs",
-       "2:00, puis 5:00"
-      ],
-      [
-       "LE VOLCAN",
-       "Corrupteurs, puis Nexus",
-       "5:00, puis 7:00"
-      ],
-      [
-       "LES RUES DE SUPREME CITY",
-       "Phaseurs et Bolides, puis Béliers, Artilleurs, Corrupteurs",
-       "2:30, puis 6:00"
-      ]
-     ]
-    },
-    {
-     "titre": "Gardien de chaque carte",
-     "colonnes": [
-      "Carte",
-      "Gardien",
-      "Conseil du jeu"
-     ],
-     "lignes": [
-      [
-       "LES DUNES",
-       "VER DES SABLES",
-       "S'enfonce dans le sable et ressort sous tes pieds : ne reste pas immobile."
-      ],
-      [
-       "LE TEMPLE ENFOUI",
-       "IDOLE DU TEMPLE",
-       "Appelle des Béliers : abats-la avant d'être débordé."
-      ],
-      [
-       "LE GLACIER",
-       "GIVREUR",
-       "Ses salves gèlent l'air : chaque vague te ralentit."
-      ],
-      [
-       "LE VOLCAN",
-       "CŒUR DE MAGMA",
-       "Laisse la lave derrière toi : avance toujours."
-      ],
-      [
-       "LES RUES DE SUPREME CITY",
-       "RAME FANTÔME",
-       "Traverse la rue en ligne droite : sors de la ligne rouge."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ennemis",
-   "titre": "Ennemis et boss",
-   "cartes": [
-    {
-     "nom": "STATIQUE",
-     "img": "wiki/img/surge/en_statique.png",
-     "badge": "De base",
-     "chiffres": [
-      [
-       "Vie de base",
-       "10"
-      ],
-      [
-       "Vitesse",
-       "2,3 m/s"
-      ],
-      [
-       "Expérience",
-       "1"
-      ],
-      [
-       "Arrive",
-       "0:00"
-      ]
-     ],
-     "texte": "L'ennemi de base.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "FILAMENT",
-     "img": "wiki/img/surge/en_filament.png",
-     "badge": "Essaim",
-     "chiffres": [
-      [
-       "Vie de base",
-       "10"
-      ],
-      [
-       "Vitesse",
-       "4,35 m/s"
-      ],
-      [
-       "Expérience",
-       "1"
-      ],
-      [
-       "Arrive",
-       "1:00"
-      ]
-     ],
-     "texte": "Rapide, en essaim. Une vague de 14 t'encercle toutes les 75 s.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "BOLIDE",
-     "img": "wiki/img/surge/en_bolide.png",
-     "badge": "Fonceur",
-     "chiffres": [
-      [
-       "Vie de base",
-       "14"
-      ],
-      [
-       "Vitesse",
-       "5,6 m/s"
-      ],
-      [
-       "Expérience",
-       "2"
-      ],
-      [
-       "Arrive",
-       "2:30"
-      ]
-     ],
-     "texte": "Très rapide : il te fonce dessus.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "PHASEUR",
-     "img": "wiki/img/surge/en_phaseur.png",
-     "badge": "Sauteur",
-     "chiffres": [
-      [
-       "Vie de base",
-       "22"
-      ],
-      [
-       "Vitesse",
-       "4 m/s"
-      ],
-      [
-       "Expérience",
-       "3"
-      ],
-      [
-       "Arrive",
-       "3:00"
-      ]
-     ],
-     "texte": "Se rapproche par sauts.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "PAVOIS",
-     "img": "wiki/img/surge/en_pavois.png",
-     "badge": "Bouclier",
-     "chiffres": [
-      [
-       "Vie de base",
-       "70"
-      ],
-      [
-       "Vitesse",
-       "2 m/s"
-      ],
-      [
-       "Expérience",
-       "7"
-      ],
-      [
-       "Arrive",
-       "3:30"
-      ]
-     ],
-     "texte": "Bouclier frontal : les tirs de face ne lui font presque rien. Contourne-le.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "DIVISEUR",
-     "img": "wiki/img/surge/en_diviseur.png",
-     "badge": "Se divise",
-     "chiffres": [
-      [
-       "Vie de base",
-       "34"
-      ],
-      [
-       "Vitesse",
-       "2,6 m/s"
-      ],
-      [
-       "Expérience",
-       "4"
-      ],
-      [
-       "Arrive",
-       "4:00"
-      ]
-     ],
-     "texte": "En mourant, il se divise en deux Fragments rapides.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "FRAGMENT",
-     "img": "wiki/img/surge/en_fragment.png",
-     "badge": "Petit",
-     "chiffres": [
-      [
-       "Vie de base",
-       "8"
-      ],
-      [
-       "Vitesse",
-       "5,4 m/s"
-      ],
-      [
-       "Expérience",
-       "1"
-      ]
-     ],
-     "texte": "Né d'un Diviseur ou pondu par la Ruche.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "BLINDÉ",
-     "img": "wiki/img/surge/en_blinde.png",
-     "badge": "Résistant",
-     "chiffres": [
-      [
-       "Vie de base",
-       "55"
-      ],
-      [
-       "Vitesse",
-       "1,85 m/s"
-      ],
-      [
-       "Expérience",
-       "5"
-      ],
-      [
-       "Arrive",
-       "5:00"
-      ]
-     ],
-     "texte": "Dégâts reçus divisés par deux. Contact deux fois plus fort.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "TRAQUEUR",
-     "img": "wiki/img/surge/en_traqueur.png",
-     "badge": "Tireur lointain",
-     "chiffres": [
-      [
-       "Vie de base",
-       "30"
-      ],
-      [
-       "Vitesse",
-       "1,9 m/s"
-      ],
-      [
-       "Expérience",
-       "6"
-      ],
-      [
-       "Arrive",
-       "5:30"
-      ]
-     ],
-     "texte": "Reste très loin et te vise : une zone rouge sous tes pieds. 3 à la fois au plus.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "BÉLIER",
-     "img": "wiki/img/surge/en_belier.png",
-     "badge": "Chargeur",
-     "chiffres": [
-      [
-       "Vie de base",
-       "34"
-      ],
-      [
-       "Vitesse",
-       "2,5 m/s"
-      ],
-      [
-       "Expérience",
-       "5"
-      ],
-      [
-       "Arrive",
-       "6:00"
-      ]
-     ],
-     "texte": "S'arrête, puis charge en ligne droite. Contact deux fois plus fort.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "ARTILLEUR",
-     "img": "wiki/img/surge/en_artilleur.png",
-     "badge": "Tireur",
-     "chiffres": [
-      [
-       "Vie de base",
-       "26"
-      ],
-      [
-       "Vitesse",
-       "2,05 m/s"
-      ],
-      [
-       "Expérience",
-       "4"
-      ],
-      [
-       "Arrive",
-       "7:00"
-      ]
-     ],
-     "texte": "Garde ses distances et tire. 5 à la fois au plus.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "CORRUPTEUR",
-     "img": "wiki/img/surge/en_corrupteur.png",
-     "badge": "Ralentit",
-     "chiffres": [
-      [
-       "Vie de base",
-       "40"
-      ],
-      [
-       "Vitesse",
-       "2,15 m/s"
-      ],
-      [
-       "Expérience",
-       "4"
-      ],
-      [
-       "Arrive",
-       "8:00"
-      ]
-     ],
-     "texte": "Te ralentit quand il est près. 3 à la fois au plus.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "NEXUS",
-     "img": "wiki/img/surge/en_nexus.png",
-     "badge": "Soigneur",
-     "chiffres": [
-      [
-       "Vie de base",
-       "62"
-      ],
-      [
-       "Vitesse",
-       "2 m/s"
-      ],
-      [
-       "Expérience",
-       "6"
-      ],
-      [
-       "Arrive",
-       "10:00"
-      ]
-     ],
-     "texte": "Soigne ses voisins : à abattre en premier. 3 à la fois au plus.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "ÉLITE",
-     "img": "wiki/img/surge/ico_21_or.png",
-     "badge": "Anneau doré",
-     "chiffres": [
-      [
-       "Vie",
-       "×5"
-      ],
-      [
-       "Contact",
-       "×1,5"
-      ],
-      [
-       "Expérience",
-       "×5"
-      ],
-      [
-       "Score",
-       "×3"
-      ]
-     ],
-     "texte": "N'importe quel ennemi peut être une élite dès 0:45. Lâche un coffre, un par minute au plus.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "COURSIER",
-     "img": "wiki/img/surge/en_coursier.png",
-     "badge": "Doré",
-     "chiffres": [
-      [
-       "Premier",
-       "1:40"
-      ],
-      [
-       "Puis toutes les",
-       "3 min 20"
-      ],
-      [
-       "Temps",
-       "22 s"
-      ]
-     ],
-     "texte": "Il s'enfuit avec un coffre rare : abats-le avant qu'il disparaisse.",
-     "secret": false,
-     "groupe": "Ennemis"
-    },
-    {
-     "nom": "MUR",
-     "img": "wiki/img/surge/en_mur.png",
-     "badge": "Boss",
-     "chiffres": [
-      [
-       "Vie de base",
-       "400"
-      ],
-      [
-       "Vitesse",
-       "1,25 m/s"
-      ],
-      [
-       "Expérience",
-       "40"
-      ],
-      [
-       "Rythme",
-       "1 boss / 2 min"
-      ]
-     ],
-     "texte": "Lent et très résistant.",
-     "secret": false,
-     "groupe": "Boss"
-    },
-    {
-     "nom": "TEMPÊTE",
-     "img": "wiki/img/surge/en_tempete.png",
-     "badge": "Boss",
-     "chiffres": [
-      [
-       "Vie de base",
-       "600"
-      ],
-      [
-       "Vitesse",
-       "1,5 m/s"
-      ],
-      [
-       "Expérience",
-       "60"
-      ],
-      [
-       "Rythme",
-       "1 boss / 2 min"
-      ]
-     ],
-     "texte": "Tire des salves en anneau : passe entre les tirs.",
-     "secret": false,
-     "groupe": "Boss"
-    },
-    {
-     "nom": "RUCHE",
-     "img": "wiki/img/surge/en_ruche.png",
-     "badge": "Boss",
-     "chiffres": [
-      [
-       "Vie de base",
-       "1 200"
-      ],
-      [
-       "Vitesse",
-       "1,1 m/s"
-      ],
-      [
-       "Expérience",
-       "80"
-      ],
-      [
-       "Rythme",
-       "1 boss / 2 min"
-      ]
-     ],
-     "texte": "Pond des Fragments : abats-la vite.",
-     "secret": false,
-     "groupe": "Boss"
-    },
-    {
-     "nom": "NEXUS PRIME",
-     "img": "wiki/img/surge/en_prime.png",
-     "badge": "Boss final",
-     "chiffres": [
-      [
-       "Vie de base",
-       "3 000"
-      ],
-      [
-       "Vitesse",
-       "1,4 m/s"
-      ],
-      [
-       "Expérience",
-       "200"
-      ],
-      [
-       "Revient",
-       "Toutes les 14 min"
-      ]
-     ],
-     "texte": "Salves, zones rouges et charges. Reste en mouvement.",
-     "secret": false,
-     "groupe": "Boss"
-    },
-    {
-     "nom": "Ordre des boss",
-     "img": "wiki/img/surge/ico_05_rouge.png",
-     "badge": "Rythme",
-     "chiffres": [
-      [
-       "Cycle",
-       "Mur, Tempête, Ruche"
-      ],
-      [
-       "Un boss",
-       "Toutes les 2 min"
-      ],
-      [
-       "Dans les Rues",
-       "Toutes les 90 s"
-      ]
-     ],
-     "texte": "Chaque boss abattu lâche un coffre de boss et un soin. Score ×10.",
-     "secret": false,
-     "groupe": "Boss"
-    },
-    {
-     "nom": "VER DES SABLES",
-     "img": "wiki/img/surge/en_gardien1.png",
-     "badge": "Les dunes",
-     "chiffres": [
-      [
-       "Vie de base",
-       "1 500"
-      ],
-      [
-       "Expérience",
-       "120"
-      ],
-      [
-       "Premier",
-       "5:00"
-      ],
-      [
-       "Puis",
-       "Toutes les 6 min"
-      ]
-     ],
-     "texte": "S'enfonce dans le sable et ressort sous tes pieds : ne reste pas immobile.",
-     "secret": false,
-     "groupe": "Gardiens de carte"
-    },
-    {
-     "nom": "IDOLE DU TEMPLE",
-     "img": "wiki/img/surge/en_gardien2.png",
-     "badge": "Le temple enfoui",
-     "chiffres": [
-      [
-       "Vie de base",
-       "1 500"
-      ],
-      [
-       "Expérience",
-       "120"
-      ],
-      [
-       "Premier",
-       "5:00"
-      ],
-      [
-       "Puis",
-       "Toutes les 6 min"
-      ]
-     ],
-     "texte": "Appelle des Béliers : abats-la avant d'être débordé.",
-     "secret": false,
-     "groupe": "Gardiens de carte"
-    },
-    {
-     "nom": "GIVREUR",
-     "img": "wiki/img/surge/en_gardien3.png",
-     "badge": "Le glacier",
-     "chiffres": [
-      [
-       "Vie de base",
-       "1 500"
-      ],
-      [
-       "Expérience",
-       "120"
-      ],
-      [
-       "Premier",
-       "5:00"
-      ],
-      [
-       "Puis",
-       "Toutes les 6 min"
-      ]
-     ],
-     "texte": "Ses salves gèlent l'air : chaque vague te ralentit.",
-     "secret": false,
-     "groupe": "Gardiens de carte"
-    },
-    {
-     "nom": "CŒUR DE MAGMA",
-     "img": "wiki/img/surge/en_gardien4.png",
-     "badge": "Le volcan",
-     "chiffres": [
-      [
-       "Vie de base",
-       "1 500"
-      ],
-      [
-       "Expérience",
-       "120"
-      ],
-      [
-       "Premier",
-       "5:00"
-      ],
-      [
-       "Puis",
-       "Toutes les 6 min"
-      ]
-     ],
-     "texte": "Laisse la lave derrière toi : avance toujours.",
-     "secret": false,
-     "groupe": "Gardiens de carte"
-    },
-    {
-     "nom": "RAME FANTÔME",
-     "img": "wiki/img/surge/en_gardien5.png",
-     "badge": "Les rues de supreme city",
-     "chiffres": [
-      [
-       "Vie de base",
-       "1 500"
-      ],
-      [
-       "Expérience",
-       "120"
-      ],
-      [
-       "Premier",
-       "5:00"
-      ],
-      [
-       "Puis",
-       "Toutes les 6 min"
-      ]
-     ],
-     "texte": "Traverse la rue en ligne droite : sors de la ligne rouge.",
-     "secret": false,
-     "groupe": "Gardiens de carte"
-    },
-    {
-     "nom": "Les ennemis durcissent",
-     "img": "wiki/img/surge/ico_05_rouge.png",
-     "badge": "Avec le temps",
-     "chiffres": [
-      [
-       "Vie à 15 min",
-       "×11"
-      ],
-      [
-       "Vie à 30 min",
-       "×120"
-      ],
-      [
-       "Coups à 30 min",
-       "×28"
-      ],
-      [
-       "Vitesse max",
-       "×1,9"
-      ]
-     ],
-     "texte": "Plus la partie dure, plus ils sont résistants, rapides et nombreux (160 à la fois au plus).",
-     "secret": false,
-     "groupe": "Difficulté"
-    },
-    {
-     "nom": "Limites à l'écran",
-     "img": "wiki/img/surge/ico_12_rouge.png",
+     "nom": "Gardés pour toujours",
+     "img": "wiki/img/surge/cap_artefact.jpg",
      "badge": "Règle",
      "chiffres": [
       [
-       "Artilleurs",
-       "5"
+       "En tout",
+       "100"
       ],
       [
-       "Corrupteurs",
-       "3"
+       "Épiques",
+       "50"
       ],
       [
-       "Nexus",
-       "3"
-      ],
-      [
-       "Traqueurs",
-       "3"
+       "Légendaires",
+       "50"
       ]
      ],
-     "texte": "Pas plus à la fois : au-delà, l'ennemi tiré au sort redevient un Statique.",
+     "texte": "Un par personnage et par carte. Il agit ensuite avec tous les personnages.",
      "secret": false,
-     "groupe": "Difficulté"
+     "groupe": "La règle"
+    },
+    {
+     "nom": "Artéfact épique",
+     "img": "wiki/img/surge/ico_20_epique.png",
+     "badge": "15:00",
+     "chiffres": [
+      [
+       "Boss",
+       "Nexus Prime"
+      ]
+     ],
+     "texte": "Abats le boss élite, puis va le chercher sous le projecteur. Mort avant : il faudra recommencer.",
+     "secret": false,
+     "groupe": "La règle"
+    },
+    {
+     "nom": "Artéfact légendaire",
+     "img": "wiki/img/surge/ico_20_legendaire.png",
+     "badge": "30:00",
+     "chiffres": [
+      [
+       "Boss",
+       "Surge Oméga"
+      ]
+     ],
+     "texte": "Même règle, avec le boss légendaire. Une fois ramassé, il ne retombe plus.",
+     "secret": false,
+     "groupe": "La règle"
+    },
+    {
+     "nom": "Gains de Supremium",
+     "img": "wiki/img/surge/ico_04_or.png",
+     "badge": "Bonus",
+     "chiffres": [
+      [
+       "Par artéfact",
+       "+5 %"
+      ],
+      [
+       "Les cent",
+       "×6"
+      ]
+     ],
+     "secret": false,
+     "groupe": "La règle"
+    },
+    {
+     "nom": "GRAIN DE SILICE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Statiques.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "FIL DÉNUDÉ",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Filaments.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "PARE-CHOCS",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Bolides.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "OUVRE-BOÎTE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Blindés.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "BROUILLEUR",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Artilleurs.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "SCALPEL",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Diviseurs.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "CAPE ROUGE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Béliers.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "ANTIDOTE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Corrupteurs.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "COUPE-CIRCUIT",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Nexus.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "ANCRE DE PHASE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Phaseurs.",
+     "secret": false,
+     "groupe": "Épiques · LES DUNES"
+    },
+    {
+     "nom": "GÂCHETTE DU TEMPLE",
+     "img": "wiki/img/surge/ico_00_epique.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Clic gauche : +2 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "POING D'IDOLE",
+     "img": "wiki/img/surge/ico_01_epique.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Clic droit : +2 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "GLYPHE DU SERPENT",
+     "img": "wiki/img/surge/ico_02_epique.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Première compétence : +2 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "GLYPHE DU JAGUAR",
+     "img": "wiki/img/surge/ico_02_epique.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Seconde compétence : +2 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "GLYPHE DU SOLEIL",
+     "img": "wiki/img/surge/ico_03_epique.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Ultime : +2 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "ROUAGE DE JADE",
+     "img": "wiki/img/surge/ico_05_epique.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Clic gauche : cadence +1,5 %.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "ROUAGE D'OS",
+     "img": "wiki/img/surge/ico_05_epique.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Clic droit : recharge −1,5 %.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "ROUAGE DE LIANE",
+     "img": "wiki/img/surge/ico_05_epique.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Première compétence : recharge −1,5 %.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "ROUAGE D'OBSIDIENNE",
+     "img": "wiki/img/surge/ico_05_epique.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Seconde compétence : recharge −1,5 %.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "ROUAGE D'OR",
+     "img": "wiki/img/surge/ico_05_epique.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Ultime : recharge −1,5 %.",
+     "secret": false,
+     "groupe": "Épiques · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "CŒUR GELÉ",
+     "img": "wiki/img/surge/ico_07_epique.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+2 % de vie.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "ÉCAILLE DE GIVRE",
+     "img": "wiki/img/surge/ico_06_epique.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+1 % d'armure.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "SOURCE CHAUDE",
+     "img": "wiki/img/surge/ico_08_epique.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+0,15 vie par seconde.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "MIROIR DE GLACE",
+     "img": "wiki/img/surge/ico_06_epique.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Tirs ennemis : −3 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "BOTTES ISOLANTES",
+     "img": "wiki/img/surge/ico_09_epique.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Zones rouges : −3 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "FOURRURE",
+     "img": "wiki/img/surge/ico_06_epique.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Coups au contact : −2 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "BAUME",
+     "img": "wiki/img/surge/ico_08_epique.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Soins ramassés : +4 de vie.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "PELLICULE",
+     "img": "wiki/img/surge/ico_06_epique.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Bouclier de 10 au départ.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "THÉ BRÛLANT",
+     "img": "wiki/img/surge/ico_07_epique.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Niveau gagné : +1 % de vie rendue.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "ADRÉNALINE",
+     "img": "wiki/img/surge/ico_09_epique.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Touché : +4 % de vitesse un instant.",
+     "secret": false,
+     "groupe": "Épiques · LE GLACIER"
+    },
+    {
+     "nom": "AIMANT DE LAVE",
+     "img": "wiki/img/surge/ico_10_epique.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+5 % de ramassage.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "TABLETTE DE CENDRE",
+     "img": "wiki/img/surge/ico_11_epique.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+2 % d'expérience.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "SEMELLE DE BASALTE",
+     "img": "wiki/img/surge/ico_09_epique.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+1 % de vitesse.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "SOUFFLET",
+     "img": "wiki/img/surge/ico_13_epique.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Ondes et zones : +2 % de portée.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "PÉPITE",
+     "img": "wiki/img/surge/ico_16_epique.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Objets rares un peu plus fréquents.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "CLÉ D'AUTEL",
+     "img": "wiki/img/surge/ico_20_epique.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Autels : cible 5 % plus large.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "PIED-DE-BICHE",
+     "img": "wiki/img/surge/ico_20_epique.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Coffres d'élite : 5 s plus tôt.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "STYLO DU NOTAIRE",
+     "img": "wiki/img/surge/ico_11_epique.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Contrats : 4 % d'éliminations en moins.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "CHRONO",
+     "img": "wiki/img/surge/ico_05_epique.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Coursier : 3 s de plus pour l'abattre.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "FUSIBLE DE LAVE",
+     "img": "wiki/img/surge/ico_04_epique.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "Surtension : +4 % de dégâts.",
+     "secret": false,
+     "groupe": "Épiques · LE VOLCAN"
+    },
+    {
+     "nom": "GLU",
+     "img": "wiki/img/surge/ico_15_epique.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux ennemis ralentis.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "PIC À GLACE",
+     "img": "wiki/img/surge/ico_18_epique.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux ennemis gelés.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "MATRAQUE",
+     "img": "wiki/img/surge/ico_01_epique.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux ennemis étourdis.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "LOUPE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux ennemis fragilisés.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "SEL",
+     "img": "wiki/img/surge/ico_15_epique.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux ennemis qui saignent.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "PIED DE NEZ",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Pavois.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "LUNETTE",
+     "img": "wiki/img/surge/ico_00_epique.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux Traqueurs.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "TROPHÉE",
+     "img": "wiki/img/surge/ico_21_epique.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts aux élites.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "DÉ PIPÉ",
+     "img": "wiki/img/surge/ico_16_epique.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+1 % de critique.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "FILET",
+     "img": "wiki/img/surge/ico_20_epique.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "15:00"
+      ]
+     ],
+     "texte": "+10 % de dégâts au Coursier.",
+     "secret": false,
+     "groupe": "Épiques · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "INSIGNE DU VISEUR",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Viseur.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU VANGUARD",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Vanguard.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU PYRE",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Pyre.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU SPECTRE",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Spectre.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DE L'INGÉNIEUR",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec l'Ingénieur.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU CRYO",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Cryo.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU BOOMERANG",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Boomerang.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU COLOSSE",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Colosse.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DE VÉGAPUNK",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec Végapunk.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "INSIGNE DU CAUCHEMAR",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts avec le Cauchemar.",
+     "secret": false,
+     "groupe": "Légendaires · LES DUNES"
+    },
+    {
+     "nom": "CARTE DES DUNES",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts sur les Dunes.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "PLAN DU TEMPLE",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts dans le Temple.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "RELEVÉ DU GLACIER",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts sur le Glacier.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "CROQUIS DU VOLCAN",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts sur le Volcan.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "PLAN DES RUES",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+3 % de dégâts dans les Rues.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "GOURDE DES DUNES",
+     "img": "wiki/img/surge/ico_07_legendaire.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de vie sur les Dunes.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "TALISMAN DU TEMPLE",
+     "img": "wiki/img/surge/ico_07_legendaire.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de vie dans le Temple.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "MOUFLE DU GLACIER",
+     "img": "wiki/img/surge/ico_07_legendaire.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de vie sur le Glacier.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "AMIANTE DU VOLCAN",
+     "img": "wiki/img/surge/ico_07_legendaire.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de vie sur le Volcan.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "CASQUE DES RUES",
+     "img": "wiki/img/surge/ico_07_legendaire.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de vie dans les Rues.",
+     "secret": false,
+     "groupe": "Légendaires · LE TEMPLE ENFOUI"
+    },
+    {
+     "nom": "PRISME PUR",
+     "img": "wiki/img/surge/ico_04_legendaire.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+1,5 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "SABLIER",
+     "img": "wiki/img/surge/ico_05_legendaire.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Toutes les recharges : −1 %.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "ŒIL DE FAUCON",
+     "img": "wiki/img/surge/ico_12_legendaire.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Critiques : +6 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "TRÈFLE GELÉ",
+     "img": "wiki/img/surge/ico_16_legendaire.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+1,5 % de critique.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "DIAPASON",
+     "img": "wiki/img/surge/ico_14_legendaire.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+2 % de double tir.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "CROC",
+     "img": "wiki/img/surge/ico_15_legendaire.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+0,1 vie par élimination.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "RAGE FROIDE",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Sous la moitié de ta vie : +5 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "SÉRÉNITÉ",
+     "img": "wiki/img/surge/ico_07_legendaire.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Vie pleine : +4 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "STARTER",
+     "img": "wiki/img/surge/ico_04_legendaire.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Avant 5:00 : +5 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "ENDURANCE",
+     "img": "wiki/img/surge/ico_05_legendaire.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Après 15:00 : +4 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LE GLACIER"
+    },
+    {
+     "nom": "CALICE",
+     "img": "wiki/img/surge/ico_08_legendaire.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Boss abattu : +8 de vie.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "FIOLE",
+     "img": "wiki/img/surge/ico_08_legendaire.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Élite abattue : +3 de vie.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "ÉGIDE",
+     "img": "wiki/img/surge/ico_06_legendaire.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Boss abattu : bouclier de 15.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "JETON D'OBSIDIENNE",
+     "img": "wiki/img/surge/ico_16_legendaire.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Une relance de plus par partie.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "BRAISE",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Sous 30 % de vie : +0,5 vie par seconde.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "MASSE DE SIÈGE",
+     "img": "wiki/img/surge/ico_01_legendaire.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts aux mini-boss.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "LANCE DU GARDIEN",
+     "img": "wiki/img/surge/ico_00_legendaire.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts aux Gardiens.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "CLOU FINAL",
+     "img": "wiki/img/surge/ico_03_legendaire.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "+4 % de dégâts aux boss élite et légendaire.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "PHARE",
+     "img": "wiki/img/surge/ico_20_legendaire.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Autel activé : +10 % de vie rendue.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "RUBAN",
+     "img": "wiki/img/surge/ico_20_legendaire.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Coffre ouvert : +5 de vie.",
+     "secret": false,
+     "groupe": "Légendaires · LE VOLCAN"
+    },
+    {
+     "nom": "PIQUANTS",
+     "img": "wiki/img/surge/ico_13_legendaire.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Qui te frappe est repoussé.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "RÉFLEXE",
+     "img": "wiki/img/surge/ico_19_legendaire.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Après un coup : intouchable un instant de plus.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "PILE DE SECOURS",
+     "img": "wiki/img/surge/ico_06_legendaire.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Bouclier de 5 toutes les 30 s.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "MÈCHE",
+     "img": "wiki/img/surge/ico_17_legendaire.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Bombes : +15 % de dégâts.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "DERNIER REMPART",
+     "img": "wiki/img/surge/ico_06_legendaire.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Sous 20 % de vie : +6 % d'armure.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "MÉDAILLE",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Niveau gagné : bouclier de 5.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "FUMIGÈNE",
+     "img": "wiki/img/surge/ico_18_legendaire.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "La vague d'essaim arrive ralentie.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "PARAPLUIE",
+     "img": "wiki/img/surge/ico_13_legendaire.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Zones rouges 4 % plus petites.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "BRISE-VENT",
+     "img": "wiki/img/surge/ico_19_legendaire.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Tirs ennemis 4 % plus lents.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
+    },
+    {
+     "nom": "TROUSSE",
+     "img": "wiki/img/surge/ico_08_legendaire.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Boss abattu",
+       "30:00"
+      ]
+     ],
+     "texte": "Soins 10 % plus fréquents.",
+     "secret": false,
+     "groupe": "Légendaires · LES RUES DE SUPREME CITY"
     }
    ],
    "tableaux": [
     {
-     "titre": "Tous les ennemis (valeurs de base, sur les Dunes, au début)",
+     "titre": "Les cent artéfacts",
      "colonnes": [
-      "Ennemi",
-      "Vie",
-      "Vitesse",
-      "Force du contact",
-      "Expérience",
-      "Arrive vers"
+      "Personnage",
+      "Carte",
+      "Épique (15:00)",
+      "Légendaire (30:00)"
      ],
      "lignes": [
       [
-       "Statique",
-       "10",
-       "2,3 m/s",
-       "×1",
-       "1",
-       "0:00"
+       "VISEUR",
+       "LES DUNES",
+       "GRAIN DE SILICE : +3 % de dégâts aux Statiques",
+       "INSIGNE DU VISEUR : +4 % de dégâts avec le Viseur"
       ],
       [
-       "Filament",
-       "10",
-       "4,35 m/s",
-       "×1",
-       "1",
-       "1:00"
+       "VISEUR",
+       "LE TEMPLE ENFOUI",
+       "GÂCHETTE DU TEMPLE : Clic gauche : +2 % de dégâts",
+       "CARTE DES DUNES : +3 % de dégâts sur les Dunes"
       ],
       [
-       "Bolide",
-       "14",
-       "5,6 m/s",
-       "×1",
-       "2",
-       "2:30"
+       "VISEUR",
+       "LE GLACIER",
+       "CŒUR GELÉ : +2 % de vie",
+       "PRISME PUR : +1,5 % de dégâts"
       ],
       [
-       "Phaseur",
-       "22",
-       "4 m/s",
-       "×1",
-       "3",
-       "3:00"
+       "VISEUR",
+       "LE VOLCAN",
+       "AIMANT DE LAVE : +5 % de ramassage",
+       "CALICE : Boss abattu : +8 de vie"
       ],
       [
-       "Pavois",
-       "70",
-       "2 m/s",
-       "×2",
-       "7",
-       "3:30"
+       "VISEUR",
+       "LES RUES DE SUPREME CITY",
+       "GLU : +3 % de dégâts aux ennemis ralentis",
+       "PIQUANTS : Qui te frappe est repoussé"
       ],
       [
-       "Diviseur",
-       "34",
-       "2,6 m/s",
-       "×1",
-       "4",
-       "4:00"
+       "VANGUARD",
+       "LES DUNES",
+       "FIL DÉNUDÉ : +3 % de dégâts aux Filaments",
+       "INSIGNE DU VANGUARD : +4 % de dégâts avec le Vanguard"
       ],
       [
-       "Fragment",
-       "8",
-       "5,4 m/s",
-       "×1",
-       "1",
-       "—"
+       "VANGUARD",
+       "LE TEMPLE ENFOUI",
+       "POING D'IDOLE : Clic droit : +2 % de dégâts",
+       "PLAN DU TEMPLE : +3 % de dégâts dans le Temple"
       ],
       [
-       "Blindé",
-       "55",
-       "1,85 m/s",
-       "×2",
-       "5",
-       "5:00"
+       "VANGUARD",
+       "LE GLACIER",
+       "ÉCAILLE DE GIVRE : +1 % d'armure",
+       "SABLIER : Toutes les recharges : −1 %"
       ],
       [
-       "Traqueur",
-       "30",
-       "1,9 m/s",
-       "×1",
-       "6",
-       "5:30"
+       "VANGUARD",
+       "LE VOLCAN",
+       "TABLETTE DE CENDRE : +2 % d'expérience",
+       "FIOLE : Élite abattue : +3 de vie"
       ],
       [
-       "Bélier",
-       "34",
-       "2,5 m/s",
-       "×2",
-       "5",
-       "6:00"
+       "VANGUARD",
+       "LES RUES DE SUPREME CITY",
+       "PIC À GLACE : +3 % de dégâts aux ennemis gelés",
+       "RÉFLEXE : Après un coup : intouchable un instant de plus"
       ],
       [
-       "Artilleur",
-       "26",
-       "2,05 m/s",
-       "×1",
-       "4",
-       "7:00"
+       "PYRE",
+       "LES DUNES",
+       "PARE-CHOCS : +3 % de dégâts aux Bolides",
+       "INSIGNE DU PYRE : +4 % de dégâts avec le Pyre"
       ],
       [
-       "Corrupteur",
-       "40",
-       "2,15 m/s",
-       "×1",
-       "4",
-       "8:00"
+       "PYRE",
+       "LE TEMPLE ENFOUI",
+       "GLYPHE DU SERPENT : Première compétence : +2 % de dégâts",
+       "RELEVÉ DU GLACIER : +3 % de dégâts sur le Glacier"
       ],
       [
-       "Nexus",
-       "62",
-       "2 m/s",
-       "×1",
-       "6",
-       "10:00"
+       "PYRE",
+       "LE GLACIER",
+       "SOURCE CHAUDE : +0,15 vie par seconde",
+       "ŒIL DE FAUCON : Critiques : +6 % de dégâts"
       ],
       [
-       "Mur (boss)",
-       "400",
-       "1,25 m/s",
-       "×4",
-       "40",
-       "2:00"
+       "PYRE",
+       "LE VOLCAN",
+       "SEMELLE DE BASALTE : +1 % de vitesse",
+       "ÉGIDE : Boss abattu : bouclier de 15"
       ],
       [
-       "Tempête (boss)",
-       "600",
-       "1,5 m/s",
-       "×3",
-       "60",
-       "4:00"
+       "PYRE",
+       "LES RUES DE SUPREME CITY",
+       "MATRAQUE : +3 % de dégâts aux ennemis étourdis",
+       "PILE DE SECOURS : Bouclier de 5 toutes les 30 s"
       ],
       [
-       "Ruche (boss)",
-       "1 200",
-       "1,1 m/s",
-       "×3",
-       "80",
-       "6:00"
+       "SPECTRE",
+       "LES DUNES",
+       "OUVRE-BOÎTE : +3 % de dégâts aux Blindés",
+       "INSIGNE DU SPECTRE : +4 % de dégâts avec le Spectre"
       ],
       [
-       "Nexus Prime (boss final)",
-       "3 000",
-       "1,4 m/s",
-       "×5",
-       "200",
-       "14:00"
+       "SPECTRE",
+       "LE TEMPLE ENFOUI",
+       "GLYPHE DU JAGUAR : Seconde compétence : +2 % de dégâts",
+       "CROQUIS DU VOLCAN : +3 % de dégâts sur le Volcan"
       ],
       [
-       "Gardien de carte",
-       "1 500",
-       "1,7 m/s",
-       "×4",
-       "120",
-       "5:00"
-      ]
-     ]
-    },
-    {
-     "titre": "La difficulté monte avec le temps",
-     "colonnes": [
-      "Temps",
-      "Vie des ennemis",
-      "Coups reçus",
-      "Vitesse",
-      "Apparitions par seconde",
-      "Ennemis à la fois (au plus)",
-      "Chance d'élite"
-     ],
-     "lignes": [
-      [
-       "0:00",
-       "×1",
-       "×0,8",
-       "×1",
-       "1,7",
-       "26",
-       "0 %"
+       "SPECTRE",
+       "LE GLACIER",
+       "MIROIR DE GLACE : Tirs ennemis : −3 % de dégâts",
+       "TRÈFLE GELÉ : +1,5 % de critique"
       ],
       [
-       "1:00",
-       "×1,2",
-       "×0,9",
-       "×1,02",
-       "2,2",
-       "30",
-       "1 %"
+       "SPECTRE",
+       "LE VOLCAN",
+       "SOUFFLET : Ondes et zones : +2 % de portée",
+       "JETON D'OBSIDIENNE : Une relance de plus par partie"
       ],
       [
-       "2:00",
-       "×1,4",
-       "×1",
-       "×1,05",
-       "2,7",
-       "35",
-       "1,3 %"
+       "SPECTRE",
+       "LES RUES DE SUPREME CITY",
+       "LOUPE : +3 % de dégâts aux ennemis fragilisés",
+       "MÈCHE : Bombes : +15 % de dégâts"
       ],
       [
-       "3:00",
-       "×1,6",
-       "×1,1",
-       "×1,07",
-       "3,2",
-       "39",
-       "1,5 %"
+       "INGÉNIEUR",
+       "LES DUNES",
+       "BROUILLEUR : +3 % de dégâts aux Artilleurs",
+       "INSIGNE DE L'INGÉNIEUR : +4 % de dégâts avec l'Ingénieur"
       ],
       [
-       "5:00",
-       "×2,2",
-       "×1,4",
-       "×1,12",
-       "4,2",
-       "48",
-       "2 %"
+       "INGÉNIEUR",
+       "LE TEMPLE ENFOUI",
+       "GLYPHE DU SOLEIL : Ultime : +2 % de dégâts",
+       "PLAN DES RUES : +3 % de dégâts dans les Rues"
       ],
       [
-       "7:00",
-       "×3,1",
-       "×1,8",
-       "×1,18",
-       "5,2",
-       "57",
-       "2,5 %"
+       "INGÉNIEUR",
+       "LE GLACIER",
+       "BOTTES ISOLANTES : Zones rouges : −3 % de dégâts",
+       "DIAPASON : +2 % de double tir"
       ],
       [
-       "10:00",
-       "×4,9",
-       "×2,6",
-       "×1,25",
-       "6,7",
-       "70",
-       "3,2 %"
+       "INGÉNIEUR",
+       "LE VOLCAN",
+       "PÉPITE : Objets rares un peu plus fréquents",
+       "BRAISE : Sous 30 % de vie : +0,5 vie par seconde"
       ],
       [
-       "12:00",
-       "×6,8",
-       "×3,3",
-       "×1,3",
-       "7,7",
-       "79",
-       "3,7 %"
+       "INGÉNIEUR",
+       "LES RUES DE SUPREME CITY",
+       "SEL : +3 % de dégâts aux ennemis qui saignent",
+       "DERNIER REMPART : Sous 20 % de vie : +6 % d'armure"
       ],
       [
-       "15:00",
-       "×11",
-       "×4,7",
-       "×1,38",
-       "9,2",
-       "92",
-       "4,4 %"
+       "CRYO",
+       "LES DUNES",
+       "SCALPEL : +3 % de dégâts aux Diviseurs",
+       "INSIGNE DU CRYO : +4 % de dégâts avec le Cryo"
       ],
       [
-       "20:00",
-       "×24,3",
-       "×8,6",
-       "×1,5",
-       "11,7",
-       "114",
-       "5,6 %"
+       "CRYO",
+       "LE TEMPLE ENFOUI",
+       "ROUAGE DE JADE : Clic gauche : cadence +1,5 %",
+       "GOURDE DES DUNES : +4 % de vie sur les Dunes"
       ],
       [
-       "25:00",
-       "×54",
-       "×15,5",
-       "×1,62",
-       "14,2",
-       "136",
-       "6 %"
+       "CRYO",
+       "LE GLACIER",
+       "FOURRURE : Coups au contact : −2 % de dégâts",
+       "CROC : +0,1 vie par élimination"
       ],
       [
-       "30:00",
-       "×120",
-       "×28",
-       "×1,75",
-       "16",
-       "158",
-       "6 %"
-      ]
-     ]
-    },
-    {
-     "titre": "Ce que lâche un ennemi abattu",
-     "colonnes": [
-      "Qui",
-      "Butin"
-     ],
-     "lignes": [
-      [
-       "Tout ennemi",
-       "Une gemme d'expérience ; 2 % un soin, 0,6 % un aimant, 0,6 % une bombe"
+       "CRYO",
+       "LE VOLCAN",
+       "CLÉ D'AUTEL : Autels : cible 5 % plus large",
+       "MASSE DE SIÈGE : +4 % de dégâts aux mini-boss"
       ],
       [
-       "Élite",
-       "Expérience ×5 ; un coffre d'élite (un par minute au plus)"
+       "CRYO",
+       "LES RUES DE SUPREME CITY",
+       "PIED DE NEZ : +3 % de dégâts aux Pavois",
+       "MÉDAILLE : Niveau gagné : bouclier de 5"
       ],
       [
-       "Boss ou Gardien",
-       "Un coffre de boss et un soin"
+       "BOOMERANG",
+       "LES DUNES",
+       "CAPE ROUGE : +3 % de dégâts aux Béliers",
+       "INSIGNE DU BOOMERANG : +4 % de dégâts avec le Boomerang"
       ],
       [
-       "Coursier",
-       "Un coffre rare"
+       "BOOMERANG",
+       "LE TEMPLE ENFOUI",
+       "ROUAGE D'OS : Clic droit : recharge −1,5 %",
+       "TALISMAN DU TEMPLE : +4 % de vie dans le Temple"
       ],
       [
-       "Diviseur",
-       "Deux Fragments apparaissent"
+       "BOOMERANG",
+       "LE GLACIER",
+       "BAUME : Soins ramassés : +4 de vie",
+       "RAGE FROIDE : Sous la moitié de ta vie : +5 % de dégâts"
+      ],
+      [
+       "BOOMERANG",
+       "LE VOLCAN",
+       "PIED-DE-BICHE : Coffres d'élite : 5 s plus tôt",
+       "LANCE DU GARDIEN : +4 % de dégâts aux Gardiens"
+      ],
+      [
+       "BOOMERANG",
+       "LES RUES DE SUPREME CITY",
+       "LUNETTE : +3 % de dégâts aux Traqueurs",
+       "FUMIGÈNE : La vague d'essaim arrive ralentie"
+      ],
+      [
+       "COLOSSE",
+       "LES DUNES",
+       "ANTIDOTE : +3 % de dégâts aux Corrupteurs",
+       "INSIGNE DU COLOSSE : +4 % de dégâts avec le Colosse"
+      ],
+      [
+       "COLOSSE",
+       "LE TEMPLE ENFOUI",
+       "ROUAGE DE LIANE : Première compétence : recharge −1,5 %",
+       "MOUFLE DU GLACIER : +4 % de vie sur le Glacier"
+      ],
+      [
+       "COLOSSE",
+       "LE GLACIER",
+       "PELLICULE : Bouclier de 10 au départ",
+       "SÉRÉNITÉ : Vie pleine : +4 % de dégâts"
+      ],
+      [
+       "COLOSSE",
+       "LE VOLCAN",
+       "STYLO DU NOTAIRE : Contrats : 4 % d'éliminations en moins",
+       "CLOU FINAL : +4 % de dégâts aux boss élite et légendaire"
+      ],
+      [
+       "COLOSSE",
+       "LES RUES DE SUPREME CITY",
+       "TROPHÉE : +3 % de dégâts aux élites",
+       "PARAPLUIE : Zones rouges 4 % plus petites"
+      ],
+      [
+       "VÉGAPUNK",
+       "LES DUNES",
+       "COUPE-CIRCUIT : +3 % de dégâts aux Nexus",
+       "INSIGNE DE VÉGAPUNK : +4 % de dégâts avec Végapunk"
+      ],
+      [
+       "VÉGAPUNK",
+       "LE TEMPLE ENFOUI",
+       "ROUAGE D'OBSIDIENNE : Seconde compétence : recharge −1,5 %",
+       "AMIANTE DU VOLCAN : +4 % de vie sur le Volcan"
+      ],
+      [
+       "VÉGAPUNK",
+       "LE GLACIER",
+       "THÉ BRÛLANT : Niveau gagné : +1 % de vie rendue",
+       "STARTER : Avant 5:00 : +5 % de dégâts"
+      ],
+      [
+       "VÉGAPUNK",
+       "LE VOLCAN",
+       "CHRONO : Coursier : 3 s de plus pour l'abattre",
+       "PHARE : Autel activé : +10 % de vie rendue"
+      ],
+      [
+       "VÉGAPUNK",
+       "LES RUES DE SUPREME CITY",
+       "DÉ PIPÉ : +1 % de critique",
+       "BRISE-VENT : Tirs ennemis 4 % plus lents"
+      ],
+      [
+       "CAUCHEMAR",
+       "LES DUNES",
+       "ANCRE DE PHASE : +3 % de dégâts aux Phaseurs",
+       "INSIGNE DU CAUCHEMAR : +4 % de dégâts avec le Cauchemar"
+      ],
+      [
+       "CAUCHEMAR",
+       "LE TEMPLE ENFOUI",
+       "ROUAGE D'OR : Ultime : recharge −1,5 %",
+       "CASQUE DES RUES : +4 % de vie dans les Rues"
+      ],
+      [
+       "CAUCHEMAR",
+       "LE GLACIER",
+       "ADRÉNALINE : Touché : +4 % de vitesse un instant",
+       "ENDURANCE : Après 15:00 : +4 % de dégâts"
+      ],
+      [
+       "CAUCHEMAR",
+       "LE VOLCAN",
+       "FUSIBLE DE LAVE : Surtension : +4 % de dégâts",
+       "RUBAN : Coffre ouvert : +5 de vie"
+      ],
+      [
+       "CAUCHEMAR",
+       "LES RUES DE SUPREME CITY",
+       "FILET : +10 % de dégâts au Coursier",
+       "TROUSSE : Soins 10 % plus fréquents"
       ]
      ]
     }
@@ -9607,457 +9094,9 @@ window.WIKI["surge"] = {
    "titre": "Objets de coffre",
    "cartes": [
     {
-     "nom": "PILE",
-     "img": "wiki/img/surge/ico_04_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "Clic gauche : +8 % de dégâts.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "CONDENSATEUR",
-     "img": "wiki/img/surge/ico_01_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "Clic droit : recharge −12 %.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "SEMELLES",
-     "img": "wiki/img/surge/ico_09_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "+6 % de vitesse.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "PLAQUE",
-     "img": "wiki/img/surge/ico_07_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "+20 de vie maximale.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "TRÈFLE",
-     "img": "wiki/img/surge/ico_16_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "Chance : objets plus rares.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "TURBINE",
-     "img": "wiki/img/surge/ico_01_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "Clic droit : +10 % de dégâts.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "RADAR",
-     "img": "wiki/img/surge/ico_20_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Balises : ouverture 20 % plus rapide.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "RESSORT",
-     "img": "wiki/img/surge/ico_02_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "A et E : +10 % de dégâts.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "BLINDAGE",
-     "img": "wiki/img/surge/ico_06_commun.png",
-     "badge": "Commun",
-     "chiffres": [
-      [
-       "Cumul",
-       "5 au plus"
-      ]
-     ],
-     "texte": "+4 % d'armure.",
-     "secret": false,
-     "groupe": "Objets communs"
-    },
-    {
-     "nom": "LENTILLE",
-     "img": "wiki/img/surge/ico_12_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "4 au plus"
-      ]
-     ],
-     "texte": "+8 % de critique.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "BOBINE",
-     "img": "wiki/img/surge/ico_04_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Tous les 12 coups : un éclair sur 3 ennemis.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "RÉACTEUR",
-     "img": "wiki/img/surge/ico_02_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Après A ou E : cadence +30 % pendant 3 s.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "ÉCHANGEUR",
-     "img": "wiki/img/surge/ico_08_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Élite ou boss abattu : +15 de vie.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "AIMANT D'OR",
-     "img": "wiki/img/surge/ico_10_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "+40 % de ramassage, +8 % d'expérience.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "FUSIBLE",
-     "img": "wiki/img/surge/ico_04_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Dans une Surtension : +20 % de dégâts en plus.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "ÉCLATEUR",
-     "img": "wiki/img/surge/ico_13_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Ondes et explosions : +12 % de rayon.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "BOUSSOLE",
-     "img": "wiki/img/surge/ico_20_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "+3 % de dégâts par balise ouverte.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "JETON",
-     "img": "wiki/img/surge/ico_16_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "Une relance de plus, tout de suite.",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "PARAFOUDRE",
-     "img": "wiki/img/surge/ico_04_rare.png",
-     "badge": "Rare",
-     "chiffres": [
-      [
-       "Cumul",
-       "3 au plus"
-      ]
-     ],
-     "texte": "Touché : un éclair part sur 3 ennemis (3 s).",
-     "secret": false,
-     "groupe": "Objets rares"
-    },
-    {
-     "nom": "PRISME",
-     "img": "wiki/img/surge/ico_00_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "Tes tirs traversent 1 ennemi de plus.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "DISJONCTEUR",
-     "img": "wiki/img/surge/ico_18_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "1 au plus"
-      ]
-     ],
-     "texte": "Sous 30 % de vie : gèle tout autour (45 s).",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "SURVOLTEUR",
-     "img": "wiki/img/surge/ico_03_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "Ultime : recharge −20 %.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "HORLOGE",
-     "img": "wiki/img/surge/ico_05_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "A et E : recharge −15 %.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "BATTERIE INSTABLE",
-     "img": "wiki/img/surge/ico_17_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "+25 % de dégâts, −20 % de vie maximale.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "GANTELET",
-     "img": "wiki/img/surge/ico_12_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "Élites et boss : +20 % de dégâts subis.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "CATALYSEUR",
-     "img": "wiki/img/surge/ico_21_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "+8 % de dégâts par attaque évoluée.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "MÉTRONOME",
-     "img": "wiki/img/surge/ico_05_epique.png",
-     "badge": "Épique",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "Clic gauche : cadence +10 %.",
-     "secret": false,
-     "groupe": "Objets épiques"
-    },
-    {
-     "nom": "NOYAU",
-     "img": "wiki/img/surge/ico_17_legendaire.png",
-     "badge": "Légendaire",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "8 % des ennemis tués explosent.",
-     "secret": false,
-     "groupe": "Objets légendaires"
-    },
-    {
-     "nom": "DOUBLE CANON",
-     "img": "wiki/img/surge/ico_14_legendaire.png",
-     "badge": "Légendaire",
-     "chiffres": [
-      [
-       "Cumul",
-       "2 au plus"
-      ]
-     ],
-     "texte": "Clic gauche : 15 % de tirer deux fois.",
-     "secret": false,
-     "groupe": "Objets légendaires"
-    },
-    {
-     "nom": "PHÉNIX",
-     "img": "wiki/img/surge/ico_19_legendaire.png",
-     "badge": "Légendaire",
-     "chiffres": [
-      [
-       "Cumul",
-       "1 au plus"
-      ]
-     ],
-     "texte": "Une fois : reviens à 50 % de vie.",
-     "secret": false,
-     "groupe": "Objets légendaires"
-    },
-    {
-     "nom": "CŒUR DE SURGE",
-     "img": "wiki/img/surge/ico_21_legendaire.png",
-     "badge": "Légendaire",
-     "chiffres": [
-      [
-       "Cumul",
-       "1 au plus"
-      ]
-     ],
-     "texte": "Dans une Surtension : +30 % de vitesse, 3 de vie par seconde.",
-     "secret": false,
-     "groupe": "Objets légendaires"
-    },
-    {
-     "nom": "ANTENNE",
-     "img": "wiki/img/surge/ico_08_legendaire.png",
-     "badge": "Légendaire",
-     "chiffres": [
-      [
-       "Cumul",
-       "1 au plus"
-      ]
-     ],
-     "texte": "Une carte de plus à chaque choix.",
-     "secret": false,
-     "groupe": "Objets légendaires"
-    },
-    {
-     "nom": "Où trouver les objets",
-     "img": "wiki/img/surge/ico_20_or.png",
-     "badge": "Règle",
+     "nom": "Un objet renforce un sort",
+     "img": "wiki/img/surge/cap_coffre.jpg",
+     "badge": "Coffre",
      "chiffres": [
       [
        "Choix",
@@ -10068,242 +9107,486 @@ window.WIKI["surge"] = {
        "1"
       ]
      ],
-     "texte": "Seulement dans les coffres (élites, boss, Coursier) et les balises. Les objets se cumulent jusqu'à leur maximum. Les relances marchent aussi.",
+     "texte": "Chaque objet porte sur un sort de TON personnage. Il dure le temps de la partie et se cumule.",
      "secret": false,
-     "groupe": "À savoir"
+     "groupe": "La règle"
     },
     {
-     "nom": "Chance du Trèfle",
-     "img": "wiki/img/surge/ico_16_commun.png",
-     "badge": "Détail",
+     "nom": "Cinq raretés",
+     "img": "wiki/img/surge/ico_20_supreme.png",
+     "badge": "30 par personnage",
      "chiffres": [
       [
-       "Par Trèfle",
-       "+15 %"
+       "Communs",
+       "10"
       ],
       [
-       "Sur",
-       "Rare, épique, légendaire"
+       "Rares",
+       "8"
+      ],
+      [
+       "Épiques",
+       "6"
+      ],
+      [
+       "Lég. / Suprêmes",
+       "4 / 2"
       ]
      ],
-     "texte": "Chaque Trèfle augmente le poids des raretés hautes : +15 % rare, +30 % épique, +45 % légendaire.",
      "secret": false,
-     "groupe": "À savoir"
+     "groupe": "La règle"
     },
     {
      "nom": "Succès d'objets",
      "img": "wiki/img/surge/ico_21_or.png",
      "badge": "Succès",
      "chiffres": [],
-     "texte": "« Pièce rare » : trouver un objet légendaire. « Collectionneur » : tenir dix objets différents dans la même partie.",
+     "texte": "« Pièce rare » : un objet légendaire. « Collectionneur » : dix objets différents dans une partie.",
      "secret": false,
-     "groupe": "À savoir"
+     "groupe": "La règle"
+    },
+    {
+     "nom": "FOCALE",
+     "img": "wiki/img/surge/ico_04_commun.png",
+     "badge": "Au choix : 5 touches",
+     "chiffres": [
+      [
+       "Par exemplaire",
+       "+10 % dégâts"
+      ],
+      [
+       "Cumul",
+       "5 par touche"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Objets communs"
+    },
+    {
+     "nom": "RESSORT",
+     "img": "wiki/img/surge/ico_05_commun.png",
+     "badge": "Au choix : 5 touches",
+     "chiffres": [
+      [
+       "Par exemplaire",
+       "Recharge −8 %"
+      ],
+      [
+       "Cumul",
+       "5 par touche"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Objets communs"
+    },
+    {
+     "nom": "ÉGIDE",
+     "img": "wiki/img/surge/ico_06_rare.png",
+     "badge": "A",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "Bouclier de 4 % de ta vie à chaque lancer.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "SÈVE",
+     "img": "wiki/img/surge/ico_08_rare.png",
+     "badge": "E",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "Rend 2 % de ta vie à chaque lancer.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "ÉLAN",
+     "img": "wiki/img/surge/ico_09_rare.png",
+     "badge": "Clic droit",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "AIMANT",
+     "img": "wiki/img/surge/ico_10_rare.png",
+     "badge": "R",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Toutes les gemmes viennent à toi pendant 2,5 s.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "ÉCHO",
+     "img": "wiki/img/surge/ico_14_rare.png",
+     "badge": "Clic droit",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "12 % de chance de repartir aussitôt.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "ÉCHO",
+     "img": "wiki/img/surge/ico_14_rare.png",
+     "badge": "A",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "8 % de chance de repartir aussitôt.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "ÉCHO",
+     "img": "wiki/img/surge/ico_14_rare.png",
+     "badge": "E",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "8 % de chance de repartir aussitôt.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "CADENCEUR",
+     "img": "wiki/img/surge/ico_13_rare.png",
+     "badge": "Clic gauche",
+     "chiffres": [
+      [
+       "Cumul",
+       "3 au plus"
+      ]
+     ],
+     "texte": "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus.",
+     "secret": false,
+     "groupe": "Objets rares"
+    },
+    {
+     "nom": "BRASIER",
+     "img": "wiki/img/surge/ico_17_epique.png",
+     "badge": "A",
+     "chiffres": [
+      [
+       "Cumul",
+       "2 au plus"
+      ]
+     ],
+     "texte": "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus).",
+     "secret": false,
+     "groupe": "Objets épiques"
+    },
+    {
+     "nom": "GIVRE",
+     "img": "wiki/img/surge/ico_18_epique.png",
+     "badge": "E",
+     "chiffres": [
+      [
+       "Cumul",
+       "2 au plus"
+      ]
+     ],
+     "texte": "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse.",
+     "secret": false,
+     "groupe": "Objets épiques"
+    },
+    {
+     "nom": "FAILLE",
+     "img": "wiki/img/surge/ico_12_epique.png",
+     "badge": "Clic droit",
+     "chiffres": [
+      [
+       "Cumul",
+       "2 au plus"
+      ]
+     ],
+     "texte": "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus.",
+     "secret": false,
+     "groupe": "Objets épiques"
+    },
+    {
+     "nom": "VOILE",
+     "img": "wiki/img/surge/ico_19_epique.png",
+     "badge": "R",
+     "chiffres": [
+      [
+       "Cumul",
+       "2 au plus"
+      ]
+     ],
+     "texte": "Intouchable 1 s, par exemplaire.",
+     "secret": false,
+     "groupe": "Objets épiques"
+    },
+    {
+     "nom": "RELAIS",
+     "img": "wiki/img/surge/ico_02_epique.png",
+     "badge": "R",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Recharge aussitôt A et E.",
+     "secret": false,
+     "groupe": "Objets épiques"
+    },
+    {
+     "nom": "ENCHAÎNEMENT",
+     "img": "wiki/img/surge/ico_00_epique.png",
+     "badge": "Clic gauche",
+     "chiffres": [
+      [
+       "Cumul",
+       "2 au plus"
+      ]
+     ],
+     "texte": "+15 % de dégâts pendant 4 s après A ou E.",
+     "secret": false,
+     "groupe": "Objets épiques"
+    },
+    {
+     "nom": "SURVOLTEUR",
+     "img": "wiki/img/surge/ico_03_legendaire.png",
+     "badge": "R",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Recharge −30 %.",
+     "secret": false,
+     "groupe": "Objets légendaires"
+    },
+    {
+     "nom": "APOGÉE",
+     "img": "wiki/img/surge/ico_21_legendaire.png",
+     "badge": "R",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Tout frappe 50 % plus fort pendant 6 s.",
+     "secret": false,
+     "groupe": "Objets légendaires"
+    },
+    {
+     "nom": "JUMEAU",
+     "img": "wiki/img/surge/ico_14_legendaire.png",
+     "badge": "A",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Repart tout seul 0,4 s après.",
+     "secret": false,
+     "groupe": "Objets légendaires"
+    },
+    {
+     "nom": "MASSUE",
+     "img": "wiki/img/surge/ico_01_legendaire.png",
+     "badge": "Clic droit",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "+60 % de dégâts.",
+     "secret": false,
+     "groupe": "Objets légendaires"
+    },
+    {
+     "nom": "ÉTERNEL RETOUR",
+     "img": "wiki/img/surge/ico_03_supreme.png",
+     "badge": "R",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "L'ultime repart tout seul 1,2 s après.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "ŒIL DU VISEUR",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "VISEUR",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Chaque marque : +6 % de dégâts sur la cible.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "REMPART VIVANT",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "VANGUARD",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Sous bouclier : +25 % de dégâts.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "CŒUR DE BRAISE",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "PYRE",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "+30 % de dégâts aux ennemis qui brûlent.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "OMBRE PORTÉE",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "SPECTRE",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Fenêtre d'Ombre : +30 % de dégâts en plus.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "PLAN DIRECTEUR",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "INGÉNIEUR",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Tourelles : +40 % de dégâts.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "ZÉRO ABSOLU",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "CRYO",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "+8 % de dégâts par Givre sur la cible.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "LONGUE-VUE",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "BOOMERANG",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "+35 % de dégâts à plus de 12 m.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "MASSE CRITIQUE",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "COLOSSE",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Chaque Masse : +3 % de dégâts en plus.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "RECYCLEUR",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "VÉGAPUNK",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Une élimination rend une munition.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
+    },
+    {
+     "nom": "SOIF",
+     "img": "wiki/img/surge/ico_21_supreme.png",
+     "badge": "CAUCHEMAR",
+     "chiffres": [
+      [
+       "Cumul",
+       "1 au plus"
+      ]
+     ],
+     "texte": "Un ennemi qui saigne te soigne en mourant.",
+     "secret": false,
+     "groupe": "Objets suprêmes"
     }
    ],
    "tableaux": [
-    {
-     "titre": "Les 32 objets",
-     "colonnes": [
-      "Objet",
-      "Rareté",
-      "Effet (par exemplaire)",
-      "Cumul au plus"
-     ],
-     "lignes": [
-      [
-       "PILE",
-       "Commun",
-       "Clic gauche : +8 % de dégâts",
-       "5"
-      ],
-      [
-       "CONDENSATEUR",
-       "Commun",
-       "Clic droit : recharge −12 %",
-       "5"
-      ],
-      [
-       "SEMELLES",
-       "Commun",
-       "+6 % de vitesse",
-       "5"
-      ],
-      [
-       "PLAQUE",
-       "Commun",
-       "+20 de vie maximale",
-       "5"
-      ],
-      [
-       "TRÈFLE",
-       "Commun",
-       "Chance : objets plus rares",
-       "5"
-      ],
-      [
-       "TURBINE",
-       "Commun",
-       "Clic droit : +10 % de dégâts",
-       "5"
-      ],
-      [
-       "RADAR",
-       "Commun",
-       "Balises : ouverture 20 % plus rapide",
-       "3"
-      ],
-      [
-       "RESSORT",
-       "Commun",
-       "A et E : +10 % de dégâts",
-       "5"
-      ],
-      [
-       "BLINDAGE",
-       "Commun",
-       "+4 % d'armure",
-       "5"
-      ],
-      [
-       "LENTILLE",
-       "Rare",
-       "+8 % de critique",
-       "4"
-      ],
-      [
-       "BOBINE",
-       "Rare",
-       "Tous les 12 coups : un éclair sur 3 ennemis",
-       "3"
-      ],
-      [
-       "RÉACTEUR",
-       "Rare",
-       "Après A ou E : cadence +30 % pendant 3 s",
-       "3"
-      ],
-      [
-       "ÉCHANGEUR",
-       "Rare",
-       "Élite ou boss abattu : +15 de vie",
-       "3"
-      ],
-      [
-       "AIMANT D'OR",
-       "Rare",
-       "+40 % de ramassage, +8 % d'expérience",
-       "3"
-      ],
-      [
-       "FUSIBLE",
-       "Rare",
-       "Dans une Surtension : +20 % de dégâts en plus",
-       "3"
-      ],
-      [
-       "ÉCLATEUR",
-       "Rare",
-       "Ondes et explosions : +12 % de rayon",
-       "3"
-      ],
-      [
-       "BOUSSOLE",
-       "Rare",
-       "+3 % de dégâts par balise ouverte",
-       "3"
-      ],
-      [
-       "JETON",
-       "Rare",
-       "Une relance de plus, tout de suite",
-       "2"
-      ],
-      [
-       "PARAFOUDRE",
-       "Rare",
-       "Touché : un éclair part sur 3 ennemis (3 s)",
-       "3"
-      ],
-      [
-       "PRISME",
-       "Épique",
-       "Tes tirs traversent 1 ennemi de plus",
-       "2"
-      ],
-      [
-       "DISJONCTEUR",
-       "Épique",
-       "Sous 30 % de vie : gèle tout autour (45 s)",
-       "1"
-      ],
-      [
-       "SURVOLTEUR",
-       "Épique",
-       "Ultime : recharge −20 %",
-       "2"
-      ],
-      [
-       "HORLOGE",
-       "Épique",
-       "A et E : recharge −15 %",
-       "2"
-      ],
-      [
-       "BATTERIE INSTABLE",
-       "Épique",
-       "+25 % de dégâts, −20 % de vie maximale",
-       "2"
-      ],
-      [
-       "GANTELET",
-       "Épique",
-       "Élites et boss : +20 % de dégâts subis",
-       "2"
-      ],
-      [
-       "CATALYSEUR",
-       "Épique",
-       "+8 % de dégâts par attaque évoluée",
-       "2"
-      ],
-      [
-       "MÉTRONOME",
-       "Épique",
-       "Clic gauche : cadence +10 %",
-       "2"
-      ],
-      [
-       "NOYAU",
-       "Légendaire",
-       "8 % des ennemis tués explosent",
-       "2"
-      ],
-      [
-       "DOUBLE CANON",
-       "Légendaire",
-       "Clic gauche : 15 % de tirer deux fois",
-       "2"
-      ],
-      [
-       "PHÉNIX",
-       "Légendaire",
-       "Une fois : reviens à 50 % de vie",
-       "1"
-      ],
-      [
-       "CŒUR DE SURGE",
-       "Légendaire",
-       "Dans une Surtension : +30 % de vitesse, 3 de vie par seconde",
-       "1"
-      ],
-      [
-       "ANTENNE",
-       "Légendaire",
-       "Une carte de plus à chaque choix",
-       "1"
-      ]
-     ]
-    },
     {
      "titre": "Chance de rareté selon la source",
      "colonnes": [
@@ -10311,50 +9594,2192 @@ window.WIKI["surge"] = {
       "Commun",
       "Rare",
       "Épique",
-      "Légendaire"
+      "Légendaire",
+      "Suprême"
      ],
      "lignes": [
       [
        "Coffre d'élite",
-       "60 %",
+       "58 %",
        "30 %",
-       "9 %",
-       "1 %"
+       "10 %",
+       "1,8 %",
+       "0,2 %"
       ],
       [
        "Coffre de boss",
        "0 %",
-       "40 %",
-       "45 %",
-       "15 %"
+       "36 %",
+       "42 %",
+       "18 %",
+       "4 %"
       ],
       [
-       "Coffre du Coursier",
-       "30 %",
-       "40 %",
-       "25 %",
-       "5 %"
-      ],
-      [
-       "Balise proche du centre",
-       "50 %",
+       "Trésor d'un autel proche",
+       "48 %",
        "35 %",
-       "13 %",
-       "2 %"
+       "14 %",
+       "2,6 %",
+       "0,4 %"
       ],
       [
-       "Balise moyenne",
-       "30 %",
+       "Trésor d'un autel moyen, coffre du Coursier",
+       "28 %",
        "40 %",
        "25 %",
-       "5 %"
+       "6 %",
+       "1 %"
       ],
       [
-       "Balise lointaine",
-       "12 %",
+       "Trésor d'un autel lointain",
+       "10 %",
+       "36 %",
        "38 %",
-       "38 %",
-       "12 %"
+       "13 %",
+       "3 %"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : VISEUR",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "TIR",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "PERCE-BLINDAGE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "RAFALE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "DÉLUGE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "TIR",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "PERCE-BLINDAGE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "RAFALE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "ROULADE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "DÉLUGE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "RAFALE",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "ROULADE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "PERCE-BLINDAGE",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "DÉLUGE",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "PERCE-BLINDAGE",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "RAFALE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "ROULADE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "TIR",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "RAFALE",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "ROULADE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "PERCE-BLINDAGE",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "DÉLUGE",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "DÉLUGE",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "TIR",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "DÉLUGE",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "DÉLUGE",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "RAFALE",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "PERCE-BLINDAGE",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "DÉLUGE",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ŒIL DU VISEUR",
+       "—",
+       "Chaque marque : +6 % de dégâts sur la cible",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : VANGUARD",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "ONDE DE CHOC",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "COUP DE BOUCLIER",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "BOUCLIER",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "ANCRAGE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "SÉISME",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "ONDE DE CHOC",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "COUP DE BOUCLIER",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "BOUCLIER",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "ANCRAGE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "SÉISME",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "BOUCLIER",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "ANCRAGE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "COUP DE BOUCLIER",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "SÉISME",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "COUP DE BOUCLIER",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "BOUCLIER",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "ANCRAGE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "ONDE DE CHOC",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "BOUCLIER",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "ANCRAGE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "COUP DE BOUCLIER",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "SÉISME",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "SÉISME",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "ONDE DE CHOC",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "SÉISME",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "SÉISME",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "BOUCLIER",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "COUP DE BOUCLIER",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "SÉISME",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "REMPART VIVANT",
+       "—",
+       "Sous bouclier : +25 % de dégâts",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : PYRE",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "BOULE DE FEU",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "FLAQUE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "MÉTÉORITE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "SOUFFLE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "PLUIE DE FEU",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "BOULE DE FEU",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "FLAQUE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "MÉTÉORITE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "SOUFFLE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "PLUIE DE FEU",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "MÉTÉORITE",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "SOUFFLE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "FLAQUE",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "PLUIE DE FEU",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "FLAQUE",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "MÉTÉORITE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "SOUFFLE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "BOULE DE FEU",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "MÉTÉORITE",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "SOUFFLE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "FLAQUE",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "PLUIE DE FEU",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "PLUIE DE FEU",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "BOULE DE FEU",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "PLUIE DE FEU",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "PLUIE DE FEU",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "MÉTÉORITE",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "FLAQUE",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "PLUIE DE FEU",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "CŒUR DE BRAISE",
+       "—",
+       "+30 % de dégâts aux ennemis qui brûlent",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : SPECTRE",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "DAGUES",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "ÉVENTAIL",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "PAS D'OMBRE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "LEURRE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "EXÉCUTION",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "DAGUES",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "ÉVENTAIL",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "PAS D'OMBRE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "LEURRE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "EXÉCUTION",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "PAS D'OMBRE",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "LEURRE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "ÉVENTAIL",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "EXÉCUTION",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "ÉVENTAIL",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "PAS D'OMBRE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "LEURRE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "DAGUES",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "PAS D'OMBRE",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "LEURRE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "ÉVENTAIL",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "EXÉCUTION",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "EXÉCUTION",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "DAGUES",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "EXÉCUTION",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "EXÉCUTION",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "PAS D'OMBRE",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "ÉVENTAIL",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "EXÉCUTION",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "OMBRE PORTÉE",
+       "—",
+       "Fenêtre d'Ombre : +30 % de dégâts en plus",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : INGÉNIEUR",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "CLOUEUSE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "MINE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "TOURELLE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "RAPPEL",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "TOURELLE GÉANTE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "CLOUEUSE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "MINE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "TOURELLE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "RAPPEL",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "TOURELLE GÉANTE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "TOURELLE",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "RAPPEL",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "MINE",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "TOURELLE GÉANTE",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "MINE",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "TOURELLE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "RAPPEL",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "CLOUEUSE",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "TOURELLE",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "RAPPEL",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "MINE",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "TOURELLE GÉANTE",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "TOURELLE GÉANTE",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "CLOUEUSE",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "TOURELLE GÉANTE",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "TOURELLE GÉANTE",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "TOURELLE",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "MINE",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "TOURELLE GÉANTE",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "PLAN DIRECTEUR",
+       "—",
+       "Tourelles : +40 % de dégâts",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : CRYO",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "ÉCLAT DE GIVRE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "LANCE DE GLACE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "BRISE-GLACE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "GLISSADE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "MÉTAMORPHOSE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "ÉCLAT DE GIVRE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "LANCE DE GLACE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "BRISE-GLACE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "GLISSADE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "MÉTAMORPHOSE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "BRISE-GLACE",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "GLISSADE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "LANCE DE GLACE",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "MÉTAMORPHOSE",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "LANCE DE GLACE",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "BRISE-GLACE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "GLISSADE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "ÉCLAT DE GIVRE",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "BRISE-GLACE",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "GLISSADE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "LANCE DE GLACE",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "MÉTAMORPHOSE",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "MÉTAMORPHOSE",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "ÉCLAT DE GIVRE",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "MÉTAMORPHOSE",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "MÉTAMORPHOSE",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "BRISE-GLACE",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "LANCE DE GLACE",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "MÉTAMORPHOSE",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ZÉRO ABSOLU",
+       "—",
+       "+8 % de dégâts par Givre sur la cible",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : BOOMERANG",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "TIR",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "DÉCROCHAGE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "RICOCHET TOTAL",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "TIR",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "RELAIS",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "DÉCROCHAGE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "RICOCHET TOTAL",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "RELAIS",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "DÉCROCHAGE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "VISÉE",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "RICOCHET TOTAL",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "RELAIS",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "DÉCROCHAGE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "TIR",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "RELAIS",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "DÉCROCHAGE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "VISÉE",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "RICOCHET TOTAL",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "RICOCHET TOTAL",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "TIR",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "RICOCHET TOTAL",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "RICOCHET TOTAL",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "RELAIS",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "RICOCHET TOTAL",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "LONGUE-VUE",
+       "—",
+       "+35 % de dégâts à plus de 12 m",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : COLOSSE",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "FRACAS",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "ROCHER",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "BOND",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "GARDE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "COLÈRE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "FRACAS",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "ROCHER",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "BOND",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "GARDE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "COLÈRE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "BOND",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "GARDE",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "ROCHER",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "COLÈRE",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "FRACAS",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "BOND",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "GARDE",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "ROCHER",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "COLÈRE",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "FRACAS",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "COLÈRE",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "BOND",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "ROCHER",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "COLÈRE",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "MASSE CRITIQUE",
+       "—",
+       "Chaque Masse : +3 % de dégâts en plus",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : VÉGAPUNK",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "MAIN GAUCHE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "MAIN DROITE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "SPÉCIAL GAUCHE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "SPÉCIAL DROIT",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "PROTOTYPE",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "MAIN GAUCHE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "MAIN DROITE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "SPÉCIAL GAUCHE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "SPÉCIAL DROIT",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "PROTOTYPE",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "SPÉCIAL GAUCHE",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "SPÉCIAL DROIT",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "MAIN DROITE",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "PROTOTYPE",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "MAIN DROITE",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "SPÉCIAL GAUCHE",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "SPÉCIAL DROIT",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "MAIN GAUCHE",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "SPÉCIAL GAUCHE",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "SPÉCIAL DROIT",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "MAIN DROITE",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "PROTOTYPE",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "PROTOTYPE",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "MAIN GAUCHE",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "PROTOTYPE",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "PROTOTYPE",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "SPÉCIAL GAUCHE",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "MAIN DROITE",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "PROTOTYPE",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "RECYCLEUR",
+       "—",
+       "Une élimination rend une munition",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Objets du personnage : CAUCHEMAR",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Sort renforcé",
+      "Effet (par exemplaire)",
+      "Cumul"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "FOCALE",
+       "GRIFFES",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "LACÉRATION",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "LE SANG",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "LA PEUR",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "FOCALE",
+       "LA FAIM",
+       "+10 % de dégâts",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "GRIFFES",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "LACÉRATION",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "LE SANG",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "LA PEUR",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Commun",
+       "RESSORT",
+       "LA FAIM",
+       "Recharge −8 %",
+       "5"
+      ],
+      [
+       "Rare",
+       "ÉGIDE",
+       "LE SANG",
+       "Bouclier de 4 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "SÈVE",
+       "LA PEUR",
+       "Rend 2 % de ta vie à chaque lancer",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉLAN",
+       "LACÉRATION",
+       "+30 % de vitesse pendant 1,5 s, puis +0,5 s par exemplaire",
+       "3"
+      ],
+      [
+       "Rare",
+       "AIMANT",
+       "LA FAIM",
+       "Toutes les gemmes viennent à toi pendant 2,5 s",
+       "1"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "LACÉRATION",
+       "12 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "LE SANG",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "ÉCHO",
+       "LA PEUR",
+       "8 % de chance de repartir aussitôt",
+       "3"
+      ],
+      [
+       "Rare",
+       "CADENCEUR",
+       "GRIFFES",
+       "Tous les 8 coups, une onde de 4 m : 225 % des dégâts, +75 % par exemplaire en plus",
+       "3"
+      ],
+      [
+       "Épique",
+       "BRASIER",
+       "LE SANG",
+       "Laisse un brasier de 3 m pendant 4 s (+1 s par exemplaire en plus)",
+       "2"
+      ],
+      [
+       "Épique",
+       "GIVRE",
+       "LA PEUR",
+       "Une onde de 6 m ralentit 3 s (+1 s par exemplaire en plus) et blesse",
+       "2"
+      ],
+      [
+       "Épique",
+       "FAILLE",
+       "LACÉRATION",
+       "Fragilise 3,5 s à 5 m : +40 % de dégâts subis. +1,5 s par exemplaire en plus",
+       "2"
+      ],
+      [
+       "Épique",
+       "VOILE",
+       "LA FAIM",
+       "Intouchable 1 s, par exemplaire",
+       "2"
+      ],
+      [
+       "Épique",
+       "RELAIS",
+       "LA FAIM",
+       "Recharge aussitôt A et E",
+       "1"
+      ],
+      [
+       "Épique",
+       "ENCHAÎNEMENT",
+       "GRIFFES",
+       "+15 % de dégâts pendant 4 s après A ou E",
+       "2"
+      ],
+      [
+       "Légendaire",
+       "SURVOLTEUR",
+       "LA FAIM",
+       "Recharge −30 %",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "APOGÉE",
+       "LA FAIM",
+       "Tout frappe 50 % plus fort pendant 6 s",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "JUMEAU",
+       "LE SANG",
+       "Repart tout seul 0,4 s après",
+       "1"
+      ],
+      [
+       "Légendaire",
+       "MASSUE",
+       "LACÉRATION",
+       "+60 % de dégâts",
+       "1"
+      ],
+      [
+       "Suprême",
+       "ÉTERNEL RETOUR",
+       "LA FAIM",
+       "L'ultime repart tout seul 1,2 s après",
+       "1"
+      ],
+      [
+       "Suprême",
+       "SOIF",
+       "—",
+       "Un ennemi qui saigne te soigne en mourant",
+       "1"
       ]
      ]
     }
@@ -10362,12 +11787,12 @@ window.WIKI["surge"] = {
   },
   {
    "id": "passifs",
-   "titre": "Niveaux et passifs",
+   "titre": "Niveaux et stats",
    "cartes": [
     {
-     "nom": "Monter de niveau",
-     "img": "wiki/img/surge/ico_11_or.png",
-     "badge": "Règle",
+     "nom": "Le choix",
+     "img": "wiki/img/surge/cap_niveau.jpg",
+     "badge": "Chaque niveau",
      "chiffres": [
       [
        "Choix",
@@ -10379,34 +11804,26 @@ window.WIKI["surge"] = {
       ],
       [
        "Vie rendue",
-       "5 %"
+       "8 %"
       ]
      ],
-     "texte": "Ramasse les gemmes : chaque niveau propose des cartes, attaque ou passif, à choisir.",
+     "texte": "D'abord les compétences à améliorer ou à faire évoluer.",
      "secret": false,
-     "groupe": "Le choix de cartes"
+     "groupe": "Monter de niveau"
     },
     {
-     "nom": "Niveau d'attaque",
-     "img": "wiki/img/surge/ico_00_or.png",
-     "badge": "Attaque",
+     "nom": "Les stats, ensuite",
+     "img": "wiki/img/surge/ico_11_or.png",
+     "badge": "Règle",
      "chiffres": [
       [
-       "Niveaux",
-       "10"
-      ],
-      [
-       "Par niveau",
-       "+12 % dégâts"
-      ],
-      [
-       "Recharge",
-       "−3 % par niveau"
+       "Quand",
+       "Tout est au maximum"
       ]
      ],
-     "texte": "Chaque attaque de tes cinq touches monte jusqu'au niveau 10, puis peut évoluer.",
+     "texte": "Quand il n'y a plus de compétence à améliorer, chaque niveau donne une petite stat.",
      "secret": false,
-     "groupe": "Le choix de cartes"
+     "groupe": "Monter de niveau"
     },
     {
      "nom": "SURCHARGE",
@@ -10415,19 +11832,15 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+10 % de dégâts"
+       "+5 % de dégâts"
       ],
       [
        "Niveaux",
        "5"
-      ],
-      [
-       "Fait évoluer",
-       "Clic gauche"
       ]
      ],
      "secret": false,
-     "groupe": "Passifs offensifs"
+     "groupe": "Stats offensives"
     },
     {
      "nom": "CADENCE",
@@ -10436,19 +11849,15 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "Recharges −7 %"
+       "Recharges −3,5 %"
       ],
       [
        "Niveaux",
        "5"
-      ],
-      [
-       "Fait évoluer",
-       "A"
       ]
      ],
      "secret": false,
-     "groupe": "Passifs offensifs"
+     "groupe": "Stats offensives"
     },
     {
      "nom": "CRITIQUE",
@@ -10457,19 +11866,15 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+8 % de critique"
+       "+4 % de critique"
       ],
       [
        "Niveaux",
        "5"
-      ],
-      [
-       "Fait évoluer",
-       "Clic droit"
       ]
      ],
      "secret": false,
-     "groupe": "Passifs offensifs"
+     "groupe": "Stats offensives"
     },
     {
      "nom": "ÉCHO",
@@ -10478,7 +11883,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+8 % de double tir"
+       "+4 % de double tir"
       ],
       [
        "Niveaux",
@@ -10486,7 +11891,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs offensifs"
+     "groupe": "Stats offensives"
     },
     {
      "nom": "BLINDAGE",
@@ -10495,7 +11900,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+6 % d'armure"
+       "+3 % d'armure"
       ],
       [
        "Niveaux",
@@ -10503,7 +11908,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs défensifs"
+     "groupe": "Stats défensives"
     },
     {
      "nom": "VITALITÉ",
@@ -10512,7 +11917,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+15 % de vie"
+       "+7 % de vie"
       ],
       [
        "Niveaux",
@@ -10520,7 +11925,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs défensifs"
+     "groupe": "Stats défensives"
     },
     {
      "nom": "RÉGÉNÉRATION",
@@ -10529,7 +11934,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+0,6 vie par seconde"
+       "+0,3 vie par seconde"
       ],
       [
        "Niveaux",
@@ -10537,7 +11942,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs défensifs"
+     "groupe": "Stats défensives"
     },
     {
      "nom": "VAMPIRISME",
@@ -10546,7 +11951,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+0,3 vie par élimination"
+       "+0,15 vie par ennemi"
       ],
       [
        "Niveaux",
@@ -10554,7 +11959,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs défensifs"
+     "groupe": "Stats défensives"
     },
     {
      "nom": "CÉLÉRITÉ",
@@ -10563,19 +11968,15 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+5 % de vitesse"
+       "+2,5 % de vitesse"
       ],
       [
        "Niveaux",
        "5"
-      ],
-      [
-       "Fait évoluer",
-       "R"
       ]
      ],
      "secret": false,
-     "groupe": "Passifs tactiques"
+     "groupe": "Stats tactiques"
     },
     {
      "nom": "AIMANT",
@@ -10584,7 +11985,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+30 % de ramassage"
+       "+15 % de ramassage"
       ],
       [
        "Niveaux",
@@ -10592,7 +11993,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs tactiques"
+     "groupe": "Stats tactiques"
     },
     {
      "nom": "SAVOIR",
@@ -10601,7 +12002,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+10 % d'expérience"
+       "+5 % d'expérience"
       ],
       [
        "Niveaux",
@@ -10609,7 +12010,7 @@ window.WIKI["surge"] = {
       ]
      ],
      "secret": false,
-     "groupe": "Passifs tactiques"
+     "groupe": "Stats tactiques"
     },
     {
      "nom": "PORTÉE",
@@ -10618,19 +12019,15 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Par niveau",
-       "+10 % de portée"
+       "+5 % de portée"
       ],
       [
        "Niveaux",
        "5"
-      ],
-      [
-       "Fait évoluer",
-       "E"
       ]
      ],
      "secret": false,
-     "groupe": "Passifs tactiques"
+     "groupe": "Stats tactiques"
     },
     {
      "nom": "Synergie offensive",
@@ -10639,7 +12036,7 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Condition",
-       "3 passifs offensives"
+       "3 stats différentes"
       ],
       [
        "Bonus",
@@ -10656,11 +12053,11 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Condition",
-       "3 passifs défensives"
+       "3 stats différentes"
       ],
       [
        "Bonus",
-       "Un bouclier de 15 toutes les 10 s"
+       "Bouclier 15 / 10 s"
       ]
      ],
      "secret": false,
@@ -10673,11 +12070,11 @@ window.WIKI["surge"] = {
      "chiffres": [
       [
        "Condition",
-       "3 passifs tactiques"
+       "3 stats différentes"
       ],
       [
        "Bonus",
-       "Une carte de plus à chaque choix"
+       "Une carte de plus"
       ]
      ],
      "secret": false,
@@ -10685,141 +12082,6 @@ window.WIKI["surge"] = {
     }
    ],
    "tableaux": [
-    {
-     "titre": "Passifs : effet à chaque niveau",
-     "colonnes": [
-      "Passif",
-      "Famille",
-      "Effet",
-      "Niv. 1",
-      "Niv. 2",
-      "Niv. 3",
-      "Niv. 4",
-      "Niv. 5"
-     ],
-     "lignes": [
-      [
-       "SURCHARGE",
-       "Offensive",
-       "+10 % de dégâts",
-       "+10 %",
-       "+20 %",
-       "+30 %",
-       "+40 %",
-       "+50 %"
-      ],
-      [
-       "CADENCE",
-       "Offensive",
-       "Recharges 7 % plus courtes",
-       "−7 %",
-       "−13,5 %",
-       "−19,6 %",
-       "−25,2 %",
-       "−30,4 %"
-      ],
-      [
-       "BLINDAGE",
-       "Défensive",
-       "+6 % d'armure",
-       "+6 %",
-       "+12 %",
-       "+18 %",
-       "+24 %",
-       "+30 %"
-      ],
-      [
-       "VITALITÉ",
-       "Défensive",
-       "+15 % de vie maximale",
-       "+15 %",
-       "+30 %",
-       "+45 %",
-       "+60 %",
-       "+75 %"
-      ],
-      [
-       "RÉGÉNÉRATION",
-       "Défensive",
-       "+0,6 point de vie par seconde",
-       "+0,6",
-       "+1,2",
-       "+1,8",
-       "+2,4",
-       "+3"
-      ],
-      [
-       "CÉLÉRITÉ",
-       "Tactique",
-       "+5 % de vitesse",
-       "+5 %",
-       "+10 %",
-       "+15 %",
-       "+20 %",
-       "+25 %"
-      ],
-      [
-       "AIMANT",
-       "Tactique",
-       "+30 % de rayon de ramassage",
-       "+30 %",
-       "+60 %",
-       "+90 %",
-       "+120 %",
-       "+150 %"
-      ],
-      [
-       "SAVOIR",
-       "Tactique",
-       "+10 % d'expérience",
-       "+10 %",
-       "+20 %",
-       "+30 %",
-       "+40 %",
-       "+50 %"
-      ],
-      [
-       "CRITIQUE",
-       "Offensive",
-       "+8 % de chance de coup critique (dégâts doublés)",
-       "+8 %",
-       "+16 %",
-       "+24 %",
-       "+32 %",
-       "+40 %"
-      ],
-      [
-       "PORTÉE",
-       "Tactique",
-       "+10 % de rayon pour les ondes et les zones",
-       "+10 %",
-       "+20 %",
-       "+30 %",
-       "+40 %",
-       "+50 %"
-      ],
-      [
-       "ÉCHO",
-       "Offensive",
-       "+8 % de chance que l'attaque automatique reparte aussitôt",
-       "+8 %",
-       "+16 %",
-       "+24 %",
-       "+32 %",
-       "+40 %"
-      ],
-      [
-       "VAMPIRISME",
-       "Défensive",
-       "+0,3 point de vie par élimination",
-       "+0,3",
-       "+0,6",
-       "+0,9",
-       "+1,2",
-       "+1,5"
-      ]
-     ]
-    },
     {
      "titre": "Niveau d'une attaque",
      "colonnes": [
@@ -10884,7 +12146,7 @@ window.WIKI["surge"] = {
      "titre": "Expérience pour monter de niveau",
      "colonnes": [
       "Niveau",
-      "Expérience à ramasser",
+      "À ramasser",
       "Total depuis le début"
      ],
      "lignes": [
@@ -10956,42 +12218,1310 @@ window.WIKI["surge"] = {
       [
        "30 → 31",
        "135",
-       "1594"
+       "1 594"
       ],
       [
        "35 → 36",
        "180",
-       "2402"
+       "2 402"
       ],
       [
        "40 → 41",
        "233",
-       "3459"
+       "3 459"
+      ],
+      [
+       "45 → 46",
+       "293",
+       "4 800"
+      ],
+      [
+       "50 → 51",
+       "359",
+       "6 459"
+      ],
+      [
+       "55 → 56",
+       "433",
+       "8 472"
+      ],
+      [
+       "60 → 61",
+       "513",
+       "10 873"
+      ],
+      [
+       "65 → 66",
+       "601",
+       "13 698"
+      ],
+      [
+       "70 → 71",
+       "695",
+       "16 981"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartes",
+   "titre": "Cartes",
+   "cartes": [
+    {
+     "nom": "LES DUNES",
+     "img": "wiki/img/surge/carte1.jpg",
+     "badge": "Facile",
+     "chiffres": [
+      [
+       "Vie ennemis",
+       "×1"
+      ],
+      [
+       "Coups reçus",
+       "×1"
+      ],
+      [
+       "Apparitions",
+       "×1"
+      ],
+      [
+       "Score / ennemi",
+       "10"
+      ]
+     ],
+     "texte": "Dunes douces, buttes de grès et cactus.",
+     "secret": false,
+     "groupe": "Les cinq cartes"
+    },
+    {
+     "nom": "LE TEMPLE ENFOUI",
+     "img": "wiki/img/surge/carte2.jpg",
+     "badge": "Moyenne",
+     "chiffres": [
+      [
+       "Vie ennemis",
+       "×1,6"
+      ],
+      [
+       "Coups reçus",
+       "×1,4"
+      ],
+      [
+       "Apparitions",
+       "×1,12"
+      ],
+      [
+       "Score / ennemi",
+       "13"
+      ]
+     ],
+     "texte": "Un temple en gradins dans la jungle.",
+     "secret": false,
+     "groupe": "Les cinq cartes"
+    },
+    {
+     "nom": "LE GLACIER",
+     "img": "wiki/img/surge/carte3.jpg",
+     "badge": "Difficile",
+     "chiffres": [
+      [
+       "Vie ennemis",
+       "×2,2"
+      ],
+      [
+       "Coups reçus",
+       "×1,8"
+      ],
+      [
+       "Apparitions",
+       "×1,24"
+      ],
+      [
+       "Score / ennemi",
+       "16"
+      ]
+     ],
+     "texte": "Une crête de glace, un cratère au sud.",
+     "secret": false,
+     "groupe": "Les cinq cartes"
+    },
+    {
+     "nom": "LE VOLCAN",
+     "img": "wiki/img/surge/carte4.jpg",
+     "badge": "Très difficile",
+     "chiffres": [
+      [
+       "Vie ennemis",
+       "×2,8"
+      ],
+      [
+       "Coups reçus",
+       "×2,2"
+      ],
+      [
+       "Apparitions",
+       "×1,36"
+      ],
+      [
+       "Score / ennemi",
+       "19"
+      ]
+     ],
+     "texte": "Une faille de lave entre deux plateaux.",
+     "secret": false,
+     "groupe": "Les cinq cartes"
+    },
+    {
+     "nom": "LES RUES DE SUPREME CITY",
+     "img": "wiki/img/surge/carte5.jpg",
+     "badge": "Extrême",
+     "chiffres": [
+      [
+       "Vie ennemis",
+       "×3,4"
+      ],
+      [
+       "Coups reçus",
+       "×2,6"
+      ],
+      [
+       "Apparitions",
+       "×1,48"
+      ],
+      [
+       "Score / ennemi",
+       "22"
+      ]
+     ],
+     "texte": "Place, avenues et immeubles.",
+     "secret": false,
+     "groupe": "Les cinq cartes"
+    },
+    {
+     "nom": "Ouvrir la carte suivante",
+     "img": "wiki/img/surge/ico_20_or.png",
+     "badge": "Déblocage",
+     "chiffres": [
+      [
+       "Abattre",
+       "Boss élite"
+      ],
+      [
+       "À",
+       "15:00"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Avancer"
+    },
+    {
+     "nom": "Terminer la carte",
+     "img": "wiki/img/surge/ico_21_or.png",
+     "badge": "Objectif",
+     "chiffres": [
+      [
+       "Abattre",
+       "Boss légendaire"
+      ],
+      [
+       "À",
+       "30:00"
+      ]
+     ],
+     "texte": "La partie continue ensuite sans fin.",
+     "secret": false,
+     "groupe": "Avancer"
+    },
+    {
+     "nom": "Taille",
+     "img": "wiki/img/surge/ico_13_or.png",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Largeur",
+       "1 km"
+      ],
+      [
+       "Autels",
+       "10"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Avancer"
+    },
+    {
+     "nom": "Zones rouges",
+     "img": "wiki/img/surge/ico_12_rouge.png",
+     "badge": "Partout",
+     "chiffres": [
+      [
+       "Dès",
+       "4:30"
+      ],
+      [
+       "Toutes les",
+       "9 s"
+      ],
+      [
+       "Au Temple",
+       "2:30, puis 7 s"
+      ]
+     ],
+     "texte": "Sors du cercle avant qu'il éclate.",
+     "secret": false,
+     "groupe": "Dangers de carte"
+    },
+    {
+     "nom": "Rafale glaciale",
+     "img": "wiki/img/surge/ico_18_glace.png",
+     "badge": "Le Glacier",
+     "chiffres": [
+      [
+       "Toutes les",
+       "40 s"
+      ],
+      [
+       "Ralenti",
+       "3 s"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Dangers de carte"
+    },
+    {
+     "nom": "Éruption",
+     "img": "wiki/img/surge/ico_17_feu.png",
+     "badge": "Le Volcan",
+     "chiffres": [
+      [
+       "Toutes les",
+       "35 s"
+      ],
+      [
+       "Zones rouges",
+       "5"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Dangers de carte"
+    },
+    {
+     "nom": "Rame en approche",
+     "img": "wiki/img/surge/ico_01_rouge.png",
+     "badge": "Les Rues",
+     "chiffres": [
+      [
+       "Toutes les",
+       "28 s"
+      ],
+      [
+       "Zones rouges",
+       "9 en ligne"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Dangers de carte"
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Les cinq cartes",
+     "colonnes": [
+      "Carte",
+      "Difficulté",
+      "Vie des ennemis",
+      "Coups reçus",
+      "Apparitions",
+      "Score par ennemi",
+      "Plus fréquents ici"
+     ],
+     "lignes": [
+      [
+       "LES DUNES",
+       "FACILE",
+       "×1",
+       "×1",
+       "×1",
+       "10",
+       "—"
+      ],
+      [
+       "LE TEMPLE ENFOUI",
+       "MOYENNE",
+       "×1,6",
+       "×1,4",
+       "×1,12",
+       "13",
+       "Béliers"
+      ],
+      [
+       "LE GLACIER",
+       "DIFFICILE",
+       "×2,2",
+       "×1,8",
+       "×1,24",
+       "16",
+       "Phaseurs, Artilleurs"
+      ],
+      [
+       "LE VOLCAN",
+       "TRÈS DIFFICILE",
+       "×2,8",
+       "×2,2",
+       "×1,36",
+       "19",
+       "Corrupteurs, Nexus"
+      ],
+      [
+       "LES RUES DE SUPREME CITY",
+       "EXTRÊME",
+       "×3,4",
+       "×2,6",
+       "×1,48",
+       "22",
+       "Trois espèces à la fois, mini-boss 20 % plus fréquents"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ennemis",
+   "titre": "Ennemis et boss",
+   "cartes": [
+    {
+     "nom": "STATIQUE",
+     "img": "wiki/img/surge/en_statique.png",
+     "badge": "De base",
+     "chiffres": [
+      [
+       "Vie de base",
+       "10"
+      ],
+      [
+       "Vitesse",
+       "2,3 m/s"
+      ],
+      [
+       "Expérience",
+       "1"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "FILAMENT",
+     "img": "wiki/img/surge/en_filament.png",
+     "badge": "Essaim",
+     "chiffres": [
+      [
+       "Vie de base",
+       "10"
+      ],
+      [
+       "Vitesse",
+       "4,35 m/s"
+      ],
+      [
+       "Expérience",
+       "1"
+      ]
+     ],
+     "texte": "Rapide. Une vague de 14 t'encercle toutes les 60 à 110 s.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "BOLIDE",
+     "img": "wiki/img/surge/en_bolide.png",
+     "badge": "Fonceur",
+     "chiffres": [
+      [
+       "Vie de base",
+       "14"
+      ],
+      [
+       "Vitesse",
+       "5,6 m/s"
+      ],
+      [
+       "Expérience",
+       "2"
+      ]
+     ],
+     "texte": "Très rapide.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "PHASEUR",
+     "img": "wiki/img/surge/en_phaseur.png",
+     "badge": "Sauteur",
+     "chiffres": [
+      [
+       "Vie de base",
+       "22"
+      ],
+      [
+       "Vitesse",
+       "4 m/s"
+      ],
+      [
+       "Expérience",
+       "3"
+      ]
+     ],
+     "texte": "Se rapproche par sauts.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "PAVOIS",
+     "img": "wiki/img/surge/en_pavois.png",
+     "badge": "Bouclier",
+     "chiffres": [
+      [
+       "Vie de base",
+       "70"
+      ],
+      [
+       "Vitesse",
+       "2 m/s"
+      ],
+      [
+       "Expérience",
+       "7"
+      ]
+     ],
+     "texte": "Les tirs de face ne lui font presque rien : contourne-le.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "DIVISEUR",
+     "img": "wiki/img/surge/en_diviseur.png",
+     "badge": "Se divise",
+     "chiffres": [
+      [
+       "Vie de base",
+       "34"
+      ],
+      [
+       "Vitesse",
+       "2,6 m/s"
+      ],
+      [
+       "Expérience",
+       "4"
+      ]
+     ],
+     "texte": "Mort, il laisse deux Fragments.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "FRAGMENT",
+     "img": "wiki/img/surge/en_fragment.png",
+     "badge": "Petit",
+     "chiffres": [
+      [
+       "Vie de base",
+       "8"
+      ],
+      [
+       "Vitesse",
+       "5,4 m/s"
+      ],
+      [
+       "Expérience",
+       "1"
+      ]
+     ],
+     "texte": "Né d'un Diviseur ou de la Ruche.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "BLINDÉ",
+     "img": "wiki/img/surge/en_blinde.png",
+     "badge": "Résistant",
+     "chiffres": [
+      [
+       "Vie de base",
+       "55"
+      ],
+      [
+       "Vitesse",
+       "1,85 m/s"
+      ],
+      [
+       "Expérience",
+       "5"
+      ]
+     ],
+     "texte": "Dégâts reçus divisés par deux. Contact ×2.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "TRAQUEUR",
+     "img": "wiki/img/surge/en_traqueur.png",
+     "badge": "Tireur lointain",
+     "chiffres": [
+      [
+       "Vie de base",
+       "30"
+      ],
+      [
+       "Vitesse",
+       "1,9 m/s"
+      ],
+      [
+       "Expérience",
+       "6"
+      ]
+     ],
+     "texte": "Une zone rouge sous tes pieds toutes les 5 s.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "BÉLIER",
+     "img": "wiki/img/surge/en_belier.png",
+     "badge": "Chargeur",
+     "chiffres": [
+      [
+       "Vie de base",
+       "34"
+      ],
+      [
+       "Vitesse",
+       "2,5 m/s"
+      ],
+      [
+       "Expérience",
+       "5"
+      ]
+     ],
+     "texte": "S'arrête, puis charge en ligne droite.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "ARTILLEUR",
+     "img": "wiki/img/surge/en_artilleur.png",
+     "badge": "Tireur",
+     "chiffres": [
+      [
+       "Vie de base",
+       "26"
+      ],
+      [
+       "Vitesse",
+       "2,05 m/s"
+      ],
+      [
+       "Expérience",
+       "4"
+      ]
+     ],
+     "texte": "Garde ses distances et tire.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "CORRUPTEUR",
+     "img": "wiki/img/surge/en_corrupteur.png",
+     "badge": "Ralentit",
+     "chiffres": [
+      [
+       "Vie de base",
+       "40"
+      ],
+      [
+       "Vitesse",
+       "2,15 m/s"
+      ],
+      [
+       "Expérience",
+       "4"
+      ]
+     ],
+     "texte": "Te ralentit de 15 % à 5 m.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "NEXUS",
+     "img": "wiki/img/surge/en_nexus.png",
+     "badge": "Soigneur",
+     "chiffres": [
+      [
+       "Vie de base",
+       "62"
+      ],
+      [
+       "Vitesse",
+       "2 m/s"
+      ],
+      [
+       "Expérience",
+       "6"
+      ]
+     ],
+     "texte": "Soigne ses voisins : à abattre en premier.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "ÉLITE",
+     "img": "wiki/img/surge/ico_21_or.png",
+     "badge": "Anneau doré",
+     "chiffres": [
+      [
+       "Vie",
+       "×5"
+      ],
+      [
+       "Contact",
+       "×1,5"
+      ],
+      [
+       "Expérience",
+       "×5"
+      ],
+      [
+       "Score",
+       "×3"
+      ]
+     ],
+     "texte": "N'importe quel ennemi, dès 0:45. Un coffre toutes les 2 minutes au plus.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "COURSIER",
+     "img": "wiki/img/surge/en_coursier.png",
+     "badge": "Doré",
+     "chiffres": [
+      [
+       "Pour l'abattre",
+       "22 s"
+      ]
+     ],
+     "texte": "Un autel le fait apparaître : il s'enfuit avec un coffre rare.",
+     "secret": false,
+     "groupe": "Ennemis"
+    },
+    {
+     "nom": "MUR",
+     "img": "wiki/img/surge/en_mur.png",
+     "badge": "Mini-boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "400"
+      ],
+      [
+       "Vitesse",
+       "1,25 m/s"
+      ],
+      [
+       "Expérience",
+       "40"
+      ]
+     ],
+     "texte": "Lent et très résistant.",
+     "secret": false,
+     "groupe": "Mini-boss (toutes les 1 à 2 minutes, au hasard)"
+    },
+    {
+     "nom": "TEMPÊTE",
+     "img": "wiki/img/surge/en_tempete.png",
+     "badge": "Mini-boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "600"
+      ],
+      [
+       "Vitesse",
+       "1,5 m/s"
+      ],
+      [
+       "Expérience",
+       "60"
+      ]
+     ],
+     "texte": "Salves en anneau : passe entre les tirs.",
+     "secret": false,
+     "groupe": "Mini-boss (toutes les 1 à 2 minutes, au hasard)"
+    },
+    {
+     "nom": "RUCHE",
+     "img": "wiki/img/surge/en_ruche.png",
+     "badge": "Mini-boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "1 200"
+      ],
+      [
+       "Vitesse",
+       "1,1 m/s"
+      ],
+      [
+       "Expérience",
+       "80"
+      ]
+     ],
+     "texte": "Pond des Fragments : abats-la vite.",
+     "secret": false,
+     "groupe": "Mini-boss (toutes les 1 à 2 minutes, au hasard)"
+    },
+    {
+     "nom": "VER DES SABLES",
+     "img": "wiki/img/surge/en_gardien1.png",
+     "badge": "Boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "1 500"
+      ],
+      [
+       "Vitesse",
+       "1,7 m/s"
+      ],
+      [
+       "Expérience",
+       "120"
+      ],
+      [
+       "Laisse",
+       "Coffre et soin"
+      ]
+     ],
+     "texte": "Ressort sous tes pieds : ne reste pas immobile.",
+     "secret": false,
+     "groupe": "Boss (toutes les 4 à 6 minutes, au hasard)"
+    },
+    {
+     "nom": "IDOLE DU TEMPLE",
+     "img": "wiki/img/surge/en_gardien2.png",
+     "badge": "Boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "1 500"
+      ],
+      [
+       "Vitesse",
+       "1,7 m/s"
+      ],
+      [
+       "Expérience",
+       "120"
+      ],
+      [
+       "Laisse",
+       "Coffre et soin"
+      ]
+     ],
+     "texte": "Appelle des Béliers.",
+     "secret": false,
+     "groupe": "Boss (toutes les 4 à 6 minutes, au hasard)"
+    },
+    {
+     "nom": "GIVREUR",
+     "img": "wiki/img/surge/en_gardien3.png",
+     "badge": "Boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "1 500"
+      ],
+      [
+       "Vitesse",
+       "1,7 m/s"
+      ],
+      [
+       "Expérience",
+       "120"
+      ],
+      [
+       "Laisse",
+       "Coffre et soin"
+      ]
+     ],
+     "texte": "Ses salves te ralentissent.",
+     "secret": false,
+     "groupe": "Boss (toutes les 4 à 6 minutes, au hasard)"
+    },
+    {
+     "nom": "CŒUR DE MAGMA",
+     "img": "wiki/img/surge/en_gardien4.png",
+     "badge": "Boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "1 500"
+      ],
+      [
+       "Vitesse",
+       "1,7 m/s"
+      ],
+      [
+       "Expérience",
+       "120"
+      ],
+      [
+       "Laisse",
+       "Coffre et soin"
+      ]
+     ],
+     "texte": "Laisse la lave derrière toi : avance.",
+     "secret": false,
+     "groupe": "Boss (toutes les 4 à 6 minutes, au hasard)"
+    },
+    {
+     "nom": "RAME FANTÔME",
+     "img": "wiki/img/surge/en_gardien5.png",
+     "badge": "Boss",
+     "chiffres": [
+      [
+       "Vie de base",
+       "1 500"
+      ],
+      [
+       "Vitesse",
+       "1,7 m/s"
+      ],
+      [
+       "Expérience",
+       "120"
+      ],
+      [
+       "Laisse",
+       "Coffre et soin"
+      ]
+     ],
+     "texte": "Traverse en ligne droite : sors de la ligne rouge.",
+     "secret": false,
+     "groupe": "Boss (toutes les 4 à 6 minutes, au hasard)"
+    },
+    {
+     "nom": "NEXUS PRIME",
+     "img": "wiki/img/surge/cap_elite.jpg",
+     "badge": "Boss élite",
+     "chiffres": [
+      [
+       "Arrive à",
+       "15:00"
+      ],
+      [
+       "Vie de base",
+       "4 500"
+      ],
+      [
+       "Expérience",
+       "200"
+      ]
+     ],
+     "texte": "Salves, zones rouges et charges. Il garde la carte suivante et l'artéfact épique.",
+     "secret": false,
+     "groupe": "Les deux boss à heure fixe"
+    },
+    {
+     "nom": "SURGE OMÉGA",
+     "img": "wiki/img/surge/cap_legendaire.jpg",
+     "badge": "Boss légendaire",
+     "chiffres": [
+      [
+       "Arrive à",
+       "30:00"
+      ],
+      [
+       "Vie de base",
+       "4 000"
+      ],
+      [
+       "Expérience",
+       "400"
+      ]
+     ],
+     "texte": "Plus grand, plus vif. Il garde l'artéfact légendaire.",
+     "secret": false,
+     "groupe": "Les deux boss à heure fixe"
+    },
+    {
+     "nom": "Tranches au hasard",
+     "img": "wiki/img/surge/ico_05_rouge.png",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Une tranche",
+       "35 à 60 s"
+      ],
+      [
+       "Espèces",
+       "1 à 3"
+      ]
+     ],
+     "texte": "Aucun ordre fixe. Un ennemi a toujours la force du moment où il arrive.",
+     "secret": false,
+     "groupe": "Difficulté"
+    },
+    {
+     "nom": "Un coup au contact",
+     "img": "wiki/img/surge/ico_07_rouge.png",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Par ennemi",
+       "1 coup / s"
+      ],
+      [
+       "Puis",
+       "0,3 s de répit"
+      ]
+     ],
+     "texte": "Écran rouge, secousse et chiffre rouge : tu sais ce que tu as perdu.",
+     "secret": false,
+     "groupe": "Difficulté"
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Tous les ennemis (valeurs de base)",
+     "colonnes": [
+      "Ennemi",
+      "Vie",
+      "Vitesse",
+      "Force du contact",
+      "Expérience"
+     ],
+     "lignes": [
+      [
+       "Statique",
+       "10",
+       "2,3 m/s",
+       "×1",
+       "1"
+      ],
+      [
+       "Filament",
+       "10",
+       "4,35 m/s",
+       "×1",
+       "1"
+      ],
+      [
+       "Bolide",
+       "14",
+       "5,6 m/s",
+       "×1",
+       "2"
+      ],
+      [
+       "Blindé",
+       "55",
+       "1,85 m/s",
+       "×2",
+       "5"
+      ],
+      [
+       "Mur (mini-boss)",
+       "400",
+       "1,25 m/s",
+       "×4",
+       "40"
+      ],
+      [
+       "Artilleur",
+       "26",
+       "2,05 m/s",
+       "×1",
+       "4"
+      ],
+      [
+       "Diviseur",
+       "34",
+       "2,6 m/s",
+       "×1",
+       "4"
+      ],
+      [
+       "Fragment",
+       "8",
+       "5,4 m/s",
+       "×1",
+       "1"
+      ],
+      [
+       "Bélier",
+       "34",
+       "2,5 m/s",
+       "×2",
+       "5"
+      ],
+      [
+       "Corrupteur",
+       "40",
+       "2,15 m/s",
+       "×1",
+       "4"
+      ],
+      [
+       "Nexus",
+       "62",
+       "2 m/s",
+       "×1",
+       "6"
+      ],
+      [
+       "Phaseur",
+       "22",
+       "4 m/s",
+       "×1",
+       "3"
+      ],
+      [
+       "Tempête (mini-boss)",
+       "600",
+       "1,5 m/s",
+       "×3",
+       "60"
+      ],
+      [
+       "Ruche (mini-boss)",
+       "1 200",
+       "1,1 m/s",
+       "×3",
+       "80"
+      ],
+      [
+       "Nexus Prime (boss élite, ×1,5 de vie)",
+       "3 000",
+       "1,4 m/s",
+       "×5",
+       "200"
+      ],
+      [
+       "Pavois",
+       "70",
+       "2 m/s",
+       "×2",
+       "7"
+      ],
+      [
+       "Traqueur",
+       "30",
+       "1,9 m/s",
+       "×1",
+       "6"
+      ],
+      [
+       "Ver des sables (boss)",
+       "1 500",
+       "1,7 m/s",
+       "×4",
+       "120"
+      ],
+      [
+       "Idole du temple (boss)",
+       "1 500",
+       "1,7 m/s",
+       "×4",
+       "120"
+      ],
+      [
+       "Givreur (boss)",
+       "1 500",
+       "1,7 m/s",
+       "×4",
+       "120"
+      ],
+      [
+       "Cœur de magma (boss)",
+       "1 500",
+       "1,7 m/s",
+       "×4",
+       "120"
+      ],
+      [
+       "Rame fantôme (boss)",
+       "1 500",
+       "1,7 m/s",
+       "×4",
+       "120"
+      ],
+      [
+       "Surge Oméga (boss légendaire)",
+       "4 000",
+       "1,5 m/s",
+       "×6",
+       "400"
       ]
      ]
     },
     {
-     "titre": "Synergies de famille",
+     "titre": "La difficulté monte avec le temps (sur les Dunes)",
      "colonnes": [
-      "Famille",
-      "Condition",
-      "Bonus"
+      "Temps",
+      "Vie des ennemis",
+      "Coup d'un ennemi de base",
+      "Vitesse",
+      "Apparitions par seconde",
+      "Ennemis à la fois",
+      "Chance d'élite"
      ],
      "lignes": [
       [
-       "Offensive",
-       "3 passifs différents de la famille",
-       "+15 % de dégâts"
+       "0:00",
+       "×1",
+       "2,6",
+       "×1",
+       "1,7",
+       "26",
+       "0 %"
       ],
       [
-       "Défensive",
-       "3 passifs différents de la famille",
-       "Un bouclier de 15 toutes les 10 s"
+       "1:00",
+       "×1,2",
+       "2,9",
+       "×1,02",
+       "2,2",
+       "30",
+       "1 %"
       ],
       [
-       "Tactique",
-       "3 passifs différents de la famille",
-       "Une carte de plus à chaque choix"
+       "2:00",
+       "×1,4",
+       "3,3",
+       "×1,05",
+       "2,7",
+       "35",
+       "1,3 %"
+      ],
+      [
+       "3:00",
+       "×1,6",
+       "3,8",
+       "×1,07",
+       "3,2",
+       "39",
+       "1,5 %"
+      ],
+      [
+       "5:00",
+       "×2,2",
+       "4,9",
+       "×1,12",
+       "4,2",
+       "48",
+       "2 %"
+      ],
+      [
+       "7:00",
+       "×3,1",
+       "6,3",
+       "×1,18",
+       "5,2",
+       "57",
+       "2,5 %"
+      ],
+      [
+       "10:00",
+       "×4,9",
+       "9,1",
+       "×1,25",
+       "6,7",
+       "70",
+       "3,2 %"
+      ],
+      [
+       "12:00",
+       "×6,8",
+       "11,7",
+       "×1,3",
+       "7,7",
+       "79",
+       "3,7 %"
+      ],
+      [
+       "15:00",
+       "×11",
+       "17",
+       "×1,38",
+       "9,2",
+       "92",
+       "4,4 %"
+      ],
+      [
+       "20:00",
+       "×24,3",
+       "31,9",
+       "×1,5",
+       "11,7",
+       "114",
+       "5,6 %"
+      ],
+      [
+       "25:00",
+       "×54",
+       "59,7",
+       "×1,62",
+       "14,2",
+       "136",
+       "6 %"
+      ],
+      [
+       "30:00",
+       "×120",
+       "111,8",
+       "×1,75",
+       "16",
+       "158",
+       "6 %"
+      ]
+     ]
+    },
+    {
+     "titre": "Ce que lâche un ennemi",
+     "colonnes": [
+      "Qui",
+      "Butin"
+     ],
+     "lignes": [
+      [
+       "Tout ennemi",
+       "Une gemme ; 2 % un soin, 0,6 % un aimant, 0,6 % une bombe"
+      ],
+      [
+       "Élite",
+       "Expérience ×5 ; un coffre d'élite (toutes les 2 minutes au plus)"
+      ],
+      [
+       "Mini-boss",
+       "Un soin"
+      ],
+      [
+       "Boss",
+       "Un coffre de boss et un soin"
+      ],
+      [
+       "Boss élite",
+       "Un coffre de boss, un soin, la carte suivante, l'artéfact épique"
+      ],
+      [
+       "Boss légendaire",
+       "Un coffre de boss, un soin, l'artéfact légendaire"
+      ],
+      [
+       "Coursier",
+       "Un coffre rare"
       ]
      ]
     }
@@ -10999,17 +13529,49 @@ window.WIKI["surge"] = {
   },
   {
    "id": "evenements",
-   "titre": "Évènements et coffres",
+   "titre": "Autels, gemmes et coffres",
    "cartes": [
+    {
+     "nom": "L'autel",
+     "img": "wiki/img/surge/cap_autel.jpg",
+     "badge": "Touche F",
+     "chiffres": [
+      [
+       "Par carte",
+       "10"
+      ],
+      [
+       "Cercle",
+       "6 m"
+      ],
+      [
+       "Se recharge en",
+       "2 min 30"
+      ]
+     ],
+     "texte": "Un anneau se referme : appuie sur F quand il croise le cercle doré. Raté : fermé 2,5 s.",
+     "secret": false,
+     "groupe": "Les autels"
+    },
+    {
+     "nom": "Trésor",
+     "img": "wiki/img/surge/ico_20_or.png",
+     "badge": "Partout",
+     "chiffres": [
+      [
+       "Chance",
+       "×2"
+      ]
+     ],
+     "texte": "Un objet à choisir. Plus l'autel est loin du centre, plus il est rare.",
+     "secret": false,
+     "groupe": "Ce qu'un autel peut déclencher"
+    },
     {
      "nom": "Surtension",
      "img": "wiki/img/surge/ico_04_bleu.png",
-     "badge": "Cercle bleu",
+     "badge": "Partout",
      "chiffres": [
-      [
-       "Toutes les",
-       "2 min 30"
-      ],
       [
        "Durée",
        "25 s"
@@ -11023,245 +13585,256 @@ window.WIKI["surge"] = {
        "×2"
       ]
      ],
-     "texte": "Un cercle s'ouvre à 25 m. Y rester rapporte, mais les ennemis y viennent aussi.",
+     "texte": "Reste dans le cercle bleu.",
      "secret": false,
-     "groupe": "Évènements"
+     "groupe": "Ce qu'un autel peut déclencher"
     },
     {
      "nom": "Contrat",
      "img": "wiki/img/surge/ico_12_or.png",
-     "badge": "Pari",
+     "badge": "Partout",
      "chiffres": [
-      [
-       "Toutes les",
-       "4 min"
-      ],
       [
        "Temps",
        "30 s"
       ],
       [
-       "Objectif",
-       "25 à 110 éliminations"
+       "Éliminations",
+       "25 à 110"
       ],
       [
        "Gain",
-       "1 relance, 15 % de vie"
+       "1 relance, 15 % vie"
       ]
      ],
      "secret": false,
-     "groupe": "Évènements"
+     "groupe": "Ce qu'un autel peut déclencher"
     },
     {
-     "nom": "Vague d'essaim",
-     "img": "wiki/img/surge/en_filament.png",
-     "badge": "Encerclement",
+     "nom": "Coursier",
+     "img": "wiki/img/surge/ico_09_or.png",
+     "badge": "Partout",
      "chiffres": [
       [
-       "Toutes les",
-       "75 s"
-      ],
-      [
-       "Filaments",
-       "14"
+       "Pour l'abattre",
+       "22 s"
       ]
      ],
-     "texte": "Un cercle de Filaments se referme sur toi. Il reste toujours une brèche.",
+     "texte": "Il s'enfuit avec un coffre rare.",
      "secret": false,
-     "groupe": "Évènements"
+     "groupe": "Ce qu'un autel peut déclencher"
     },
     {
-     "nom": "Balise",
-     "img": "wiki/img/surge/balise.png",
-     "badge": "Colonne de lumière",
+     "nom": "Pluie de gemmes",
+     "img": "wiki/img/surge/ico_15_def.png",
+     "badge": "Partout",
      "chiffres": [
       [
-       "Par carte",
-       "10"
+       "Gemmes",
+       "12"
       ],
       [
-       "Rester",
+       "En tout",
+       "3 niveaux environ"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Ce qu'un autel peut déclencher"
+    },
+    {
+     "nom": "Tempête de sable",
+     "img": "wiki/img/surge/ico_13_or.png",
+     "badge": "Dès les Dunes",
+     "chiffres": [
+      [
+       "Durée",
+       "10 s"
+      ],
+      [
+       "Rayon",
+       "30 m"
+      ]
+     ],
+     "texte": "Ennemis ralentis et fragilisés.",
+     "secret": false,
+     "groupe": "Ce qu'un autel peut déclencher"
+    },
+    {
+     "nom": "Bénédiction",
+     "img": "wiki/img/surge/ico_08_def.png",
+     "badge": "Dès le Temple",
+     "chiffres": [
+      [
+       "Vie",
+       "+35 %"
+      ],
+      [
+       "Bouclier",
+       "25 % de ta vie"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Ce qu'un autel peut déclencher"
+    },
+    {
+     "nom": "Grand gel",
+     "img": "wiki/img/surge/ico_18_glace.png",
+     "badge": "Dès le Glacier",
+     "chiffres": [
+      [
+       "Gel",
        "5 s"
       ],
       [
-       "Gain",
-       "1 objet"
+       "Sur un boss",
+       "1,5 s"
+      ],
+      [
+       "Rayon",
+       "30 m"
       ]
      ],
-     "texte": "Les plus loin du centre donnent les objets les plus rares. L'ouvrir attire deux fois plus d'ennemis.",
      "secret": false,
-     "groupe": "Coffres et balises"
+     "groupe": "Ce qu'un autel peut déclencher"
     },
     {
-     "nom": "Coffre d'élite",
-     "img": "wiki/img/surge/coffre.png",
-     "badge": "Coffre",
+     "nom": "Éruption",
+     "img": "wiki/img/surge/ico_17_feu.png",
+     "badge": "Dès le Volcan",
      "chiffres": [
       [
-       "Commun",
-       "60 %"
+       "Rayon",
+       "26 m"
       ],
       [
-       "Rare",
-       "30 %"
-      ],
-      [
-       "Épique",
-       "9 %"
-      ],
-      [
-       "Légendaire",
-       "1 %"
+       "Sur un boss",
+       "Dégâts ×2"
       ]
      ],
-     "texte": "Un objet à choisir, et 10 de vie.",
+     "texte": "La lave frappe pour toi.",
      "secret": false,
-     "groupe": "Coffres et balises"
+     "groupe": "Ce qu'un autel peut déclencher"
     },
     {
-     "nom": "Coffre de boss",
-     "img": "wiki/img/surge/coffre.png",
-     "badge": "Coffre",
+     "nom": "Couvre-feu",
+     "img": "wiki/img/surge/ico_19_supreme.png",
+     "badge": "Les Rues",
      "chiffres": [
       [
-       "Commun",
-       "0 %"
+       "Intouchable",
+       "4 s"
       ],
       [
-       "Rare",
-       "40 %"
+       "Dégâts",
+       "+60 %, 10 s"
       ],
       [
-       "Épique",
-       "45 %"
-      ],
-      [
-       "Légendaire",
-       "15 %"
-      ]
-     ],
-     "texte": "Jamais d'objet commun.",
-     "secret": false,
-     "groupe": "Coffres et balises"
-    },
-    {
-     "nom": "Coffre du Coursier",
-     "img": "wiki/img/surge/en_coursier.png",
-     "badge": "Coffre rare",
-     "chiffres": [
-      [
-       "Commun",
-       "30 %"
-      ],
-      [
-       "Rare",
-       "40 %"
-      ],
-      [
-       "Épique",
-       "25 %"
-      ],
-      [
-       "Légendaire",
-       "5 %"
+       "Vitesse",
+       "+30 %, 10 s"
       ]
      ],
      "secret": false,
-     "groupe": "Coffres et balises"
+     "groupe": "Ce qu'un autel peut déclencher"
     },
     {
-     "nom": "Balise proche",
-     "img": "wiki/img/surge/ico_20_commun.png",
-     "badge": "Balise",
-     "chiffres": [
-      [
-       "Commun",
-       "50 %"
-      ],
-      [
-       "Rare",
-       "35 %"
-      ],
-      [
-       "Épique",
-       "13 %"
-      ],
-      [
-       "Légendaire",
-       "2 %"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Coffres et balises"
-    },
-    {
-     "nom": "Balise moyenne",
-     "img": "wiki/img/surge/ico_20_rare.png",
-     "badge": "Balise",
-     "chiffres": [
-      [
-       "Commun",
-       "30 %"
-      ],
-      [
-       "Rare",
-       "40 %"
-      ],
-      [
-       "Épique",
-       "25 %"
-      ],
-      [
-       "Légendaire",
-       "5 %"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Coffres et balises"
-    },
-    {
-     "nom": "Balise lointaine",
-     "img": "wiki/img/surge/ico_20_legendaire.png",
-     "badge": "Balise",
-     "chiffres": [
-      [
-       "Commun",
-       "12 %"
-      ],
-      [
-       "Rare",
-       "38 %"
-      ],
-      [
-       "Épique",
-       "38 %"
-      ],
-      [
-       "Légendaire",
-       "12 %"
-      ]
-     ],
-     "secret": false,
-     "groupe": "Coffres et balises"
-    },
-    {
-     "nom": "Gemme",
-     "img": "wiki/img/surge/gemme.png",
+     "nom": "Gemme bleue",
+     "img": "wiki/img/surge/gemme_gbleue.png",
      "badge": "Expérience",
      "chiffres": [
       [
-       "Niveau suivant",
-       "0,14 × niveau² + 9"
+       "Vaut",
+       "Moins de 5"
       ]
      ],
-     "texte": "Lâchée par chaque ennemi abattu. Ramasse-la pour monter de niveau.",
      "secret": false,
-     "groupe": "Ramassages"
+     "groupe": "Les gemmes"
+    },
+    {
+     "nom": "Gemme verte",
+     "img": "wiki/img/surge/gemme_gverte.png",
+     "badge": "Expérience",
+     "chiffres": [
+      [
+       "Vaut",
+       "5 à 39"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Les gemmes"
+    },
+    {
+     "nom": "Gemme orange",
+     "img": "wiki/img/surge/gemme_gorange.png",
+     "badge": "Expérience",
+     "chiffres": [
+      [
+       "Vaut",
+       "40 à 119"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Les gemmes"
+    },
+    {
+     "nom": "Gemme magenta",
+     "img": "wiki/img/surge/gemme_gmagenta.png",
+     "badge": "Expérience",
+     "chiffres": [
+      [
+       "Vaut",
+       "120 et plus"
+      ]
+     ],
+     "texte": "La plus grosse : elle vaut le détour.",
+     "secret": false,
+     "groupe": "Les gemmes"
+    },
+    {
+     "nom": "Coffre d'élite",
+     "img": "wiki/img/surge/cap_coffres.jpg",
+     "badge": "Halo bleu",
+     "chiffres": [
+      [
+       "Au plus",
+       "Toutes les 2 min"
+      ]
+     ],
+     "texte": "À gauche. Un objet à choisir et 10 de vie.",
+     "secret": false,
+     "groupe": "Les coffres"
+    },
+    {
+     "nom": "Coffre de boss",
+     "img": "wiki/img/surge/cap_coffres.jpg",
+     "badge": "Halo doré",
+     "chiffres": [
+      [
+       "Commun",
+       "Jamais"
+      ]
+     ],
+     "texte": "Au milieu.",
+     "secret": false,
+     "groupe": "Les coffres"
+    },
+    {
+     "nom": "Coffre du Coursier",
+     "img": "wiki/img/surge/cap_coffres.jpg",
+     "badge": "Halo violet",
+     "chiffres": [
+      [
+       "Rare ou mieux",
+       "72 %"
+      ]
+     ],
+     "texte": "À droite.",
+     "secret": false,
+     "groupe": "Les coffres"
     },
     {
      "nom": "Soin",
-     "img": "wiki/img/surge/ico_08_def.png",
-     "badge": "Ramassage",
+     "img": "wiki/img/surge/ico_08_commun.png",
+     "badge": "Cristal blanc",
      "chiffres": [
       [
        "Rend",
@@ -11272,14 +13845,14 @@ window.WIKI["surge"] = {
        "2 % par ennemi"
       ]
      ],
-     "texte": "Chaque boss en lâche un.",
+     "texte": "Chaque boss et mini-boss en lâche un.",
      "secret": false,
-     "groupe": "Ramassages"
+     "groupe": "À ramasser"
     },
     {
      "nom": "Aimant",
      "img": "wiki/img/surge/ico_10_glace.png",
-     "badge": "Ramassage",
+     "badge": "Orbe bleue",
      "chiffres": [
       [
        "Durée",
@@ -11290,14 +13863,14 @@ window.WIKI["surge"] = {
        "0,6 % par ennemi"
       ]
      ],
-     "texte": "Toutes les gemmes de l'arène viennent à toi.",
+     "texte": "Toutes les gemmes viennent à toi.",
      "secret": false,
-     "groupe": "Ramassages"
+     "groupe": "À ramasser"
     },
     {
      "nom": "Bombe",
      "img": "wiki/img/surge/ico_17_feu.png",
-     "badge": "Ramassage",
+     "badge": "Orbe orange",
      "chiffres": [
       [
        "Rayon",
@@ -11312,30 +13885,47 @@ window.WIKI["surge"] = {
        "0,6 % par ennemi"
       ]
      ],
-     "texte": "Tout ce qui est autour de toi encaisse.",
      "secret": false,
-     "groupe": "Ramassages"
+     "groupe": "À ramasser"
     },
     {
      "nom": "Dash",
      "img": "wiki/img/surge/ico_09_or.png",
      "badge": "MAJ",
      "chiffres": [],
-     "texte": "Un dash pour te dégager quand tu es encerclé.",
+     "texte": "Pour te dégager.",
      "secret": false,
      "groupe": "Touches"
     },
     {
-     "nom": "Sauvegarder et remonter",
+     "nom": "Autel",
+     "img": "wiki/img/surge/ico_13_or.png",
+     "badge": "F",
+     "chiffres": [],
+     "texte": "Au bon moment, dans le cercle.",
+     "secret": false,
+     "groupe": "Touches"
+    },
+    {
+     "nom": "Montre",
+     "img": "wiki/img/surge/ico_05_or.png",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Met la partie en pause.",
+     "secret": false,
+     "groupe": "Touches"
+    },
+    {
+     "nom": "Sauvegarder et quitter",
      "img": "wiki/img/surge/ico_20_bleu.png",
-     "badge": "Plateforme",
+     "badge": "Échap ou TAB",
      "chiffres": [
       [
        "Sauvegarde auto",
        "Chaque minute"
       ]
      ],
-     "texte": "Monte sur la plateforme lumineuse près du départ pour sauvegarder la partie et remonter au hall.",
+     "texte": "Ou monte sur la plateforme lumineuse du départ.",
      "secret": false,
      "groupe": "Touches"
     }
@@ -11350,51 +13940,39 @@ window.WIKI["surge"] = {
      "lignes": [
       [
        "0:00",
-       "Départ : Statiques seulement"
+       "Des Statiques seulement, 40 s"
+      ],
+      [
+       "0:40",
+       "Première tranche tirée au sort, puis une nouvelle toutes les 35 à 60 s"
       ],
       [
        "0:45",
        "Les élites peuvent apparaître"
       ],
       [
-       "1:15, puis toutes les 75 s",
-       "Vague d'essaim : 14 Filaments en arc"
+       "1:00 à 2:00",
+       "Premier mini-boss, puis un toutes les 1 à 2 min"
       ],
       [
-       "1:40, puis toutes les 3 min 20",
-       "Coursier (22 s pour l'abattre)"
-      ],
-      [
-       "2:00, puis toutes les 2 min",
-       "Un boss : Mur, puis Tempête, puis Ruche (toutes les 90 s dans les Rues)"
-      ],
-      [
-       "2:30, puis toutes les 2 min 30",
-       "Surtension : cercle bleu de 25 s"
-      ],
-      [
-       "4:00, puis toutes les 4 min",
-       "Contrat de 30 s"
+       "4:00 à 6:00",
+       "Premier boss, puis un toutes les 4 à 6 min"
       ],
       [
        "4:30 (2:30 au Temple)",
-       "Zones rouges sous tes pieds, toutes les 9 s (7 s au Temple)"
+       "Zones rouges sous tes pieds"
       ],
       [
-       "5:00, puis toutes les 6 min",
-       "Gardien de la carte"
+       "15:00 pile",
+       "Boss élite : Nexus Prime"
       ],
       [
-       "14:00, puis toutes les 14 min",
-       "Nexus Prime, le boss final"
+       "30:00 pile",
+       "Boss légendaire : Surge Oméga"
       ],
       [
-       "15:00",
-       "La carte suivante se débloque"
-      ],
-      [
-       "30:00",
-       "Carte terminée à 100 %, mode sans fin"
+       "Ensuite",
+       "Sans fin : la difficulté monte toujours"
       ]
      ]
     },
@@ -11406,59 +13984,24 @@ window.WIKI["surge"] = {
      ],
      "lignes": [
       [
-       "4:00",
-       "45"
+       "2:00",
+       "35"
       ],
       [
-       "8:00",
-       "65"
+       "5:00",
+       "50"
       ],
       [
-       "12:00",
-       "85"
+       "10:00",
+       "75"
       ],
       [
-       "16:00",
-       "105"
+       "15:00",
+       "100"
       ],
       [
        "20:00",
        "110"
-      ]
-     ]
-    },
-    {
-     "titre": "Ramassages",
-     "colonnes": [
-      "Objet au sol",
-      "Effet",
-      "D'où il vient"
-     ],
-     "lignes": [
-      [
-       "Gemme",
-       "Expérience",
-       "Chaque ennemi"
-      ],
-      [
-       "Soin",
-       "+20 de vie (30 avec le talent de Réparation)",
-       "2 % par ennemi, et chaque boss"
-      ],
-      [
-       "Aimant",
-       "Toutes les gemmes viennent à toi pendant 2,5 s",
-       "0,6 % par ennemi"
-      ],
-      [
-       "Bombe",
-       "Gros dégâts à 26 m (×2 sur les boss)",
-       "0,6 % par ennemi"
-      ],
-      [
-       "Coffre",
-       "Un objet à choisir et +10 de vie",
-       "Élite, boss, Coursier"
       ]
      ]
     }
@@ -11468,6 +14011,52 @@ window.WIKI["surge"] = {
    "id": "gains",
    "titre": "Gains et prix",
    "cartes": [
+    {
+     "nom": "Supremium",
+     "img": "wiki/img/surge/cap_fin.jpg",
+     "badge": "Récompense",
+     "chiffres": [
+      [
+       "Gain",
+       "Score × 1,2"
+      ],
+      [
+       "Plafond de base",
+       "30 par seconde"
+      ],
+      [
+       "Soit",
+       "108 000 par heure"
+      ],
+      [
+       "Par partie",
+       "20 millions au plus"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Fin de partie"
+    },
+    {
+     "nom": "Ce qui multiplie les gains",
+     "img": "wiki/img/surge/ico_04_or.png",
+     "badge": "Progression",
+     "chiffres": [
+      [
+       "Améliorations",
+       "Jusqu'à ×15"
+      ],
+      [
+       "100 artéfacts",
+       "×6"
+      ],
+      [
+       "Tout au maximum",
+       "~10 millions / h"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Fin de partie"
+    },
     {
      "nom": "Score",
      "img": "wiki/img/surge/ico_21_or.png",
@@ -11486,47 +14075,10 @@ window.WIKI["surge"] = {
        "×3"
       ],
       [
-       "Boss",
+       "Boss, mini-boss",
        "×10"
       ]
      ],
-     "texte": "10 par ennemi sur les Dunes, +3 par carte plus dure.",
-     "secret": false,
-     "groupe": "Fin de partie"
-    },
-    {
-     "nom": "Supremium",
-     "img": "wiki/img/surge/ico_20_or.png",
-     "badge": "Récompense",
-     "chiffres": [
-      [
-       "Gain",
-       "Score × 1,2"
-      ],
-      [
-       "Plafond",
-       "30 par seconde"
-      ],
-      [
-       "Par partie",
-       "400 000 au plus"
-      ]
-     ],
-     "texte": "Le plafond monte de 1,2 % par niveau d'amélioration permanente (90 niveaux au plus).",
-     "secret": false,
-     "groupe": "Fin de partie"
-    },
-    {
-     "nom": "Garde-fous",
-     "img": "wiki/img/surge/ico_06_bleu.png",
-     "badge": "Serveur",
-     "chiffres": [
-      [
-       "Score compté",
-       "90 par seconde au plus"
-      ]
-     ],
-     "texte": "Le serveur ne retient pas plus de temps de partie que le temps réellement écoulé depuis ta partie précédente.",
      "secret": false,
      "groupe": "Fin de partie"
     },
@@ -11544,21 +14096,7 @@ window.WIKI["surge"] = {
        "4 500 XP"
       ]
      ],
-     "texte": "Gagnée par le personnage joué, au temps tenu. Sert à débloquer et améliorer ses compétences.",
-     "secret": false,
-     "groupe": "Fin de partie"
-    },
-    {
-     "nom": "Expérience de départ",
-     "img": "wiki/img/surge/ico_11_bleu.png",
-     "badge": "Pendant les essais",
-     "chiffres": [
-      [
-       "Par personnage",
-       "3 000 XP"
-      ]
-     ],
-     "texte": "Chaque personnage commence avec de quoi essayer plusieurs compétences.",
+     "texte": "Au temps tenu, pour le personnage joué.",
      "secret": false,
      "groupe": "Fin de partie"
     },
@@ -11576,7 +14114,16 @@ window.WIKI["surge"] = {
        "Minuit UTC"
       ]
      ],
-     "texte": "Tenir 6 minutes, 600 éliminations, niveau 22 ou abattre un boss : un défi par jour, le même pour tous.",
+     "texte": "6 minutes, 600 éliminations, niveau 22 ou un boss : le même pour tous.",
+     "secret": false,
+     "groupe": "Fin de partie"
+    },
+    {
+     "nom": "Garde-fou",
+     "img": "wiki/img/surge/ico_06_bleu.png",
+     "badge": "Serveur",
+     "chiffres": [],
+     "texte": "La durée comptée ne dépasse jamais le temps réel écoulé depuis ta partie précédente.",
      "secret": false,
      "groupe": "Fin de partie"
     },
@@ -11585,143 +14132,230 @@ window.WIKI["surge"] = {
      "img": "wiki/img/surge/ico_00_commun.png",
      "badge": "Sans Discord",
      "chiffres": [],
-     "texte": "Tout est ouvert pour essayer, mais rien n'est gagné ni enregistré sur le serveur.",
+     "texte": "Tout est ouvert, mais rien n'est gagné ni gardé sur le serveur.",
      "secret": false,
      "groupe": "Fin de partie"
     },
     {
-     "nom": "Débloquer une compétence",
-     "img": "wiki/img/surge/ico_02_bleu.png",
-     "badge": "Prix",
+     "nom": "Gains du Surge",
+     "img": "wiki/img/surge/ico_20_or.png",
+     "badge": "Les 5 réunis",
      "chiffres": [
       [
-       "Prix",
-       "600 XP"
-      ],
-      [
-       "Par touche",
-       "2 en plus"
+       "Supremium",
+       "+4,1 %"
       ]
      ],
-     "texte": "Chaque touche a trois compétences : celle d'origine et deux à débloquer.",
      "secret": false,
-     "groupe": "Prix"
+     "groupe": "Artéfacts de la ville (Portail)"
     },
     {
-     "nom": "Personnages classiques",
+     "nom": "Expérience",
+     "img": "wiki/img/surge/ico_11_or.png",
+     "badge": "Les 5 réunis",
+     "chiffres": [
+      [
+       "Expérience",
+       "+5,1 %"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Artéfacts de la ville (Portail)"
+    },
+    {
+     "nom": "Score",
+     "img": "wiki/img/surge/ico_21_or.png",
+     "badge": "Les 5 réunis",
+     "chiffres": [
+      [
+       "Score",
+       "+5,2 %"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Artéfacts de la ville (Portail)"
+    },
+    {
+     "nom": "Butin",
+     "img": "wiki/img/surge/ico_16_or.png",
+     "badge": "Les 4 réunis",
+     "chiffres": [
+      [
+       "Objets rares",
+       "+2,9 %"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Artéfacts de la ville (Portail)"
+    },
+    {
+     "nom": "Rabais",
+     "img": "wiki/img/surge/ico_04_or.png",
+     "badge": "Les 4 réunis",
+     "chiffres": [
+      [
+       "Améliorations",
+       "−3 %"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Artéfacts de la ville (Portail)"
+    },
+    {
+     "nom": "Départ",
+     "img": "wiki/img/surge/ico_06_or.png",
+     "badge": "Les 4 réunis",
+     "chiffres": [
+      [
+       "Bouclier",
+       "3,5 % de ta vie"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Artéfacts de la ville (Portail)"
+    },
+    {
+     "nom": "La Surcharge Absolue",
+     "img": "wiki/img/surge/ico_03_supreme.png",
+     "badge": "Suprême",
+     "chiffres": [
+      [
+       "Les 27 autres",
+       "×1,10"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Artéfacts de la ville (Portail)"
+    },
+    {
+     "nom": "Personnages",
      "img": "wiki/img/surge/ico_00_or.png",
-     "badge": "Prix",
+     "badge": "Gratuits en ce moment",
      "chiffres": [
       [
        "Viseur",
        "Offert"
       ],
       [
-       "Les 4 autres",
-       "20 000"
-      ]
-     ],
-     "texte": "Vanguard, Pyre, Spectre, Ingénieur. Gratuits pendant les essais.",
-     "secret": false,
-     "groupe": "Prix"
-    },
-    {
-     "nom": "Personnages spéciaux",
-     "img": "wiki/img/surge/ico_03_or.png",
-     "badge": "Prix",
-     "chiffres": [
+       "4 classiques",
+       "100 000"
+      ],
       [
-       "Chacun",
-       "60 000"
+       "5 spéciaux",
+       "500 000"
       ]
      ],
-     "texte": "Cryo, Boomerang, Colosse, Végapunk, Cauchemar. Gratuits pendant les essais.",
+     "texte": "Les dix sont ouverts pendant les essais.",
      "secret": false,
      "groupe": "Prix"
     },
     {
-     "nom": "Amélioration permanente",
+     "nom": "Améliorations",
      "img": "wiki/img/surge/ico_04_or.png",
-     "badge": "Prix",
+     "badge": "Supremium",
      "chiffres": [
       [
-       "Niveau 1",
+       "Premier niveau",
        "5 000"
       ],
       [
-       "Niveau 10",
-       "50 000"
+       "Centième",
+       "1 000 000"
       ],
       [
-       "Les 9 au max",
-       "2 475 000"
+       "Les 900",
+       "304 466 400"
       ]
      ],
      "secret": false,
      "groupe": "Prix"
     },
     {
-     "nom": "Records",
-     "img": "wiki/img/surge/ico_21_bleu.png",
-     "badge": "Classement",
-     "chiffres": [],
-     "texte": "Meilleur score, meilleur score par personnage, meilleur temps et nombre de parties sont gardés.",
+     "nom": "Compétences",
+     "img": "wiki/img/surge/ico_02_bleu.png",
+     "badge": "XP du personnage",
+     "chiffres": [
+      [
+       "Débloquer",
+       "600"
+      ],
+      [
+       "Évolution",
+       "800"
+      ],
+      [
+       "Super évolution",
+       "1 500"
+      ]
+     ],
      "secret": false,
-     "groupe": "Records"
+     "groupe": "Prix"
+    },
+    {
+     "nom": "Expérience de départ",
+     "img": "wiki/img/surge/ico_11_bleu.png",
+     "badge": "Pendant les essais",
+     "chiffres": [
+      [
+       "Par personnage",
+       "3 000 XP"
+      ]
+     ],
+     "secret": false,
+     "groupe": "Prix"
     }
    ],
    "tableaux": [
     {
-     "titre": "Plafond de Supremium selon tes niveaux d'amélioration",
+     "titre": "Supremium par heure, au plus",
      "colonnes": [
-      "Niveaux achetés (sur 90)",
-      "Par seconde",
-      "Partie de 10 min",
-      "Partie de 30 min",
-      "Partie d'une heure"
+      "Niveaux d'amélioration (sur 900)",
+      "Sans artéfact",
+      "50 artéfacts",
+      "100 artéfacts"
      ],
      "lignes": [
       [
        "0",
-       "30",
-       "18 000",
-       "54 000",
-       "108 000"
+       "108 000",
+       "378 000",
+       "648 000"
       ],
       [
-       "10",
-       "33,6",
-       "20 160",
-       "60 480",
-       "120 960"
+       "50",
+       "127 798",
+       "447 296",
+       "766 793"
       ],
       [
-       "30",
-       "40,8",
-       "24 480",
-       "73 440",
-       "146 880"
+       "100",
+       "164 000",
+       "574 000",
+       "984 000"
       ],
       [
-       "45",
-       "46,2",
-       "27 720",
-       "83 160",
-       "166 320"
+       "250",
+       "329 359",
+       "1 152 758",
+       "1 976 156"
       ],
       [
-       "60",
-       "51,6",
-       "30 960",
-       "92 880",
-       "185 760"
+       "450",
+       "642 572",
+       "2 249 004",
+       "3 855 436"
       ],
       [
-       "90",
-       "62,4",
-       "37 440",
-       "112 320",
-       "224 640"
+       "700",
+       "1 145 134",
+       "4 007 970",
+       "6 870 807"
+      ],
+      [
+       "900",
+       "1 620 000",
+       "5 670 000",
+       "9 720 000"
       ]
      ]
     },
@@ -11729,7 +14363,7 @@ window.WIKI["surge"] = {
      "titre": "Expérience du personnage selon la durée",
      "colonnes": [
       "Durée tenue",
-      "Expérience gagnée"
+      "Expérience"
      ],
      "lignes": [
       [
@@ -11759,90 +14393,132 @@ window.WIKI["surge"] = {
      ]
     },
     {
-     "titre": "Score",
+     "titre": "Score par ennemi",
      "colonnes": [
-      "Action",
-      "Points"
+      "Carte",
+      "Ennemi",
+      "Élite",
+      "Boss ou mini-boss"
      ],
      "lignes": [
       [
-       "Chaque seconde tenue",
-       "1"
+       "LES DUNES",
+       "10",
+       "30",
+       "100"
       ],
       [
-       "Ennemi abattu : LES DUNES",
-       "10"
+       "LE TEMPLE ENFOUI",
+       "13",
+       "39",
+       "130"
       ],
       [
-       "Ennemi abattu : LE TEMPLE ENFOUI",
-       "13"
+       "LE GLACIER",
+       "16",
+       "48",
+       "160"
       ],
       [
-       "Ennemi abattu : LE GLACIER",
-       "16"
+       "LE VOLCAN",
+       "19",
+       "57",
+       "190"
       ],
       [
-       "Ennemi abattu : LE VOLCAN",
-       "19"
-      ],
-      [
-       "Ennemi abattu : LES RUES DE SUPREME CITY",
-       "22"
-      ],
-      [
-       "Élite",
-       "×3"
-      ],
-      [
-       "Boss",
-       "×10"
+       "LES RUES DE SUPREME CITY",
+       "22",
+       "66",
+       "220"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "montre",
+   "titre": "Montre",
+   "cartes": [
+    {
+     "nom": "HÉROS",
+     "img": "wiki/img/surge/montre_0.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Ton personnage, ses compétences équipées, leurs évolutions.",
+     "secret": false,
+     "groupe": "Dans le hall"
     },
     {
-     "titre": "Tous les prix",
-     "colonnes": [
-      "Achat",
-      "Monnaie",
-      "Prix"
-     ],
-     "lignes": [
-      [
-       "Vanguard, Pyre, Spectre, Ingénieur",
-       "Supremium",
-       "20 000 chacun"
-      ],
-      [
-       "Cryo, Boomerang, Colosse, Végapunk, Cauchemar",
-       "Supremium",
-       "60 000 chacun"
-      ],
-      [
-       "Niveau d'amélioration permanente",
-       "Supremium",
-       "5 000 × le niveau"
-      ],
-      [
-       "Débloquer une compétence",
-       "XP du personnage",
-       "600"
-      ],
-      [
-       "Améliorer une compétence (5 crans)",
-       "XP du personnage",
-       "100, 150, 200, 250, 300"
-      ],
-      [
-       "Évolution d'une compétence",
-       "XP du personnage",
-       "800"
-      ],
-      [
-       "Super évolution",
-       "XP du personnage",
-       "1 500"
-      ]
-     ]
+     "nom": "CARTE",
+     "img": "wiki/img/surge/montre_1.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Les cinq cartes et leurs artéfacts trouvés.",
+     "secret": false,
+     "groupe": "Dans le hall"
+    },
+    {
+     "nom": "BONUS",
+     "img": "wiki/img/surge/montre_2.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Tes neuf améliorations et ton gain par heure.",
+     "secret": false,
+     "groupe": "Dans le hall"
+    },
+    {
+     "nom": "ARTÉFACTS",
+     "img": "wiki/img/surge/montre_3.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Les cent, par personnage et par carte.",
+     "secret": false,
+     "groupe": "Dans le hall"
+    },
+    {
+     "nom": "SUCCÈS",
+     "img": "wiki/img/surge/montre_4.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Les vingt succès et tes records.",
+     "secret": false,
+     "groupe": "Dans le hall"
+    },
+    {
+     "nom": "DÉFI",
+     "img": "wiki/img/surge/montre_5.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Le défi du jour et sa récompense.",
+     "secret": false,
+     "groupe": "Dans le hall"
+    },
+    {
+     "nom": "PARTIE",
+     "img": "wiki/img/surge/montre_6.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Temps, vie, score, attaques. Reprendre, ou sauver et quitter.",
+     "secret": false,
+     "groupe": "Dans l'arène (partie en pause)"
+    },
+    {
+     "nom": "OBJETS",
+     "img": "wiki/img/surge/montre_7.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "Les objets de tes coffres et tes stats.",
+     "secret": false,
+     "groupe": "Dans l'arène (partie en pause)"
+    },
+    {
+     "nom": "MENACE",
+     "img": "wiki/img/surge/montre_8.jpg",
+     "badge": "TAB",
+     "chiffres": [],
+     "texte": "L'heure des deux grands boss et l'artéfact qu'ils gardent.",
+     "secret": false,
+     "groupe": "Dans l'arène (partie en pause)"
     }
    ]
   },
@@ -11860,7 +14536,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Conducteur",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_05_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Tiens 5 minutes.",
@@ -11868,7 +14544,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Haute tension",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_05_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Tiens 10 minutes.",
@@ -11876,7 +14552,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Inarrêtable",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_05_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Tiens 15 minutes.",
@@ -11884,7 +14560,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Nettoyeur",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_12_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "1 000 éliminations en une partie.",
@@ -11892,7 +14568,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Surchargé",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_11_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Atteins le niveau 30.",
@@ -11900,7 +14576,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Brise-mur",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_01_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Abats un Mur.",
@@ -11908,7 +14584,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Œil du cyclone",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_13_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Abats la Tempête.",
@@ -11916,7 +14592,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Exterminateur",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_15_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Abats la Ruche.",
@@ -11924,10 +14600,10 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Fin de ligne",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_03_or.png",
      "badge": "Succès",
      "chiffres": [],
-     "texte": "Abats Nexus Prime.",
+     "texte": "Abats Nexus Prime, le boss élite.",
      "secret": false
     },
     {
@@ -11940,7 +14616,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Montée en tension",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_20_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Débloque la troisième carte.",
@@ -11948,23 +14624,23 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Maître du simulateur",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_03_or.png",
      "badge": "Succès",
      "chiffres": [],
-     "texte": "Termine une carte à 100 % : tiens 30 minutes.",
+     "texte": "Abats le boss légendaire d'une carte.",
      "secret": false
     },
     {
      "nom": "Tueur de Gardien",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_00_or.png",
      "badge": "Succès",
      "chiffres": [],
-     "texte": "Abats le Gardien d'une carte.",
+     "texte": "Abats un Gardien.",
      "secret": false
     },
     {
      "nom": "Douanier",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_09_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Abats un Coursier avant qu'il s'échappe.",
@@ -11972,15 +14648,15 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Cartographe",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_13_or.png",
      "badge": "Succès",
      "chiffres": [],
-     "texte": "Ouvre les dix balises d'une carte en une partie.",
+     "texte": "Active les dix autels d'une carte en une partie.",
      "secret": false
     },
     {
      "nom": "Parole tenue",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_16_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Remplis un Contrat.",
@@ -11988,7 +14664,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Pièce rare",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_20_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Trouve un objet légendaire.",
@@ -12004,7 +14680,7 @@ window.WIKI["surge"] = {
     },
     {
      "nom": "Collectionneur",
-     "img": "wiki/img/surge/ico_21_or.png",
+     "img": "wiki/img/surge/ico_20_or.png",
      "badge": "Succès",
      "chiffres": [],
      "texte": "Tiens dix objets différents dans la même partie.",
@@ -12057,7 +14733,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Fin de ligne",
-       "Abats Nexus Prime"
+       "Abats Nexus Prime, le boss élite"
       ],
       [
        "Oméga",
@@ -12069,11 +14745,11 @@ window.WIKI["surge"] = {
       ],
       [
        "Maître du simulateur",
-       "Termine une carte à 100 % : tiens 30 minutes"
+       "Abats le boss légendaire d'une carte"
       ],
       [
        "Tueur de Gardien",
-       "Abats le Gardien d'une carte"
+       "Abats un Gardien"
       ],
       [
        "Douanier",
@@ -12081,7 +14757,7 @@ window.WIKI["surge"] = {
       ],
       [
        "Cartographe",
-       "Ouvre les dix balises d'une carte en une partie"
+       "Active les dix autels d'une carte en une partie"
       ],
       [
        "Parole tenue",

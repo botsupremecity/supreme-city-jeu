@@ -1,6182 +1,1182 @@
 window.WIKI = window.WIKI || {};
-window.WIKI["ville"] = {
- "titre": "La ville",
- "accroche": "Une ville néon sous la pluie : un Hôtel de Ville, un Portail, quatre jeux.",
- "couleur": "#fbd24e",
- "onglets": [
-  {
-   "id": "batiments",
-   "titre": "Bâtiments",
-   "cartes": [
-    {
-     "nom": "Supreme City",
-     "img": "wiki/img/ville/vue_aerienne.jpg",
-     "chiffres": [
-      [
-       "Bâtiments",
-       "6"
-      ],
-      [
-       "Jeux",
-       "4"
-      ],
-      [
-       "Rayon",
-       "250 m"
-      ]
-     ],
-     "texte": "Une place ronde sous la pluie : l'Hôtel de Ville au centre, cinq bâtiments autour.",
-     "secret": false
-    },
-    {
-     "nom": "Hôtel de Ville",
-     "img": "wiki/img/ville/bat_hotel.jpg",
-     "badge": "Centre",
-     "chiffres": [
-      [
-       "Place",
-       "Centre"
-      ],
-      [
-       "Couleur",
-       "Or"
-      ]
-     ],
-     "texte": "Récompenses, quêtes, succès, boutique des sillages, classement.",
-     "secret": false
-    },
-    {
-     "nom": "Portail",
-     "img": "wiki/img/ville/bat_portail.jpg",
-     "chiffres": [
-      [
-       "Couleur",
-       "Violet"
-      ],
-      [
-       "Artéfacts",
-       "110"
-      ]
-     ],
-     "texte": "On y invoque des artéfacts avec du Supremium, puis on les équipe.",
-     "secret": false
-    },
-    {
-     "nom": "Casino",
-     "img": "wiki/img/ville/bat_casino.jpg",
-     "badge": "Jeu",
-     "chiffres": [
-      [
-       "Couleur",
-       "Magenta"
-      ]
-     ],
-     "texte": "Tables de jeu et machines.",
-     "secret": false
-    },
-    {
-     "nom": "Shyns",
-     "img": "wiki/img/ville/bat_shyns.jpg",
-     "badge": "Jeu",
-     "chiffres": [
-      [
-       "Couleur",
-       "Cyan"
-      ]
-     ],
-     "texte": "Le monde des Shyns : des créatures à capturer.",
-     "secret": false
-    },
-    {
-     "nom": "Eldoria",
-     "img": "wiki/img/ville/bat_eldoria.jpg",
-     "badge": "Jeu",
-     "chiffres": [
-      [
-       "Couleur",
-       "Vert d'eau"
-      ]
-     ],
-     "texte": "Expéditions et combats dans un autre monde.",
-     "secret": false
-    },
-    {
-     "nom": "Surge",
-     "img": "wiki/img/ville/bat_surge.jpg",
-     "badge": "Jeu",
-     "chiffres": [
-      [
-       "Couleur",
-       "Bleu"
-      ]
-     ],
-     "texte": "L'arène sous la ville.",
-     "secret": false
-    },
-    {
-     "nom": "Entrer dans un bâtiment",
-     "img": "wiki/img/ville/hotel_entree.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Approche-toi de la porte : « Entrer » s'affiche.",
-     "secret": false
-    },
-    {
-     "nom": "Point d'arrivée",
-     "img": "wiki/img/ville/arrivee.jpg",
-     "chiffres": [
-      [
-       "Côté",
-       "Sud"
-      ]
-     ],
-     "texte": "Tu arrives face à l'Hôtel de Ville. Deux hôtes t'attendent.",
-     "secret": false
-    },
-    {
-     "nom": "Parvis central",
-     "img": "wiki/img/ville/hud.jpg",
-     "badge": "Zone",
-     "chiffres": [
-      [
-       "Jusqu'à",
-       "80 m"
-      ]
-     ],
-     "texte": "La zone autour de l'Hôtel de Ville. Son nom s'affiche sous la minicarte.",
-     "secret": false
-    },
-    {
-     "nom": "Esplanade",
-     "img": "wiki/img/ville/place_bassin.jpg",
-     "badge": "Zone",
-     "chiffres": [
-      [
-       "Jusqu'à",
-       "228 m"
-      ],
-      [
-       "Bassins",
-       "8"
-      ]
-     ],
-     "texte": "La grande place, ses bassins et ses bancs. Les bâtiments sont à 175 m du centre.",
-     "secret": false
-    },
-    {
-     "nom": "Rocade extérieure",
-     "img": "wiki/img/ville/ville_haut.jpg",
-     "badge": "Zone",
-     "chiffres": [
-      [
-       "Limite",
-       "250 m"
-      ]
-     ],
-     "texte": "Le bord de la ville. Un dôme invisible empêche de sortir, même au jetpack.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Les six bâtiments",
-     "colonnes": [
-      "Bâtiment",
-      "Couleur",
-      "Place",
-      "Ce qu'on y fait"
-     ],
-     "lignes": [
-      [
-       "Hôtel de Ville",
-       "Or",
-       "Centre",
-       "Récompenses, quêtes, succès, boutique des sillages, classement, garde-robe"
-      ],
-      [
-       "Casino",
-       "Magenta",
-       "Couronne, 175 m",
-       "Tables de jeu et machines"
-      ],
-      [
-       "Shyns",
-       "Cyan",
-       "Couronne, 175 m",
-       "Le monde des Shyns"
-      ],
-      [
-       "Portail",
-       "Violet",
-       "Couronne, 175 m",
-       "Invoquer des artéfacts et les équiper"
-      ],
-      [
-       "Eldoria",
-       "Vert d'eau",
-       "Couronne, 175 m",
-       "Expéditions et combats"
-      ],
-      [
-       "Surge",
-       "Bleu",
-       "Couronne, 175 m",
-       "L'arène"
-      ]
-     ]
-    },
-    {
-     "titre": "Les zones de la ville",
-     "colonnes": [
-      "Zone",
-      "Distance du centre",
-      "Ce qu'on y trouve"
-     ],
-     "lignes": [
-      [
-       "Parvis central",
-       "0 à 80 m",
-       "L'Hôtel de Ville, un trottoir de passants"
-      ],
-      [
-       "Esplanade",
-       "80 à 228 m",
-       "Les cinq bâtiments, 8 bassins, 48 bancs"
-      ],
-      [
-       "Rocade extérieure",
-       "228 à 250 m",
-       "Le trottoir du bord, le garde-corps, puis le dôme"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "vie",
-   "titre": "La vie en ville",
-   "cartes": [
-    {
-     "nom": "Habitants",
-     "img": "wiki/img/ville/habitant_assis.jpg",
-     "chiffres": [
-      [
-       "En ville",
-       "70"
-      ],
-      [
-       "Prénoms",
-       "30"
-      ],
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Passants, petits groupes, gens assis. Tous ont quelque chose à dire.",
-     "secret": false
-    },
-    {
-     "nom": "Parler à un habitant",
-     "img": "wiki/img/ville/parler.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Le texte s'écrit vite. Une touche l'affiche d'un coup, une autre passe à la suite.",
-     "secret": false
-    },
-    {
-     "nom": "Guides « ! »",
-     "img": "wiki/img/ville/guide_choix.jpg",
-     "chiffres": [
-      [
-       "Guides",
-       "9"
-      ]
-     ],
-     "texte": "Un « ! » au-dessus de la tête : il présente le lieu et propose de t'y emmener.",
-     "secret": false
-    },
-    {
-     "nom": "Nova",
-     "img": "wiki/img/ville/nova.jpg",
-     "badge": "1re fois",
-     "chiffres": [
-      [
-       "Messages",
-       "4"
-      ]
-     ],
-     "texte": "Elle t'accueille au tout premier lancement et explique l'essentiel.",
-     "secret": false
-    },
-    {
-     "nom": "Bancs",
-     "img": "wiki/img/ville/banc.jpg",
-     "chiffres": [
-      [
-       "Bancs",
-       "48"
-      ],
-      [
-       "Places",
-       "96"
-      ],
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Autour des bassins. E pour s'asseoir ; E ou bouger pour se lever.",
-     "secret": false
-    },
-    {
-     "nom": "Autres joueurs",
-     "img": "wiki/img/ville/autres_joueurs.jpg",
-     "chiffres": [
-      [
-       "Mise à jour",
-       "8 s"
-      ],
-      [
-       "Visibles",
-       "40 max"
-      ]
-     ],
-     "texte": "Tu vois leur tenue, leur pseudo, leur sillage et leurs bulles, avec quelques secondes de retard.",
-     "secret": false
-    },
-    {
-     "nom": "Ils te répondent",
-     "img": "wiki/img/ville/salut.jpg",
-     "chiffres": [
-      [
-       "Bulle",
-       "Salut !"
-      ]
-     ],
-     "texte": "Dis « Salut ! » près d'un habitant : il te fait signe de la main.",
-     "secret": true
-    },
-    {
-     "nom": "Publicités",
-     "img": "wiki/img/ville/publicites.jpg",
-     "chiffres": [
-      [
-       "Affiches",
-       "96"
-      ]
-     ],
-     "texte": "De fausses pubs sur les immeubles. Jamais deux identiques dans le même regard.",
-     "secret": false
-    },
-    {
-     "nom": "Métro aérien",
-     "chiffres": [
-      [
-       "Rames",
-       "2"
-      ]
-     ],
-     "texte": "Deux rames tournent sur la voie au-dessus de la ville.",
-     "secret": false
-    },
-    {
-     "nom": "Véhicules volants",
-     "img": "wiki/img/ville/volant.jpg",
-     "chiffres": [
-      [
-       "En vol",
-       "18"
-      ]
-     ],
-     "texte": "Ils circulent en cercle au-dessus du canal et de la ville.",
-     "secret": false
-    },
-    {
-     "nom": "Drones",
-     "img": "wiki/img/ville/drone.jpg",
-     "chiffres": [
-      [
-       "En vol",
-       "14"
-      ]
-     ],
-     "texte": "De petites rondes à basse altitude au-dessus de la place.",
-     "secret": false
-    },
-    {
-     "nom": "Guichetiers",
-     "chiffres": [
-      [
-       "À l'Hôtel de Ville",
-       "4"
-      ]
-     ],
-     "texte": "Un habitant derrière chaque comptoir de l'Hôtel de Ville.",
-     "secret": false
-    },
-    {
-     "nom": "Pluie et orage",
-     "chiffres": [
-      [
-       "Pluie",
-       "Toujours"
-      ]
-     ],
-     "texte": "Pluie fine en continu, brume qui bouge, et parfois deux éclairs au loin.",
-     "secret": false
-    },
-    {
-     "nom": "Musique",
-     "chiffres": [
-      [
-       "Morceaux",
-       "3"
-      ]
-     ],
-     "texte": "Trois musiques s'enchaînent, avec le fond sonore de la ville et de la pluie.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Qui vit en ville",
-     "colonnes": [
-      "Habitants",
-      "Nombre",
-      "Où"
-     ],
-     "lignes": [
-      [
-       "Passants",
-       "26",
-       "Trois trottoirs ronds : 7 au parvis, 9 sur l'esplanade, 10 au bord"
-      ],
-      [
-       "Groupes devant les bâtiments",
-       "25",
-       "Devant chacun des cinq bâtiments : un groupe de 3 (avec le guide) et un de 2"
-      ],
-      [
-       "Assis sur les bancs",
-       "12",
-       "Autour des huit bassins"
-      ],
-      [
-       "Devant l'Hôtel de Ville",
-       "5",
-       "Un groupe de 3 (avec le guide) et un de 2"
-      ],
-      [
-       "Hôtes à l'arrivée",
-       "2",
-       "Près du point d'arrivée, dont le guide d'accueil"
-      ],
-      [
-       "Guichetiers",
-       "4",
-       "Derrière les comptoirs de l'Hôtel de Ville"
-      ],
-      [
-       "Hôtesse du hall",
-       "1",
-       "Près de l'entrée de l'Hôtel de Ville"
-      ]
-     ]
-    },
-    {
-     "titre": "Les guides « ! »",
-     "colonnes": [
-      "Guide",
-      "Où",
-      "Ce qu'il propose"
-     ],
-     "lignes": [
-      [
-       "Casino",
-       "Devant le Casino",
-       "Présente le lieu, puis « Je t'emmène à l'intérieur ? »"
-      ],
-      [
-       "Shyns",
-       "Devant Shyns",
-       "Idem"
-      ],
-      [
-       "Portail",
-       "Devant le Portail",
-       "Idem"
-      ],
-      [
-       "Eldoria",
-       "Devant Eldoria",
-       "Idem"
-      ],
-      [
-       "Surge",
-       "Devant Surge",
-       "Idem"
-      ],
-      [
-       "Hôtel de Ville",
-       "Devant l'entrée sud",
-       "Idem, vers l'Hôtel de Ville"
-      ],
-      [
-       "Accueil",
-       "Point d'arrivée",
-       "Explique la ville, la montre et la carte"
-      ],
-      [
-       "Hall de l'Hôtel de Ville",
-       "À l'intérieur",
-       "Explique la borne et les comptoirs"
-      ],
-      [
-       "Portail",
-       "À l'intérieur",
-       "Explique l'autel et les trois onglets"
-      ]
-     ]
-    },
-    {
-     "titre": "Ce qui bouge dans le décor",
-     "colonnes": [
-      "Élément",
-      "Nombre",
-      "Détail"
-     ],
-     "lignes": [
-      [
-       "Rames de métro aérien",
-       "2",
-       "Elles tournent sur la voie, à l'opposé l'une de l'autre"
-      ],
-      [
-       "Véhicules volants",
-       "18",
-       "15 au-dessus du canal et de la ville, 3 très haut"
-      ],
-      [
-       "Drones",
-       "14",
-       "Rondes basses au-dessus de la place"
-      ],
-      [
-       "Publicités",
-       "96",
-       "Toutes différentes, réparties tout autour"
-      ],
-      [
-       "Musiques",
-       "3",
-       "Elles s'enchaînent"
-      ],
-      [
-       "Éclairs",
-       "2 à la fois",
-       "Un bref, une pause, un plus long"
-      ]
-     ]
-    },
-    {
-     "titre": "Les 96 fausses publicités",
-     "colonnes": [
-      "Marque",
-      "Slogan"
-     ],
-     "lignes": [
-      [
-       "NÉCROSOFT",
-       "Vos données vous survivront."
-      ],
-      [
-       "BANQUE ORBITALE",
-       "Votre découvert, vu de l'espace."
-      ],
-      [
-       "ASSURANCE VIE",
-       "Condition : rester en vie."
-      ],
-      [
-       "RAGOÛT MYSTÈRE",
-       "Ne posez pas de questions."
-      ],
-      [
-       "CRYO-DODO",
-       "Réveil garanti* (*non garanti)"
-      ],
-      [
-       "REINS D'OCCASION",
-       "Reprise de l'ancien."
-      ],
-      [
-       "AIR PUR",
-       "Désormais sur abonnement."
-      ],
-      [
-       "DRONE-PIZZA",
-       "Livrée ou écrasée en 10 min."
-      ],
-      [
-       "CLONE & CO",
-       "Deux pour le prix de vous."
-      ],
-      [
-       "MÉMOIRE+",
-       "Oubliez votre ex en un clic."
-      ],
-      [
-       "VOTEZ",
-       "Ça ne change rien, mais ça occupe."
-      ],
-      [
-       "PRÊT EXPRESS",
-       "Remboursez sur 3 générations."
-      ],
-      [
-       "SOMMEIL™",
-       "Bientôt en option payante."
-      ],
-      [
-       "TAXI VOLANT",
-       "Atterrissage en supplément."
-      ],
-      [
-       "CAFÉ NOIR",
-       "Comme votre avenir."
-      ],
-      [
-       "RH-BOT",
-       "Votre licenciement, avec le sourire."
-      ],
-      [
-       "PLUIE ACIDE",
-       "Parapluies -50 %."
-      ],
-      [
-       "CIMETIÈRE VIP",
-       "Vue imprenable sur le casino."
-      ],
-      [
-       "SUPREMIUM",
-       "Dépensez-le avant nous."
-      ],
-      [
-       "GYM 3000",
-       "Remplacez vos jambes."
-      ],
-      [
-       "EAU",
-       "Édition limitée."
-      ],
-      [
-       "AMIS VIRTUELS",
-       "Ils ne vous jugent pas (en option)."
-      ],
-      [
-       "DENTISTE 24H",
-       "Sans attente. Sans anesthésie."
-      ],
-      [
-       "LOTERIE",
-       "100 % des perdants ont joué."
-      ],
-      [
-       "OXY-BAR",
-       "Le premier souffle est offert."
-      ],
-      [
-       "SOLEIL+",
-       "Visible en 4K. Dehors : non."
-      ],
-      [
-       "DETTE & FILS",
-       "Héritez du crédit de papa."
-      ],
-      [
-       "ROBO-NOUNOU",
-       "Elle n'oublie jamais. Jamais."
-      ],
-      [
-       "NUAGE PRIVÉ",
-       "Il pleut uniquement chez vous."
-      ],
-      [
-       "CERVEAU CLOUD",
-       "Pensez moins, stockez plus."
-      ],
-      [
-       "TÉLÉPORT ÉCO",
-       "90 % de vous arrive à destination."
-      ],
-      [
-       "VIANDE 2.0",
-       "Presque d'origine animale."
-      ],
-      [
-       "PILULE BONHEUR",
-       "Effet secondaire : la lucidité."
-      ],
-      [
-       "JOB À VIE",
-       "Et même un peu après."
-      ],
-      [
-       "ASCENSEUR SOCIAL",
-       "En panne depuis 2071."
-      ],
-      [
-       "MÉTÉO PREMIUM",
-       "Le beau temps est réservé aux abonnés."
-      ],
-      [
-       "NEURO-PUB",
-       "Cette affiche est déjà dans votre tête."
-      ],
-      [
-       "COLOC ORBITALE",
-       "9 m², 14 colocataires, 0 gravité."
-      ],
-      [
-       "SILENCE",
-       "Trente secondes offertes."
-      ],
-      [
-       "SOURIRE OBLIGATOIRE",
-       "Par décret municipal."
-      ],
-      [
-       "BÉBÉ SUR MESURE",
-       "Options : yeux, QI, garantie."
-      ],
-      [
-       "VACANCES VR",
-       "Partez sans quitter votre poste."
-      ],
-      [
-       "ÉPARGNE ZÉRO",
-       "Simple. Transparent. Vide."
-      ],
-      [
-       "PLANÈTE B",
-       "En rupture de stock."
-      ],
-      [
-       "TEMPS LIBRE",
-       "Bientôt en vente à la minute."
-      ],
-      [
-       "AVOCAT-BOT",
-       "Coupable en trois secondes."
-      ],
-      [
-       "NOSTALGIE",
-       "Rappelez-vous les arbres."
-      ],
-      [
-       "SUPER-SOUPE",
-       "Goût : gris."
-      ],
-      [
-       "ALGO-DATE",
-       "Votre âme sœur a accepté les conditions."
-      ],
-      [
-       "PANNE CHIC",
-       "L'électricité, mais pas tous les jours."
-      ],
-      [
-       "CYBER-CHIEN",
-       "Aboie en 12 langues. Ne meurt jamais."
-      ],
-      [
-       "MÉTRO-DODO",
-       "Abonnement debout : -20 %."
-      ],
-      [
-       "RETRAITE",
-       "Prévue pour vos 112 ans."
-      ],
-      [
-       "IMPÔT RESPIRATOIRE",
-       "Expirez, c'est déduit."
-      ],
-      [
-       "FAUX SOUVENIRS",
-       "Votre enfance, en mieux."
-      ],
-      [
-       "TROU NOIR & FILS",
-       "Déménagements définitifs."
-      ],
-      [
-       "BUREAU-LIT",
-       "Dormez là où vous craquez."
-      ],
-      [
-       "AMOUR 3.0",
-       "Mise à jour disponible."
-      ],
-      [
-       "CAPSULE 4 M²",
-       "Vue sur le voisin incluse."
-      ],
-      [
-       "DRONE-TÉMOIN",
-       "Il a tout vu. Il a tout vendu."
-      ],
-      [
-       "ANTI-ÂGE",
-       "Ou anti-vous, selon les lots."
-      ],
-      [
-       "COACH DE VIDE",
-       "Le néant en cinq étapes."
-      ],
-      [
-       "KARMA CRÉDIT",
-       "Vos bonnes actions à 19 %."
-      ],
-      [
-       "ÉCRAN TOTAL",
-       "Pour ne plus jamais voir dehors."
-      ],
-      [
-       "GRAND FRÈRE",
-       "Il vous aime. Il vous regarde."
-      ],
-      [
-       "BIO-BÉTON",
-       "Le goût de la ville."
-      ],
-      [
-       "POUBELLE CONNECTÉE",
-       "Elle sait ce que vous avez jeté."
-      ],
-      [
-       "CLONAGE EXPRESS",
-       "Ratez votre vie deux fois."
-      ],
-      [
-       "ARGENT FACILE",
-       "Pour nous, surtout."
-      ],
-      [
-       "RÉVEIL BRUTAL",
-       "Décharge légère. Efficacité totale."
-      ],
-      [
-       "ORGANES & CIE",
-       "Le cœur sur la main. Le vôtre."
-      ],
-      [
-       "FUSÉE LOW-COST",
-       "Bagages et oxygène en option."
-      ],
-      [
-       "MIROIR HONNÊTE",
-       "Retours non acceptés."
-      ],
-      [
-       "BURGER IMPRIMÉ",
-       "Couche par couche, sans regret."
-      ],
-      [
-       "ROBOT-PSY",
-       "Il comprend. Il facture."
-      ],
-      [
-       "OBSOLESCENCE",
-       "Garantie jusqu'à la caisse."
-      ],
-      [
-       "TOUR 900",
-       "Au dernier étage, il reste de l'air."
-      ],
-      [
-       "PARKING AÉRIEN",
-       "Ne regardez pas en bas."
-      ],
-      [
-       "CHAT QUANTIQUE",
-       "Vivant ET en promo."
-      ],
-      [
-       "MONOPOLE",
-       "Parce que vous n'avez pas le choix."
-      ],
-      [
-       "INFOS",
-       "La vérité, sponsorisée."
-      ],
-      [
-       "RÊVES SPONSORISÉS",
-       "Une pub toutes les 8 minutes."
-      ],
-      [
-       "DOUBLE VIE",
-       "La première n'a pas marché ?"
-      ],
-      [
-       "JETPACK D'OCCASION",
-       "A très peu volé. Une fois."
-      ],
-      [
-       "EAU DE PLUIE",
-       "Filtrée deux fois, à peu près."
-      ],
-      [
-       "SERRURE VOCALE",
-       "Enrhumé ? Dormez dehors."
-      ],
-      [
-       "FIN DU MONDE",
-       "Reportée : jeudi est complet."
-      ],
-      [
-       "PARADIS FISCAL",
-       "Désormais en orbite."
-      ],
-      [
-       "ÉCOLE EXPRESS",
-       "Diplôme en 12 minutes."
-      ],
-      [
-       "BONHEUR™",
-       "Marque déposée. Usage restreint."
-      ],
-      [
-       "GLAÇONS D'ARCTIQUE",
-       "Les derniers. Servez-vous."
-      ],
-      [
-       "PIGEON-DRONE",
-       "100 % recyclé. Roucoule en wifi."
-      ],
-      [
-       "TATOUAGE PUB",
-       "Louez votre front."
-      ],
-      [
-       "HORLOGE BIO",
-       "Rachetez vos années perdues."
-      ],
-      [
-       "SIESTE FLASH",
-       "Quatre secondes. Réparatrice, paraît-il."
-      ],
-      [
-       "DIVORCE EXPRESS",
-       "Un clic. Il garde le chien-robot."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "deplacer",
-   "titre": "Se déplacer",
-   "cartes": [
-    {
-     "nom": "Marcher et courir",
-     "img": "wiki/img/ville/t_zqsd.png",
-     "chiffres": [
-      [
-       "Départ",
-       "6,2 m/s"
-      ],
-      [
-       "Max",
-       "15 m/s"
-      ],
-      [
-       "Élan",
-       "2,4 s"
-      ]
-     ],
-     "texte": "La vitesse monte toute seule tant que tu avances.",
-     "secret": false
-    },
-    {
-     "nom": "Dash",
-     "img": "wiki/img/ville/dash.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "MAJ"
-      ],
-      [
-       "Charges",
-       "2"
-      ],
-      [
-       "Distance",
-       "≈ 15 m"
-      ],
-      [
-       "Recharge",
-       "0,75 s"
-      ]
-     ],
-     "texte": "Un bond à 70 m/s pendant 0,21 s, sans perdre d'altitude. Deux d'affilée possibles, une charge revient toutes les 0,75 s. Moitié moins long en intérieur.",
-     "secret": false
-    },
-    {
-     "nom": "Saut",
-     "img": "wiki/img/ville/t_espace.png",
-     "chiffres": [
-      [
-       "Touche",
-       "ESPACE"
-      ],
-      [
-       "Dehors",
-       "≈ 6 m"
-      ],
-      [
-       "Dedans",
-       "≈ 1,8 m"
-      ]
-     ],
-     "texte": "On retombe très vite.",
-     "secret": false
-    },
-    {
-     "nom": "Jetpack",
-     "img": "wiki/img/ville/jetpack.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "ESPACE maintenu"
-      ],
-      [
-       "Carburant",
-       "3 s"
-      ],
-      [
-       "Plein",
-       "≈ 2 s au sol"
-      ]
-     ],
-     "texte": "Maintiens Espace une fois en l'air : montée forte pendant 3 s. Seulement dehors. Le carburant revient au sol, et plus lentement en l'air après 0,7 s sans pousser.",
-     "secret": false
-    },
-    {
-     "nom": "Jauge de jetpack",
-     "img": "wiki/img/ville/jauge_jetpack.jpg",
-     "chiffres": [
-      [
-       "Affichage",
-       "0 à 100 %"
-      ]
-     ],
-     "texte": "En bas à gauche de l'écran. Elle se remplit dès que tu touches le sol.",
-     "secret": false
-    },
-    {
-     "nom": "Images de dash",
-     "img": "wiki/img/ville/sillage_images.jpg",
-     "chiffres": [],
-     "texte": "Le dash laisse des silhouettes lumineuses derrière toi, à la couleur de ton sillage.",
-     "secret": false
-    },
-    {
-     "nom": "Onde d'atterrissage",
-     "img": "wiki/img/ville/sillage_onde.jpg",
-     "chiffres": [],
-     "texte": "Après une vraie chute ou un vol, un cercle de lumière s'étale au sol.",
-     "secret": false
-    },
-    {
-     "nom": "Effets de vitesse",
-     "chiffres": [
-      [
-       "Course",
-       "+7°"
-      ],
-      [
-       "Dash",
-       "+16°"
-      ]
-     ],
-     "texte": "La vue s'élargit de 7° en pleine course et de 16° pendant un dash. À couper dans les réglages.",
-     "secret": false
-    },
-    {
-     "nom": "Minicarte",
-     "img": "wiki/img/ville/minicarte.jpg",
-     "chiffres": [
-      [
-       "Place",
-       "Haut droite"
-      ]
-     ],
-     "texte": "Les six bâtiments, ta position et le nom de la zone.",
-     "secret": false
-    },
-    {
-     "nom": "Carte",
-     "img": "wiki/img/ville/carte.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "M"
-      ]
-     ],
-     "texte": "La grande carte, les objectifs à épingler et la liste des joueurs en ville.",
-     "secret": false
-    },
-    {
-     "nom": "Téléportation",
-     "img": "wiki/img/ville/montre_teleportation.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "TAB"
-      ],
-      [
-       "Destinations",
-       "6"
-      ]
-     ],
-     "texte": "La montre t'envoie tout de suite dans un bâtiment, ou te ramène en ville devant sa porte. Refusé en pleine partie ou si le bâtiment est fermé.",
-     "secret": false
-    },
-    {
-     "nom": "En intérieur",
-     "chiffres": [
-      [
-       "Saut",
-       "≈ 1,8 m"
-      ],
-      [
-       "Dash",
-       "÷ 2"
-      ],
-      [
-       "Jetpack",
-       "Non"
-      ]
-     ],
-     "texte": "Dans un bâtiment : saut bas, dash deux fois plus court, pas de jetpack, pas de pluie.",
-     "secret": false
-    },
-    {
-     "nom": "Le dôme",
-     "chiffres": [
-      [
-       "Mur",
-       "250 m"
-      ],
-      [
-       "Dôme",
-       "257 m"
-      ]
-     ],
-     "texte": "Au bord de la ville et au-dessus, une limite invisible : tu glisses le long sans pouvoir sortir, même au jetpack.",
-     "secret": false
-    },
-    {
-     "nom": "S'asseoir",
-     "img": "wiki/img/ville/banc.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Assis, les déplacements sont coupés. E, ou bouger, te relève 70 cm devant le siège.",
-     "secret": false
-    },
-    {
-     "nom": "Tomber par terre",
-     "chiffres": [
-      [
-       "Durée",
-       "3 s"
-      ]
-     ],
-     "texte": "Au Casino, tu peux finir face contre terre : plus de déplacement, de saut ni de dash, puis tu te relèves tout seul.",
-     "secret": false
-    },
-    {
-     "nom": "Filet de sécurité",
-     "chiffres": [
-      [
-       "Chute",
-       "200 m"
-      ]
-     ],
-     "texte": "Tombé sous un intérieur ? Tu es reposé à son entrée.",
-     "secret": false
-    },
-    {
-     "nom": "Débloquer le joueur",
-     "img": "wiki/img/ville/menu_pause.jpg",
-     "chiffres": [
-      [
-       "Menu",
-       "ÉCHAP"
-      ]
-     ],
-     "texte": "Coincé ? Ce bouton te remet à l'entrée du bâtiment où tu es, sinon au point d'arrivée de la ville.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Les chiffres du déplacement",
-     "colonnes": [
-      "Action",
-      "Dehors",
-      "En intérieur"
-     ],
-     "lignes": [
-      [
-       "Marche au départ",
-       "6,2 m/s",
-       "6,2 m/s"
-      ],
-      [
-       "Course lancée (après 2,4 s)",
-       "15 m/s",
-       "15 m/s"
-      ],
-      [
-       "Saut",
-       "≈ 6 m",
-       "≈ 1,8 m"
-      ],
-      [
-       "Dash",
-       "70 m/s pendant 0,21 s (≈ 15 m)",
-       "Moitié moins long"
-      ],
-      [
-       "Charges de dash",
-       "2, +1 toutes les 0,75 s",
-       "Pareil"
-      ],
-      [
-       "Vitesse à la sortie du dash",
-       "15 m/s",
-       "6,2 m/s"
-      ],
-      [
-       "Jetpack",
-       "3 s de poussée",
-       "Impossible"
-      ],
-      [
-       "Recharge du jetpack au sol",
-       "Plein en ≈ 2 s",
-       "—"
-      ],
-      [
-       "Recharge du jetpack en l'air",
-       "Après 0,7 s sans pousser, plein en ≈ 3 s",
-       "—"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "montre",
-   "titre": "La montre",
-   "cartes": [
-    {
-     "nom": "La montre",
-     "img": "wiki/img/ville/t_tab.png",
-     "chiffres": [
-      [
-       "Touche",
-       "TAB"
-      ],
-      [
-       "Onglets",
-       "2"
-      ]
-     ],
-     "texte": "Un petit hologramme s'allume au poignet, la caméra se rapproche. TAB ou Échap referme. En ville : Téléportation et Profil.",
-     "secret": false
-    },
-    {
-     "nom": "Téléportation",
-     "img": "wiki/img/ville/montre_teleportation.jpg",
-     "chiffres": [
-      [
-       "Destinations",
-       "6"
-      ]
-     ],
-     "texte": "Hôtel de Ville, Portail, Casino, Shyns, Eldoria, Surge. Et « Retour en ville ».",
-     "secret": false
-    },
-    {
-     "nom": "Profil › Moi",
-     "img": "wiki/img/ville/montre_moi.jpg",
-     "chiffres": [
-      [
-       "Infos",
-       "4"
-      ]
-     ],
-     "texte": "Ton Supremium, les bâtiments visités sur 6, tes dashs, ton temps de jetpack.",
-     "secret": false
-    },
-    {
-     "nom": "Profil › Bulles",
-     "img": "wiki/img/ville/montre_bulles.jpg",
-     "chiffres": [
-      [
-       "Bulles",
-       "10"
-      ]
-     ],
-     "texte": "Chaque bulle avec sa touche, plus la roue et la danse.",
-     "secret": false
-    },
-    {
-     "nom": "Profil › Sillage",
-     "img": "wiki/img/ville/montre_sillage.jpg",
-     "chiffres": [
-      [
-       "Sillages",
-       "8"
-      ]
-     ],
-     "texte": "Tous les sillages, leur prix et la force de leurs effets.",
-     "secret": false
-    },
-    {
-     "nom": "Profil › Récompenses",
-     "img": "wiki/img/ville/montre_recompenses.jpg",
-     "chiffres": [],
-     "texte": "Ce qu'il y a à récupérer et l'avancement des quêtes du jour.",
-     "secret": false
-    },
-    {
-     "nom": "Profil › Joueurs",
-     "img": "wiki/img/ville/montre_joueurs.jpg",
-     "chiffres": [],
-     "texte": "Qui est en ligne, et dans quel bâtiment.",
-     "secret": false
-    },
-    {
-     "nom": "Profil › Découverte",
-     "chiffres": [
-      [
-       "Objectifs",
-       "5"
-      ]
-     ],
-     "texte": "Les cinq objectifs de découverte : fait ou à faire.",
-     "secret": false
-    },
-    {
-     "nom": "Dans un jeu",
-     "chiffres": [],
-     "texte": "La montre montre les onglets du jeu. Le Profil n'apparaît qu'en ville.",
-     "secret": false
-    },
-    {
-     "nom": "Quitter une partie",
-     "img": "wiki/img/ville/menu_partie.jpg",
-     "chiffres": [],
-     "texte": "En jeu : « Sauvegarder et quitter la partie en cours » te ramène au hall.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Les onglets de la montre",
-     "colonnes": [
-      "Onglet",
-      "Sous-onglet",
-      "Ce qu'il montre"
-     ],
-     "lignes": [
-      [
-       "Téléportation",
-       "—",
-       "Six destinations, et « Retour en ville » depuis un bâtiment. Absent en pleine partie."
-      ],
-      [
-       "Profil",
-       "Moi",
-       "Pseudo, Supremium, bâtiments visités sur 6, dashs, minutes de jetpack"
-      ],
-      [
-       "Profil",
-       "Bulles",
-       "Les 10 bulles et leur touche, la roue, la danse"
-      ],
-      [
-       "Profil",
-       "Sillage",
-       "Les 8 sillages, leur prix, la force de leurs effets, celui qui est équipé"
-      ],
-      [
-       "Profil",
-       "Récompenses",
-       "Le total à récupérer et l'avancement des 5 quêtes du jour"
-      ],
-      [
-       "Profil",
-       "Joueurs",
-       "Nombre de joueurs en ligne, et où est chacun"
-      ],
-      [
-       "Profil",
-       "Découverte",
-       "Les 5 objectifs : fait ou à faire"
-      ]
-     ]
-    },
-    {
-     "titre": "Destinations de la montre",
-     "colonnes": [
-      "Destination",
-      "Description dans la montre"
-     ],
-     "lignes": [
-      [
-       "Hôtel de Ville",
-       "Quêtes, succès, boutique, récompenses de la ville, classement."
-      ],
-      [
-       "Portail",
-       "Invoquer des artéfacts et les équiper."
-      ],
-      [
-       "Casino",
-       "Tables de jeu et machines."
-      ],
-      [
-       "Shyns",
-       "Le monde des Shyns."
-      ],
-      [
-       "Eldoria",
-       "Expéditions et combats."
-      ],
-      [
-       "Surge",
-       "L'arène."
-      ],
-      [
-       "Retour en ville",
-       "Tu ressors devant la porte de ce bâtiment."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "garderobe",
-   "titre": "Garde-robe",
-   "cartes": [
-    {
-     "nom": "Garde-robe",
-     "img": "wiki/img/ville/garde_robe.jpg",
-     "chiffres": [
-      [
-       "Lieu",
-       "Kiosque de l'Hôtel de Ville"
-      ],
-      [
-       "Emplacements",
-       "7"
-      ],
-      [
-       "Pièces",
-       "70"
-      ],
-      [
-       "Prix",
-       "Gratuit"
-      ]
-     ],
-     "texte": "Habille ton personnage pièce par pièce, aperçu en direct, glisser pour le tourner. Elle ne s'ouvre qu'au kiosque : la touche G ne fait que la refermer.",
-     "secret": false
-    },
-    {
-     "nom": "Couleurs",
-     "img": "wiki/img/ville/couleurs.jpg",
-     "chiffres": [
-      [
-       "Par pièce",
-       "3"
-      ],
-      [
-       "Raccourcis",
-       "12"
-      ]
-     ],
-     "texte": "Primaire, secondaire, tertiaire. Roue, curseurs ou code de couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Effets de matière",
-     "img": "wiki/img/ville/finitions.jpg",
-     "chiffres": [
-      [
-       "Effets",
-       "7"
-      ]
-     ],
-     "texte": "Mat, Satiné, Brillant, Métal, Chrome, Néon, Holo. Un par couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Aléatoire",
-     "chiffres": [],
-     "texte": "Un bouton tire une tenue complète au hasard.",
-     "secret": false
-    },
-    {
-     "nom": "Kiosque",
-     "img": "wiki/img/ville/kiosque_garde_robe.jpg",
-     "chiffres": [
-      [
-       "Lieu",
-       "Hôtel de Ville"
-      ],
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "À gauche en entrant dans le hall : un grand miroir cerclé de néon. C'est le seul endroit où l'on change de tenue.",
-     "secret": false
-    },
-    {
-     "nom": "Intégral",
-     "img": "wiki/img/ville/gr_casque01.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Casque ouvert",
-     "img": "wiki/img/ville/gr_casque02.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Capuche",
-     "img": "wiki/img/ville/gr_casque03.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bonnet",
-     "img": "wiki/img/ville/gr_casque04.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Casquette",
-     "img": "wiki/img/ville/gr_casque05.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Couronne",
-     "img": "wiki/img/ville/gr_casque06.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Crête",
-     "img": "wiki/img/ville/gr_casque07.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Oreilles de chat",
-     "img": "wiki/img/ville/gr_casque08.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Kabuto",
-     "img": "wiki/img/ville/gr_casque09.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Heaume carré",
-     "img": "wiki/img/ville/gr_casque10.jpg",
-     "badge": "Casque",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "T-shirt",
-     "img": "wiki/img/ville/gr_haut01.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Veste tech",
-     "img": "wiki/img/ville/gr_haut02.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Hoodie",
-     "img": "wiki/img/ville/gr_haut03.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Débardeur",
-     "img": "wiki/img/ville/gr_haut04.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Plastron",
-     "img": "wiki/img/ville/gr_haut05.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bombers",
-     "img": "wiki/img/ville/gr_haut06.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Trench",
-     "img": "wiki/img/ville/gr_haut07.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Combinaison",
-     "img": "wiki/img/ville/gr_haut08.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Kimono",
-     "img": "wiki/img/ville/gr_haut09.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Armure lourde",
-     "img": "wiki/img/ville/gr_haut10.jpg",
-     "badge": "Haut",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Pantalon",
-     "img": "wiki/img/ville/gr_bas01.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Short",
-     "img": "wiki/img/ville/gr_bas02.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Cargo",
-     "img": "wiki/img/ville/gr_bas03.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Jogger",
-     "img": "wiki/img/ville/gr_bas04.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Jupe plissée",
-     "img": "wiki/img/ville/gr_bas05.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Jambières",
-     "img": "wiki/img/ville/gr_bas06.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Baggy",
-     "img": "wiki/img/ville/gr_bas07.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Pilote",
-     "img": "wiki/img/ville/gr_bas08.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Slim néon",
-     "img": "wiki/img/ville/gr_bas09.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Kilt tech",
-     "img": "wiki/img/ville/gr_bas10.jpg",
-     "badge": "Bas",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Mitaines",
-     "img": "wiki/img/ville/gr_gants01.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Gants tech",
-     "img": "wiki/img/ville/gr_gants02.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Gantelets",
-     "img": "wiki/img/ville/gr_gants03.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Poings",
-     "img": "wiki/img/ville/gr_gants04.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Griffes",
-     "img": "wiki/img/ville/gr_gants05.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bracelets",
-     "img": "wiki/img/ville/gr_gants06.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Moufles",
-     "img": "wiki/img/ville/gr_gants07.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Gants longs",
-     "img": "wiki/img/ville/gr_gants08.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Cyber-mains",
-     "img": "wiki/img/ville/gr_gants09.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bandages",
-     "img": "wiki/img/ville/gr_gants10.jpg",
-     "badge": "Gants",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Baskets",
-     "img": "wiki/img/ville/gr_chaussures01.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bottes hautes",
-     "img": "wiki/img/ville/gr_chaussures02.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Rangers",
-     "img": "wiki/img/ville/gr_chaussures03.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Sandales tech",
-     "img": "wiki/img/ville/gr_chaussures04.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Plateformes",
-     "img": "wiki/img/ville/gr_chaussures05.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Chaussons",
-     "img": "wiki/img/ville/gr_chaussures06.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bottes à réacteur",
-     "img": "wiki/img/ville/gr_chaussures07.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Patins",
-     "img": "wiki/img/ville/gr_chaussures08.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bottes d'armure",
-     "img": "wiki/img/ville/gr_chaussures09.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Montantes",
-     "img": "wiki/img/ville/gr_chaussures10.jpg",
-     "badge": "Chaussures",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Visière",
-     "img": "wiki/img/ville/gr_visage01.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Lunettes rondes",
-     "img": "wiki/img/ville/gr_visage02.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Respirateur",
-     "img": "wiki/img/ville/gr_visage03.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Monocle cyber",
-     "img": "wiki/img/ville/gr_visage04.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bandana",
-     "img": "wiki/img/ville/gr_visage05.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Masque Oni",
-     "img": "wiki/img/ville/gr_visage06.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Écouteurs",
-     "img": "wiki/img/ville/gr_visage07.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Cache-œil",
-     "img": "wiki/img/ville/gr_visage08.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Antennes",
-     "img": "wiki/img/ville/gr_visage09.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Lunettes pixel",
-     "img": "wiki/img/ville/gr_visage10.jpg",
-     "badge": "Visage",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Genouillères",
-     "img": "wiki/img/ville/gr_accessoire01.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Bracelets",
-     "img": "wiki/img/ville/gr_accessoire02.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Épaulières",
-     "img": "wiki/img/ville/gr_accessoire03.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Sac à dos",
-     "img": "wiki/img/ville/gr_accessoire04.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Réacteurs",
-     "img": "wiki/img/ville/gr_accessoire05.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Cape",
-     "img": "wiki/img/ville/gr_accessoire06.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Ceinture utilitaire",
-     "img": "wiki/img/ville/gr_accessoire07.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Ailes holo",
-     "img": "wiki/img/ville/gr_accessoire08.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Queue cyber",
-     "img": "wiki/img/ville/gr_accessoire09.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    },
-    {
-     "nom": "Holster",
-     "img": "wiki/img/ville/gr_accessoire10.jpg",
-     "badge": "Accessoire",
-     "chiffres": [],
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Casque",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Intégral"
-      ],
-      [
-       "2",
-       "Casque ouvert"
-      ],
-      [
-       "3",
-       "Capuche"
-      ],
-      [
-       "4",
-       "Bonnet"
-      ],
-      [
-       "5",
-       "Casquette"
-      ],
-      [
-       "6",
-       "Couronne"
-      ],
-      [
-       "7",
-       "Crête"
-      ],
-      [
-       "8",
-       "Oreilles de chat"
-      ],
-      [
-       "9",
-       "Kabuto"
-      ],
-      [
-       "10",
-       "Heaume carré"
-      ]
-     ]
-    },
-    {
-     "titre": "Haut",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "T-shirt"
-      ],
-      [
-       "2",
-       "Veste tech"
-      ],
-      [
-       "3",
-       "Hoodie"
-      ],
-      [
-       "4",
-       "Débardeur"
-      ],
-      [
-       "5",
-       "Plastron"
-      ],
-      [
-       "6",
-       "Bombers"
-      ],
-      [
-       "7",
-       "Trench"
-      ],
-      [
-       "8",
-       "Combinaison"
-      ],
-      [
-       "9",
-       "Kimono"
-      ],
-      [
-       "10",
-       "Armure lourde"
-      ]
-     ]
-    },
-    {
-     "titre": "Bas",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Pantalon"
-      ],
-      [
-       "2",
-       "Short"
-      ],
-      [
-       "3",
-       "Cargo"
-      ],
-      [
-       "4",
-       "Jogger"
-      ],
-      [
-       "5",
-       "Jupe plissée"
-      ],
-      [
-       "6",
-       "Jambières"
-      ],
-      [
-       "7",
-       "Baggy"
-      ],
-      [
-       "8",
-       "Pilote"
-      ],
-      [
-       "9",
-       "Slim néon"
-      ],
-      [
-       "10",
-       "Kilt tech"
-      ]
-     ]
-    },
-    {
-     "titre": "Gants",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Mitaines"
-      ],
-      [
-       "2",
-       "Gants tech"
-      ],
-      [
-       "3",
-       "Gantelets"
-      ],
-      [
-       "4",
-       "Poings"
-      ],
-      [
-       "5",
-       "Griffes"
-      ],
-      [
-       "6",
-       "Bracelets"
-      ],
-      [
-       "7",
-       "Moufles"
-      ],
-      [
-       "8",
-       "Gants longs"
-      ],
-      [
-       "9",
-       "Cyber-mains"
-      ],
-      [
-       "10",
-       "Bandages"
-      ]
-     ]
-    },
-    {
-     "titre": "Chaussures",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Baskets"
-      ],
-      [
-       "2",
-       "Bottes hautes"
-      ],
-      [
-       "3",
-       "Rangers"
-      ],
-      [
-       "4",
-       "Sandales tech"
-      ],
-      [
-       "5",
-       "Plateformes"
-      ],
-      [
-       "6",
-       "Chaussons"
-      ],
-      [
-       "7",
-       "Bottes à réacteur"
-      ],
-      [
-       "8",
-       "Patins"
-      ],
-      [
-       "9",
-       "Bottes d'armure"
-      ],
-      [
-       "10",
-       "Montantes"
-      ]
-     ]
-    },
-    {
-     "titre": "Visage",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Visière"
-      ],
-      [
-       "2",
-       "Lunettes rondes"
-      ],
-      [
-       "3",
-       "Respirateur"
-      ],
-      [
-       "4",
-       "Monocle cyber"
-      ],
-      [
-       "5",
-       "Bandana"
-      ],
-      [
-       "6",
-       "Masque Oni"
-      ],
-      [
-       "7",
-       "Écouteurs"
-      ],
-      [
-       "8",
-       "Cache-œil"
-      ],
-      [
-       "9",
-       "Antennes"
-      ],
-      [
-       "10",
-       "Lunettes pixel"
-      ]
-     ]
-    },
-    {
-     "titre": "Accessoire",
-     "colonnes": [
-      "N°",
-      "Pièce"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Genouillères"
-      ],
-      [
-       "2",
-       "Bracelets"
-      ],
-      [
-       "3",
-       "Épaulières"
-      ],
-      [
-       "4",
-       "Sac à dos"
-      ],
-      [
-       "5",
-       "Réacteurs"
-      ],
-      [
-       "6",
-       "Cape"
-      ],
-      [
-       "7",
-       "Ceinture utilitaire"
-      ],
-      [
-       "8",
-       "Ailes holo"
-      ],
-      [
-       "9",
-       "Queue cyber"
-      ],
-      [
-       "10",
-       "Holster"
-      ]
-     ]
-    },
-    {
-     "titre": "Effets de matière",
-     "colonnes": [
-      "Effet",
-      "Rendu"
-     ],
-     "lignes": [
-      [
-       "Mat",
-       "Sans reflet"
-      ],
-      [
-       "Satiné",
-       "Reflet doux"
-      ],
-      [
-       "Brillant",
-       "Reflet net"
-      ],
-      [
-       "Métal",
-       "Métallique"
-      ],
-      [
-       "Chrome",
-       "Miroir"
-      ],
-      [
-       "Néon",
-       "Lumineux"
-      ],
-      [
-       "Holo",
-       "Translucide et lumineux"
-      ]
-     ]
-    },
-    {
-     "titre": "Couleurs toutes prêtes",
-     "colonnes": [
-      "N°",
-      "Code"
-     ],
-     "lignes": [
-      [
-       "1",
-       "#00F0FF"
-      ],
-      [
-       "2",
-       "#FF007F"
-      ],
-      [
-       "3",
-       "#FBBF24"
-      ],
-      [
-       "4",
-       "#A855F7"
-      ],
-      [
-       "5",
-       "#39FF14"
-      ],
-      [
-       "6",
-       "#FF6A00"
-      ],
-      [
-       "7",
-       "#FF2D2D"
-      ],
-      [
-       "8",
-       "#2563FF"
-      ],
-      [
-       "9",
-       "#F5F7FA"
-      ],
-      [
-       "10",
-       "#6B7280"
-      ],
-      [
-       "11",
-       "#14161C"
-      ],
-      [
-       "12",
-       "#0FD9A6"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "sillages",
-   "titre": "Sillages",
-   "cartes": [
-    {
-     "nom": "Sillages",
-     "img": "wiki/img/ville/boutique_sillages.jpg",
-     "chiffres": [
-      [
-       "Sillages",
-       "8"
-      ],
-      [
-       "Dès",
-       "25 000"
-      ],
-      [
-       "Achat",
-       "Hôtel de Ville"
-      ]
-     ],
-     "texte": "Un sillage colore ton dash et les flammes de ton jetpack. Acheté une fois, gardé pour toujours.",
-     "secret": false
-    },
-    {
-     "nom": "Origine",
-     "img": "wiki/img/ville/sillage_origine.jpg",
-     "badge": "Offert",
-     "chiffres": [
-      [
-       "Prix",
-       "Offert"
-      ],
-      [
-       "Effets",
-       "0 / 5"
-      ]
-     ],
-     "texte": "Images de dash cyan et magenta.",
-     "secret": false
-    },
-    {
-     "nom": "Or",
-     "img": "wiki/img/ville/sillage_or.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "25 000"
-      ],
-      [
-       "Effets",
-       "1 / 5"
-      ]
-     ],
-     "texte": "Couleur or et traînée au sol.",
-     "secret": false
-    },
-    {
-     "nom": "Magenta",
-     "img": "wiki/img/ville/sillage_magenta.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "25 000"
-      ],
-      [
-       "Effets",
-       "1 / 5"
-      ]
-     ],
-     "texte": "Couleur magenta et traînée au sol.",
-     "secret": false
-    },
-    {
-     "nom": "Émeraude",
-     "img": "wiki/img/ville/sillage_emeraude.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "40 000"
-      ],
-      [
-       "Effets",
-       "2 / 5"
-      ]
-     ],
-     "texte": "Traînée et étincelles au dash.",
-     "secret": false
-    },
-    {
-     "nom": "Violet",
-     "img": "wiki/img/ville/sillage_violet.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "40 000"
-      ],
-      [
-       "Effets",
-       "2 / 5"
-      ]
-     ],
-     "texte": "Traînée et étincelles au dash.",
-     "secret": false
-    },
-    {
-     "nom": "Rubis",
-     "img": "wiki/img/ville/sillage_rubis.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "60 000"
-      ],
-      [
-       "Effets",
-       "3 / 5"
-      ]
-     ],
-     "texte": "En plus : onde géante à l'atterrissage.",
-     "secret": false
-    },
-    {
-     "nom": "Blanc pur",
-     "img": "wiki/img/ville/sillage_blanc.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "100 000"
-      ],
-      [
-       "Effets",
-       "4 / 5"
-      ]
-     ],
-     "texte": "En plus : halo permanent sous tes pieds.",
-     "secret": false
-    },
-    {
-     "nom": "Prisme",
-     "img": "wiki/img/ville/sillage_prisme.jpg",
-     "chiffres": [
-      [
-       "Prix",
-       "500 000"
-      ],
-      [
-       "Effets",
-       "5 / 5"
-      ]
-     ],
-     "texte": "Tous les effets : arc-en-ciel, éclats en orbite.",
-     "secret": false
-    },
-    {
-     "nom": "Traînée au sol",
-     "chiffres": [
-      [
-       "Dès",
-       "Or"
-      ]
-     ],
-     "texte": "Une bande de lumière posée au sol derrière toi.",
-     "secret": false
-    },
-    {
-     "nom": "Rubans et étincelles",
-     "img": "wiki/img/ville/sillage_rubans.jpg",
-     "chiffres": [
-      [
-       "Dès",
-       "Émeraude"
-      ]
-     ],
-     "texte": "Un ruban lumineux à la taille et une gerbe d'étincelles au dash.",
-     "secret": false
-    },
-    {
-     "nom": "Anneau et grande onde",
-     "img": "wiki/img/ville/sillage_onde.jpg",
-     "chiffres": [
-      [
-       "Dès",
-       "Rubis"
-      ]
-     ],
-     "texte": "Second ruban, anneau au départ du dash, grande onde à l'atterrissage.",
-     "secret": false
-    },
-    {
-     "nom": "Halo",
-     "chiffres": [
-      [
-       "Dès",
-       "Blanc pur"
-      ]
-     ],
-     "texte": "Un halo de lumière reste sous tes pieds.",
-     "secret": false
-    },
-    {
-     "nom": "Arc-en-ciel",
-     "img": "wiki/img/ville/sillage_prisme.jpg",
-     "chiffres": [
-      [
-       "Seulement",
-       "Prisme"
-      ]
-     ],
-     "texte": "Les couleurs tournent le long des rubans, trois éclats tournent autour de toi.",
-     "secret": false
-    },
-    {
-     "nom": "Vu par les autres",
-     "img": "wiki/img/ville/autres_joueurs.jpg",
-     "chiffres": [],
-     "texte": "Les autres joueurs voient ton sillage, et toi le leur.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Prix et effets des sillages",
-     "colonnes": [
-      "Sillage",
-      "Prix",
-      "Effets",
-      "Ce qu'il ajoute"
-     ],
-     "lignes": [
-      [
-       "Origine",
-       "Offert",
-       "0 / 5",
-       "Images de dash cyan et magenta"
-      ],
-      [
-       "Or",
-       "25 000",
-       "1 / 5",
-       "Couleur or, traînée au sol"
-      ],
-      [
-       "Magenta",
-       "25 000",
-       "1 / 5",
-       "Couleur magenta, traînée au sol"
-      ],
-      [
-       "Émeraude",
-       "40 000",
-       "2 / 5",
-       "+ ruban à la taille, étincelles au dash"
-      ],
-      [
-       "Violet",
-       "40 000",
-       "2 / 5",
-       "+ ruban à la taille, étincelles au dash"
-      ],
-      [
-       "Rubis",
-       "60 000",
-       "3 / 5",
-       "+ second ruban, anneau au départ du dash, grande onde à l'atterrissage"
-      ],
-      [
-       "Blanc pur",
-       "100 000",
-       "4 / 5",
-       "+ halo permanent sous les pieds"
-      ],
-      [
-       "Prisme",
-       "500 000",
-       "5 / 5",
-       "+ arc-en-ciel le long des rubans, trois éclats en orbite"
-      ],
-      [
-       "Tout acheter",
-       "790 000",
-       "—",
-       "Les sept sillages payants"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "bulles",
-   "titre": "Bulles et émotes",
-   "cartes": [
-    {
-     "nom": "Bulles",
-     "img": "wiki/img/ville/montre_bulles.jpg",
-     "chiffres": [
-      [
-       "Bulles",
-       "10"
-      ],
-      [
-       "Durée",
-       "5 s"
-      ]
-     ],
-     "texte": "Un mot s'affiche au-dessus de ta tête. Les autres joueurs le voient.",
-     "secret": false
-    },
-    {
-     "nom": "Salut !",
-     "img": "wiki/img/ville/bulle_salut.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "1"
-      ],
-      [
-       "AZERTY",
-       "&"
-      ],
-      [
-       "Geste",
-       "Signe de la main"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "GG",
-     "img": "wiki/img/ville/bulle_gg.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "2"
-      ],
-      [
-       "AZERTY",
-       "É"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Bravo !",
-     "img": "wiki/img/ville/bulle_bravo.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "3"
-      ],
-      [
-       "AZERTY",
-       "\""
-      ],
-      [
-       "Geste",
-       "Applaudit"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Merci",
-     "img": "wiki/img/ville/bulle_merci.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "4"
-      ],
-      [
-       "AZERTY",
-       "'"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "On y va ?",
-     "img": "wiki/img/ville/bulle_on_y_va.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "5"
-      ],
-      [
-       "AZERTY",
-       "("
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Haha",
-     "img": "wiki/img/ville/bulle_haha.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "6"
-      ],
-      [
-       "AZERTY",
-       "-"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Suis-moi",
-     "img": "wiki/img/ville/bulle_suis_moi.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "7"
-      ],
-      [
-       "AZERTY",
-       "È"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Oui",
-     "img": "wiki/img/ville/bulle_oui.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "8"
-      ],
-      [
-       "AZERTY",
-       "_"
-      ],
-      [
-       "Geste",
-       "Oui de la tête"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Non",
-     "img": "wiki/img/ville/bulle_non.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "9"
-      ],
-      [
-       "AZERTY",
-       "Ç"
-      ],
-      [
-       "Geste",
-       "Non de la tête"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "À plus !",
-     "img": "wiki/img/ville/bulle_a_plus.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "0"
-      ],
-      [
-       "AZERTY",
-       "À"
-      ],
-      [
-       "Geste",
-       "Signe de la main"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Roue des bulles",
-     "img": "wiki/img/ville/roue_bulles.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "T"
-      ]
-     ],
-     "texte": "Choisis ta bulle à la souris, ou appuie sur son chiffre.",
-     "secret": false
-    },
-    {
-     "nom": "Danser",
-     "img": "wiki/img/ville/danse.jpg",
-     "chiffres": [
-      [
-       "Roue",
-       "T"
-      ],
-      [
-       "Puis",
-       "ESPACE"
-      ]
-     ],
-     "texte": "Tu danses sur place jusqu'à ce que tu bouges, sautes ou dashes.",
-     "secret": false
-    },
-    {
-     "nom": "Pavé numérique",
-     "img": "wiki/img/ville/t_bulles.png",
-     "chiffres": [],
-     "texte": "Les chiffres du pavé numérique disent aussi les bulles.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Les dix bulles",
-     "colonnes": [
-      "Bulle",
-      "Touche",
-      "Clavier français",
-      "Geste"
-     ],
-     "lignes": [
-      [
-       "Salut !",
-       "1",
-       "&",
-       "Signe de la main"
-      ],
-      [
-       "GG",
-       "2",
-       "É",
-       "—"
-      ],
-      [
-       "Bravo !",
-       "3",
-       "\"",
-       "Applaudit"
-      ],
-      [
-       "Merci",
-       "4",
-       "'",
-       "—"
-      ],
-      [
-       "On y va ?",
-       "5",
-       "(",
-       "—"
-      ],
-      [
-       "Haha",
-       "6",
-       "-",
-       "—"
-      ],
-      [
-       "Suis-moi",
-       "7",
-       "È",
-       "—"
-      ],
-      [
-       "Oui",
-       "8",
-       "_",
-       "Oui de la tête"
-      ],
-      [
-       "Non",
-       "9",
-       "Ç",
-       "Non de la tête"
-      ],
-      [
-       "À plus !",
-       "0",
-       "À",
-       "Signe de la main"
-      ]
-     ]
-    },
-    {
-     "titre": "Les gestes",
-     "colonnes": [
-      "Geste",
-      "Déclenché par",
-      "Durée"
-     ],
-     "lignes": [
-      [
-       "Signe de la main",
-       "Salut ! / À plus !",
-       "1,8 s"
-      ],
-      [
-       "Applaudir",
-       "Bravo !",
-       "1,8 s"
-      ],
-      [
-       "Oui de la tête",
-       "Oui",
-       "1,8 s"
-      ],
-      [
-       "Non de la tête",
-       "Non",
-       "1,8 s"
-      ],
-      [
-       "Danse",
-       "Roue (T) puis Espace",
-       "Jusqu'à ce que tu bouges"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "supremium",
-   "titre": "Supremium",
-   "cartes": [
-    {
-     "nom": "Supremium",
-     "chiffres": [
-      [
-       "Sans rien faire",
-       "≈ 20 000 / h"
-      ],
-      [
-       "Quêtes",
-       "10 000 / jour"
-      ]
-     ],
-     "texte": "La monnaie de la ville. Ton solde est affiché en haut à gauche.",
-     "secret": false
-    },
-    {
-     "nom": "Chaque seconde",
-     "img": "wiki/img/ville/montre_recompenses.jpg",
-     "badge": "Passif",
-     "chiffres": [
-      [
-       "Gain",
-       "1"
-      ],
-      [
-       "Plafond",
-       "60"
-      ]
-     ],
-     "texte": "Se remplit en 1 minute.",
-     "secret": false
-    },
-    {
-     "nom": "Chaque minute",
-     "badge": "Passif",
-     "chiffres": [
-      [
-       "Gain",
-       "100"
-      ],
-      [
-       "Plafond",
-       "6 000"
-      ]
-     ],
-     "texte": "Se remplit en 1 heure.",
-     "secret": false
-    },
-    {
-     "nom": "Chaque heure",
-     "badge": "Passif",
-     "chiffres": [
-      [
-       "Gain",
-       "10 000"
-      ],
-      [
-       "Plafond",
-       "80 000"
-      ]
-     ],
-     "texte": "Se remplit en 8 heures. Au plafond, le surplus est perdu et le compteur repart de zéro quand tu récupères.",
-     "secret": false
-    },
-    {
-     "nom": "Borne des récompenses",
-     "img": "wiki/img/ville/hotel_interieur.jpg",
-     "chiffres": [
-      [
-       "Lieu",
-       "Hôtel de Ville"
-      ],
-      [
-       "Touche",
-       "E"
-      ],
-      [
-       "Max",
-       "86 060"
-      ]
-     ],
-     "texte": "Au centre du hall : récupère tout d'un coup.",
-     "secret": false
-    },
-    {
-     "nom": "Compteurs à l'écran",
-     "img": "wiki/img/ville/hud.jpg",
-     "chiffres": [],
-     "texte": "Sous ton profil : ce qui est prêt, et le temps avant le prochain gain.",
-     "secret": false
-    },
-    {
-     "nom": "Quêtes du jour",
-     "img": "wiki/img/ville/quetes.jpg",
-     "chiffres": [
-      [
-       "Quêtes",
-       "5"
-      ],
-      [
-       "Total",
-       "10 000"
-      ]
-     ],
-     "texte": "Reviennent chaque nuit (minuit, heure universelle). Le serveur vérifie lui-même ce qu'il peut ; seuls les dashs et le jetpack sont comptés sur ton PC.",
-     "secret": false
-    },
-    {
-     "nom": "Quêtes de la semaine",
-     "chiffres": [
-      [
-       "Quêtes",
-       "3"
-      ],
-      [
-       "Total",
-       "50 000"
-      ]
-     ],
-     "texte": "Reviennent chaque lundi. Les dix invocations et les quinze quêtes du jour sont comptées par le serveur.",
-     "secret": false
-    },
-    {
-     "nom": "Succès",
-     "img": "wiki/img/ville/succes.jpg",
-     "chiffres": [
-      [
-       "Succès",
-       "10"
-      ],
-      [
-       "Total",
-       "129 000"
-      ]
-     ],
-     "texte": "Chacun se récupère une seule fois.",
-     "secret": false
-    },
-    {
-     "nom": "En jouant",
-     "chiffres": [
-      [
-       "Dès",
-       "100 000 / h"
-      ]
-     ],
-     "texte": "Casino, Surge, Shyns, Eldoria : on gagne plus en jouant.",
-     "secret": false
-    },
-    {
-     "nom": "Le dépenser",
-     "img": "wiki/img/ville/portail_dehors.jpg",
-     "chiffres": [],
-     "texte": "Sillages à l'Hôtel de Ville, artéfacts au Portail.",
-     "secret": false
-    },
-    {
-     "nom": "Sans compte Discord",
-     "badge": "Invité",
-     "chiffres": [
-      [
-       "Gains",
-       "Aucun"
-      ]
-     ],
-     "texte": "Sans connexion : ni récompenses, ni achats.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Récompenses sans rien faire",
-     "colonnes": [
-      "Palier",
-      "Gain",
-      "Toutes les",
-      "Plafond",
-      "Plein en"
-     ],
-     "lignes": [
-      [
-       "Chaque seconde",
-       "1",
-       "1 s",
-       "60",
-       "1 min"
-      ],
-      [
-       "Chaque minute",
-       "100",
-       "1 min",
-       "6 000",
-       "1 h"
-      ],
-      [
-       "Chaque heure",
-       "10 000",
-       "1 h",
-       "80 000",
-       "8 h"
-      ]
-     ]
-    },
-    {
-     "titre": "Ce qui t'attend à la borne",
-     "colonnes": [
-      "Tu reviens après",
-      "À récupérer"
-     ],
-     "lignes": [
-      [
-       "1 minute",
-       "160"
-      ],
-      [
-       "10 minutes",
-       "1 060"
-      ],
-      [
-       "1 heure",
-       "16 060"
-      ],
-      [
-       "2 heures",
-       "26 060"
-      ],
-      [
-       "4 heures",
-       "46 060"
-      ],
-      [
-       "8 heures et plus",
-       "86 060 (maximum)"
-      ]
-     ]
-    },
-    {
-     "titre": "Tout ce que la ville peut donner",
-     "colonnes": [
-      "Source",
-      "Gain",
-      "Rythme"
-     ],
-     "lignes": [
-      [
-       "Récompenses sans rien faire",
-       "Jusqu'à ≈ 19 600",
-       "Par heure, en passant souvent à la borne"
-      ],
-      [
-       "Quêtes du jour",
-       "10 000",
-       "Par jour"
-      ],
-      [
-       "Quêtes de la semaine",
-       "50 000",
-       "Par semaine"
-      ],
-      [
-       "Succès",
-       "129 000",
-       "Une seule fois"
-      ],
-      [
-       "Objectifs de découverte",
-       "0",
-       "Pour apprendre la ville"
-      ]
-     ]
-    },
-    {
-     "titre": "Tout ce que la ville fait dépenser",
-     "colonnes": [
-      "Achat",
-      "Prix",
-      "Où"
-     ],
-     "lignes": [
-      [
-       "Sillage",
-       "25 000 à 500 000",
-       "Boutique de l'Hôtel de Ville"
-      ],
-      [
-       "Invocation",
-       "100, puis +100 à chaque fois",
-       "Portail"
-      ],
-      [
-       "Garde-robe",
-       "Gratuit",
-       "Kiosque de l'Hôtel de Ville"
-      ],
-      [
-       "Téléportation",
-       "Gratuit",
-       "Montre"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "quetes",
-   "titre": "Quêtes et succès",
-   "cartes": [
-    {
-     "nom": "Récompenses récupérées",
-     "img": "wiki/img/ville/quetes.jpg",
-     "badge": "Jour",
-     "chiffres": [
-      [
-       "Gain",
-       "2 000"
-      ],
-      [
-       "Objectif",
-       "1 fois"
-      ]
-     ],
-     "texte": "Récupère tes récompenses à l'Hôtel de Ville.",
-     "secret": false
-    },
-    {
-     "nom": "Trois bâtiments",
-     "badge": "Jour",
-     "chiffres": [
-      [
-       "Gain",
-       "2 000"
-      ],
-      [
-       "Objectif",
-       "3"
-      ]
-     ],
-     "texte": "Entre dans trois bâtiments différents.",
-     "secret": false
-    },
-    {
-     "nom": "20 dashs",
-     "badge": "Jour",
-     "chiffres": [
-      [
-       "Gain",
-       "1 500"
-      ],
-      [
-       "Objectif",
-       "20"
-      ]
-     ],
-     "texte": "Fais 20 dashs.",
-     "secret": false
-    },
-    {
-     "nom": "Jetpack 60 s",
-     "badge": "Jour",
-     "chiffres": [
-      [
-       "Gain",
-       "1 500"
-      ],
-      [
-       "Objectif",
-       "60 s"
-      ]
-     ],
-     "texte": "Vole 60 secondes au jetpack.",
-     "secret": false
-    },
-    {
-     "nom": "5 minutes en jeu",
-     "badge": "Jour",
-     "chiffres": [
-      [
-       "Gain",
-       "3 000"
-      ],
-      [
-       "Objectif",
-       "5 min"
-      ]
-     ],
-     "texte": "Passe 5 minutes dans un bâtiment de jeu.",
-     "secret": false
-    },
-    {
-     "nom": "15 quêtes du jour",
-     "badge": "Semaine",
-     "chiffres": [
-      [
-       "Gain",
-       "25 000"
-      ],
-      [
-       "Objectif",
-       "15"
-      ]
-     ],
-     "texte": "Termine 15 quêtes du jour dans la semaine.",
-     "secret": false
-    },
-    {
-     "nom": "Les six bâtiments",
-     "badge": "Semaine",
-     "chiffres": [
-      [
-       "Gain",
-       "10 000"
-      ],
-      [
-       "Objectif",
-       "6"
-      ]
-     ],
-     "texte": "Visite les six bâtiments.",
-     "secret": false
-    },
-    {
-     "nom": "10 invocations",
-     "badge": "Semaine",
-     "chiffres": [
-      [
-       "Gain",
-       "15 000"
-      ],
-      [
-       "Objectif",
-       "10"
-      ]
-     ],
-     "texte": "Invoque 10 artéfacts au Portail.",
-     "secret": false
-    },
-    {
-     "nom": "Premiers pas",
-     "img": "wiki/img/ville/succes.jpg",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "1 000"
-      ],
-      [
-       "Objectif",
-       "1"
-      ]
-     ],
-     "texte": "Entre dans l'Hôtel de Ville.",
-     "secret": false
-    },
-    {
-     "nom": "Explorateur",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "5 000"
-      ],
-      [
-       "Objectif",
-       "6"
-      ]
-     ],
-     "texte": "Visite les six bâtiments.",
-     "secret": false
-    },
-    {
-     "nom": "Éclair",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "3 000"
-      ],
-      [
-       "Objectif",
-       "100"
-      ]
-     ],
-     "texte": "Fais 100 dashs.",
-     "secret": false
-    },
-    {
-     "nom": "Pilote",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "3 000"
-      ],
-      [
-       "Objectif",
-       "10 min"
-      ]
-     ],
-     "texte": "Vole 10 minutes au jetpack.",
-     "secret": false
-    },
-    {
-     "nom": "Collectionneur",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "10 000"
-      ],
-      [
-       "Objectif",
-       "10"
-      ]
-     ],
-     "texte": "Possède 10 artéfacts.",
-     "secret": false
-    },
-    {
-     "nom": "Conservateur",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "50 000"
-      ],
-      [
-       "Objectif",
-       "50"
-      ]
-     ],
-     "texte": "Possède 50 artéfacts.",
-     "secret": false
-    },
-    {
-     "nom": "Invocateur",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "10 000"
-      ],
-      [
-       "Objectif",
-       "Niveau 10"
-      ]
-     ],
-     "texte": "Portail au niveau 10.",
-     "secret": false
-    },
-    {
-     "nom": "Millionnaire",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "25 000"
-      ],
-      [
-       "Objectif",
-       "1 000 000"
-      ]
-     ],
-     "texte": "Atteins 1 000 000 de Supremium.",
-     "secret": false
-    },
-    {
-     "nom": "Avec style",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "2 000"
-      ],
-      [
-       "Objectif",
-       "1"
-      ]
-     ],
-     "texte": "Achète un sillage.",
-     "secret": false
-    },
-    {
-     "nom": "Habitué",
-     "badge": "Succès",
-     "chiffres": [
-      [
-       "Gain",
-       "20 000"
-      ],
-      [
-       "Objectif",
-       "7 jours"
-      ]
-     ],
-     "texte": "Joue 7 jours différents.",
-     "secret": false
-    },
-    {
-     "nom": "Hôtel de Ville",
-     "img": "wiki/img/ville/hotel_entree.jpg",
-     "badge": "Découverte",
-     "chiffres": [
-      [
-       "Gain",
-       "Aucun"
-      ]
-     ],
-     "texte": "Entre dans l'Hôtel de Ville.",
-     "secret": false
-    },
-    {
-     "nom": "Récompenses",
-     "badge": "Découverte",
-     "chiffres": [
-      [
-       "Gain",
-       "Aucun"
-      ]
-     ],
-     "texte": "Récupère tes récompenses à l'Hôtel de Ville.",
-     "secret": false
-    },
-    {
-     "nom": "Casino",
-     "badge": "Découverte",
-     "chiffres": [
-      [
-       "Gain",
-       "Aucun"
-      ]
-     ],
-     "texte": "Entre dans le Casino.",
-     "secret": false
-    },
-    {
-     "nom": "Chambre d'invocation",
-     "img": "wiki/img/ville/portail_interieur.jpg",
-     "badge": "Découverte",
-     "chiffres": [
-      [
-       "Gain",
-       "Aucun"
-      ]
-     ],
-     "texte": "Visite la chambre d'invocation du Portail.",
-     "secret": false
-    },
-    {
-     "nom": "Tenue",
-     "img": "wiki/img/ville/garde_robe.jpg",
-     "badge": "Découverte",
-     "chiffres": [
-      [
-       "Gain",
-       "Aucun"
-      ]
-     ],
-     "texte": "Personnalise ta tenue dans la garde-robe.",
-     "secret": false
-    },
-    {
-     "nom": "Épingler un objectif",
-     "img": "wiki/img/ville/carte.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "M"
-      ]
-     ],
-     "texte": "Un objectif épinglé reste affiché sous la minicarte.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Quêtes du jour",
-     "colonnes": [
-      "Quête",
-      "Objectif",
-      "Gain",
-      "Compté par"
-     ],
-     "lignes": [
-      [
-       "Récupère tes récompenses à l'Hôtel de Ville",
-       "1 fois",
-       "2 000",
-       "Serveur"
-      ],
-      [
-       "Entre dans trois bâtiments différents",
-       "3",
-       "2 000",
-       "Serveur"
-      ],
-      [
-       "Fais 20 dashs",
-       "20",
-       "1 500",
-       "Ton PC"
-      ],
-      [
-       "Vole 60 secondes au jetpack",
-       "60 s",
-       "1 500",
-       "Ton PC"
-      ],
-      [
-       "Passe 5 minutes dans un bâtiment de jeu",
-       "5 min",
-       "3 000",
-       "Serveur (Casino, Shyns, Eldoria, Surge)"
-      ],
-      [
-       "Total",
-       "",
-       "10 000",
-       ""
-      ]
-     ]
-    },
-    {
-     "titre": "Quêtes de la semaine",
-     "colonnes": [
-      "Quête",
-      "Objectif",
-      "Gain"
-     ],
-     "lignes": [
-      [
-       "Termine 15 quêtes du jour dans la semaine",
-       "15",
-       "25 000"
-      ],
-      [
-       "Visite les six bâtiments",
-       "6",
-       "10 000"
-      ],
-      [
-       "Invoque 10 artéfacts au Portail",
-       "10",
-       "15 000"
-      ],
-      [
-       "Total",
-       "",
-       "50 000"
-      ]
-     ]
-    },
-    {
-     "titre": "Succès",
-     "colonnes": [
-      "Succès",
-      "Objectif",
-      "Gain"
-     ],
-     "lignes": [
-      [
-       "Premiers pas",
-       "Entre dans l'Hôtel de Ville",
-       "1 000"
-      ],
-      [
-       "Explorateur",
-       "Visite les six bâtiments",
-       "5 000"
-      ],
-      [
-       "Éclair",
-       "Fais 100 dashs",
-       "3 000"
-      ],
-      [
-       "Pilote",
-       "Vole 10 minutes au jetpack",
-       "3 000"
-      ],
-      [
-       "Collectionneur",
-       "Possède 10 artéfacts",
-       "10 000"
-      ],
-      [
-       "Conservateur",
-       "Possède 50 artéfacts",
-       "50 000"
-      ],
-      [
-       "Invocateur",
-       "Portail au niveau 10",
-       "10 000"
-      ],
-      [
-       "Millionnaire",
-       "Atteins 1 000 000 de Supremium",
-       "25 000"
-      ],
-      [
-       "Avec style",
-       "Achète un sillage",
-       "2 000"
-      ],
-      [
-       "Habitué",
-       "Joue 7 jours différents",
-       "20 000"
-      ],
-      [
-       "Total",
-       "",
-       "129 000"
-      ]
-     ]
-    },
-    {
-     "titre": "Objectifs de découverte",
-     "colonnes": [
-      "Objectif",
-      "Épinglé au départ",
-      "Gain"
-     ],
-     "lignes": [
-      [
-       "Entre dans l'Hôtel de Ville",
-       "Oui",
-       "Aucun"
-      ],
-      [
-       "Récupère tes récompenses à l'Hôtel de Ville",
-       "Oui",
-       "Aucun"
-      ],
-      [
-       "Entre dans le Casino",
-       "Oui",
-       "Aucun"
-      ],
-      [
-       "Visite la chambre d'invocation du Portail",
-       "Non",
-       "Aucun"
-      ],
-      [
-       "Personnalise ta tenue dans la garde-robe",
-       "Non",
-       "Aucun"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "hotel",
-   "titre": "Hôtel de Ville",
-   "cartes": [
-    {
-     "nom": "Le hall",
-     "img": "wiki/img/ville/hotel_interieur.jpg",
-     "chiffres": [
-      [
-       "Niveaux",
-       "1"
-      ],
-      [
-       "Comptoirs",
-       "4"
-      ],
-      [
-       "Hologrammes",
-       "4"
-      ]
-     ],
-     "texte": "Une seule grande salle ronde : la borne au centre, quatre comptoirs avec leur guichetier et leur hologramme, le kiosque à garde-robe et la sortie au sud.",
-     "secret": false
-    },
-    {
-     "nom": "Borne des récompenses",
-     "img": "wiki/img/ville/kiosque_garde_robe.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Au centre : E récupère d'un coup tout le Supremium gagné sans rien faire (86 060 au plus). Valide aussi la quête du jour « Récupère tes récompenses ».",
-     "secret": false
-    },
-    {
-     "nom": "Guichet des quêtes",
-     "img": "wiki/img/ville/quetes.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Quêtes du jour et de la semaine. « Tout récupérer » en un clic.",
-     "secret": false
-    },
-    {
-     "nom": "Guichet des succès",
-     "img": "wiki/img/ville/succes.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Les dix succès et leur avancement.",
-     "secret": false
-    },
-    {
-     "nom": "Boutique",
-     "img": "wiki/img/ville/boutique_sillages.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ],
-      [
-       "Articles",
-       "8 sillages"
-      ]
-     ],
-     "texte": "Acheter et équiper un sillage.",
-     "secret": false
-    },
-    {
-     "nom": "Hologramme Profil et rang",
-     "img": "wiki/img/ville/holo_profil.jpg",
-     "chiffres": [],
-     "texte": "Ton Supremium, ton rang, ton niveau, tes statistiques.",
-     "secret": false
-    },
-    {
-     "nom": "Hologramme Classement",
-     "chiffres": [
-      [
-       "Places",
-       "10"
-      ],
-      [
-       "Vues",
-       "2"
-      ]
-     ],
-     "texte": "Les meilleurs joueurs. L'affichage alterne toutes les 12 s entre Supremium et niveau, relu toutes les 30 s. Ta ligne est en vert, même hors des dix premiers.",
-     "secret": false
-    },
-    {
-     "nom": "Hologramme Quêtes",
-     "chiffres": [],
-     "texte": "Les objectifs de découverte, cochés quand ils sont faits.",
-     "secret": false
-    },
-    {
-     "nom": "Hologramme Gagner des Supremium",
-     "chiffres": [],
-     "texte": "Rappelle comment en gagner : sans rien faire, ou en jouant.",
-     "secret": false
-    },
-    {
-     "nom": "Kiosque garde-robe",
-     "img": "wiki/img/ville/kiosque_garde_robe.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ],
-      [
-       "Prix",
-       "Gratuit"
-      ]
-     ],
-     "texte": "À gauche en entrant. Le seul endroit de la ville où l'on change de tenue.",
-     "secret": false
-    },
-    {
-     "nom": "Guide du hall",
-     "img": "wiki/img/ville/hotel_guide.jpg",
-     "chiffres": [],
-     "texte": "Un guide « ! » t'explique la borne et les guichets.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Tout ce qu'il y a dans le hall (un seul niveau)",
-     "colonnes": [
-      "Endroit",
-      "Ce qu'on y fait",
-      "Ce que ça donne"
-     ],
-     "lignes": [
-      [
-       "Borne centrale",
-       "E : récupérer les récompenses",
-       "Jusqu'à 86 060 Supremium d'un coup"
-      ],
-      [
-       "Comptoir des succès (hologramme Profil et rang)",
-       "E : voir tes succès",
-       "Jusqu'à 129 000, une seule fois"
-      ],
-      [
-       "Comptoir des quêtes (hologramme Quêtes)",
-       "E : ouvrir les quêtes",
-       "10 000 par jour, 50 000 par semaine"
-      ],
-      [
-       "Comptoir de la boutique (hologramme Gagner des Supremium)",
-       "E : ouvrir la boutique",
-       "8 sillages, de 0 à 500 000"
-      ],
-      [
-       "Comptoir du classement (hologramme Classement)",
-       "Regarder",
-       "Les 10 premiers, et ta place"
-      ],
-      [
-       "Kiosque à garde-robe",
-       "E : changer de tenue",
-       "70 pièces, gratuit"
-      ],
-      [
-       "Hôtesse « ! »",
-       "E : lui parler",
-       "Explique la salle"
-      ],
-      [
-       "Porte sud",
-       "La franchir",
-       "Retour en ville"
-      ]
-     ]
-    },
-    {
-     "titre": "Les quatre hologrammes",
-     "colonnes": [
-      "Hologramme",
-      "Ce qu'il affiche"
-     ],
-     "lignes": [
-      [
-       "Profil et rang",
-       "Supremium, rang général, niveau et expérience, récompenses en attente, bâtiments visités, dashs, temps de jetpack"
-      ],
-      [
-       "Classement",
-       "Les 10 premiers par Supremium, puis par niveau (bascule toutes les 12 s), et ta ligne"
-      ],
-      [
-       "Quêtes",
-       "Les cinq objectifs de découverte, cochés ou non"
-      ],
-      [
-       "Gagner des Supremium",
-       "Sans rien faire : jusqu'à 20 000 par heure. En jouant : dès 100 000 par heure"
-      ]
-     ]
-    },
-    {
-     "titre": "Boutique des sillages",
-     "colonnes": [
-      "Sillage",
-      "Prix"
-     ],
-     "lignes": [
-      [
-       "Origine",
-       "Offert"
-      ],
-      [
-       "Or",
-       "25 000"
-      ],
-      [
-       "Magenta",
-       "25 000"
-      ],
-      [
-       "Émeraude",
-       "40 000"
-      ],
-      [
-       "Violet",
-       "40 000"
-      ],
-      [
-       "Rubis",
-       "60 000"
-      ],
-      [
-       "Blanc pur",
-       "100 000"
-      ],
-      [
-       "Prisme",
-       "500 000"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "portail",
-   "titre": "Portail et invocation",
-   "cartes": [
-    {
-     "nom": "La chambre d'invocation",
-     "img": "wiki/img/ville/portail_interieur.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ],
-      [
-       "Onglets",
-       "3"
-      ]
-     ],
-     "texte": "L'autel au centre ouvre l'écran du Portail.",
-     "secret": false
-    },
-    {
-     "nom": "Invoquer ×1",
-     "img": "wiki/img/ville/portail_invoquer.jpg",
-     "chiffres": [
-      [
-       "1re fois",
-       "100"
-      ],
-      [
-       "Hausse",
-       "+100 par tirage"
-      ]
-     ],
-     "texte": "Un artéfact au hasard. La première coûte 100, puis 100 de plus à chaque invocation déjà faite, sans jamais redescendre.",
-     "secret": false
-    },
-    {
-     "nom": "Invoquer ×10",
-     "chiffres": [
-      [
-       "Tirages",
-       "10"
-      ],
-      [
-       "Les 10 premières",
-       "5 500"
-      ]
-     ],
-     "texte": "Dix invocations d'un coup, au prix des dix suivantes additionnées. Révélées une par une, toutes les 0,32 s.",
-     "secret": false
-    },
-    {
-     "nom": "Artéfacts",
-     "chiffres": [
-      [
-       "En tout",
-       "110"
-      ],
-      [
-       "Raretés",
-       "11"
-      ],
-      [
-       "Par rareté",
-       "10"
-      ]
-     ],
-     "texte": "Un artéfact n'agit que s'il est équipé.",
-     "secret": false
-    },
-    {
-     "nom": "Doublons",
-     "chiffres": [
-      [
-       "Niveau max",
-       "10"
-      ],
-      [
-       "1 double",
-       "+1 niveau"
-      ]
-     ],
-     "texte": "Un artéfact reçu en double monte d'un niveau. Déjà au niveau 10 : le tirage passe à la rareté au-dessus. Une rareté entièrement au niveau 10 ne sort plus.",
-     "secret": false
-    },
-    {
-     "nom": "Équipement",
-     "img": "wiki/img/ville/portail_equipement.jpg",
-     "chiffres": [
-      [
-       "Emplacements",
-       "10"
-      ],
-      [
-       "Au départ",
-       "1"
-      ],
-      [
-       "Nouveau",
-       "tous les 100 niveaux"
-      ]
-     ],
-     "texte": "Clique un artéfact, puis un emplacement. Clic sur un emplacement occupé : il se vide. Un même artéfact ne va que dans un emplacement.",
-     "secret": false
-    },
-    {
-     "nom": "Niveau de portail",
-     "chiffres": [
-      [
-       "Max",
-       "1 000"
-      ]
-     ],
-     "texte": "Chaque tirage donne de l'expérience. Passer un niveau demande 1 000 + 1 000 × ton niveau. Plus ton niveau monte, plus le rare tombe souvent. C'est aussi le niveau du classement.",
-     "secret": false
-    },
-    {
-     "nom": "Titres",
-     "chiffres": [
-      [
-       "Titres",
-       "19"
-      ],
-      [
-       "Premier",
-       "Niveau 10"
-      ]
-     ],
-     "texte": "De Disciple à Apex, puis Suprême Absolu au niveau 1 000.",
-     "secret": false
-    },
-    {
-     "nom": "Collection",
-     "img": "wiki/img/ville/portail_collection.jpg",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "110"
-      ]
-     ],
-     "texte": "Tout ce qui existe. Ce que tu n'as pas reste masqué.",
-     "secret": false
-    },
-    {
-     "nom": "Hologramme Panthéon",
-     "chiffres": [
-      [
-       "Places",
-       "8"
-      ]
-     ],
-     "texte": "Les plus grands collectionneurs, affichés dans la salle.",
-     "secret": false
-    },
-    {
-     "nom": "Hologramme Collection",
-     "chiffres": [],
-     "texte": "Combien d'artéfacts tu possèdes, rareté par rareté.",
-     "secret": false
-    },
-    {
-     "nom": "Guide du Portail",
-     "chiffres": [],
-     "texte": "Un guide « ! » explique les trois onglets.",
-     "secret": false
-    },
-    {
-     "nom": "L'autel s'embrase",
-     "img": "wiki/img/ville/portail_interieur.jpg",
-     "chiffres": [],
-     "texte": "À chaque tirage, l'autel prend la couleur de la meilleure rareté révélée et lance un faisceau, plus large et plus vif si c'est rare. Atténué par « Réduire les éclats lumineux ».",
-     "secret": false
-    },
-    {
-     "nom": "Bonus Suprême",
-     "chiffres": [
-      [
-       "Gains",
-       "jusqu'à +10 %"
-      ],
-      [
-       "Équipement",
-       "jusqu'à +100 %"
-      ]
-     ],
-     "texte": "Chaque exemplaire Suprême augmente deux bonus permanents, affichés sous les boutons d'invocation. Ils montent vite au début, puis de moins en moins.",
-     "secret": false
-    },
-    {
-     "nom": "Sans compte Discord",
-     "badge": "Invité",
-     "chiffres": [],
-     "texte": "En invité : pas d'invocation, la collection et le Panthéon restent cachés.",
-     "secret": false
-    },
-    {
-     "nom": "Commun",
-     "badge": "Rareté 1",
-     "chiffres": [
-      [
-       "Chance",
-       "60 %"
-      ],
-      [
-       "Expérience",
-       "100"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Peu commun",
-     "badge": "Rareté 2",
-     "chiffres": [
-      [
-       "Chance",
-       "20 %"
-      ],
-      [
-       "Expérience",
-       "500"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Rare",
-     "badge": "Rareté 3",
-     "chiffres": [
-      [
-       "Chance",
-       "10 %"
-      ],
-      [
-       "Expérience",
-       "1 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Épique",
-     "badge": "Rareté 4",
-     "chiffres": [
-      [
-       "Chance",
-       "5 %"
-      ],
-      [
-       "Expérience",
-       "5 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Légendaire",
-     "badge": "Rareté 5",
-     "chiffres": [
-      [
-       "Chance",
-       "3 %"
-      ],
-      [
-       "Expérience",
-       "10 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Mythique",
-     "badge": "Rareté 6",
-     "chiffres": [
-      [
-       "Chance",
-       "1,5 %"
-      ],
-      [
-       "Expérience",
-       "50 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Divin",
-     "badge": "Rareté 7",
-     "chiffres": [
-      [
-       "Chance",
-       "0,3 %"
-      ],
-      [
-       "Expérience",
-       "100 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Antique",
-     "badge": "Rareté 8",
-     "chiffres": [
-      [
-       "Chance",
-       "0,15 %"
-      ],
-      [
-       "Expérience",
-       "500 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Ancestral",
-     "badge": "Rareté 9",
-     "chiffres": [
-      [
-       "Chance",
-       "0,04 %"
-      ],
-      [
-       "Expérience",
-       "1 000 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Prismatique",
-     "badge": "Rareté 10",
-     "chiffres": [
-      [
-       "Chance",
-       "0,009 %"
-      ],
-      [
-       "Expérience",
-       "5 000 000"
-      ]
-     ],
-     "texte": "Chance au niveau 1. L'autel s'embrase à sa couleur.",
-     "secret": false
-    },
-    {
-     "nom": "Suprême",
-     "badge": "Rareté 11",
-     "chiffres": [
-      [
-       "Chance",
-       "0,0005 %"
-      ],
-      [
-       "Expérience",
-       "10 000 000"
-      ]
-     ],
-     "texte": "Ne s'équipe pas : son bonus agit tout seul, pour toujours, et grandit à chaque exemplaire (gains jusqu'à +10 %, équipement jusqu'à +100 %).",
-     "secret": true
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Chances d'invocation par rareté",
-     "colonnes": [
-      "Rareté",
-      "Couleur",
-      "Au niveau 1",
-      "Au niveau 500",
-      "Au niveau 1 000",
-      "Expérience"
-     ],
-     "lignes": [
-      [
-       "Commun",
-       "Gris",
-       "60 %",
-       "34,03 %",
-       "8 %",
-       "100"
-      ],
-      [
-       "Peu commun",
-       "Vert",
-       "20 %",
-       "17 %",
-       "14 %",
-       "500"
-      ],
-      [
-       "Rare",
-       "Bleu",
-       "10 %",
-       "14 %",
-       "18 %",
-       "1 000"
-      ],
-      [
-       "Épique",
-       "Violet",
-       "5 %",
-       "11,49 %",
-       "18 %",
-       "5 000"
-      ],
-      [
-       "Légendaire",
-       "Or",
-       "3 %",
-       "9,49 %",
-       "16 %",
-       "10 000"
-      ],
-      [
-       "Mythique",
-       "Rouge",
-       "1,5 %",
-       "6,25 %",
-       "11 %",
-       "50 000"
-      ],
-      [
-       "Divin",
-       "Turquoise",
-       "0,3 %",
-       "3,65 %",
-       "7 %",
-       "100 000"
-      ],
-      [
-       "Antique",
-       "Orange",
-       "0,15 %",
-       "2,07 %",
-       "4 %",
-       "500 000"
-      ],
-      [
-       "Ancestral",
-       "Rose",
-       "0,04 %",
-       "1,02 %",
-       "2 %",
-       "1 000 000"
-      ],
-      [
-       "Prismatique",
-       "Blanc glacé",
-       "0,009 %",
-       "0,854 %",
-       "1,7 %",
-       "5 000 000"
-      ],
-      [
-       "Suprême",
-       "Jaune",
-       "0,0005 %",
-       "0,15 %",
-       "0,3 %",
-       "10 000 000"
-      ]
-     ]
-    },
-    {
-     "titre": "Prix des invocations",
-     "colonnes": [
-      "Invocation n°",
-      "Prix",
-      "Total dépensé jusque-là"
-     ],
-     "lignes": [
-      [
-       "1",
-       "100",
-       "100"
-      ],
-      [
-       "2",
-       "200",
-       "300"
-      ],
-      [
-       "5",
-       "500",
-       "1 500"
-      ],
-      [
-       "10",
-       "1 000",
-       "5 500"
-      ],
-      [
-       "20",
-       "2 000",
-       "21 000"
-      ],
-      [
-       "50",
-       "5 000",
-       "127 500"
-      ],
-      [
-       "100",
-       "10 000",
-       "505 000"
-      ],
-      [
-       "200",
-       "20 000",
-       "2 010 000"
-      ],
-      [
-       "500",
-       "50 000",
-       "12 525 000"
-      ],
-      [
-       "1 000",
-       "100 000",
-       "50 050 000"
-      ]
-     ]
-    },
-    {
-     "titre": "Niveau de portail",
-     "colonnes": [
-      "Pour passer du niveau",
-      "Expérience demandée"
-     ],
-     "lignes": [
-      [
-       "1 → 2",
-       "2 000"
-      ],
-      [
-       "2 → 3",
-       "3 000"
-      ],
-      [
-       "5 → 6",
-       "6 000"
-      ],
-      [
-       "10 → 11",
-       "11 000"
-      ],
-      [
-       "50 → 51",
-       "51 000"
-      ],
-      [
-       "100 → 101",
-       "101 000"
-      ],
-      [
-       "500 → 501",
-       "501 000"
-      ],
-      [
-       "999 → 1 000",
-       "1 000 000"
-      ]
-     ]
-    },
-    {
-     "titre": "Emplacements d'équipement",
-     "colonnes": [
-      "Emplacement",
-      "S'ouvre au niveau"
-     ],
-     "lignes": [
-      [
-       "1",
-       "Dès le début"
-      ],
-      [
-       "2",
-       "100"
-      ],
-      [
-       "3",
-       "200"
-      ],
-      [
-       "4",
-       "300"
-      ],
-      [
-       "5",
-       "400"
-      ],
-      [
-       "6",
-       "500"
-      ],
-      [
-       "7",
-       "600"
-      ],
-      [
-       "8",
-       "700"
-      ],
-      [
-       "9",
-       "800"
-      ],
-      [
-       "10",
-       "900"
-      ]
-     ]
-    },
-    {
-     "titre": "Titres",
-     "colonnes": [
-      "Titre",
-      "Dès le niveau"
-     ],
-     "lignes": [
-      [
-       "Disciple",
-       "10"
-      ],
-      [
-       "Initié",
-       "20"
-      ],
-      [
-       "Aspirant",
-       "30"
-      ],
-      [
-       "Cadre",
-       "40"
-      ],
-      [
-       "Stratège",
-       "50"
-      ],
-      [
-       "Mentor",
-       "60"
-      ],
-      [
-       "Magnat",
-       "70"
-      ],
-      [
-       "Tycoon",
-       "80"
-      ],
-      [
-       "Élite",
-       "90"
-      ],
-      [
-       "Souverain",
-       "100"
-      ],
-      [
-       "Empire",
-       "200"
-      ],
-      [
-       "Monopole",
-       "300"
-      ],
-      [
-       "Cartel",
-       "400"
-      ],
-      [
-       "Pilier de Supreme City",
-       "500"
-      ],
-      [
-       "Architecte",
-       "600"
-      ],
-      [
-       "Oligarque",
-       "700"
-      ],
-      [
-       "Pinacle",
-       "800"
-      ],
-      [
-       "Apex",
-       "900"
-      ],
-      [
-       "Suprême Absolu",
-       "1 000"
-      ]
-     ]
-    },
-    {
-     "titre": "Bonus Suprême",
-     "colonnes": [
-      "Exemplaires Suprêmes",
-      "Bonus sur les gains",
-      "Bonus sur l'équipement"
-     ],
-     "lignes": [
-      [
-       "1",
-       "0,099 %",
-       "0,99 %"
-      ],
-      [
-       "5",
-       "0,476 %",
-       "4,76 %"
-      ],
-      [
-       "10",
-       "0,909 %",
-       "9,09 %"
-      ],
-      [
-       "25",
-       "2 %",
-       "20 %"
-      ],
-      [
-       "50",
-       "3,33 %",
-       "33,33 %"
-      ],
-      [
-       "100",
-       "5 %",
-       "50 %"
-      ],
-      [
-       "250",
-       "7,14 %",
-       "71,43 %"
-      ],
-      [
-       "500",
-       "8,33 %",
-       "83,33 %"
-      ]
-     ]
-    },
-    {
-     "titre": "Ce qu'un tirage peut donner",
-     "colonnes": [
-      "Résultat",
-      "Quand",
-      "Effet"
-     ],
-     "lignes": [
-      [
-       "Nouveau",
-       "Tu n'avais pas cet artéfact",
-       "Il entre dans ta collection au niveau 1"
-      ],
-      [
-       "Amélioré",
-       "Tu l'avais déjà, sous le niveau 10",
-       "+1 niveau"
-      ],
-      [
-       "Rareté au-dessus",
-       "Il était déjà au niveau 10",
-       "Le tirage monte d'une rareté"
-      ],
-      [
-       "Suprême en double",
-       "Artéfact Suprême déjà possédé",
-       "+1 exemplaire : les bonus Suprêmes montent"
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Commun",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Clé USB",
-       "32 Go, suffit pour les essentiels."
-      ],
-      [
-       "Briquet jetable",
-       "Le compagnon discret des premières affaires."
-      ],
-      [
-       "Casio F-91W",
-       "Indestructible. Le premier choix des stratèges."
-      ],
-      [
-       "Lunettes de soleil",
-       "Pour ne jamais croiser le regard du concurrent."
-      ],
-      [
-       "Stylo Bic",
-       "Signature simple. Volume infini."
-      ],
-      [
-       "Carte de visite",
-       "Premier contact. Premier pas."
-      ],
-      [
-       "Casque audio",
-       "Pour s'isoler du bruit du marché."
-      ],
-      [
-       "Sac à dos",
-       "Tout porter. Partout."
-      ],
-      [
-       "Smartphone d'entrée",
-       "Joignable 24/7. Indispensable."
-      ],
-      [
-       "Sneakers basiques",
-       "Toujours prêt à courir vers l'opportunité."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Peu commun",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Carte de crédit",
-       "Premier outil de puissance financière."
-      ],
-      [
-       "Seiko mécanique",
-       "Précision japonaise. Discret signe de réussite."
-      ],
-      [
-       "AirPods Pro",
-       "Productivité en mode mains libres."
-      ],
-      [
-       "Costume Hugo Boss",
-       "L'uniforme du junior cadre ambitieux."
-      ],
-      [
-       "Sac Hervé Chapelier",
-       "Bon goût sans tape-à-l'œil."
-      ],
-      [
-       "Polo Ralph Lauren",
-       "Le code vestimentaire informel des clubs."
-      ],
-      [
-       "Apple Watch",
-       "Notifications synchronisées avec ton empire."
-      ],
-      [
-       "Téléviseur 4K",
-       "Pour observer le monde en haute définition."
-      ],
-      [
-       "iPad",
-       "Productivité mobile. Présentations partout."
-      ],
-      [
-       "Vélo électrique",
-       "Mobilité urbaine premium. Et écolo."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Rare",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Rolex Submariner",
-       "Le symbole universel de la réussite."
-      ],
-      [
-       "Sac Louis Vuitton",
-       "L'iconique monogrammé. Patrimoine portable."
-      ],
-      [
-       "Tesla Model 3",
-       "Mobilité électrique premium. Pilote automatique."
-      ],
-      [
-       "Costume sur mesure",
-       "Coupe parfaite. Coût caché significatif."
-      ],
-      [
-       "Bague en or massif",
-       "Signature de richesse traditionnelle."
-      ],
-      [
-       "Tour Roland Garros",
-       "Y être vu. Y être respecté."
-      ],
-      [
-       "Stylo Mont Blanc",
-       "Signer des contrats avec gravité."
-      ],
-      [
-       "Cigare Cohiba",
-       "L'art de prendre son temps."
-      ],
-      [
-       "iPhone Pro Max",
-       "L'outil de pouvoir de poche."
-      ],
-      [
-       "Studio Manhattan",
-       "Adresse new-yorkaise pour le réseau."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Épique",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Patek Philippe",
-       "On n'en est jamais vraiment propriétaire."
-      ],
-      [
-       "Mercedes AMG GT",
-       "L'élégance allemande. Puissance brute."
-      ],
-      [
-       "Manoir provençal",
-       "Résidence secondaire dans le Sud."
-      ],
-      [
-       "Tableau Banksy",
-       "L'anonymat valorisé en millions."
-      ],
-      [
-       "Diamant 5 carats",
-       "Pur, naturel, certifié. Liquide universel."
-      ],
-      [
-       "Yacht 30 mètres",
-       "La liberté en mer Méditerranée."
-      ],
-      [
-       "Penthouse Dubaï",
-       "Vue sur le Burj Khalifa au coucher."
-      ],
-      [
-       "Lingot d'or 1 kg",
-       "La valeur refuge ultime."
-      ],
-      [
-       "Cave à vin millésimée",
-       "Romanée-Conti, Pétrus, Cheval Blanc."
-      ],
-      [
-       "Ta marque de mode",
-       "Lancée à Paris. Vendue à New York."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Légendaire",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Jet privé Gulfstream",
-       "Coast-to-coast en quelques heures."
-      ],
-      [
-       "Yacht 100 mètres",
-       "Catégorie super-yacht. Équipage de 30."
-      ],
-      [
-       "Villa Saint-Tropez",
-       "Le club Cinquante-Cinq à pied."
-      ],
-      [
-       "Tableau Picasso",
-       "Toile authentique période bleue."
-      ],
-      [
-       "Île privée",
-       "Une île aux Caraïbes. À toi seul."
-      ],
-      [
-       "Patek Sky Moon",
-       "La complication ultime de l'horlogerie."
-      ],
-      [
-       "Couronne en diamants",
-       "Une couronne de Cartier. Pour les couronnements."
-      ],
-      [
-       "Hélicoptère privé",
-       "De ton penthouse à ton yacht en 15 min."
-      ],
-      [
-       "Ton casino à Vegas",
-       "Tu es propriétaire de la maison."
-      ],
-      [
-       "Studio Hollywood",
-       "Tu produis les blockbusters de l'été."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Mythique",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Tour Eiffel",
-       "La tour parisienne. Symbole universel."
-      ],
-      [
-       "Statue de la Liberté",
-       "Le phare de la liberté mondiale."
-      ],
-      [
-       "Big Ben",
-       "L'horloge la plus célèbre du monde."
-      ],
-      [
-       "Empire State Building",
-       "Le gratte-ciel iconique de Manhattan."
-      ],
-      [
-       "Burj Khalifa",
-       "Plus haute tour du monde. 828 m."
-      ],
-      [
-       "Colisée de Rome",
-       "L'amphithéâtre des empereurs."
-      ],
-      [
-       "Grande Muraille",
-       "Visible depuis l'espace (presque)."
-      ],
-      [
-       "Christ Rédempteur",
-       "Veille sur Rio de Janeiro."
-      ],
-      [
-       "Opéra de Sydney",
-       "Voiles blanches sur la baie."
-      ],
-      [
-       "Taj Mahal",
-       "Monument à l'amour éternel."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Divin",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Pyramides de Gizeh",
-       "Les seules merveilles encore debout."
-      ],
-      [
-       "Mont Everest",
-       "8 849 m. Le toit du monde."
-      ],
-      [
-       "Grand Canyon",
-       "446 km de roches sculptées par l'eau."
-      ],
-      [
-       "Chutes du Niagara",
-       "2 400 m³ d'eau par seconde."
-      ],
-      [
-       "Aurores boréales",
-       "Les rideaux dansants du Grand Nord."
-      ],
-      [
-       "Grande Barrière",
-       "2 300 km de récif vivant."
-      ],
-      [
-       "Machu Picchu",
-       "La cité perdue des Incas, à 2 430 m."
-      ],
-      [
-       "Désert du Sahara",
-       "9 millions de km² de dunes mouvantes."
-      ],
-      [
-       "Îles Galápagos",
-       "Le laboratoire vivant de l'évolution."
-      ],
-      [
-       "Continent Antarctique",
-       "14 millions de km² de glace pure."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Antique",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Saint Graal",
-       "Le calice de la Cène. Don d'immortalité."
-      ],
-      [
-       "Arche d'Alliance",
-       "Contient les Tables de la Loi originales."
-      ],
-      [
-       "Couronne de Charlemagne",
-       "Couronne du Saint-Empire romain germanique."
-      ],
-      [
-       "Trône de Toutankhamon",
-       "Or et lapis-lazuli du Pharaon."
-      ],
-      [
-       "Excalibur",
-       "L'épée du roi Arthur, gardée par la Dame du Lac."
-      ],
-      [
-       "Pierre philosophale",
-       "Transmute le plomb en or. Élixir de longue vie."
-      ],
-      [
-       "Sceptre d'Alexandre",
-       "Symbole de l'empire le plus vaste de l'Antiquité."
-      ],
-      [
-       "Lance de Longinus",
-       "Lance romaine qui transperça le Christ."
-      ],
-      [
-       "Trésor de Toutankhamon",
-       "5 398 objets en or massif du Pharaon."
-      ],
-      [
-       "Manuscrits Mer Morte",
-       "Les plus anciens textes bibliques connus."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Ancestral",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Atlantide",
-       "Le continent englouti de Platon."
-      ],
-      [
-       "Eldorado",
-       "La cité d'or perdue d'Amérique du Sud."
-      ],
-      [
-       "Tour de Babel",
-       "Atteindre les cieux. Avant la confusion des langues."
-      ],
-      [
-       "Pommes des Hespérides",
-       "Fruits d'or de l'immortalité."
-      ],
-      [
-       "Toison d'Or",
-       "Conquise par Jason et les Argonautes."
-      ],
-      [
-       "Cité de Shambhala",
-       "Royaume bouddhiste caché dans l'Himalaya."
-      ],
-      [
-       "Île d'Avalon",
-       "Où repose le roi Arthur en attendant son retour."
-      ],
-      [
-       "Jardins de Babylone",
-       "La 2e merveille du monde antique, disparue."
-      ],
-      [
-       "Asgard",
-       "Le royaume des dieux nordiques."
-      ],
-      [
-       "Continent de Mu",
-       "Continent perdu du Pacifique, civilisation oubliée."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Prismatique",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Trou noir artificiel",
-       "Singularité contrôlée. Source d'énergie infinie."
-      ],
-      [
-       "Singularité tech",
-       "L'instant où l'IA dépasse l'humain."
-      ],
-      [
-       "IA générale (AGI)",
-       "L'intelligence artificielle universelle."
-      ],
-      [
-       "Voyageur temporel",
-       "Machine pour traverser les époques."
-      ],
-      [
-       "Ordinateur quantique",
-       "Qubits massifs. Casse tout chiffrement classique."
-      ],
-      [
-       "Téléportation atomique",
-       "Déplace la matière instantanément."
-      ],
-      [
-       "Cristal multidim.",
-       "Fenêtre vers les dimensions parallèles."
-      ],
-      [
-       "Étoile à neutrons",
-       "Matière 100 milliards de fois plus dense que l'eau."
-      ],
-      [
-       "Voile interstellaire",
-       "Propulsée par photons. Atteint Alpha Centauri."
-      ],
-      [
-       "Hyperdrive",
-       "Distorsion de l'espace-temps. Voyage subluminique."
-      ]
-     ]
-    },
-    {
-     "titre": "Artéfacts — Suprême",
-     "colonnes": [
-      "Artéfact",
-      "Description"
-     ],
-     "lignes": [
-      [
-       "Code Source Univers",
-       "Les lignes de code qui font tourner la réalité."
-      ],
-      [
-       "L'Idée Originale",
-       "La toute première pensée, avant le Big Bang."
-      ],
-      [
-       "Conscience Suprême",
-       "L'esprit qui contient tous les esprits."
-      ],
-      [
-       "Big Bang en bouteille",
-       "L'explosion primordiale, contenue et reproductible."
-      ],
-      [
-       "Œil de l'Omniscience",
-       "Voit tout. Sait tout. Toujours."
-      ],
-      [
-       "Volonté Divine",
-       "Le fiat lux qui crée et défait les mondes."
-      ],
-      [
-       "Étincelle Première",
-       "La toute première vibration de l'existence."
-      ],
-      [
-       "Souffle de Vie",
-       "L'anima qui anime toute matière."
-      ],
-      [
-       "Équation Ultime",
-       "La théorie du tout. En une seule ligne."
-      ],
-      [
-       "Infini Encapsulé",
-       "L'absolu contenu dans une forme finie."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "menu",
-   "titre": "Menu et réglages",
-   "cartes": [
-    {
-     "nom": "Menu",
-     "img": "wiki/img/ville/menu_pause.jpg",
-     "chiffres": [
-      [
-       "Touche",
-       "ÉCHAP"
-      ]
-     ],
-     "texte": "Reprendre, Réglages, Débloquer le joueur, Sauvegarder et quitter. La version du jeu est écrite en bas.",
-     "secret": false
-    },
-    {
-     "nom": "Commandes",
-     "img": "wiki/img/ville/reglages_commandes.jpg",
-     "chiffres": [
-      [
-       "Actions",
-       "14"
-      ],
-      [
-       "Touches",
-       "2 par action"
-      ]
-     ],
-     "texte": "Change chaque touche. Deux dispositions toutes prêtes : AZERTY et QWERTY.",
-     "secret": false
-    },
-    {
-     "nom": "Jeu et caméra",
-     "chiffres": [
-      [
-       "Souris",
-       "0,2 à 3"
-      ],
-      [
-       "Champ",
-       "70 à 110°"
-      ],
-      [
-       "Distance",
-       "2,5 à 7 m"
-      ]
-     ],
-     "texte": "Sensibilité, axe vertical inversé, champ de vision, distance, effets de vitesse.",
-     "secret": false
-    },
-    {
-     "nom": "Vidéo",
-     "img": "wiki/img/ville/reglages_video.jpg",
-     "chiffres": [
-      [
-       "Qualité",
-       "4 niveaux"
-      ],
-      [
-       "Images/s",
-       "30 à 240"
-      ],
-      [
-       "Échelle",
-       "50 à 100 %"
-      ]
-     ],
-     "texte": "Mode d'affichage, résolution, VSync, luminosité, ombres, textures, effets.",
-     "secret": false
-    },
-    {
-     "nom": "Audio",
-     "chiffres": [
-      [
-       "Volumes",
-       "5"
-      ]
-     ],
-     "texte": "Général, Musique, Effets, Ambiance, Interface. Son coupé en arrière-plan.",
-     "secret": false
-    },
-    {
-     "nom": "Accessibilité",
-     "chiffres": [
-      [
-       "Interface",
-       "80 à 130 %"
-      ]
-     ],
-     "texte": "Taille de l'interface, effets de vitesse, éclats lumineux réduits.",
-     "secret": false
-    },
-    {
-     "nom": "Sauvegarder et quitter",
-     "img": "wiki/img/ville/menu_quitter.jpg",
-     "chiffres": [],
-     "texte": "Ta partie et ta position en ville sont gardées, même si tu fermes la fenêtre. Tu reviens au même endroit, et le launcher se rouvre.",
-     "secret": false
-    },
-    {
-     "nom": "Quitter une partie",
-     "img": "wiki/img/ville/menu_partie.jpg",
-     "chiffres": [],
-     "texte": "Dans un jeu, le menu propose de sauvegarder et quitter la partie en cours.",
-     "secret": false
-    },
-    {
-     "nom": "Se déconnecter",
-     "chiffres": [],
-     "texte": "Ton compte Discord est oublié sur ce PC. Le bouton n'apparaît que si le jeu est lancé sans le launcher ; sinon on se déconnecte depuis le launcher.",
-     "secret": false
-    },
-    {
-     "nom": "Connexion Discord",
-     "img": "wiki/img/ville/connexion.jpg",
-     "chiffres": [],
-     "texte": "On entre dans la ville avec son compte Discord.",
-     "secret": false
-    },
-    {
-     "nom": "Launcher",
-     "img": "wiki/img/ville/launcher.jpg",
-     "chiffres": [],
-     "texte": "Il lance le jeu, le met à jour et affiche ton Supremium.",
-     "secret": false
-    },
-    {
-     "nom": "Mises à jour",
-     "chiffres": [],
-     "texte": "Une nouvelle version est annoncée à l'écran et dans le menu.",
-     "secret": false
-    },
-    {
-     "nom": "Écran de chargement",
-     "img": "wiki/img/ville/chargement.jpg",
-     "chiffres": [
-      [
-       "Astuces",
-       "9"
-      ]
-     ],
-     "texte": "Au lancement, à chaque porte et à chaque téléportation. Il annonce où tu vas, glisse une astuce, et fige ton personnage jusqu'à ce que le sol soit là.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Tous les réglages",
-     "colonnes": [
-      "Page",
-      "Réglage",
-      "Valeurs"
-     ],
-     "lignes": [
-      [
-       "Commandes",
-       "14 actions",
-       "Une touche principale et une secondaire chacune"
-      ],
-      [
-       "Commandes",
-       "Défaut AZERTY / Défaut QWERTY",
-       "Remet les touches d'origine"
-      ],
-      [
-       "Jeu et caméra",
-       "Sensibilité de la souris",
-       "0,2 à 3"
-      ],
-      [
-       "Jeu et caméra",
-       "Inverser l'axe vertical",
-       "Oui / Non"
-      ],
-      [
-       "Jeu et caméra",
-       "Champ de vision",
-       "70 à 110° (90° au départ)"
-      ],
-      [
-       "Jeu et caméra",
-       "Distance de la caméra",
-       "2,5 à 7 m (4,4 m au départ)"
-      ],
-      [
-       "Jeu et caméra",
-       "Effets de vitesse",
-       "Oui / Non"
-      ],
-      [
-       "Vidéo",
-       "Mode d'affichage",
-       "Plein écran, plein écran fenêtré, fenêtré"
-      ],
-      [
-       "Vidéo",
-       "Résolution",
-       "Celle de l'écran, ou au choix"
-      ],
-      [
-       "Vidéo",
-       "Synchronisation verticale",
-       "Oui / Non"
-      ],
-      [
-       "Vidéo",
-       "Limite d'images par seconde",
-       "30, 60, 90, 120, 144, 165, 240, illimitée"
-      ],
-      [
-       "Vidéo",
-       "Luminosité",
-       "73 à 127 %"
-      ],
-      [
-       "Vidéo",
-       "Préréglage de qualité",
-       "Basse, Moyenne, Élevée, Ultra"
-      ],
-      [
-       "Vidéo",
-       "Ombres, Textures, Effets et éclairage, Anti-crénelage",
-       "Réglables un par un"
-      ],
-      [
-       "Vidéo",
-       "Échelle de résolution",
-       "50 à 100 %"
-      ],
-      [
-       "Audio",
-       "Général, Musique, Effets, Ambiance, Interface",
-       "0 à 100 % chacun"
-      ],
-      [
-       "Audio",
-       "Couper le son en arrière-plan",
-       "Oui / Non (oui au départ)"
-      ],
-      [
-       "Accessibilité",
-       "Taille de l'interface",
-       "80 à 130 %, par pas de 10"
-      ],
-      [
-       "Accessibilité",
-       "Effets de vitesse",
-       "Oui / Non"
-      ],
-      [
-       "Accessibilité",
-       "Réduire les éclats lumineux",
-       "Oui / Non (calme les tirages du Portail)"
-      ]
-     ]
-    },
-    {
-     "titre": "Boutons du menu",
-     "colonnes": [
-      "Bouton",
-      "Ce qu'il fait"
-     ],
-     "lignes": [
-      [
-       "Reprendre",
-       "Ferme le menu"
-      ],
-      [
-       "Réglages",
-       "Cinq pages : Commandes, Jeu et caméra, Vidéo, Audio, Accessibilité"
-      ],
-      [
-       "Débloquer le joueur",
-       "Te remet à un endroit sûr"
-      ],
-      [
-       "Sauvegarder et quitter la partie en cours",
-       "Dans un jeu : sauvegarde et retour au hall"
-      ],
-      [
-       "Mettre à jour",
-       "Apparaît quand une nouvelle version existe"
-      ],
-      [
-       "Se déconnecter",
-       "Oublie ton compte Discord sur ce PC (seulement si le jeu est lancé sans le launcher)"
-      ],
-      [
-       "Sauvegarder et quitter",
-       "Garde ta position et ferme le jeu"
-      ]
-     ]
-    },
-    {
-     "titre": "Astuces de l'écran de chargement",
-     "colonnes": [
-      "Astuce"
-     ],
-     "lignes": [
-      [
-       "TAB ouvre ta montre : téléportation, quêtes du jour, joueurs en ligne."
-      ],
-      [
-       "M ouvre la carte de la ville."
-      ],
-      [
-       "MAJ pour un dash : pratique pour traverser l'esplanade."
-      ],
-      [
-       "La borne de l'Hôtel de Ville garde tes récompenses jusqu'à 8 heures : passe la voir."
-      ],
-      [
-       "Les quêtes du jour se récupèrent au guichet de l'Hôtel de Ville."
-      ],
-      [
-       "Au Portail, un artéfact n'agit que s'il est équipé."
-      ],
-      [
-       "Les touches 1 à 6 affichent une bulle au-dessus de ta tête."
-      ],
-      [
-       "Coincé quelque part ? Menu pause, puis « Débloquer le joueur »."
-      ],
-      [
-       "La montre change d'onglets selon le bâtiment où tu te trouves."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "touches",
-   "titre": "Touches",
-   "cartes": [
-    {
-     "nom": "Se déplacer",
-     "img": "wiki/img/ville/t_zqsd.png",
-     "chiffres": [
-      [
-       "Touches",
-       "Z Q S D"
-      ],
-      [
-       "Aussi",
-       "Flèches"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Regarder",
-     "img": "wiki/img/ville/t_souris.png",
-     "chiffres": [
-      [
-       "Caméra",
-       "Souris"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Sauter / Jetpack",
-     "img": "wiki/img/ville/t_espace.png",
-     "chiffres": [
-      [
-       "Touche",
-       "ESPACE"
-      ]
-     ],
-     "texte": "Maintenir en l'air pour le jetpack.",
-     "secret": false
-    },
-    {
-     "nom": "Dash",
-     "img": "wiki/img/ville/t_maj.png",
-     "chiffres": [
-      [
-       "Touche",
-       "MAJ"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Interagir",
-     "img": "wiki/img/ville/t_e.png",
-     "chiffres": [
-      [
-       "Touche",
-       "E"
-      ]
-     ],
-     "texte": "Entrer, parler, s'asseoir, récupérer.",
-     "secret": false
-    },
-    {
-     "nom": "Garde-robe",
-     "img": "wiki/img/ville/t_g.png",
-     "chiffres": [
-      [
-       "Touche",
-       "G"
-      ]
-     ],
-     "texte": "Referme la garde-robe. Dehors, elle rappelle seulement d'aller au kiosque de l'Hôtel de Ville.",
-     "secret": false
-    },
-    {
-     "nom": "Carte et objectifs",
-     "img": "wiki/img/ville/t_m.png",
-     "chiffres": [
-      [
-       "Touche",
-       "M"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Montre",
-     "img": "wiki/img/ville/t_tab.png",
-     "chiffres": [
-      [
-       "Touche",
-       "TAB"
-      ]
-     ],
-     "texte": "Téléportation et profil.",
-     "secret": false
-    },
-    {
-     "nom": "Roue d'émotes",
-     "img": "wiki/img/ville/t_t.png",
-     "chiffres": [
-      [
-       "Touche",
-       "T"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Bulles",
-     "img": "wiki/img/ville/t_bulles.png",
-     "chiffres": [
-      [
-       "Touches",
-       "1 à 0"
-      ],
-      [
-       "AZERTY",
-       "& é \" ' ( - è _ ç à"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Profil",
-     "img": "wiki/img/ville/t_p.png",
-     "chiffres": [
-      [
-       "Touche",
-       "P"
-      ]
-     ],
-     "texte": "Ouvre la montre directement sur l'onglet Profil.",
-     "secret": false
-    },
-    {
-     "nom": "Menu",
-     "img": "wiki/img/ville/t_echap.png",
-     "chiffres": [
-      [
-       "Touche",
-       "ÉCHAP"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Capturer (Shyns)",
-     "img": "wiki/img/ville/t_c.png",
-     "chiffres": [
-      [
-       "Touche",
-       "C"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Flèches",
-     "img": "wiki/img/ville/t_fleches.png",
-     "chiffres": [
-      [
-       "Rôle",
-       "Se déplacer"
-      ]
-     ],
-     "texte": "Les flèches font la même chose que Z Q S D.",
-     "secret": false
-    },
-    {
-     "nom": "Tout changer",
-     "img": "wiki/img/ville/reglages_commandes.jpg",
-     "chiffres": [
-      [
-       "Menu",
-       "ÉCHAP › Réglages"
-      ]
-     ],
-     "texte": "Chaque action accepte une touche principale et une secondaire.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Toutes les touches",
-     "colonnes": [
-      "Action",
-      "Touche",
-      "Seconde touche"
-     ],
-     "lignes": [
-      [
-       "Avancer",
-       "Z",
-       "Flèche haut"
-      ],
-      [
-       "Reculer",
-       "S",
-       "Flèche bas"
-      ],
-      [
-       "Aller à gauche",
-       "Q",
-       "Flèche gauche"
-      ],
-      [
-       "Aller à droite",
-       "D",
-       "Flèche droite"
-      ],
-      [
-       "Sauter / Jetpack (maintenir)",
-       "ESPACE",
-       "—"
-      ],
-      [
-       "Dash",
-       "MAJ gauche",
-       "—"
-      ],
-      [
-       "Garde-robe (refermer)",
-       "G",
-       "—"
-      ],
-      [
-       "Interagir",
-       "E",
-       "—"
-      ],
-      [
-       "Profil",
-       "P",
-       "—"
-      ],
-      [
-       "Menu",
-       "ÉCHAP",
-       "—"
-      ],
-      [
-       "Carte et objectifs",
-       "M",
-       "—"
-      ],
-      [
-       "Montre",
-       "TAB",
-       "—"
-      ],
-      [
-       "Roue d'émotes",
-       "T",
-       "—"
-      ],
-      [
-       "Capturer (Shyns)",
-       "C",
-       "—"
-      ],
-      [
-       "Bulles 1 à 10",
-       "1 2 3 4 5 6 7 8 9 0",
-       "& é \" ' ( - è _ ç à, ou pavé numérique"
-      ]
-     ]
-    },
-    {
-     "titre": "Dans une discussion",
-     "colonnes": [
-      "Moment",
-      "Touche"
-     ],
-     "lignes": [
-      [
-       "Le texte s'écrit",
-       "N'importe quelle touche ou un clic : tout afficher"
-      ],
-      [
-       "Texte affiché",
-       "N'importe quelle touche : suite, ou terminer"
-      ],
-      [
-       "Question à choix",
-       "Haut / Bas (ou Z / S) puis Entrée, le chiffre, ou un clic"
-      ]
-     ]
-    }
-   ]
-  }
- ]
-};
+window.WIKI["ville"] = { titre: "La ville", accroche: "Une ville néon sous la pluie : un Hôtel de Ville, un Portail, quatre jeux.", couleur: "#fbd24e", onglets: [
+  { id: "batiments", titre: "Bâtiments", cartes: [
+    { nom: "Supreme City", img: "wiki/img/ville/vue_aerienne.jpg", chiffres: [["Bâtiments", "6"], ["Jeux", "4"], ["Rayon", "250 m"]], texte: "Une place ronde sous la pluie : l'Hôtel de Ville au centre, cinq bâtiments autour.", secret: false },
+    { nom: "Hôtel de Ville", img: "wiki/img/ville/bat_hotel.jpg", badge: "Centre", chiffres: [["Place", "Centre"], ["Couleur", "Or"]], texte: "Récompenses, quêtes, succès, boutique des sillages, boutique de tenues, classement.", secret: false },
+    { nom: "Portail", img: "wiki/img/ville/bat_portail.jpg", chiffres: [["Couleur", "Violet"], ["Artéfacts", "140"]], texte: "On y invoque des artéfacts avec du Supremium. Chacun donne un bonus, pour toujours.", secret: false },
+    { nom: "Casino", img: "wiki/img/ville/bat_casino.jpg", badge: "Jeu", chiffres: [["Couleur", "Magenta"]], texte: "Tables de jeu et machines.", secret: false },
+    { nom: "Shyns", img: "wiki/img/ville/bat_shyns.jpg", badge: "Jeu", chiffres: [["Couleur", "Cyan"]], texte: "Le monde des Shyns : des créatures à capturer.", secret: false },
+    { nom: "Eldoria", img: "wiki/img/ville/bat_eldoria.jpg", badge: "Jeu", chiffres: [["Couleur", "Vert d'eau"]], texte: "Expéditions et combats dans un autre monde.", secret: false },
+    { nom: "Surge", img: "wiki/img/ville/bat_surge.jpg", badge: "Jeu", chiffres: [["Couleur", "Bleu"]], texte: "L'arène sous la ville.", secret: false },
+    { nom: "Entrer dans un bâtiment", img: "wiki/img/ville/hotel_entree.jpg", chiffres: [["Touche", "E"]], texte: "Approche-toi de la porte : « Entrer » s'affiche.", secret: false },
+    { nom: "Point d'arrivée", img: "wiki/img/ville/arrivee.jpg", chiffres: [["Côté", "Sud"]], texte: "Tu arrives face à l'Hôtel de Ville. Deux hôtes t'attendent.", secret: false },
+    { nom: "Parvis central", img: "wiki/img/ville/hud.jpg", badge: "Zone", chiffres: [["Jusqu'à", "80 m"]], texte: "La zone autour de l'Hôtel de Ville. Son nom s'affiche sous la minicarte.", secret: false },
+    { nom: "Esplanade", img: "wiki/img/ville/place_bassin.jpg", badge: "Zone", chiffres: [["Jusqu'à", "228 m"], ["Bassins", "8"]], texte: "La grande place, ses bassins et ses bancs. Les bâtiments sont à 175 m du centre.", secret: false },
+    { nom: "Rocade extérieure", img: "wiki/img/ville/ville_haut.jpg", badge: "Zone", chiffres: [["Limite", "250 m"]], texte: "Le bord de la ville. Un dôme invisible empêche de sortir, même au jetpack.", secret: false }
+  ], tableaux: [
+    { titre: "Les six bâtiments", colonnes: ["Bâtiment", "Couleur", "Place", "Ce qu'on y fait"], lignes: [
+      ["Hôtel de Ville", "Or", "Centre", "Récompenses, quêtes, succès, boutique des sillages, boutique de tenues, classement"],
+      ["Casino", "Magenta", "Couronne, 175 m", "Tables de jeu et machines"],
+      ["Shyns", "Cyan", "Couronne, 175 m", "Le monde des Shyns"],
+      ["Portail", "Violet", "Couronne, 175 m", "Invoquer des artéfacts, compléter la collection, gagner des bonus"],
+      ["Eldoria", "Vert d'eau", "Couronne, 175 m", "Expéditions et combats"],
+      ["Surge", "Bleu", "Couronne, 175 m", "L'arène"]
+    ] },
+    { titre: "Les zones de la ville", colonnes: ["Zone", "Distance du centre", "Ce qu'on y trouve"], lignes: [
+      ["Parvis central", "0 à 80 m", "L'Hôtel de Ville, un trottoir de passants"],
+      ["Esplanade", "80 à 228 m", "Les cinq bâtiments, 8 bassins, 48 bancs"],
+      ["Rocade extérieure", "228 à 250 m", "Le trottoir du bord, le garde-corps, puis le dôme"]
+    ] }
+  ] },
+  { id: "vie", titre: "La vie en ville", cartes: [
+    { nom: "Habitants", img: "wiki/img/ville/habitant_assis.jpg", chiffres: [["En ville", "70"], ["Prénoms", "30"], ["Touche", "E"]], texte: "Passants, petits groupes, gens assis. Tous ont quelque chose à dire.", secret: false },
+    { nom: "Parler à un habitant", img: "wiki/img/ville/parler.jpg", chiffres: [["Touche", "E"]], texte: "Le texte s'écrit vite. Une touche l'affiche d'un coup, une autre passe à la suite.", secret: false },
+    { nom: "Guides « ! »", img: "wiki/img/ville/guide_choix.jpg", chiffres: [["Guides", "9"]], texte: "Un « ! » au-dessus de la tête : il présente le lieu et propose de t'y emmener.", secret: false },
+    { nom: "Nova", img: "wiki/img/ville/nova.jpg", badge: "1re fois", chiffres: [["Messages", "4"]], texte: "Elle t'accueille au tout premier lancement et explique l'essentiel.", secret: false },
+    { nom: "Bancs", img: "wiki/img/ville/banc.jpg", chiffres: [["Bancs", "48"], ["Places", "96"], ["Touche", "E"]], texte: "Autour des bassins. E pour s'asseoir ; E ou bouger pour se lever.", secret: false },
+    { nom: "Autres joueurs", img: "wiki/img/ville/autres_joueurs.jpg", chiffres: [["Mise à jour", "8 s"], ["Visibles", "40 max"]], texte: "Tu vois leur tenue, leur pseudo, leur sillage et leurs bulles, avec quelques secondes de retard.", secret: false },
+    { nom: "Ils te répondent", img: "wiki/img/ville/salut.jpg", chiffres: [["Bulle", "Salut !"]], texte: "Dis « Salut ! » près d'un habitant : il te fait signe de la main.", secret: true },
+    { nom: "Publicités", img: "wiki/img/ville/publicites.jpg", chiffres: [["Affiches", "96"]], texte: "De fausses pubs sur les immeubles. Jamais deux identiques dans le même regard.", secret: false },
+    { nom: "Métro aérien", chiffres: [["Rames", "2"]], texte: "Deux rames tournent sur la voie au-dessus de la ville.", secret: false },
+    { nom: "Véhicules volants", img: "wiki/img/ville/volant.jpg", chiffres: [["En vol", "18"]], texte: "Ils circulent en cercle au-dessus du canal et de la ville.", secret: false },
+    { nom: "Drones", img: "wiki/img/ville/drone.jpg", chiffres: [["En vol", "14"]], texte: "De petites rondes à basse altitude au-dessus de la place.", secret: false },
+    { nom: "Guichetiers", chiffres: [["À l'Hôtel de Ville", "4"]], texte: "Un habitant derrière chaque comptoir de l'Hôtel de Ville.", secret: false },
+    { nom: "Pluie et orage", chiffres: [["Pluie", "Toujours"]], texte: "Pluie fine en continu, brume qui bouge, et parfois deux éclairs au loin.", secret: false },
+    { nom: "Musique", chiffres: [["Morceaux", "3"]], texte: "Trois musiques s'enchaînent, avec le fond sonore de la ville et de la pluie.", secret: false }
+  ], tableaux: [
+    { titre: "Qui vit en ville", colonnes: ["Habitants", "Nombre", "Où"], lignes: [
+      ["Passants", "26", "Trois trottoirs ronds : 7 au parvis, 9 sur l'esplanade, 10 au bord"],
+      ["Groupes devant les bâtiments", "25", "Devant chacun des cinq bâtiments : un groupe de 3 (avec le guide) et un de 2"],
+      ["Assis sur les bancs", "12", "Autour des huit bassins"],
+      ["Devant l'Hôtel de Ville", "5", "Un groupe de 3 (avec le guide) et un de 2"],
+      ["Hôtes à l'arrivée", "2", "Près du point d'arrivée, dont le guide d'accueil"],
+      ["Guichetiers", "4", "Derrière les comptoirs de l'Hôtel de Ville"],
+      ["Hôtesse du hall", "1", "Près de l'entrée de l'Hôtel de Ville"]
+    ] },
+    { titre: "Les guides « ! »", colonnes: ["Guide", "Où", "Ce qu'il propose"], lignes: [
+      ["Casino", "Devant le Casino", "Présente le lieu, puis « Je t'emmène à l'intérieur ? »"],
+      ["Shyns", "Devant Shyns", "Idem"],
+      ["Portail", "Devant le Portail", "Idem"],
+      ["Eldoria", "Devant Eldoria", "Idem"],
+      ["Surge", "Devant Surge", "Idem"],
+      ["Hôtel de Ville", "Devant l'entrée sud", "Idem, vers l'Hôtel de Ville"],
+      ["Accueil", "Point d'arrivée", "Explique la ville, la montre et la carte"],
+      ["Hall de l'Hôtel de Ville", "À l'intérieur", "Explique la borne et les comptoirs"],
+      ["Portail", "À l'intérieur", "Explique l'autel et les trois onglets : Invoquer, Collection, Bonus"]
+    ] },
+    { titre: "Ce qui bouge dans le décor", colonnes: ["Élément", "Nombre", "Détail"], lignes: [
+      ["Rames de métro aérien", "2", "Elles tournent sur la voie, à l'opposé l'une de l'autre"],
+      ["Véhicules volants", "18", "15 au-dessus du canal et de la ville, 3 très haut"],
+      ["Drones", "14", "Rondes basses au-dessus de la place"],
+      ["Publicités", "96", "Toutes différentes, réparties tout autour"],
+      ["Musiques", "3", "Elles s'enchaînent"],
+      ["Éclairs", "2 à la fois", "Un bref, une pause, un plus long"]
+    ] },
+    { titre: "Les 96 fausses publicités", colonnes: ["Marque", "Slogan"], lignes: [
+      ["NÉCROSOFT", "Vos données vous survivront."],
+      ["BANQUE ORBITALE", "Votre découvert, vu de l'espace."],
+      ["ASSURANCE VIE", "Condition : rester en vie."],
+      ["RAGOÛT MYSTÈRE", "Ne posez pas de questions."],
+      ["CRYO-DODO", "Réveil garanti* (*non garanti)"],
+      ["REINS D'OCCASION", "Reprise de l'ancien."],
+      ["AIR PUR", "Désormais sur abonnement."],
+      ["DRONE-PIZZA", "Livrée ou écrasée en 10 min."],
+      ["CLONE & CO", "Deux pour le prix de vous."],
+      ["MÉMOIRE+", "Oubliez votre ex en un clic."],
+      ["VOTEZ", "Ça ne change rien, mais ça occupe."],
+      ["PRÊT EXPRESS", "Remboursez sur 3 générations."],
+      ["SOMMEIL™", "Bientôt en option payante."],
+      ["TAXI VOLANT", "Atterrissage en supplément."],
+      ["CAFÉ NOIR", "Comme votre avenir."],
+      ["RH-BOT", "Votre licenciement, avec le sourire."],
+      ["PLUIE ACIDE", "Parapluies -50 %."],
+      ["CIMETIÈRE VIP", "Vue imprenable sur le casino."],
+      ["SUPREMIUM", "Dépensez-le avant nous."],
+      ["GYM 3000", "Remplacez vos jambes."],
+      ["EAU", "Édition limitée."],
+      ["AMIS VIRTUELS", "Ils ne vous jugent pas (en option)."],
+      ["DENTISTE 24H", "Sans attente. Sans anesthésie."],
+      ["LOTERIE", "100 % des perdants ont joué."],
+      ["OXY-BAR", "Le premier souffle est offert."],
+      ["SOLEIL+", "Visible en 4K. Dehors : non."],
+      ["DETTE & FILS", "Héritez du crédit de papa."],
+      ["ROBO-NOUNOU", "Elle n'oublie jamais. Jamais."],
+      ["NUAGE PRIVÉ", "Il pleut uniquement chez vous."],
+      ["CERVEAU CLOUD", "Pensez moins, stockez plus."],
+      ["TÉLÉPORT ÉCO", "90 % de vous arrive à destination."],
+      ["VIANDE 2.0", "Presque d'origine animale."],
+      ["PILULE BONHEUR", "Effet secondaire : la lucidité."],
+      ["JOB À VIE", "Et même un peu après."],
+      ["ASCENSEUR SOCIAL", "En panne depuis 2071."],
+      ["MÉTÉO PREMIUM", "Le beau temps est réservé aux abonnés."],
+      ["NEURO-PUB", "Cette affiche est déjà dans votre tête."],
+      ["COLOC ORBITALE", "9 m², 14 colocataires, 0 gravité."],
+      ["SILENCE", "Trente secondes offertes."],
+      ["SOURIRE OBLIGATOIRE", "Par décret municipal."],
+      ["BÉBÉ SUR MESURE", "Options : yeux, QI, garantie."],
+      ["VACANCES VR", "Partez sans quitter votre poste."],
+      ["ÉPARGNE ZÉRO", "Simple. Transparent. Vide."],
+      ["PLANÈTE B", "En rupture de stock."],
+      ["TEMPS LIBRE", "Bientôt en vente à la minute."],
+      ["AVOCAT-BOT", "Coupable en trois secondes."],
+      ["NOSTALGIE", "Rappelez-vous les arbres."],
+      ["SUPER-SOUPE", "Goût : gris."],
+      ["ALGO-DATE", "Votre âme sœur a accepté les conditions."],
+      ["PANNE CHIC", "L'électricité, mais pas tous les jours."],
+      ["CYBER-CHIEN", "Aboie en 12 langues. Ne meurt jamais."],
+      ["MÉTRO-DODO", "Abonnement debout : -20 %."],
+      ["RETRAITE", "Prévue pour vos 112 ans."],
+      ["IMPÔT RESPIRATOIRE", "Expirez, c'est déduit."],
+      ["FAUX SOUVENIRS", "Votre enfance, en mieux."],
+      ["TROU NOIR & FILS", "Déménagements définitifs."],
+      ["BUREAU-LIT", "Dormez là où vous craquez."],
+      ["AMOUR 3.0", "Mise à jour disponible."],
+      ["CAPSULE 4 M²", "Vue sur le voisin incluse."],
+      ["DRONE-TÉMOIN", "Il a tout vu. Il a tout vendu."],
+      ["ANTI-ÂGE", "Ou anti-vous, selon les lots."],
+      ["COACH DE VIDE", "Le néant en cinq étapes."],
+      ["KARMA CRÉDIT", "Vos bonnes actions à 19 %."],
+      ["ÉCRAN TOTAL", "Pour ne plus jamais voir dehors."],
+      ["GRAND FRÈRE", "Il vous aime. Il vous regarde."],
+      ["BIO-BÉTON", "Le goût de la ville."],
+      ["POUBELLE CONNECTÉE", "Elle sait ce que vous avez jeté."],
+      ["CLONAGE EXPRESS", "Ratez votre vie deux fois."],
+      ["ARGENT FACILE", "Pour nous, surtout."],
+      ["RÉVEIL BRUTAL", "Décharge légère. Efficacité totale."],
+      ["ORGANES & CIE", "Le cœur sur la main. Le vôtre."],
+      ["FUSÉE LOW-COST", "Bagages et oxygène en option."],
+      ["MIROIR HONNÊTE", "Retours non acceptés."],
+      ["BURGER IMPRIMÉ", "Couche par couche, sans regret."],
+      ["ROBOT-PSY", "Il comprend. Il facture."],
+      ["OBSOLESCENCE", "Garantie jusqu'à la caisse."],
+      ["TOUR 900", "Au dernier étage, il reste de l'air."],
+      ["PARKING AÉRIEN", "Ne regardez pas en bas."],
+      ["CHAT QUANTIQUE", "Vivant ET en promo."],
+      ["MONOPOLE", "Parce que vous n'avez pas le choix."],
+      ["INFOS", "La vérité, sponsorisée."],
+      ["RÊVES SPONSORISÉS", "Une pub toutes les 8 minutes."],
+      ["DOUBLE VIE", "La première n'a pas marché ?"],
+      ["JETPACK D'OCCASION", "A très peu volé. Une fois."],
+      ["EAU DE PLUIE", "Filtrée deux fois, à peu près."],
+      ["SERRURE VOCALE", "Enrhumé ? Dormez dehors."],
+      ["FIN DU MONDE", "Reportée : jeudi est complet."],
+      ["PARADIS FISCAL", "Désormais en orbite."],
+      ["ÉCOLE EXPRESS", "Diplôme en 12 minutes."],
+      ["BONHEUR™", "Marque déposée. Usage restreint."],
+      ["GLAÇONS D'ARCTIQUE", "Les derniers. Servez-vous."],
+      ["PIGEON-DRONE", "100 % recyclé. Roucoule en wifi."],
+      ["TATOUAGE PUB", "Louez votre front."],
+      ["HORLOGE BIO", "Rachetez vos années perdues."],
+      ["SIESTE FLASH", "Quatre secondes. Réparatrice, paraît-il."],
+      ["DIVORCE EXPRESS", "Un clic. Il garde le chien-robot."]
+    ] }
+  ] },
+  { id: "deplacer", titre: "Se déplacer", cartes: [
+    { nom: "Marcher et courir", img: "wiki/img/ville/t_zqsd.png", chiffres: [["Départ", "6,2 m/s"], ["Max", "15 m/s"], ["Élan", "2,4 s"]], texte: "La vitesse monte toute seule tant que tu avances.", secret: false },
+    { nom: "Dash", img: "wiki/img/ville/dash.jpg", chiffres: [["Touche", "MAJ"], ["Charges", "2"], ["Distance", "≈ 15 m"], ["Recharge", "0,75 s"]], texte: "Un bond à 70 m/s pendant 0,21 s, sans perdre d'altitude. Deux d'affilée possibles, une charge revient toutes les 0,75 s. Moitié moins long en intérieur.", secret: false },
+    { nom: "Saut", img: "wiki/img/ville/t_espace.png", chiffres: [["Touche", "ESPACE"], ["Dehors", "≈ 6 m"], ["Dedans", "≈ 1,8 m"]], texte: "On retombe très vite.", secret: false },
+    { nom: "Jetpack", img: "wiki/img/ville/jetpack.jpg", chiffres: [["Touche", "ESPACE maintenu"], ["Carburant", "3 s"], ["Plein", "≈ 2 s au sol"]], texte: "Maintiens Espace une fois en l'air : montée forte pendant 3 s. Seulement dehors. Le carburant revient au sol, et plus lentement en l'air après 0,7 s sans pousser.", secret: false },
+    { nom: "Jauge de jetpack", img: "wiki/img/ville/jauge_jetpack.jpg", chiffres: [["Affichage", "0 à 100 %"]], texte: "En bas à gauche de l'écran. Elle se remplit dès que tu touches le sol.", secret: false },
+    { nom: "Images de dash", img: "wiki/img/ville/sillage_images.jpg", chiffres: [], texte: "Le dash laisse des silhouettes lumineuses derrière toi, à la couleur de ton sillage.", secret: false },
+    { nom: "Onde d'atterrissage", img: "wiki/img/ville/sillage_onde.jpg", chiffres: [], texte: "Après une vraie chute ou un vol, un cercle de lumière s'étale au sol.", secret: false },
+    { nom: "Effets de vitesse", chiffres: [["Course", "+7°"], ["Dash", "+16°"]], texte: "La vue s'élargit de 7° en pleine course et de 16° pendant un dash. À couper dans les réglages.", secret: false },
+    { nom: "Minicarte", img: "wiki/img/ville/minicarte.jpg", chiffres: [["Place", "Haut droite"]], texte: "Les six bâtiments, ta position et le nom de la zone.", secret: false },
+    { nom: "Carte", img: "wiki/img/ville/carte.jpg", chiffres: [["Touche", "M"]], texte: "La grande carte, les objectifs à épingler et la liste des joueurs en ville.", secret: false },
+    { nom: "Téléportation", img: "wiki/img/ville/montre_teleport.jpg", chiffres: [["Touche", "TAB"], ["Destinations", "6"]], texte: "La montre t'envoie tout de suite dans un bâtiment, ou te ramène en ville devant sa porte. Impossible en pleine partie : il faut d'abord la sauvegarder et la quitter.", secret: false },
+    { nom: "En intérieur", chiffres: [["Saut", "≈ 1,8 m"], ["Dash", "÷ 2"], ["Jetpack", "Non"]], texte: "Dans un bâtiment : saut bas, dash deux fois plus court, pas de jetpack, pas de pluie.", secret: false },
+    { nom: "Le dôme", chiffres: [["Mur", "250 m"], ["Dôme", "257 m"]], texte: "Au bord de la ville et au-dessus, une limite invisible : tu glisses le long sans pouvoir sortir, même au jetpack.", secret: false },
+    { nom: "S'asseoir", img: "wiki/img/ville/banc.jpg", chiffres: [["Touche", "E"]], texte: "Tu t'assois et te relèves en douceur. Assis, les déplacements sont coupés ; E, ou bouger, te repose debout devant le siège.", secret: false },
+    { nom: "Tomber par terre", chiffres: [["Durée", "3 s"]], texte: "Au Casino, tu peux finir face contre terre : plus de déplacement, de saut ni de dash, puis tu te relèves tout seul.", secret: false },
+    { nom: "Filet de sécurité", chiffres: [["Chute", "200 m"]], texte: "Tombé sous un intérieur ? Tu es reposé à son entrée.", secret: false },
+    { nom: "Débloquer le joueur", img: "wiki/img/ville/menu_pause.jpg", chiffres: [["Menu", "ÉCHAP"]], texte: "Coincé ? Ce bouton te remet à l'entrée du bâtiment où tu es, sinon au point d'arrivée de la ville.", secret: false }
+  ], tableaux: [
+    { titre: "Les chiffres du déplacement", colonnes: ["Action", "Dehors", "En intérieur"], lignes: [
+      ["Marche au départ", "6,2 m/s", "6,2 m/s"],
+      ["Course lancée (après 2,4 s)", "15 m/s", "15 m/s"],
+      ["Saut", "≈ 6 m", "≈ 1,8 m"],
+      ["Dash", "70 m/s pendant 0,21 s (≈ 15 m)", "Moitié moins long"],
+      ["Charges de dash", "2, +1 toutes les 0,75 s", "Pareil"],
+      ["Vitesse à la sortie du dash", "15 m/s", "6,2 m/s"],
+      ["Jetpack", "3 s de poussée", "Impossible"],
+      ["Recharge du jetpack au sol", "Plein en ≈ 2 s", "—"],
+      ["Recharge du jetpack en l'air", "Après 0,7 s sans pousser, plein en ≈ 3 s", "—"]
+    ] }
+  ] },
+  { id: "montre", titre: "La montre", cartes: [
+    { nom: "Une montre par lieu", groupe: "Dehors", img: "wiki/img/ville/t_tab.png", chiffres: [["Touche", "TAB"]], texte: "Un petit hologramme s'allume au poignet, la caméra se rapproche. Les onglets changent selon l'endroit où tu es. TAB ou Échap referme.", secret: false },
+    { nom: "Téléport", img: "wiki/img/ville/montre_teleport.jpg", chiffres: [["Destinations", "6"]], texte: "Une tuile par bâtiment : un clic, et tu y es.", secret: false },
+    { nom: "Profil › Fiche", img: "wiki/img/ville/montre_fiche.jpg", chiffres: [["Infos", "4"]], texte: "Ton Supremium, les bâtiments visités sur 6, tes dashs, ton temps de jetpack.", secret: false },
+    { nom: "Profil › Tenue", img: "wiki/img/ville/montre_tenue.jpg", chiffres: [["Emplacements", "7"], ["Touche", "G"]], texte: "Habille-toi avec ce que tu possèdes : pièces, couleurs, effets. Glisse sur le personnage pour le tourner.", secret: false },
+    { nom: "Profil › Sillage", img: "wiki/img/ville/montre_sillages.jpg", chiffres: [["Sillages", "8"]], texte: "Ceux que tu as, le prix des autres, la force de leurs effets.", secret: false },
+    { nom: "Profil › Gains", img: "wiki/img/ville/montre_gains.jpg", chiffres: [], texte: "Ce qu'il y a à récupérer à la borne, et l'avancement des quêtes du jour.", secret: false },
+    { nom: "Profil › Joueurs", img: "wiki/img/ville/montre_joueurs2.jpg", chiffres: [], texte: "Qui est en ligne, et dans quel bâtiment.", secret: false },
+    { nom: "Carte", img: "wiki/img/ville/montre_carte.jpg", chiffres: [["Joueurs", "Points roses"]], texte: "La ville vue du dessus, ta position, les autres joueurs et ce qu'il te reste à découvrir.", secret: false },
+    { nom: "Quêtes", groupe: "À l'Hôtel de Ville", img: "wiki/img/ville/montre_quetes.jpg", chiffres: [["Jour", "5"], ["Semaine", "3"]], texte: "Avancement et gain de chaque quête.", secret: false },
+    { nom: "Boutique", img: "wiki/img/ville/montre_boutique.jpg", chiffres: [["Sillages", "8"]], texte: "Les sillages et leur prix. L'achat se fait au guichet.", secret: false },
+    { nom: "Tenues", img: "wiki/img/ville/montre_tenues.jpg", chiffres: [["Pièces", "70"]], texte: "Combien de pièces tu possèdes par emplacement, et le prix de la prochaine.", secret: false },
+    { nom: "Artéfacts", groupe: "Au Portail", img: "wiki/img/ville/montre_artefacts.jpg", chiffres: [["Artéfacts", "140"]], texte: "Toute ta collection d'un coup d'œil, et tes bonus cumulés.", secret: false },
+    { nom: "Invocation", img: "wiki/img/ville/montre_invocation.jpg", chiffres: [], texte: "Ton niveau, le prix du prochain tirage, tes chances du moment et ton revenu passif.", secret: false },
+    { nom: "Titres", img: "wiki/img/ville/montre_titres.jpg", chiffres: [["Titres", "19"]], texte: "Les titres atteints, et le prochain.", secret: false },
+    { nom: "Dans un jeu", groupe: "Dans les jeux", chiffres: [], texte: "Chaque jeu a ses propres onglets, et ils changent encore quand la partie commence.", secret: false },
+    { nom: "En pleine partie", img: "wiki/img/ville/menu_partie.jpg", chiffres: [["Téléport", "Non"]], texte: "Plus de téléportation. Un bouton doré apparaît : « Sauvegarder et quitter la partie en cours ».", secret: false }
+  ], tableaux: [
+    { titre: "Les onglets de la montre, lieu par lieu", colonnes: ["Où tu es", "Onglets", "En pleine partie"], lignes: [
+      ["Dehors", "Téléport · Profil · Carte", "—"],
+      ["Hôtel de Ville", "Quêtes · Boutique · Tenues · Téléport", "—"],
+      ["Portail", "Artéfacts · Invocation · Titres · Téléport", "—"],
+      ["Casino", "Gains · Salles · Bar · Téléport", "Règles · Session"],
+      ["Shyns", "Équipe · Dex · Badges · Stock · Téléport", "Équipe · Sac · Carte · Téléport (entre les villes de Shyns) · Quête · Aide"],
+      ["Surge", "Héros · Carte · Bonus · Artéfacts · Succès · Défi · Téléport", "Partie · Objets · Menace"],
+      ["Eldoria", "Héros · Sac · Banque · Métier · Quêtes · Vitalité · Téléport", "Héros · Sac · Progrès · Vitalité"]
+    ] },
+    { titre: "Le profil", colonnes: ["Sous-onglet", "Ce qu'il montre"], lignes: [
+      ["Fiche", "Pseudo, Supremium, bâtiments visités sur 6, dashs, minutes de jetpack"],
+      ["Tenue", "Les 7 emplacements, les couleurs, les 7 effets, l'aperçu, le bouton Aléatoire"],
+      ["Sillage", "Les 8 sillages, leur prix, la force de leurs effets, celui qui est équipé"],
+      ["Gains", "Le total à récupérer et l'avancement des 5 quêtes du jour"],
+      ["Joueurs", "Nombre de joueurs en ligne, et où est chacun"]
+    ] }
+  ] },
+  { id: "garderobe", titre: "Tenues", cartes: [
+    { nom: "S'habiller", img: "wiki/img/ville/montre_tenue.jpg", chiffres: [["Où", "Montre › Profil › Tenue"], ["Touche", "G"]], texte: "Dehors, G ouvre la montre sur ta tenue. On met tout ce qu'on possède, aussi souvent qu'on veut.", secret: false },
+    { nom: "Boutique de tenues", img: "wiki/img/ville/boutique_tenues.jpg", chiffres: [["Lieu", "Hôtel de Ville"], ["Pièces", "70"], ["Gratuites", "21"]], texte: "Le kiosque au grand miroir, à gauche en entrant. Essaie tout, le prix s'affiche, puis Acheter. Ce qui est essayé sans être acheté est retiré en sortant.", secret: false },
+    { nom: "Couleurs", img: "wiki/img/ville/couleurs.jpg", chiffres: [["Par pièce", "3"], ["Raccourcis", "12"]], texte: "Primaire, secondaire, tertiaire. Roue, curseurs ou code de couleur. Toujours gratuit.", secret: false },
+    { nom: "Effets de matière", img: "wiki/img/ville/finitions.jpg", chiffres: [["Effets", "7"]], texte: "Mat, Satiné, Brillant, Métal, Chrome, Néon, Holo. Un par couleur. Toujours gratuit.", secret: false },
+    { nom: "Aléatoire", chiffres: [], texte: "Un bouton tire une tenue au hasard parmi tes pièces.", secret: false },
+    { nom: "Intégral", img: "wiki/img/ville/gr_casque01.jpg", badge: "Casque", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Casque ouvert", img: "wiki/img/ville/gr_casque02.jpg", badge: "Casque", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Capuche", img: "wiki/img/ville/gr_casque03.jpg", badge: "Casque", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Bonnet", img: "wiki/img/ville/gr_casque04.jpg", badge: "Casque", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Casquette", img: "wiki/img/ville/gr_casque05.jpg", badge: "Casque", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Couronne", img: "wiki/img/ville/gr_casque06.jpg", badge: "Casque", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Crête", img: "wiki/img/ville/gr_casque07.jpg", badge: "Casque", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Oreilles de chat", img: "wiki/img/ville/gr_casque08.jpg", badge: "Casque", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Kabuto", img: "wiki/img/ville/gr_casque09.jpg", badge: "Casque", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Heaume carré", img: "wiki/img/ville/gr_casque10.jpg", badge: "Casque", chiffres: [["Prix", "100 000"]], secret: false },
+    { nom: "T-shirt", img: "wiki/img/ville/gr_haut01.jpg", badge: "Haut", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Veste tech", img: "wiki/img/ville/gr_haut02.jpg", badge: "Haut", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Hoodie", img: "wiki/img/ville/gr_haut03.jpg", badge: "Haut", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Débardeur", img: "wiki/img/ville/gr_haut04.jpg", badge: "Haut", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Plastron", img: "wiki/img/ville/gr_haut05.jpg", badge: "Haut", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Bombers", img: "wiki/img/ville/gr_haut06.jpg", badge: "Haut", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Trench", img: "wiki/img/ville/gr_haut07.jpg", badge: "Haut", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Combinaison", img: "wiki/img/ville/gr_haut08.jpg", badge: "Haut", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Kimono", img: "wiki/img/ville/gr_haut09.jpg", badge: "Haut", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Armure lourde", img: "wiki/img/ville/gr_haut10.jpg", badge: "Haut", chiffres: [["Prix", "100 000"]], secret: false },
+    { nom: "Pantalon", img: "wiki/img/ville/gr_bas01.jpg", badge: "Bas", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Short", img: "wiki/img/ville/gr_bas02.jpg", badge: "Bas", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Cargo", img: "wiki/img/ville/gr_bas03.jpg", badge: "Bas", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Jogger", img: "wiki/img/ville/gr_bas04.jpg", badge: "Bas", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Jupe plissée", img: "wiki/img/ville/gr_bas05.jpg", badge: "Bas", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Jambières", img: "wiki/img/ville/gr_bas06.jpg", badge: "Bas", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Baggy", img: "wiki/img/ville/gr_bas07.jpg", badge: "Bas", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Pilote", img: "wiki/img/ville/gr_bas08.jpg", badge: "Bas", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Slim néon", img: "wiki/img/ville/gr_bas09.jpg", badge: "Bas", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Kilt tech", img: "wiki/img/ville/gr_bas10.jpg", badge: "Bas", chiffres: [["Prix", "100 000"]], secret: false },
+    { nom: "Mitaines", img: "wiki/img/ville/gr_gants01.jpg", badge: "Gants", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Gants tech", img: "wiki/img/ville/gr_gants02.jpg", badge: "Gants", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Gantelets", img: "wiki/img/ville/gr_gants03.jpg", badge: "Gants", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Poings", img: "wiki/img/ville/gr_gants04.jpg", badge: "Gants", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Griffes", img: "wiki/img/ville/gr_gants05.jpg", badge: "Gants", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Bracelets", img: "wiki/img/ville/gr_gants06.jpg", badge: "Gants", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Moufles", img: "wiki/img/ville/gr_gants07.jpg", badge: "Gants", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Gants longs", img: "wiki/img/ville/gr_gants08.jpg", badge: "Gants", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Cyber-mains", img: "wiki/img/ville/gr_gants09.jpg", badge: "Gants", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Bandages", img: "wiki/img/ville/gr_gants10.jpg", badge: "Gants", chiffres: [["Prix", "100 000"]], secret: false },
+    { nom: "Baskets", img: "wiki/img/ville/gr_chaussures01.jpg", badge: "Chaussures", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Bottes hautes", img: "wiki/img/ville/gr_chaussures02.jpg", badge: "Chaussures", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Rangers", img: "wiki/img/ville/gr_chaussures03.jpg", badge: "Chaussures", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Sandales tech", img: "wiki/img/ville/gr_chaussures04.jpg", badge: "Chaussures", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Plateformes", img: "wiki/img/ville/gr_chaussures05.jpg", badge: "Chaussures", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Chaussons", img: "wiki/img/ville/gr_chaussures06.jpg", badge: "Chaussures", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Bottes à réacteur", img: "wiki/img/ville/gr_chaussures07.jpg", badge: "Chaussures", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Patins", img: "wiki/img/ville/gr_chaussures08.jpg", badge: "Chaussures", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Bottes d'armure", img: "wiki/img/ville/gr_chaussures09.jpg", badge: "Chaussures", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Montantes", img: "wiki/img/ville/gr_chaussures10.jpg", badge: "Chaussures", chiffres: [["Prix", "100 000"]], secret: false },
+    { nom: "Visière", img: "wiki/img/ville/gr_visage01.jpg", badge: "Visage", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Lunettes rondes", img: "wiki/img/ville/gr_visage02.jpg", badge: "Visage", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Respirateur", img: "wiki/img/ville/gr_visage03.jpg", badge: "Visage", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Monocle cyber", img: "wiki/img/ville/gr_visage04.jpg", badge: "Visage", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Bandana", img: "wiki/img/ville/gr_visage05.jpg", badge: "Visage", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Masque Oni", img: "wiki/img/ville/gr_visage06.jpg", badge: "Visage", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Écouteurs", img: "wiki/img/ville/gr_visage07.jpg", badge: "Visage", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Cache-œil", img: "wiki/img/ville/gr_visage08.jpg", badge: "Visage", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Antennes", img: "wiki/img/ville/gr_visage09.jpg", badge: "Visage", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Lunettes pixel", img: "wiki/img/ville/gr_visage10.jpg", badge: "Visage", chiffres: [["Prix", "100 000"]], secret: false },
+    { nom: "Genouillères", img: "wiki/img/ville/gr_accessoire01.jpg", badge: "Accessoire", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Bracelets", img: "wiki/img/ville/gr_accessoire02.jpg", badge: "Accessoire", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Épaulières", img: "wiki/img/ville/gr_accessoire03.jpg", badge: "Accessoire", chiffres: [["Prix", "Gratuit"]], secret: false },
+    { nom: "Sac à dos", img: "wiki/img/ville/gr_accessoire04.jpg", badge: "Accessoire", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Réacteurs", img: "wiki/img/ville/gr_accessoire05.jpg", badge: "Accessoire", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Cape", img: "wiki/img/ville/gr_accessoire06.jpg", badge: "Accessoire", chiffres: [["Prix", "5 000"]], secret: false },
+    { nom: "Ceinture utilitaire", img: "wiki/img/ville/gr_accessoire07.jpg", badge: "Accessoire", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Ailes holo", img: "wiki/img/ville/gr_accessoire08.jpg", badge: "Accessoire", chiffres: [["Prix", "15 000"]], secret: false },
+    { nom: "Queue cyber", img: "wiki/img/ville/gr_accessoire09.jpg", badge: "Accessoire", chiffres: [["Prix", "40 000"]], secret: false },
+    { nom: "Holster", img: "wiki/img/ville/gr_accessoire10.jpg", badge: "Accessoire", chiffres: [["Prix", "100 000"]], secret: false }
+  ], tableaux: [
+    { titre: "Prix des tenues", colonnes: ["Pièces de chaque emplacement", "Prix de chacune"], lignes: [
+      ["N° 1 à 3", "Gratuit"],
+      ["N° 4 à 6", "5 000"],
+      ["N° 7 et 8", "15 000"],
+      ["N° 9", "40 000"],
+      ["N° 10", "100 000"],
+      ["Tout acheter", "1 295 000"]
+    ] },
+    { titre: "Casque", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "Intégral", "Gratuit"],
+      ["2", "Casque ouvert", "Gratuit"],
+      ["3", "Capuche", "Gratuit"],
+      ["4", "Bonnet", "5 000"],
+      ["5", "Casquette", "5 000"],
+      ["6", "Couronne", "5 000"],
+      ["7", "Crête", "15 000"],
+      ["8", "Oreilles de chat", "15 000"],
+      ["9", "Kabuto", "40 000"],
+      ["10", "Heaume carré", "100 000"]
+    ] },
+    { titre: "Haut", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "T-shirt", "Gratuit"],
+      ["2", "Veste tech", "Gratuit"],
+      ["3", "Hoodie", "Gratuit"],
+      ["4", "Débardeur", "5 000"],
+      ["5", "Plastron", "5 000"],
+      ["6", "Bombers", "5 000"],
+      ["7", "Trench", "15 000"],
+      ["8", "Combinaison", "15 000"],
+      ["9", "Kimono", "40 000"],
+      ["10", "Armure lourde", "100 000"]
+    ] },
+    { titre: "Bas", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "Pantalon", "Gratuit"],
+      ["2", "Short", "Gratuit"],
+      ["3", "Cargo", "Gratuit"],
+      ["4", "Jogger", "5 000"],
+      ["5", "Jupe plissée", "5 000"],
+      ["6", "Jambières", "5 000"],
+      ["7", "Baggy", "15 000"],
+      ["8", "Pilote", "15 000"],
+      ["9", "Slim néon", "40 000"],
+      ["10", "Kilt tech", "100 000"]
+    ] },
+    { titre: "Gants", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "Mitaines", "Gratuit"],
+      ["2", "Gants tech", "Gratuit"],
+      ["3", "Gantelets", "Gratuit"],
+      ["4", "Poings", "5 000"],
+      ["5", "Griffes", "5 000"],
+      ["6", "Bracelets", "5 000"],
+      ["7", "Moufles", "15 000"],
+      ["8", "Gants longs", "15 000"],
+      ["9", "Cyber-mains", "40 000"],
+      ["10", "Bandages", "100 000"]
+    ] },
+    { titre: "Chaussures", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "Baskets", "Gratuit"],
+      ["2", "Bottes hautes", "Gratuit"],
+      ["3", "Rangers", "Gratuit"],
+      ["4", "Sandales tech", "5 000"],
+      ["5", "Plateformes", "5 000"],
+      ["6", "Chaussons", "5 000"],
+      ["7", "Bottes à réacteur", "15 000"],
+      ["8", "Patins", "15 000"],
+      ["9", "Bottes d'armure", "40 000"],
+      ["10", "Montantes", "100 000"]
+    ] },
+    { titre: "Visage", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "Visière", "Gratuit"],
+      ["2", "Lunettes rondes", "Gratuit"],
+      ["3", "Respirateur", "Gratuit"],
+      ["4", "Monocle cyber", "5 000"],
+      ["5", "Bandana", "5 000"],
+      ["6", "Masque Oni", "5 000"],
+      ["7", "Écouteurs", "15 000"],
+      ["8", "Cache-œil", "15 000"],
+      ["9", "Antennes", "40 000"],
+      ["10", "Lunettes pixel", "100 000"]
+    ] },
+    { titre: "Accessoire", colonnes: ["N°", "Pièce", "Prix"], lignes: [
+      ["1", "Genouillères", "Gratuit"],
+      ["2", "Bracelets", "Gratuit"],
+      ["3", "Épaulières", "Gratuit"],
+      ["4", "Sac à dos", "5 000"],
+      ["5", "Réacteurs", "5 000"],
+      ["6", "Cape", "5 000"],
+      ["7", "Ceinture utilitaire", "15 000"],
+      ["8", "Ailes holo", "15 000"],
+      ["9", "Queue cyber", "40 000"],
+      ["10", "Holster", "100 000"]
+    ] },
+    { titre: "Effets de matière", colonnes: ["Effet", "Rendu"], lignes: [
+      ["Mat", "Sans reflet"],
+      ["Satiné", "Reflet doux"],
+      ["Brillant", "Reflet net"],
+      ["Métal", "Métallique"],
+      ["Chrome", "Miroir"],
+      ["Néon", "Lumineux"],
+      ["Holo", "Translucide et lumineux"]
+    ] },
+    { titre: "Couleurs toutes prêtes", colonnes: ["N°", "Code"], lignes: [
+      ["1", "#00F0FF"],
+      ["2", "#FF007F"],
+      ["3", "#FBBF24"],
+      ["4", "#A855F7"],
+      ["5", "#39FF14"],
+      ["6", "#FF6A00"],
+      ["7", "#FF2D2D"],
+      ["8", "#2563FF"],
+      ["9", "#F5F7FA"],
+      ["10", "#6B7280"],
+      ["11", "#14161C"],
+      ["12", "#0FD9A6"]
+    ] }
+  ] },
+  { id: "sillages", titre: "Sillages", cartes: [
+    { nom: "Sillages", img: "wiki/img/ville/boutique_sillages.jpg", chiffres: [["Sillages", "8"], ["Dès", "25 000"], ["Achat", "Hôtel de Ville"]], texte: "Un sillage colore ton dash et les flammes de ton jetpack. Acheté une fois, gardé pour toujours.", secret: false },
+    { nom: "Origine", img: "wiki/img/ville/sillage_origine.jpg", badge: "Offert", chiffres: [["Prix", "Offert"], ["Effets", "0 / 5"]], texte: "Images de dash cyan et magenta.", secret: false },
+    { nom: "Or", img: "wiki/img/ville/sillage_or.jpg", chiffres: [["Prix", "25 000"], ["Effets", "1 / 5"]], texte: "Couleur or et traînée au sol.", secret: false },
+    { nom: "Magenta", img: "wiki/img/ville/sillage_magenta.jpg", chiffres: [["Prix", "25 000"], ["Effets", "1 / 5"]], texte: "Couleur magenta et traînée au sol.", secret: false },
+    { nom: "Émeraude", img: "wiki/img/ville/sillage_emeraude.jpg", chiffres: [["Prix", "40 000"], ["Effets", "2 / 5"]], texte: "Traînée et étincelles au dash.", secret: false },
+    { nom: "Violet", img: "wiki/img/ville/sillage_violet.jpg", chiffres: [["Prix", "40 000"], ["Effets", "2 / 5"]], texte: "Traînée et étincelles au dash.", secret: false },
+    { nom: "Rubis", img: "wiki/img/ville/sillage_rubis.jpg", chiffres: [["Prix", "60 000"], ["Effets", "3 / 5"]], texte: "En plus : onde géante à l'atterrissage.", secret: false },
+    { nom: "Blanc pur", img: "wiki/img/ville/sillage_blanc.jpg", chiffres: [["Prix", "100 000"], ["Effets", "4 / 5"]], texte: "En plus : halo permanent sous tes pieds.", secret: false },
+    { nom: "Prisme", img: "wiki/img/ville/sillage_prisme.jpg", chiffres: [["Prix", "500 000"], ["Effets", "5 / 5"]], texte: "Tous les effets : arc-en-ciel, éclats en orbite.", secret: false },
+    { nom: "Traînée au sol", chiffres: [["Dès", "Or"]], texte: "Une bande de lumière posée au sol derrière toi.", secret: false },
+    { nom: "Rubans et étincelles", img: "wiki/img/ville/sillage_rubans.jpg", chiffres: [["Dès", "Émeraude"]], texte: "Un ruban lumineux à la taille et une gerbe d'étincelles au dash.", secret: false },
+    { nom: "Anneau et grande onde", img: "wiki/img/ville/sillage_onde.jpg", chiffres: [["Dès", "Rubis"]], texte: "Second ruban, anneau au départ du dash, grande onde à l'atterrissage.", secret: false },
+    { nom: "Halo", chiffres: [["Dès", "Blanc pur"]], texte: "Un halo de lumière reste sous tes pieds.", secret: false },
+    { nom: "Arc-en-ciel", img: "wiki/img/ville/sillage_prisme.jpg", chiffres: [["Seulement", "Prisme"]], texte: "Les couleurs tournent le long des rubans, trois éclats tournent autour de toi.", secret: false },
+    { nom: "Vu par les autres", img: "wiki/img/ville/autres_joueurs.jpg", chiffres: [], texte: "Les autres joueurs voient ton sillage, et toi le leur.", secret: false }
+  ], tableaux: [
+    { titre: "Prix et effets des sillages", colonnes: ["Sillage", "Prix", "Effets", "Ce qu'il ajoute"], lignes: [
+      ["Origine", "Offert", "0 / 5", "Images de dash cyan et magenta"],
+      ["Or", "25 000", "1 / 5", "Couleur or, traînée au sol"],
+      ["Magenta", "25 000", "1 / 5", "Couleur magenta, traînée au sol"],
+      ["Émeraude", "40 000", "2 / 5", "+ ruban à la taille, étincelles au dash"],
+      ["Violet", "40 000", "2 / 5", "+ ruban à la taille, étincelles au dash"],
+      ["Rubis", "60 000", "3 / 5", "+ second ruban, anneau au départ du dash, grande onde à l'atterrissage"],
+      ["Blanc pur", "100 000", "4 / 5", "+ halo permanent sous les pieds"],
+      ["Prisme", "500 000", "5 / 5", "+ arc-en-ciel le long des rubans, trois éclats en orbite"],
+      ["Tout acheter", "790 000", "—", "Les sept sillages payants"]
+    ] }
+  ] },
+  { id: "bulles", titre: "Bulles et émotes", cartes: [
+    { nom: "Bulles", img: "wiki/img/ville/montre_bulles.jpg", chiffres: [["Bulles", "10"], ["Durée", "5 s"]], texte: "Un mot s'affiche au-dessus de ta tête. Les autres joueurs le voient.", secret: false },
+    { nom: "Salut !", img: "wiki/img/ville/bulle_salut.jpg", chiffres: [["Touche", "1"], ["AZERTY", "&"], ["Geste", "Signe de la main"]], secret: false },
+    { nom: "GG", img: "wiki/img/ville/bulle_gg.jpg", chiffres: [["Touche", "2"], ["AZERTY", "É"]], secret: false },
+    { nom: "Bravo !", img: "wiki/img/ville/bulle_bravo.jpg", chiffres: [["Touche", "3"], ["AZERTY", "\""], ["Geste", "Applaudit"]], secret: false },
+    { nom: "Merci", img: "wiki/img/ville/bulle_merci.jpg", chiffres: [["Touche", "4"], ["AZERTY", "'"]], secret: false },
+    { nom: "On y va ?", img: "wiki/img/ville/bulle_on_y_va.jpg", chiffres: [["Touche", "5"], ["AZERTY", "("]], secret: false },
+    { nom: "Haha", img: "wiki/img/ville/bulle_haha.jpg", chiffres: [["Touche", "6"], ["AZERTY", "-"]], secret: false },
+    { nom: "Suis-moi", img: "wiki/img/ville/bulle_suis_moi.jpg", chiffres: [["Touche", "7"], ["AZERTY", "È"]], secret: false },
+    { nom: "Oui", img: "wiki/img/ville/bulle_oui.jpg", chiffres: [["Touche", "8"], ["AZERTY", "_"], ["Geste", "Oui de la tête"]], secret: false },
+    { nom: "Non", img: "wiki/img/ville/bulle_non.jpg", chiffres: [["Touche", "9"], ["AZERTY", "Ç"], ["Geste", "Non de la tête"]], secret: false },
+    { nom: "À plus !", img: "wiki/img/ville/bulle_a_plus.jpg", chiffres: [["Touche", "0"], ["AZERTY", "À"], ["Geste", "Signe de la main"]], secret: false },
+    { nom: "Roue des bulles", img: "wiki/img/ville/roue_bulles.jpg", chiffres: [["Touche", "T"]], texte: "Choisis ta bulle à la souris, ou appuie sur son chiffre.", secret: false },
+    { nom: "Danser", img: "wiki/img/ville/danse.jpg", chiffres: [["Roue", "T"], ["Puis", "ESPACE"]], texte: "Tu danses sur place jusqu'à ce que tu bouges, sautes ou dashes.", secret: false },
+    { nom: "Pavé numérique", img: "wiki/img/ville/t_bulles.png", chiffres: [], texte: "Les chiffres du pavé numérique disent aussi les bulles.", secret: false }
+  ], tableaux: [
+    { titre: "Les dix bulles", colonnes: ["Bulle", "Touche", "Clavier français", "Geste"], lignes: [
+      ["Salut !", "1", "&", "Signe de la main"],
+      ["GG", "2", "É", "—"],
+      ["Bravo !", "3", "\"", "Applaudit"],
+      ["Merci", "4", "'", "—"],
+      ["On y va ?", "5", "(", "—"],
+      ["Haha", "6", "-", "—"],
+      ["Suis-moi", "7", "È", "—"],
+      ["Oui", "8", "_", "Oui de la tête"],
+      ["Non", "9", "Ç", "Non de la tête"],
+      ["À plus !", "0", "À", "Signe de la main"]
+    ] },
+    { titre: "Les gestes", colonnes: ["Geste", "Déclenché par", "Durée"], lignes: [
+      ["Signe de la main", "Salut ! / À plus !", "1,8 s"],
+      ["Applaudir", "Bravo !", "1,8 s"],
+      ["Oui de la tête", "Oui", "1,8 s"],
+      ["Non de la tête", "Non", "1,8 s"],
+      ["Danse", "Roue (T) puis Espace", "Jusqu'à ce que tu bouges"]
+    ] }
+  ] },
+  { id: "supremium", titre: "Supremium", cartes: [
+    { nom: "Supremium", chiffres: [["Sans rien faire", "≈ 20 000 / h"], ["Avec les artéfacts", "jusqu'à ≈ 490 000 / h"], ["Quêtes", "10 000 / jour"]], texte: "La monnaie de la ville. Ton solde est affiché en haut à gauche.", secret: false },
+    { nom: "Chaque seconde", img: "wiki/img/ville/montre_gains.jpg", badge: "Passif", chiffres: [["Gain", "1"], ["Plafond", "60"]], texte: "Se remplit en 1 minute.", secret: false },
+    { nom: "Chaque minute", badge: "Passif", chiffres: [["Gain", "100"], ["Plafond", "6 000"]], texte: "Se remplit en 1 heure.", secret: false },
+    { nom: "Chaque heure", badge: "Passif", chiffres: [["Gain", "10 000"], ["Plafond", "80 000"]], texte: "Se remplit en 8 heures. Au plafond, le surplus est perdu et le compteur repart de zéro quand tu récupères.", secret: false },
+    { nom: "Borne des récompenses", img: "wiki/img/ville/hotel_interieur.jpg", chiffres: [["Lieu", "Hôtel de Ville"], ["Touche", "E"], ["Max sans artéfact", "86 060"]], texte: "Au centre du hall : récupère tout d'un coup. Les artéfacts Général font grossir chaque palier.", secret: false },
+    { nom: "Compteurs à l'écran", img: "wiki/img/ville/hud.jpg", chiffres: [], texte: "Sous ton profil : ce qui est prêt, et le temps avant le prochain gain.", secret: false },
+    { nom: "Quêtes du jour", img: "wiki/img/ville/quetes.jpg", chiffres: [["Quêtes", "5"], ["Total", "10 000"]], texte: "Reviennent chaque nuit (minuit, heure universelle). Le serveur vérifie lui-même ce qu'il peut ; seuls les dashs et le jetpack sont comptés sur ton PC.", secret: false },
+    { nom: "Quêtes de la semaine", chiffres: [["Quêtes", "3"], ["Total", "50 000"]], texte: "Reviennent chaque lundi. Les dix invocations et les quinze quêtes du jour sont comptées par le serveur.", secret: false },
+    { nom: "Succès", img: "wiki/img/ville/succes.jpg", chiffres: [["Succès", "10"], ["Total", "129 000"]], texte: "Chacun se récupère une seule fois.", secret: false },
+    { nom: "En jouant", chiffres: [["Dès", "100 000 / h"]], texte: "Casino, Surge, Shyns, Eldoria : on gagne plus en jouant.", secret: false },
+    { nom: "Le dépenser", img: "wiki/img/ville/portail_dehors.jpg", chiffres: [], texte: "Sillages et tenues à l'Hôtel de Ville, artéfacts au Portail.", secret: false },
+    { nom: "Sans compte Discord", badge: "Invité", chiffres: [["Gains", "Aucun"]], texte: "Sans connexion : ni récompenses, ni achats.", secret: false }
+  ], tableaux: [
+    { titre: "Récompenses sans rien faire", colonnes: ["Palier", "Gain", "Toutes les", "Plafond", "Plein en"], lignes: [
+      ["Chaque seconde", "1", "1 s", "60", "1 min"],
+      ["Chaque minute", "100", "1 min", "6 000", "1 h"],
+      ["Chaque heure", "10 000", "1 h", "80 000", "8 h"]
+    ] },
+    { titre: "Ce qui t'attend à la borne", colonnes: ["Tu reviens après", "À récupérer"], lignes: [
+      ["1 minute", "160"],
+      ["10 minutes", "1 060"],
+      ["1 heure", "16 060"],
+      ["2 heures", "26 060"],
+      ["4 heures", "46 060"],
+      ["8 heures et plus", "86 060 (maximum)"]
+    ] },
+    { titre: "Tout ce que la ville peut donner", colonnes: ["Source", "Gain", "Rythme"], lignes: [
+      ["Récompenses sans rien faire", "Jusqu'à ≈ 19 600", "Par heure, en passant souvent à la borne"],
+      ["Artéfacts Général", "Jusqu'à +473 000", "Par heure en plus, collection complète"],
+      ["Quêtes du jour", "10 000", "Par jour"],
+      ["Quêtes de la semaine", "50 000", "Par semaine"],
+      ["Succès", "129 000", "Une seule fois"],
+      ["Objectifs de découverte", "0", "Pour apprendre la ville"]
+    ] },
+    { titre: "Tout ce que la ville fait dépenser", colonnes: ["Achat", "Prix", "Où"], lignes: [
+      ["Sillage", "25 000 à 500 000", "Boutique de l'Hôtel de Ville"],
+      ["Tenue", "Gratuit à 100 000 la pièce", "Kiosque de l'Hôtel de Ville"],
+      ["Invocation", "100, puis +100 à chaque fois", "Portail"],
+      ["Couleurs et effets", "Gratuit", "Montre"],
+      ["Téléportation", "Gratuit", "Montre"]
+    ] }
+  ] },
+  { id: "quetes", titre: "Quêtes et succès", cartes: [
+    { nom: "Récompenses récupérées", img: "wiki/img/ville/quetes.jpg", badge: "Jour", chiffres: [["Gain", "2 000"], ["Objectif", "1 fois"]], texte: "Récupère tes récompenses à l'Hôtel de Ville.", secret: false },
+    { nom: "Trois bâtiments", badge: "Jour", chiffres: [["Gain", "2 000"], ["Objectif", "3"]], texte: "Entre dans trois bâtiments différents.", secret: false },
+    { nom: "20 dashs", badge: "Jour", chiffres: [["Gain", "1 500"], ["Objectif", "20"]], texte: "Fais 20 dashs.", secret: false },
+    { nom: "Jetpack 60 s", badge: "Jour", chiffres: [["Gain", "1 500"], ["Objectif", "60 s"]], texte: "Vole 60 secondes au jetpack.", secret: false },
+    { nom: "5 minutes en jeu", badge: "Jour", chiffres: [["Gain", "3 000"], ["Objectif", "5 min"]], texte: "Passe 5 minutes dans un bâtiment de jeu.", secret: false },
+    { nom: "15 quêtes du jour", badge: "Semaine", chiffres: [["Gain", "25 000"], ["Objectif", "15"]], texte: "Termine 15 quêtes du jour dans la semaine.", secret: false },
+    { nom: "Les six bâtiments", badge: "Semaine", chiffres: [["Gain", "10 000"], ["Objectif", "6"]], texte: "Visite les six bâtiments.", secret: false },
+    { nom: "10 invocations", badge: "Semaine", chiffres: [["Gain", "15 000"], ["Objectif", "10"]], texte: "Invoque 10 artéfacts au Portail.", secret: false },
+    { nom: "Premiers pas", img: "wiki/img/ville/succes.jpg", badge: "Succès", chiffres: [["Gain", "1 000"], ["Objectif", "1"]], texte: "Entre dans l'Hôtel de Ville.", secret: false },
+    { nom: "Explorateur", badge: "Succès", chiffres: [["Gain", "5 000"], ["Objectif", "6"]], texte: "Visite les six bâtiments.", secret: false },
+    { nom: "Éclair", badge: "Succès", chiffres: [["Gain", "3 000"], ["Objectif", "100"]], texte: "Fais 100 dashs.", secret: false },
+    { nom: "Pilote", badge: "Succès", chiffres: [["Gain", "3 000"], ["Objectif", "10 min"]], texte: "Vole 10 minutes au jetpack.", secret: false },
+    { nom: "Collectionneur", badge: "Succès", chiffres: [["Gain", "10 000"], ["Objectif", "10"]], texte: "Possède 10 artéfacts.", secret: false },
+    { nom: "Conservateur", badge: "Succès", chiffres: [["Gain", "50 000"], ["Objectif", "50"]], texte: "Possède 50 artéfacts.", secret: false },
+    { nom: "Invocateur", badge: "Succès", chiffres: [["Gain", "10 000"], ["Objectif", "Niveau 10"]], texte: "Portail au niveau 10.", secret: false },
+    { nom: "Millionnaire", badge: "Succès", chiffres: [["Gain", "25 000"], ["Objectif", "1 000 000"]], texte: "Atteins 1 000 000 de Supremium.", secret: false },
+    { nom: "Avec style", badge: "Succès", chiffres: [["Gain", "2 000"], ["Objectif", "1"]], texte: "Achète un sillage.", secret: false },
+    { nom: "Habitué", badge: "Succès", chiffres: [["Gain", "20 000"], ["Objectif", "7 jours"]], texte: "Joue 7 jours différents.", secret: false },
+    { nom: "Hôtel de Ville", img: "wiki/img/ville/hotel_entree.jpg", badge: "Découverte", chiffres: [["Gain", "Aucun"]], texte: "Entre dans l'Hôtel de Ville.", secret: false },
+    { nom: "Récompenses", badge: "Découverte", chiffres: [["Gain", "Aucun"]], texte: "Récupère tes récompenses à l'Hôtel de Ville.", secret: false },
+    { nom: "Casino", badge: "Découverte", chiffres: [["Gain", "Aucun"]], texte: "Entre dans le Casino.", secret: false },
+    { nom: "Chambre d'invocation", img: "wiki/img/ville/portail_interieur.jpg", badge: "Découverte", chiffres: [["Gain", "Aucun"]], texte: "Visite la chambre d'invocation du Portail.", secret: false },
+    { nom: "Tenue", img: "wiki/img/ville/montre_tenue.jpg", badge: "Découverte", chiffres: [["Gain", "Aucun"]], texte: "Change de tenue dans la montre.", secret: false },
+    { nom: "Épingler un objectif", img: "wiki/img/ville/carte.jpg", chiffres: [["Touche", "M"]], texte: "Un objectif épinglé reste affiché sous la minicarte.", secret: false }
+  ], tableaux: [
+    { titre: "Quêtes du jour", colonnes: ["Quête", "Objectif", "Gain", "Compté par"], lignes: [
+      ["Récupère tes récompenses à l'Hôtel de Ville", "1 fois", "2 000", "Serveur"],
+      ["Entre dans trois bâtiments différents", "3", "2 000", "Serveur"],
+      ["Fais 20 dashs", "20", "1 500", "Ton PC"],
+      ["Vole 60 secondes au jetpack", "60 s", "1 500", "Ton PC"],
+      ["Passe 5 minutes dans un bâtiment de jeu", "5 min", "3 000", "Serveur (Casino, Shyns, Eldoria, Surge)"],
+      ["Total", "", "10 000", ""]
+    ] },
+    { titre: "Quêtes de la semaine", colonnes: ["Quête", "Objectif", "Gain"], lignes: [
+      ["Termine 15 quêtes du jour dans la semaine", "15", "25 000"],
+      ["Visite les six bâtiments", "6", "10 000"],
+      ["Invoque 10 artéfacts au Portail", "10", "15 000"],
+      ["Total", "", "50 000"]
+    ] },
+    { titre: "Succès", colonnes: ["Succès", "Objectif", "Gain"], lignes: [
+      ["Premiers pas", "Entre dans l'Hôtel de Ville", "1 000"],
+      ["Explorateur", "Visite les six bâtiments", "5 000"],
+      ["Éclair", "Fais 100 dashs", "3 000"],
+      ["Pilote", "Vole 10 minutes au jetpack", "3 000"],
+      ["Collectionneur", "Possède 10 artéfacts", "10 000"],
+      ["Conservateur", "Possède 50 artéfacts", "50 000"],
+      ["Invocateur", "Portail au niveau 10", "10 000"],
+      ["Millionnaire", "Atteins 1 000 000 de Supremium", "25 000"],
+      ["Avec style", "Achète un sillage", "2 000"],
+      ["Habitué", "Joue 7 jours différents", "20 000"],
+      ["Total", "", "129 000"]
+    ] },
+    { titre: "Objectifs de découverte", colonnes: ["Objectif", "Épinglé au départ", "Gain"], lignes: [
+      ["Entre dans l'Hôtel de Ville", "Oui", "Aucun"],
+      ["Récupère tes récompenses à l'Hôtel de Ville", "Oui", "Aucun"],
+      ["Entre dans le Casino", "Oui", "Aucun"],
+      ["Visite la chambre d'invocation du Portail", "Non", "Aucun"],
+      ["Change de tenue dans la montre", "Non", "Aucun"]
+    ] }
+  ] },
+  { id: "hotel", titre: "Hôtel de Ville", cartes: [
+    { nom: "Le hall", img: "wiki/img/ville/hotel_interieur.jpg", chiffres: [["Niveaux", "1"], ["Comptoirs", "4"], ["Hologrammes", "4"]], texte: "Une seule grande salle ronde : la borne au centre, quatre comptoirs avec leur guichetier et leur hologramme, le kiosque de tenues et la sortie au sud.", secret: false },
+    { nom: "Borne des récompenses", img: "wiki/img/ville/hotel_interieur.jpg", chiffres: [["Touche", "E"]], texte: "Au centre : E récupère d'un coup tout le Supremium gagné sans rien faire (86 060 au plus sans artéfact). Valide aussi la quête du jour « Récupère tes récompenses ».", secret: false },
+    { nom: "Guichet des quêtes", img: "wiki/img/ville/quetes.jpg", chiffres: [["Touche", "E"]], texte: "Quêtes du jour et de la semaine. « Tout récupérer » en un clic.", secret: false },
+    { nom: "Guichet des succès", img: "wiki/img/ville/succes.jpg", chiffres: [["Touche", "E"]], texte: "Les dix succès et leur avancement.", secret: false },
+    { nom: "Boutique", img: "wiki/img/ville/boutique_sillages.jpg", chiffres: [["Touche", "E"], ["Articles", "8 sillages"]], texte: "Acheter et équiper un sillage.", secret: false },
+    { nom: "Hologramme Profil et rang", img: "wiki/img/ville/holo_profil.jpg", chiffres: [], texte: "Ton Supremium, ton rang, ton niveau, tes statistiques.", secret: false },
+    { nom: "Hologramme Classement", chiffres: [["Places", "10"], ["Vues", "2"]], texte: "Les meilleurs joueurs. L'affichage alterne toutes les 12 s entre Supremium et niveau, relu toutes les 30 s. Ta ligne est en vert, même hors des dix premiers.", secret: false },
+    { nom: "Hologramme Quêtes", chiffres: [], texte: "Les objectifs de découverte, cochés quand ils sont faits.", secret: false },
+    { nom: "Hologramme Gagner des Supremium", chiffres: [], texte: "Rappelle comment en gagner : sans rien faire, ou en jouant.", secret: false },
+    { nom: "Boutique de tenues", img: "wiki/img/ville/boutique_tenues.jpg", chiffres: [["Touche", "E"], ["Pièces", "70"], ["Prix", "0 à 100 000"]], texte: "À gauche en entrant : le miroir cerclé de néon. On essaie, on achète. Pour s'habiller ensuite : la montre.", secret: false },
+    { nom: "Guide du hall", img: "wiki/img/ville/hotel_guide.jpg", chiffres: [], texte: "Un guide « ! » t'explique la borne et les guichets.", secret: false }
+  ], tableaux: [
+    { titre: "Tout ce qu'il y a dans le hall (un seul niveau)", colonnes: ["Endroit", "Ce qu'on y fait", "Ce que ça donne"], lignes: [
+      ["Borne centrale", "E : récupérer les récompenses", "Jusqu'à 86 060 Supremium d'un coup, plus avec des artéfacts"],
+      ["Comptoir des succès (hologramme Profil et rang)", "E : voir tes succès", "Jusqu'à 129 000, une seule fois"],
+      ["Comptoir des quêtes (hologramme Quêtes)", "E : ouvrir les quêtes", "10 000 par jour, 50 000 par semaine"],
+      ["Comptoir de la boutique (hologramme Gagner des Supremium)", "E : ouvrir la boutique", "8 sillages, de 0 à 500 000"],
+      ["Comptoir du classement (hologramme Classement)", "Regarder", "Les 10 premiers, et ta place"],
+      ["Kiosque de tenues", "E : essayer et acheter", "70 pièces, 21 gratuites"],
+      ["Hôtesse « ! »", "E : lui parler", "Explique la salle"],
+      ["Porte sud", "La franchir", "Retour en ville"]
+    ] },
+    { titre: "Les quatre hologrammes", colonnes: ["Hologramme", "Ce qu'il affiche"], lignes: [
+      ["Profil et rang", "Supremium, rang général, niveau et expérience, récompenses en attente, bâtiments visités, dashs, temps de jetpack"],
+      ["Classement", "Les 10 premiers par Supremium, puis par niveau (bascule toutes les 12 s), et ta ligne"],
+      ["Quêtes", "Les cinq objectifs de découverte, cochés ou non"],
+      ["Gagner des Supremium", "Sans rien faire : jusqu'à 20 000 par heure. En jouant : dès 100 000 par heure"]
+    ] },
+    { titre: "Boutique des sillages", colonnes: ["Sillage", "Prix"], lignes: [
+      ["Origine", "Offert"],
+      ["Or", "25 000"],
+      ["Magenta", "25 000"],
+      ["Émeraude", "40 000"],
+      ["Violet", "40 000"],
+      ["Rubis", "60 000"],
+      ["Blanc pur", "100 000"],
+      ["Prisme", "500 000"]
+    ] }
+  ] },
+  { id: "portail", titre: "Portail et invocation", cartes: [
+    { nom: "La chambre d'invocation", img: "wiki/img/ville/portail_interieur.jpg", chiffres: [["Touche", "E"], ["Onglets", "3"]], texte: "L'autel au centre ouvre l'écran du Portail : Invoquer, Collection, Bonus.", secret: false },
+    { nom: "Invoquer ×1", img: "wiki/img/ville/portail_invoquer2.jpg", chiffres: [["1re fois", "100"], ["Hausse", "+100 par tirage"]], texte: "Un artéfact au hasard. Le prix monte de 100 à chaque invocation déjà faite, sans jamais redescendre.", secret: false },
+    { nom: "Invoquer ×10", chiffres: [["Tirages", "10"], ["Les 10 premières", "5 500"]], texte: "Dix invocations d'un coup, au prix des dix suivantes additionnées, révélées une par une.", secret: false },
+    { nom: "Collection", img: "wiki/img/ville/portail_collection2.jpg", chiffres: [["Artéfacts", "140"], ["Catégories", "5"], ["Raretés", "10"]], texte: "Tous les artéfacts. Ceux que tu n'as pas restent en silhouette.", secret: false },
+    { nom: "Bonus", img: "wiki/img/ville/portail_bonus.jpg", chiffres: [["À équiper", "Rien"]], texte: "Chaque artéfact possédé donne son bonus, pour toujours, et tous s'additionnent.", secret: false },
+    { nom: "Suprême", img: "wiki/img/ville/art_general_28.png", chiffres: [["Par catégorie", "1"], ["Effet", "×1,10"]], texte: "Renforce de 10 % tous les autres artéfacts de sa catégorie.", secret: false },
+    { nom: "Doublon", chiffres: [["Bonus", "Aucun de plus"]], texte: "Un artéfact reçu deux fois donne seulement son expérience.", secret: false },
+    { nom: "Rareté complète", chiffres: [], texte: "Quand tu possèdes tous les artéfacts d'une rareté, elle ne sort plus : tes tirages vont aux autres.", secret: false },
+    { nom: "Niveau de portail", img: "wiki/img/ville/montre_invocation.jpg", chiffres: [["Max", "1 000"]], texte: "Chaque tirage donne de l'expérience. Plus ton niveau monte, plus le rare tombe souvent. C'est aussi le niveau du classement.", secret: false },
+    { nom: "Titres", img: "wiki/img/ville/montre_titres.jpg", chiffres: [["Titres", "19"], ["Premier", "Niveau 10"]], texte: "De Disciple à Suprême Absolu.", secret: false },
+    { nom: "Hologramme Collection", chiffres: [], texte: "Dans la salle : ton total, chaque catégorie, et ton revenu passif.", secret: false },
+    { nom: "Hologramme Panthéon", chiffres: [["Places", "8"]], texte: "Les plus grands collectionneurs.", secret: false },
+    { nom: "L'autel s'embrase", chiffres: [], texte: "À chaque tirage, l'autel prend la couleur de la meilleure rareté. Atténué par « Réduire les éclats lumineux ».", secret: false },
+    { nom: "En invité", chiffres: [], texte: "Sans compte Discord : pas d'invocation, la collection et le Panthéon restent cachés.", secret: false }
+  ], tableaux: [
+    { titre: "Les 10 raretés et leurs chances", colonnes: ["Rareté", "Couleur", "Artéfacts", "Au niveau 1", "Au niveau 500", "Au niveau 1 000", "Expérience"], lignes: [
+      ["Commun", "Gris", "20", "60 %", "34,03 %", "8 %", "100"],
+      ["Peu commun", "Vert", "20", "20 %", "17 %", "14 %", "500"],
+      ["Rare", "Bleu", "20", "10 %", "14 %", "18 %", "1 000"],
+      ["Épique", "Violet", "15", "5 %", "11,49 %", "18 %", "5 000"],
+      ["Légendaire", "Or", "15", "3 %", "9,494 %", "16 %", "10 000"],
+      ["Mythique", "Rouge", "15", "1,5 %", "6,245 %", "11 %", "50 000"],
+      ["Divin", "Turquoise", "10", "0,3 %", "3,647 %", "7 %", "100 000"],
+      ["Antique", "Orange", "10", "0,15 %", "2,073 %", "4 %", "500 000"],
+      ["Ancestral", "Rose", "10", "0,04 %", "1,019 %", "2 %", "1 000 000"],
+      ["Suprême", "Jaune", "5", "0,0095 %", "1,004 %", "2 %", "5 000 000"]
+    ] },
+    { titre: "Prix des invocations", colonnes: ["Invocation n°", "Prix", "Total dépensé jusque-là"], lignes: [
+      ["1", "100", "100"],
+      ["2", "200", "300"],
+      ["5", "500", "1 500"],
+      ["10", "1 000", "5 500"],
+      ["20", "2 000", "21 000"],
+      ["50", "5 000", "127 500"],
+      ["100", "10 000", "505 000"],
+      ["200", "20 000", "2 010 000"],
+      ["500", "50 000", "12 525 000"],
+      ["1 000", "100 000", "50 050 000"]
+    ] },
+    { titre: "Niveau de portail", colonnes: ["Pour passer du niveau", "Expérience demandée"], lignes: [
+      ["1 → 2", "2 000"],
+      ["2 → 3", "3 000"],
+      ["5 → 6", "6 000"],
+      ["10 → 11", "11 000"],
+      ["50 → 51", "51 000"],
+      ["100 → 101", "101 000"],
+      ["500 → 501", "501 000"],
+      ["999 → 1 000", "1 000 000"]
+    ] },
+    { titre: "Titres", colonnes: ["Titre", "Dès le niveau"], lignes: [
+      ["Disciple", "10"],
+      ["Initié", "20"],
+      ["Aspirant", "30"],
+      ["Cadre", "40"],
+      ["Stratège", "50"],
+      ["Mentor", "60"],
+      ["Magnat", "70"],
+      ["Tycoon", "80"],
+      ["Élite", "90"],
+      ["Souverain", "100"],
+      ["Empire", "200"],
+      ["Monopole", "300"],
+      ["Cartel", "400"],
+      ["Pilier de Supreme City", "500"],
+      ["Architecte", "600"],
+      ["Oligarque", "700"],
+      ["Pinacle", "800"],
+      ["Apex", "900"],
+      ["Suprême Absolu", "1 000"]
+    ] },
+    { titre: "Ce qu'un tirage peut donner", colonnes: ["Résultat", "Quand", "Effet"], lignes: [
+      ["Nouveau", "Tu n'avais pas cet artéfact", "Il entre dans ta collection et son bonus agit tout de suite"],
+      ["Doublon", "Tu l'avais déjà", "Son expérience seulement"]
+    ] }
+  ] },
+  { id: "artefacts", titre: "Artéfacts", cartes: [
+    { nom: "Puce de transit", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_01.png", badge: "Commun", chiffres: [["Revenu passif", "+1 000 / h"]], texte: "+1 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Jeton de néon", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_02.png", badge: "Commun", chiffres: [["Revenu passif", "+1 000 / h"]], texte: "+1 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Carte SIM grillée", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_03.png", badge: "Commun", chiffres: [["Quêtes", "+1 %"]], texte: "+1 % sur les gains des quêtes de la ville.", secret: false },
+    { nom: "Badge de secteur", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_04.png", badge: "Commun", chiffres: [["Expérience", "+1 %"]], texte: "+1 % d'expérience de compte.", secret: false },
+    { nom: "Clé de casier chiffrée", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_05.png", badge: "Peu commun", chiffres: [["Revenu passif", "+2 000 / h"]], texte: "+2 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Lampe holo", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_06.png", badge: "Peu commun", chiffres: [["Revenu passif", "+2 000 / h"]], texte: "+2 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Batterie de poche", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_07.png", badge: "Peu commun", chiffres: [["Prix des invocations", "−0,5 %"]], texte: "-0,5 % sur le prix des invocations.", secret: false },
+    { nom: "Pass du métro aérien", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_08.png", badge: "Peu commun", chiffres: [["Quêtes", "+1 %"]], texte: "+1 % sur les gains des quêtes de la ville.", secret: false },
+    { nom: "Chrono de dock", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_09.png", badge: "Rare", chiffres: [["Revenu passif", "+4 000 / h"]], texte: "+4 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Mallette blindée", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_10.png", badge: "Rare", chiffres: [["Revenu passif", "+4 000 / h"]], texte: "+4 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Coffre de poche", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_11.png", badge: "Rare", chiffres: [["Expérience", "+1 %"]], texte: "+1 % d'expérience de compte.", secret: false },
+    { nom: "Plaque volée", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_12.png", badge: "Rare", chiffres: [["Quêtes", "+2 %"]], texte: "+2 % sur les gains des quêtes de la ville.", secret: false },
+    { nom: "Terminal de quartier", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_13.png", badge: "Épique", chiffres: [["Revenu passif", "+8 000 / h"]], texte: "+8 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Sceau du district", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_14.png", badge: "Épique", chiffres: [["Revenu passif", "+8 000 / h"]], texte: "+8 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Lingot de données", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_15.png", badge: "Épique", chiffres: [["Prix des invocations", "−1 %"]], texte: "-1 % sur le prix des invocations.", secret: false },
+    { nom: "Horloge de l'esplanade", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_16.png", badge: "Légendaire", chiffres: [["Revenu passif", "+15 000 / h"]], texte: "+15 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Titre de propriété crypté", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_17.png", badge: "Légendaire", chiffres: [["Revenu passif", "+15 000 / h"]], texte: "+15 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Jetpack d'apparat", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_18.png", badge: "Légendaire", chiffres: [["Quêtes", "+2 %"]], texte: "+2 % sur les gains des quêtes de la ville.", secret: false },
+    { nom: "Clé maîtresse de la ville", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_19.png", badge: "Mythique", chiffres: [["Revenu passif", "+25 000 / h"]], texte: "+25 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Noyau de fontaine", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_20.png", badge: "Mythique", chiffres: [["Revenu passif", "+25 000 / h"]], texte: "+25 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Rame fantôme", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_21.png", badge: "Mythique", chiffres: [["Expérience", "+2 %"]], texte: "+2 % d'expérience de compte.", secret: false },
+    { nom: "Tour de contrôle miniature", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_22.png", badge: "Divin", chiffres: [["Revenu passif", "+40 000 / h"]], texte: "+40 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Canal en bouteille", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_23.png", badge: "Divin", chiffres: [["Prix des invocations", "−1,5 %"]], texte: "-1,5 % sur le prix des invocations.", secret: false },
+    { nom: "Coffre-fort municipal", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_24.png", badge: "Antique", chiffres: [["Revenu passif", "+60 000 / h"]], texte: "+60 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Réacteur de district", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_25.png", badge: "Antique", chiffres: [["Quêtes", "+3 %"]], texte: "+3 % sur les gains des quêtes de la ville.", secret: false },
+    { nom: "Cœur de Supreme City", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_26.png", badge: "Ancestral", chiffres: [["Revenu passif", "+110 000 / h"]], texte: "+110 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Monopole absolu", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_27.png", badge: "Ancestral", chiffres: [["Revenu passif", "+110 000 / h"]], texte: "+110 000 Supremium par heure de revenu passif.", secret: false },
+    { nom: "Couronne du Réseau", groupe: "Général — 28 artéfacts", img: "wiki/img/ville/art_general_28.png", badge: "Suprême", chiffres: [["Suprême", "×1,10"]], texte: "Renforce tous les autres artéfacts : toute la ville.", secret: false },
+    { nom: "Jeton fêlé", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_01.png", badge: "Commun", chiffres: [["Gains", "+0,1 %"]], texte: "+0,1 % de Supremium gagné aux machines à sous.", secret: false },
+    { nom: "Dé lesté", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_02.png", badge: "Commun", chiffres: [["Mise maximale", "+0,2 %"]], texte: "+0,2 % de mise maximale.", secret: false },
+    { nom: "Carte marquée", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_03.png", badge: "Commun", chiffres: [["Jackpots", "+0,1 %"]], texte: "+0,1 % sur les jackpots.", secret: false },
+    { nom: "Cocktail fluo", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_04.png", badge: "Commun", chiffres: [["Mises rendues", "0,1 %"]], texte: "0,1 % des mises perdues aux machines te reviennent.", secret: false },
+    { nom: "Paquet scellé", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_05.png", badge: "Peu commun", chiffres: [["Mise maximale", "+0,3 %"]], texte: "+0,3 % de mise maximale.", secret: false },
+    { nom: "Jeton de table", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_06.png", badge: "Peu commun", chiffres: [["Jackpots", "+0,15 %"]], texte: "+0,15 % sur les jackpots.", secret: false },
+    { nom: "Nœud papillon à LED", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_07.png", badge: "Peu commun", chiffres: [["Gains", "+0,15 %"]], texte: "+0,15 % de Supremium gagné aux machines à sous.", secret: false },
+    { nom: "Cendrier chromé", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_08.png", badge: "Peu commun", chiffres: [["Mise maximale", "+0,3 %"]], texte: "+0,3 % de mise maximale.", secret: false },
+    { nom: "Roulette de poche", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_09.png", badge: "Rare", chiffres: [["Jackpots", "+0,2 %"]], texte: "+0,2 % sur les jackpots.", secret: false },
+    { nom: "Sabot du croupier", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_10.png", badge: "Rare", chiffres: [["Mises rendues", "0,2 %"]], texte: "0,2 % des mises perdues aux machines te reviennent.", secret: false },
+    { nom: "Jeton haute tension", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_11.png", badge: "Rare", chiffres: [["Mise maximale", "+0,4 %"]], texte: "+0,4 % de mise maximale.", secret: false },
+    { nom: "Trèfle holographique", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_12.png", badge: "Rare", chiffres: [["Jackpots", "+0,2 %"]], texte: "+0,2 % sur les jackpots.", secret: false },
+    { nom: "Tapis néon roulé", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_13.png", badge: "Épique", chiffres: [["Gains", "+0,25 %"]], texte: "+0,25 % de Supremium gagné aux machines à sous.", secret: false },
+    { nom: "Bandit miniature", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_14.png", badge: "Épique", chiffres: [["Mise maximale", "+0,6 %"]], texte: "+0,6 % de mise maximale.", secret: false },
+    { nom: "As électrique", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_15.png", badge: "Épique", chiffres: [["Jackpots", "+0,3 %"]], texte: "+0,3 % sur les jackpots.", secret: false },
+    { nom: "Quinte sous verre", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_16.png", badge: "Légendaire", chiffres: [["Mises rendues", "0,35 %"]], texte: "0,35 % des mises perdues aux machines te reviennent.", secret: false },
+    { nom: "Bille de mercure", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_17.png", badge: "Légendaire", chiffres: [["Mise maximale", "+0,8 %"]], texte: "+0,8 % de mise maximale.", secret: false },
+    { nom: "Plaque de 100 000", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_18.png", badge: "Légendaire", chiffres: [["Jackpots", "+0,4 %"]], texte: "+0,4 % sur les jackpots.", secret: false },
+    { nom: "Clé du salon noir", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_19.png", badge: "Mythique", chiffres: [["Gains", "+0,4 %"]], texte: "+0,4 % de Supremium gagné aux machines à sous.", secret: false },
+    { nom: "Roulette d'or liquide", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_20.png", badge: "Mythique", chiffres: [["Mise maximale", "+1 %"]], texte: "+1 % de mise maximale.", secret: false },
+    { nom: "Jackpot en stase", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_21.png", badge: "Mythique", chiffres: [["Jackpots", "+0,5 %"]], texte: "+0,5 % sur les jackpots.", secret: false },
+    { nom: "Coffre de la maison", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_22.png", badge: "Divin", chiffres: [["Mises rendues", "0,7 %"]], texte: "0,7 % des mises perdues aux machines te reviennent.", secret: false },
+    { nom: "Main du diable", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_23.png", badge: "Divin", chiffres: [["Mise maximale", "+1,5 %"]], texte: "+1,5 % de mise maximale.", secret: false },
+    { nom: "Carte du propriétaire", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_24.png", badge: "Antique", chiffres: [["Jackpots", "+1 %"]], texte: "+1 % sur les jackpots.", secret: false },
+    { nom: "Bandit manchot doré", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_25.png", badge: "Antique", chiffres: [["Gains", "+0,9 %"]], texte: "+0,9 % de Supremium gagné aux machines à sous.", secret: false },
+    { nom: "La Banque elle-même", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_26.png", badge: "Ancestral", chiffres: [["Mise maximale", "+3 %"]], texte: "+3 % de mise maximale.", secret: false },
+    { nom: "Le Sept éternel", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_27.png", badge: "Ancestral", chiffres: [["Jackpots", "+1,6 %"]], texte: "+1,6 % sur les jackpots.", secret: false },
+    { nom: "La Chance Absolue", groupe: "Casino — 28 artéfacts", img: "wiki/img/ville/art_casino_28.png", badge: "Suprême", chiffres: [["Suprême", "×1,10"]], texte: "Renforce tous les autres artéfacts : le Casino.", secret: false },
+    { nom: "Baie synthétique", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_01.png", badge: "Commun", chiffres: [["Gains", "+0,2 %"]], texte: "+0,2 % de Supremium gagné chez les Shyns.", secret: false },
+    { nom: "Grelot de signal", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_02.png", badge: "Commun", chiffres: [["Expérience", "+0,2 %"]], texte: "+0,2 % d'expérience chez les Shyns.", secret: false },
+    { nom: "Capsule usée", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_03.png", badge: "Commun", chiffres: [["Capture", "+0,2 %"]], texte: "+0,2 % de chance de capture.", secret: false },
+    { nom: "Plume irisée", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_04.png", badge: "Commun", chiffres: [["Butin", "+0,2 %"]], texte: "+0,2 % de butin chez les Shyns.", secret: false },
+    { nom: "Collier de fibre", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_05.png", badge: "Peu commun", chiffres: [["Prix des soins", "−0,3 %"]], texte: "-0,3 % sur le prix des soins.", secret: false },
+    { nom: "Gamelle chromée", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_06.png", badge: "Peu commun", chiffres: [["Shyn rare", "+0,3 %"]], texte: "+0,3 % de chance de Shyn rare.", secret: false },
+    { nom: "Sifflet à ultrasons", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_07.png", badge: "Peu commun", chiffres: [["Gains", "+0,3 %"]], texte: "+0,3 % de Supremium gagné chez les Shyns.", secret: false },
+    { nom: "Carte du Quartier des Néons", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_08.png", badge: "Peu commun", chiffres: [["Expérience", "+0,3 %"]], texte: "+0,3 % d'expérience chez les Shyns.", secret: false },
+    { nom: "Capsule polie", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_09.png", badge: "Rare", chiffres: [["Capture", "+0,4 %"]], texte: "+0,4 % de chance de capture.", secret: false },
+    { nom: "Badge de dresseur", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_10.png", badge: "Rare", chiffres: [["Butin", "+0,4 %"]], texte: "+0,4 % de butin chez les Shyns.", secret: false },
+    { nom: "Jouet à ressort", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_11.png", badge: "Rare", chiffres: [["Prix des soins", "−0,4 %"]], texte: "-0,4 % sur le prix des soins.", secret: false },
+    { nom: "Écaille prismatique", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_12.png", badge: "Rare", chiffres: [["Shyn rare", "+0,4 %"]], texte: "+0,4 % de chance de Shyn rare.", secret: false },
+    { nom: "Œuf tiède", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_13.png", badge: "Épique", chiffres: [["Gains", "+0,6 %"]], texte: "+0,6 % de Supremium gagné chez les Shyns.", secret: false },
+    { nom: "Médaille de champion", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_14.png", badge: "Épique", chiffres: [["Expérience", "+0,6 %"]], texte: "+0,6 % d'expérience chez les Shyns.", secret: false },
+    { nom: "Capsule néon", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_15.png", badge: "Épique", chiffres: [["Capture", "+0,6 %"]], texte: "+0,6 % de chance de capture.", secret: false },
+    { nom: "Griffe ancienne", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_16.png", badge: "Légendaire", chiffres: [["Butin", "+0,8 %"]], texte: "+0,8 % de butin chez les Shyns.", secret: false },
+    { nom: "Trophée de ligue", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_17.png", badge: "Légendaire", chiffres: [["Prix des soins", "−0,8 %"]], texte: "-0,8 % sur le prix des soins.", secret: false },
+    { nom: "Nid de cristal", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_18.png", badge: "Légendaire", chiffres: [["Shyn rare", "+0,8 %"]], texte: "+0,8 % de chance de Shyn rare.", secret: false },
+    { nom: "Œuf étoilé", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_19.png", badge: "Mythique", chiffres: [["Gains", "+1 %"]], texte: "+1 % de Supremium gagné chez les Shyns.", secret: false },
+    { nom: "Clé des Distorsions", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_20.png", badge: "Mythique", chiffres: [["Expérience", "+1 %"]], texte: "+1 % d'expérience chez les Shyns.", secret: false },
+    { nom: "Croc du gardien", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_21.png", badge: "Mythique", chiffres: [["Capture", "+1 %"]], texte: "+1 % de chance de capture.", secret: false },
+    { nom: "Capsule maîtresse", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_22.png", badge: "Divin", chiffres: [["Butin", "+1,5 %"]], texte: "+1,5 % de butin chez les Shyns.", secret: false },
+    { nom: "Cœur de Distorsion", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_23.png", badge: "Divin", chiffres: [["Prix des soins", "−1,5 %"]], texte: "-1,5 % sur le prix des soins.", secret: false },
+    { nom: "Couronne de ligue", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_24.png", badge: "Antique", chiffres: [["Shyn rare", "+2 %"]], texte: "+2 % de chance de Shyn rare.", secret: false },
+    { nom: "Œuf primordial", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_25.png", badge: "Antique", chiffres: [["Gains", "+2 %"]], texte: "+2 % de Supremium gagné chez les Shyns.", secret: false },
+    { nom: "Âme du premier Shyn", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_26.png", badge: "Ancestral", chiffres: [["Expérience", "+3 %"]], texte: "+3 % d'expérience chez les Shyns.", secret: false },
+    { nom: "Sceptre du Maître", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_27.png", badge: "Ancestral", chiffres: [["Capture", "+3 %"]], texte: "+3 % de chance de capture.", secret: false },
+    { nom: "Le Lien Absolu", groupe: "Shyns — 28 artéfacts", img: "wiki/img/ville/art_shyns_28.png", badge: "Suprême", chiffres: [["Suprême", "×1,10"]], texte: "Renforce tous les autres artéfacts : Shyns.", secret: false },
+    { nom: "Vis de châssis", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_01.png", badge: "Commun", chiffres: [["Gains", "+0,2 %"]], texte: "+0,2 % de Supremium gagné au Surge.", secret: false },
+    { nom: "Câble dénudé", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_02.png", badge: "Commun", chiffres: [["Expérience", "+0,2 %"]], texte: "+0,2 % d'expérience au Surge.", secret: false },
+    { nom: "Pile à plat", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_03.png", badge: "Commun", chiffres: [["Score", "+0,2 %"]], texte: "+0,2 % de score.", secret: false },
+    { nom: "Gant troué", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_04.png", badge: "Commun", chiffres: [["Butin", "+0,2 %"]], texte: "+0,2 % de butin au Surge.", secret: false },
+    { nom: "Semelle à ressort", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_05.png", badge: "Peu commun", chiffres: [["Prix des améliorations", "−0,3 %"]], texte: "-0,3 % sur le prix des améliorations.", secret: false },
+    { nom: "Fusible neuf", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_06.png", badge: "Peu commun", chiffres: [["Énergie de départ", "+0,3 %"]], texte: "+0,3 % d'énergie au départ.", secret: false },
+    { nom: "Visière fendue", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_07.png", badge: "Peu commun", chiffres: [["Gains", "+0,3 %"]], texte: "+0,3 % de Supremium gagné au Surge.", secret: false },
+    { nom: "Bobine de cuivre", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_08.png", badge: "Peu commun", chiffres: [["Expérience", "+0,3 %"]], texte: "+0,3 % d'expérience au Surge.", secret: false },
+    { nom: "Condensateur", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_09.png", badge: "Rare", chiffres: [["Score", "+0,4 %"]], texte: "+0,4 % de score.", secret: false },
+    { nom: "Lame d'entraînement", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_10.png", badge: "Rare", chiffres: [["Butin", "+0,4 %"]], texte: "+0,4 % de butin au Surge.", secret: false },
+    { nom: "Dossard d'arène", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_11.png", badge: "Rare", chiffres: [["Prix des améliorations", "−0,4 %"]], texte: "-0,4 % sur le prix des améliorations.", secret: false },
+    { nom: "Booster de poche", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_12.png", badge: "Rare", chiffres: [["Énergie de départ", "+0,4 %"]], texte: "+0,4 % d'énergie au départ.", secret: false },
+    { nom: "Cœur de batterie", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_13.png", badge: "Épique", chiffres: [["Gains", "+0,6 %"]], texte: "+0,6 % de Supremium gagné au Surge.", secret: false },
+    { nom: "Casque de vétéran", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_14.png", badge: "Épique", chiffres: [["Expérience", "+0,6 %"]], texte: "+0,6 % d'expérience au Surge.", secret: false },
+    { nom: "Générateur portatif", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_15.png", badge: "Épique", chiffres: [["Score", "+0,6 %"]], texte: "+0,6 % de score.", secret: false },
+    { nom: "Bouclier fissuré", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_16.png", badge: "Légendaire", chiffres: [["Butin", "+0,8 %"]], texte: "+0,8 % de butin au Surge.", secret: false },
+    { nom: "Turbine d'arène", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_17.png", badge: "Légendaire", chiffres: [["Prix des améliorations", "−0,8 %"]], texte: "-0,8 % sur le prix des améliorations.", secret: false },
+    { nom: "Médaille de survie", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_18.png", badge: "Légendaire", chiffres: [["Énergie de départ", "+0,8 %"]], texte: "+0,8 % d'énergie au départ.", secret: false },
+    { nom: "Noyau instable", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_19.png", badge: "Mythique", chiffres: [["Gains", "+1 %"]], texte: "+1 % de Supremium gagné au Surge.", secret: false },
+    { nom: "Gantelet de champion", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_20.png", badge: "Mythique", chiffres: [["Expérience", "+1 %"]], texte: "+1 % d'expérience au Surge.", secret: false },
+    { nom: "Éclair en bocal", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_21.png", badge: "Mythique", chiffres: [["Score", "+1 %"]], texte: "+1 % de score.", secret: false },
+    { nom: "Réacteur d'arène", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_22.png", badge: "Divin", chiffres: [["Butin", "+1,5 %"]], texte: "+1,5 % de butin au Surge.", secret: false },
+    { nom: "Lame du dernier debout", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_23.png", badge: "Divin", chiffres: [["Prix des améliorations", "−1,5 %"]], texte: "-1,5 % sur le prix des améliorations.", secret: false },
+    { nom: "Noyau stabilisé", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_24.png", badge: "Antique", chiffres: [["Énergie de départ", "+2 %"]], texte: "+2 % d'énergie au départ.", secret: false },
+    { nom: "Couronne d'arène", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_25.png", badge: "Antique", chiffres: [["Gains", "+2 %"]], texte: "+2 % de Supremium gagné au Surge.", secret: false },
+    { nom: "Tempête en cage", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_26.png", badge: "Ancestral", chiffres: [["Expérience", "+3 %"]], texte: "+3 % d'expérience au Surge.", secret: false },
+    { nom: "Cœur du Surge", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_27.png", badge: "Ancestral", chiffres: [["Score", "+3 %"]], texte: "+3 % de score.", secret: false },
+    { nom: "La Surcharge Absolue", groupe: "Surge — 28 artéfacts", img: "wiki/img/ville/art_surge_28.png", badge: "Suprême", chiffres: [["Suprême", "×1,10"]], texte: "Renforce tous les autres artéfacts : Surge.", secret: false },
+    { nom: "Ration de voyage", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_01.png", badge: "Commun", chiffres: [["Gains", "+0,2 %"]], texte: "+0,2 % de Supremium gagné à Eldoria.", secret: false },
+    { nom: "Corde de fibre", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_02.png", badge: "Commun", chiffres: [["Expérience", "+0,2 %"]], texte: "+0,2 % d'expérience à Eldoria.", secret: false },
+    { nom: "Fiole vide", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_03.png", badge: "Commun", chiffres: [["Butin", "+0,2 %"]], texte: "+0,2 % de butin à Eldoria.", secret: false },
+    { nom: "Galet runique", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_04.png", badge: "Commun", chiffres: [["Récolte", "+0,2 %"]], texte: "+0,2 % de matières récoltées.", secret: false },
+    { nom: "Dague émoussée", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_05.png", badge: "Peu commun", chiffres: [["Fabrication", "−0,3 %"]], texte: "-0,3 % de matières à la fabrication.", secret: false },
+    { nom: "Besace synthétique", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_06.png", badge: "Peu commun", chiffres: [["Vie", "+0,3 %"]], texte: "+0,3 % de vie.", secret: false },
+    { nom: "Torche à plasma", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_07.png", badge: "Peu commun", chiffres: [["Gains", "+0,3 %"]], texte: "+0,3 % de Supremium gagné à Eldoria.", secret: false },
+    { nom: "Herbe lyophilisée", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_08.png", badge: "Peu commun", chiffres: [["Expérience", "+0,3 %"]], texte: "+0,3 % d'expérience à Eldoria.", secret: false },
+    { nom: "Bouclier de bois", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_09.png", badge: "Rare", chiffres: [["Butin", "+0,4 %"]], texte: "+0,4 % de butin à Eldoria.", secret: false },
+    { nom: "Grimoire écorné", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_10.png", badge: "Rare", chiffres: [["Récolte", "+0,4 %"]], texte: "+0,4 % de matières récoltées.", secret: false },
+    { nom: "Amulette de fer", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_11.png", badge: "Rare", chiffres: [["Fabrication", "−0,4 %"]], texte: "-0,4 % de matières à la fabrication.", secret: false },
+    { nom: "Carte de la Sylve", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_12.png", badge: "Rare", chiffres: [["Vie", "+0,4 %"]], texte: "+0,4 % de vie.", secret: false },
+    { nom: "Lame d'acier trempé", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_13.png", badge: "Épique", chiffres: [["Gains", "+0,6 %"]], texte: "+0,6 % de Supremium gagné à Eldoria.", secret: false },
+    { nom: "Bâton d'apprenti", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_14.png", badge: "Épique", chiffres: [["Expérience", "+0,6 %"]], texte: "+0,6 % d'expérience à Eldoria.", secret: false },
+    { nom: "Clé d'étage", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_15.png", badge: "Épique", chiffres: [["Butin", "+0,6 %"]], texte: "+0,6 % de butin à Eldoria.", secret: false },
+    { nom: "Armure gravée", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_16.png", badge: "Légendaire", chiffres: [["Récolte", "+0,8 %"]], texte: "+0,8 % de matières récoltées.", secret: false },
+    { nom: "Orbe de mana", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_17.png", badge: "Légendaire", chiffres: [["Fabrication", "−0,8 %"]], texte: "-0,8 % de matières à la fabrication.", secret: false },
+    { nom: "Corne de titan", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_18.png", badge: "Légendaire", chiffres: [["Vie", "+0,8 %"]], texte: "+0,8 % de vie.", secret: false },
+    { nom: "Épée runique", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_19.png", badge: "Mythique", chiffres: [["Gains", "+1 %"]], texte: "+1 % de Supremium gagné à Eldoria.", secret: false },
+    { nom: "Cape du héraut", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_20.png", badge: "Mythique", chiffres: [["Expérience", "+1 %"]], texte: "+1 % d'expérience à Eldoria.", secret: false },
+    { nom: "Sceau de la tour", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_21.png", badge: "Mythique", chiffres: [["Butin", "+1 %"]], texte: "+1 % de butin à Eldoria.", secret: false },
+    { nom: "Cœur de titan", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_22.png", badge: "Divin", chiffres: [["Récolte", "+1,5 %"]], texte: "+1,5 % de matières récoltées.", secret: false },
+    { nom: "Couronne de la Sylve", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_23.png", badge: "Divin", chiffres: [["Fabrication", "−1,5 %"]], texte: "-1,5 % de matières à la fabrication.", secret: false },
+    { nom: "Lame des dix mille étages", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_24.png", badge: "Antique", chiffres: [["Vie", "+2 %"]], texte: "+2 % de vie.", secret: false },
+    { nom: "Grimoire originel", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_25.png", badge: "Antique", chiffres: [["Gains", "+2 %"]], texte: "+2 % de Supremium gagné à Eldoria.", secret: false },
+    { nom: "Œil du dernier titan", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_26.png", badge: "Ancestral", chiffres: [["Expérience", "+3 %"]], texte: "+3 % d'expérience à Eldoria.", secret: false },
+    { nom: "Trône d'Eldoria", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_27.png", badge: "Ancestral", chiffres: [["Butin", "+3 %"]], texte: "+3 % de butin à Eldoria.", secret: false },
+    { nom: "La Légende Absolue", groupe: "Eldoria — 28 artéfacts", img: "wiki/img/ville/art_eldoria_28.png", badge: "Suprême", chiffres: [["Suprême", "×1,10"]], texte: "Renforce tous les autres artéfacts : Eldoria.", secret: false }
+  ], tableaux: [
+    { titre: "Liste — Général", colonnes: ["Artéfact", "Rareté", "Bonus"], lignes: [
+      ["Puce de transit", "Commun", "+1 000 Supremium par heure de revenu passif"],
+      ["Jeton de néon", "Commun", "+1 000 Supremium par heure de revenu passif"],
+      ["Carte SIM grillée", "Commun", "+1 % sur les gains des quêtes de la ville"],
+      ["Badge de secteur", "Commun", "+1 % d'expérience de compte"],
+      ["Clé de casier chiffrée", "Peu commun", "+2 000 Supremium par heure de revenu passif"],
+      ["Lampe holo", "Peu commun", "+2 000 Supremium par heure de revenu passif"],
+      ["Batterie de poche", "Peu commun", "-0,5 % sur le prix des invocations"],
+      ["Pass du métro aérien", "Peu commun", "+1 % sur les gains des quêtes de la ville"],
+      ["Chrono de dock", "Rare", "+4 000 Supremium par heure de revenu passif"],
+      ["Mallette blindée", "Rare", "+4 000 Supremium par heure de revenu passif"],
+      ["Coffre de poche", "Rare", "+1 % d'expérience de compte"],
+      ["Plaque volée", "Rare", "+2 % sur les gains des quêtes de la ville"],
+      ["Terminal de quartier", "Épique", "+8 000 Supremium par heure de revenu passif"],
+      ["Sceau du district", "Épique", "+8 000 Supremium par heure de revenu passif"],
+      ["Lingot de données", "Épique", "-1 % sur le prix des invocations"],
+      ["Horloge de l'esplanade", "Légendaire", "+15 000 Supremium par heure de revenu passif"],
+      ["Titre de propriété crypté", "Légendaire", "+15 000 Supremium par heure de revenu passif"],
+      ["Jetpack d'apparat", "Légendaire", "+2 % sur les gains des quêtes de la ville"],
+      ["Clé maîtresse de la ville", "Mythique", "+25 000 Supremium par heure de revenu passif"],
+      ["Noyau de fontaine", "Mythique", "+25 000 Supremium par heure de revenu passif"],
+      ["Rame fantôme", "Mythique", "+2 % d'expérience de compte"],
+      ["Tour de contrôle miniature", "Divin", "+40 000 Supremium par heure de revenu passif"],
+      ["Canal en bouteille", "Divin", "-1,5 % sur le prix des invocations"],
+      ["Coffre-fort municipal", "Antique", "+60 000 Supremium par heure de revenu passif"],
+      ["Réacteur de district", "Antique", "+3 % sur les gains des quêtes de la ville"],
+      ["Cœur de Supreme City", "Ancestral", "+110 000 Supremium par heure de revenu passif"],
+      ["Monopole absolu", "Ancestral", "+110 000 Supremium par heure de revenu passif"],
+      ["Couronne du Réseau", "Suprême", "×1,10 sur les 27 autres"]
+    ] },
+    { titre: "Liste — Casino", colonnes: ["Artéfact", "Rareté", "Bonus"], lignes: [
+      ["Jeton fêlé", "Commun", "+0,1 % de Supremium gagné aux machines à sous"],
+      ["Dé lesté", "Commun", "+0,2 % de mise maximale"],
+      ["Carte marquée", "Commun", "+0,1 % sur les jackpots"],
+      ["Cocktail fluo", "Commun", "0,1 % des mises perdues aux machines te reviennent"],
+      ["Paquet scellé", "Peu commun", "+0,3 % de mise maximale"],
+      ["Jeton de table", "Peu commun", "+0,15 % sur les jackpots"],
+      ["Nœud papillon à LED", "Peu commun", "+0,15 % de Supremium gagné aux machines à sous"],
+      ["Cendrier chromé", "Peu commun", "+0,3 % de mise maximale"],
+      ["Roulette de poche", "Rare", "+0,2 % sur les jackpots"],
+      ["Sabot du croupier", "Rare", "0,2 % des mises perdues aux machines te reviennent"],
+      ["Jeton haute tension", "Rare", "+0,4 % de mise maximale"],
+      ["Trèfle holographique", "Rare", "+0,2 % sur les jackpots"],
+      ["Tapis néon roulé", "Épique", "+0,25 % de Supremium gagné aux machines à sous"],
+      ["Bandit miniature", "Épique", "+0,6 % de mise maximale"],
+      ["As électrique", "Épique", "+0,3 % sur les jackpots"],
+      ["Quinte sous verre", "Légendaire", "0,35 % des mises perdues aux machines te reviennent"],
+      ["Bille de mercure", "Légendaire", "+0,8 % de mise maximale"],
+      ["Plaque de 100 000", "Légendaire", "+0,4 % sur les jackpots"],
+      ["Clé du salon noir", "Mythique", "+0,4 % de Supremium gagné aux machines à sous"],
+      ["Roulette d'or liquide", "Mythique", "+1 % de mise maximale"],
+      ["Jackpot en stase", "Mythique", "+0,5 % sur les jackpots"],
+      ["Coffre de la maison", "Divin", "0,7 % des mises perdues aux machines te reviennent"],
+      ["Main du diable", "Divin", "+1,5 % de mise maximale"],
+      ["Carte du propriétaire", "Antique", "+1 % sur les jackpots"],
+      ["Bandit manchot doré", "Antique", "+0,9 % de Supremium gagné aux machines à sous"],
+      ["La Banque elle-même", "Ancestral", "+3 % de mise maximale"],
+      ["Le Sept éternel", "Ancestral", "+1,6 % sur les jackpots"],
+      ["La Chance Absolue", "Suprême", "×1,10 sur les 27 autres"]
+    ] },
+    { titre: "Liste — Shyns", colonnes: ["Artéfact", "Rareté", "Bonus"], lignes: [
+      ["Baie synthétique", "Commun", "+0,2 % de Supremium gagné chez les Shyns"],
+      ["Grelot de signal", "Commun", "+0,2 % d'expérience chez les Shyns"],
+      ["Capsule usée", "Commun", "+0,2 % de chance de capture"],
+      ["Plume irisée", "Commun", "+0,2 % de butin chez les Shyns"],
+      ["Collier de fibre", "Peu commun", "-0,3 % sur le prix des soins"],
+      ["Gamelle chromée", "Peu commun", "+0,3 % de chance de Shyn rare"],
+      ["Sifflet à ultrasons", "Peu commun", "+0,3 % de Supremium gagné chez les Shyns"],
+      ["Carte du Quartier des Néons", "Peu commun", "+0,3 % d'expérience chez les Shyns"],
+      ["Capsule polie", "Rare", "+0,4 % de chance de capture"],
+      ["Badge de dresseur", "Rare", "+0,4 % de butin chez les Shyns"],
+      ["Jouet à ressort", "Rare", "-0,4 % sur le prix des soins"],
+      ["Écaille prismatique", "Rare", "+0,4 % de chance de Shyn rare"],
+      ["Œuf tiède", "Épique", "+0,6 % de Supremium gagné chez les Shyns"],
+      ["Médaille de champion", "Épique", "+0,6 % d'expérience chez les Shyns"],
+      ["Capsule néon", "Épique", "+0,6 % de chance de capture"],
+      ["Griffe ancienne", "Légendaire", "+0,8 % de butin chez les Shyns"],
+      ["Trophée de ligue", "Légendaire", "-0,8 % sur le prix des soins"],
+      ["Nid de cristal", "Légendaire", "+0,8 % de chance de Shyn rare"],
+      ["Œuf étoilé", "Mythique", "+1 % de Supremium gagné chez les Shyns"],
+      ["Clé des Distorsions", "Mythique", "+1 % d'expérience chez les Shyns"],
+      ["Croc du gardien", "Mythique", "+1 % de chance de capture"],
+      ["Capsule maîtresse", "Divin", "+1,5 % de butin chez les Shyns"],
+      ["Cœur de Distorsion", "Divin", "-1,5 % sur le prix des soins"],
+      ["Couronne de ligue", "Antique", "+2 % de chance de Shyn rare"],
+      ["Œuf primordial", "Antique", "+2 % de Supremium gagné chez les Shyns"],
+      ["Âme du premier Shyn", "Ancestral", "+3 % d'expérience chez les Shyns"],
+      ["Sceptre du Maître", "Ancestral", "+3 % de chance de capture"],
+      ["Le Lien Absolu", "Suprême", "×1,10 sur les 27 autres"]
+    ] },
+    { titre: "Liste — Surge", colonnes: ["Artéfact", "Rareté", "Bonus"], lignes: [
+      ["Vis de châssis", "Commun", "+0,2 % de Supremium gagné au Surge"],
+      ["Câble dénudé", "Commun", "+0,2 % d'expérience au Surge"],
+      ["Pile à plat", "Commun", "+0,2 % de score"],
+      ["Gant troué", "Commun", "+0,2 % de butin au Surge"],
+      ["Semelle à ressort", "Peu commun", "-0,3 % sur le prix des améliorations"],
+      ["Fusible neuf", "Peu commun", "+0,3 % d'énergie au départ"],
+      ["Visière fendue", "Peu commun", "+0,3 % de Supremium gagné au Surge"],
+      ["Bobine de cuivre", "Peu commun", "+0,3 % d'expérience au Surge"],
+      ["Condensateur", "Rare", "+0,4 % de score"],
+      ["Lame d'entraînement", "Rare", "+0,4 % de butin au Surge"],
+      ["Dossard d'arène", "Rare", "-0,4 % sur le prix des améliorations"],
+      ["Booster de poche", "Rare", "+0,4 % d'énergie au départ"],
+      ["Cœur de batterie", "Épique", "+0,6 % de Supremium gagné au Surge"],
+      ["Casque de vétéran", "Épique", "+0,6 % d'expérience au Surge"],
+      ["Générateur portatif", "Épique", "+0,6 % de score"],
+      ["Bouclier fissuré", "Légendaire", "+0,8 % de butin au Surge"],
+      ["Turbine d'arène", "Légendaire", "-0,8 % sur le prix des améliorations"],
+      ["Médaille de survie", "Légendaire", "+0,8 % d'énergie au départ"],
+      ["Noyau instable", "Mythique", "+1 % de Supremium gagné au Surge"],
+      ["Gantelet de champion", "Mythique", "+1 % d'expérience au Surge"],
+      ["Éclair en bocal", "Mythique", "+1 % de score"],
+      ["Réacteur d'arène", "Divin", "+1,5 % de butin au Surge"],
+      ["Lame du dernier debout", "Divin", "-1,5 % sur le prix des améliorations"],
+      ["Noyau stabilisé", "Antique", "+2 % d'énergie au départ"],
+      ["Couronne d'arène", "Antique", "+2 % de Supremium gagné au Surge"],
+      ["Tempête en cage", "Ancestral", "+3 % d'expérience au Surge"],
+      ["Cœur du Surge", "Ancestral", "+3 % de score"],
+      ["La Surcharge Absolue", "Suprême", "×1,10 sur les 27 autres"]
+    ] },
+    { titre: "Liste — Eldoria", colonnes: ["Artéfact", "Rareté", "Bonus"], lignes: [
+      ["Ration de voyage", "Commun", "+0,2 % de Supremium gagné à Eldoria"],
+      ["Corde de fibre", "Commun", "+0,2 % d'expérience à Eldoria"],
+      ["Fiole vide", "Commun", "+0,2 % de butin à Eldoria"],
+      ["Galet runique", "Commun", "+0,2 % de matières récoltées"],
+      ["Dague émoussée", "Peu commun", "-0,3 % de matières à la fabrication"],
+      ["Besace synthétique", "Peu commun", "+0,3 % de vie"],
+      ["Torche à plasma", "Peu commun", "+0,3 % de Supremium gagné à Eldoria"],
+      ["Herbe lyophilisée", "Peu commun", "+0,3 % d'expérience à Eldoria"],
+      ["Bouclier de bois", "Rare", "+0,4 % de butin à Eldoria"],
+      ["Grimoire écorné", "Rare", "+0,4 % de matières récoltées"],
+      ["Amulette de fer", "Rare", "-0,4 % de matières à la fabrication"],
+      ["Carte de la Sylve", "Rare", "+0,4 % de vie"],
+      ["Lame d'acier trempé", "Épique", "+0,6 % de Supremium gagné à Eldoria"],
+      ["Bâton d'apprenti", "Épique", "+0,6 % d'expérience à Eldoria"],
+      ["Clé d'étage", "Épique", "+0,6 % de butin à Eldoria"],
+      ["Armure gravée", "Légendaire", "+0,8 % de matières récoltées"],
+      ["Orbe de mana", "Légendaire", "-0,8 % de matières à la fabrication"],
+      ["Corne de titan", "Légendaire", "+0,8 % de vie"],
+      ["Épée runique", "Mythique", "+1 % de Supremium gagné à Eldoria"],
+      ["Cape du héraut", "Mythique", "+1 % d'expérience à Eldoria"],
+      ["Sceau de la tour", "Mythique", "+1 % de butin à Eldoria"],
+      ["Cœur de titan", "Divin", "+1,5 % de matières récoltées"],
+      ["Couronne de la Sylve", "Divin", "-1,5 % de matières à la fabrication"],
+      ["Lame des dix mille étages", "Antique", "+2 % de vie"],
+      ["Grimoire originel", "Antique", "+2 % de Supremium gagné à Eldoria"],
+      ["Œil du dernier titan", "Ancestral", "+3 % d'expérience à Eldoria"],
+      ["Trône d'Eldoria", "Ancestral", "+3 % de butin à Eldoria"],
+      ["La Légende Absolue", "Suprême", "×1,10 sur les 27 autres"]
+    ] }
+  ] },
+  { id: "bonus", titre: "Bonus", cartes: [
+    { nom: "Revenu passif", groupe: "Général", img: "wiki/img/ville/art_general_27.png", chiffres: [["Artéfacts", "16"], ["Au complet", "+473 000 / h"]], texte: "Supremium gagné sans rien faire.", secret: false },
+    { nom: "Quêtes", groupe: "Général", img: "wiki/img/ville/art_general_25.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+9,9 %"]], texte: "Gains des quêtes de la ville.", secret: false },
+    { nom: "Expérience", groupe: "Général", img: "wiki/img/ville/art_general_21.png", chiffres: [["Artéfacts", "3"], ["Au complet", "+4,4 %"]], texte: "Expérience gagnée.", secret: false },
+    { nom: "Prix des invocations", groupe: "Général", img: "wiki/img/ville/art_general_23.png", chiffres: [["Artéfacts", "3"], ["Au complet", "−3,3 %"]], texte: "Rabais au Portail.", secret: false },
+    { nom: "Gains", groupe: "Casino", img: "wiki/img/ville/art_casino_25.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+1,98 %"]], texte: "Supremium gagné.", secret: false },
+    { nom: "Mise maximale", groupe: "Casino", img: "wiki/img/ville/art_casino_26.png", chiffres: [["Artéfacts", "9"], ["Au complet", "+8,91 %"]], texte: "Machines et roulette.", secret: false },
+    { nom: "Jackpots", groupe: "Casino", img: "wiki/img/ville/art_casino_27.png", chiffres: [["Artéfacts", "9"], ["Au complet", "+4,895 %"]], texte: "Jackpots des machines à sous.", secret: false },
+    { nom: "Mises rendues", groupe: "Casino", img: "wiki/img/ville/art_casino_22.png", chiffres: [["Artéfacts", "4"], ["Au complet", "1,485 %"]], texte: "Part des mises perdues aux machines qui te revient.", secret: false },
+    { nom: "Gains", groupe: "Shyns", img: "wiki/img/ville/art_shyns_25.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+4,51 %"]], texte: "Supremium gagné.", secret: false },
+    { nom: "Expérience", groupe: "Shyns", img: "wiki/img/ville/art_shyns_26.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+5,61 %"]], texte: "Expérience gagnée.", secret: false },
+    { nom: "Capture", groupe: "Shyns", img: "wiki/img/ville/art_shyns_27.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+5,72 %"]], texte: "Chance de capturer un Shyn.", secret: false },
+    { nom: "Butin", groupe: "Shyns", img: "wiki/img/ville/art_shyns_22.png", chiffres: [["Artéfacts", "4"], ["Au complet", "+3,19 %"]], texte: "Objets trouvés.", secret: false },
+    { nom: "Prix des soins", groupe: "Shyns", img: "wiki/img/ville/art_shyns_23.png", chiffres: [["Artéfacts", "4"], ["Au complet", "−3,3 %"]], texte: "Rabais sur les potions et rappels.", secret: false },
+    { nom: "Shyn rare", groupe: "Shyns", img: "wiki/img/ville/art_shyns_24.png", chiffres: [["Artéfacts", "4"], ["Au complet", "+3,85 %"]], texte: "Chance de croiser un Shyn rare.", secret: false },
+    { nom: "Gains", groupe: "Surge", img: "wiki/img/ville/art_surge_25.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+4,51 %"]], texte: "Supremium gagné.", secret: false },
+    { nom: "Expérience", groupe: "Surge", img: "wiki/img/ville/art_surge_26.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+5,61 %"]], texte: "Expérience gagnée.", secret: false },
+    { nom: "Score", groupe: "Surge", img: "wiki/img/ville/art_surge_27.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+5,72 %"]], texte: "Score de la partie.", secret: false },
+    { nom: "Butin", groupe: "Surge", img: "wiki/img/ville/art_surge_22.png", chiffres: [["Artéfacts", "4"], ["Au complet", "+3,19 %"]], texte: "Objets trouvés.", secret: false },
+    { nom: "Prix des améliorations", groupe: "Surge", img: "wiki/img/ville/art_surge_23.png", chiffres: [["Artéfacts", "4"], ["Au complet", "−3,3 %"]], texte: "Rabais.", secret: false },
+    { nom: "Énergie de départ", groupe: "Surge", img: "wiki/img/ville/art_surge_24.png", chiffres: [["Artéfacts", "4"], ["Au complet", "+3,85 %"]], texte: "Énergie au début de la partie.", secret: false },
+    { nom: "Gains", groupe: "Eldoria", img: "wiki/img/ville/art_eldoria_25.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+4,51 %"]], texte: "Supremium gagné.", secret: false },
+    { nom: "Expérience", groupe: "Eldoria", img: "wiki/img/ville/art_eldoria_26.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+5,61 %"]], texte: "Expérience gagnée. Pas encore actif.", secret: false },
+    { nom: "Butin", groupe: "Eldoria", img: "wiki/img/ville/art_eldoria_27.png", chiffres: [["Artéfacts", "5"], ["Au complet", "+5,72 %"]], texte: "Objets trouvés.", secret: false },
+    { nom: "Récolte", groupe: "Eldoria", img: "wiki/img/ville/art_eldoria_22.png", chiffres: [["Artéfacts", "4"], ["Au complet", "+3,19 %"]], texte: "Matières récoltées. Pas encore actif.", secret: false },
+    { nom: "Fabrication", groupe: "Eldoria", img: "wiki/img/ville/art_eldoria_23.png", chiffres: [["Artéfacts", "4"], ["Au complet", "−3,3 %"]], texte: "Matières économisées. Pas encore actif.", secret: false },
+    { nom: "Vie", groupe: "Eldoria", img: "wiki/img/ville/art_eldoria_24.png", chiffres: [["Artéfacts", "4"], ["Au complet", "+3,85 %"]], texte: "Vie du héros. Pas encore actif.", secret: false }
+  ], tableaux: [
+    { titre: "Bonus — Général", colonnes: ["Bonus", "Ce que ça change", "Artéfacts", "Tous réunis", "Avec le Suprême", "Déjà actif"], lignes: [
+      ["Revenu passif", "Supremium gagné sans rien faire", "16", "+430 000 / h", "+473 000 / h", "Oui"],
+      ["Quêtes", "Gains des quêtes de la ville", "5", "+9 %", "+9,9 %", "Oui"],
+      ["Expérience", "Expérience gagnée", "3", "+4 %", "+4,4 %", "Oui"],
+      ["Prix des invocations", "Rabais au Portail", "3", "−3 %", "−3,3 %", "Oui"]
+    ] },
+    { titre: "Bonus — Casino", colonnes: ["Bonus", "Ce que ça change", "Artéfacts", "Tous réunis", "Avec le Suprême", "Déjà actif"], lignes: [
+      ["Gains", "Supremium gagné", "5", "+1,8 %", "+1,98 %", "Oui"],
+      ["Mise maximale", "Machines et roulette", "9", "+8,1 %", "+8,91 %", "Oui"],
+      ["Jackpots", "Jackpots des machines à sous", "9", "+4,45 %", "+4,895 %", "Oui"],
+      ["Mises rendues", "Part des mises perdues aux machines qui te revient", "4", "1,35 %", "1,485 %", "Oui"]
+    ] },
+    { titre: "Bonus — Shyns", colonnes: ["Bonus", "Ce que ça change", "Artéfacts", "Tous réunis", "Avec le Suprême", "Déjà actif"], lignes: [
+      ["Gains", "Supremium gagné", "5", "+4,1 %", "+4,51 %", "Oui"],
+      ["Expérience", "Expérience gagnée", "5", "+5,1 %", "+5,61 %", "Oui"],
+      ["Capture", "Chance de capturer un Shyn", "5", "+5,2 %", "+5,72 %", "Oui"],
+      ["Butin", "Objets trouvés", "4", "+2,9 %", "+3,19 %", "Oui"],
+      ["Prix des soins", "Rabais sur les potions et rappels", "4", "−3 %", "−3,3 %", "Oui"],
+      ["Shyn rare", "Chance de croiser un Shyn rare", "4", "+3,5 %", "+3,85 %", "Oui"]
+    ] },
+    { titre: "Bonus — Surge", colonnes: ["Bonus", "Ce que ça change", "Artéfacts", "Tous réunis", "Avec le Suprême", "Déjà actif"], lignes: [
+      ["Gains", "Supremium gagné", "5", "+4,1 %", "+4,51 %", "Oui"],
+      ["Expérience", "Expérience gagnée", "5", "+5,1 %", "+5,61 %", "Oui"],
+      ["Score", "Score de la partie", "5", "+5,2 %", "+5,72 %", "Oui"],
+      ["Butin", "Objets trouvés", "4", "+2,9 %", "+3,19 %", "Oui"],
+      ["Prix des améliorations", "Rabais", "4", "−3 %", "−3,3 %", "Oui"],
+      ["Énergie de départ", "Énergie au début de la partie", "4", "+3,5 %", "+3,85 %", "Oui"]
+    ] },
+    { titre: "Bonus — Eldoria", colonnes: ["Bonus", "Ce que ça change", "Artéfacts", "Tous réunis", "Avec le Suprême", "Déjà actif"], lignes: [
+      ["Gains", "Supremium gagné", "5", "+4,1 %", "+4,51 %", "Oui"],
+      ["Expérience", "Expérience gagnée", "5", "+5,1 %", "+5,61 %", "Bientôt"],
+      ["Butin", "Objets trouvés", "5", "+5,2 %", "+5,72 %", "Oui"],
+      ["Récolte", "Matières récoltées", "4", "+2,9 %", "+3,19 %", "Bientôt"],
+      ["Fabrication", "Matières économisées", "4", "−3 %", "−3,3 %", "Bientôt"],
+      ["Vie", "Vie du héros", "4", "+3,5 %", "+3,85 %", "Bientôt"]
+    ] },
+    { titre: "Revenu sans rien faire", colonnes: ["Collection Général", "Par heure"], lignes: [
+      ["Aucun artéfact", "19 600"],
+      ["Au complet, avec le Suprême", "492 600"]
+    ] }
+  ] },
+  { id: "menu", titre: "Menu et réglages", cartes: [
+    { nom: "Menu", img: "wiki/img/ville/menu_pause.jpg", chiffres: [["Touche", "ÉCHAP"]], texte: "Reprendre, Réglages, Débloquer le joueur, Sauvegarder et quitter. La version du jeu est écrite en bas.", secret: false },
+    { nom: "Commandes", img: "wiki/img/ville/reglages_commandes2.jpg", chiffres: [["Actions", "20"], ["Touches", "2 par action"]], texte: "Change chaque touche. Deux dispositions toutes prêtes : AZERTY et QWERTY.", secret: false },
+    { nom: "Jeu et caméra", chiffres: [["Souris", "0,2 à 3"], ["Champ", "70 à 110°"], ["Distance", "2,5 à 7 m"]], texte: "Sensibilité, axe vertical inversé, champ de vision, distance, effets de vitesse.", secret: false },
+    { nom: "Vidéo", img: "wiki/img/ville/reglages_video.jpg", chiffres: [["Qualité", "4 niveaux"], ["Images/s", "30 à 240"], ["Échelle", "50 à 100 %"]], texte: "Mode d'affichage, résolution, VSync, luminosité, ombres, textures, effets.", secret: false },
+    { nom: "Audio", chiffres: [["Volumes", "5"]], texte: "Général, Musique, Effets, Ambiance, Interface. Son coupé en arrière-plan.", secret: false },
+    { nom: "Accessibilité", chiffres: [["Interface", "80 à 130 %"]], texte: "Taille de l'interface, effets de vitesse, éclats lumineux réduits.", secret: false },
+    { nom: "Sauvegarder et quitter", img: "wiki/img/ville/menu_quitter.jpg", chiffres: [], texte: "Le jeu demande confirmation, puis se ferme. Ta partie et ta position en ville sont gardées, même si tu fermes la fenêtre.", secret: false },
+    { nom: "Quitter une partie", img: "wiki/img/ville/menu_partie.jpg", chiffres: [], texte: "En pleine partie, le menu ajoute « Sauvegarder et quitter la partie en cours » : tu reviens au hall du jeu.", secret: false },
+    { nom: "Se déconnecter", chiffres: [], texte: "Ton compte Discord est oublié sur ce PC. Le bouton n'apparaît que si le jeu est lancé sans le launcher ; sinon on se déconnecte depuis le launcher.", secret: false },
+    { nom: "Connexion Discord", img: "wiki/img/ville/connexion.jpg", chiffres: [], texte: "On entre dans la ville avec son compte Discord.", secret: false },
+    { nom: "Launcher", img: "wiki/img/ville/launcher.jpg", chiffres: [], texte: "Il lance le jeu, le met à jour et affiche ton Supremium.", secret: false },
+    { nom: "Mises à jour", chiffres: [], texte: "Une nouvelle version est annoncée à l'écran et dans le menu.", secret: false },
+    { nom: "Écran de chargement", img: "wiki/img/ville/chargement.jpg", chiffres: [["Astuces", "9"]], texte: "Au lancement, à chaque porte et à chaque téléportation. Il annonce où tu vas, glisse une astuce, et fige ton personnage jusqu'à ce que le sol soit là.", secret: false }
+  ], tableaux: [
+    { titre: "Tous les réglages", colonnes: ["Page", "Réglage", "Valeurs"], lignes: [
+      ["Commandes", "20 actions", "Une touche principale et une secondaire chacune"],
+      ["Commandes", "Défaut AZERTY / Défaut QWERTY", "Remet les touches d'origine"],
+      ["Jeu et caméra", "Sensibilité de la souris", "0,2 à 3"],
+      ["Jeu et caméra", "Inverser l'axe vertical", "Oui / Non"],
+      ["Jeu et caméra", "Champ de vision", "70 à 110° (90° au départ)"],
+      ["Jeu et caméra", "Distance de la caméra", "2,5 à 7 m (4,4 m au départ)"],
+      ["Jeu et caméra", "Effets de vitesse", "Oui / Non"],
+      ["Vidéo", "Mode d'affichage", "Plein écran, plein écran fenêtré, fenêtré"],
+      ["Vidéo", "Résolution", "Celle de l'écran, ou au choix"],
+      ["Vidéo", "Synchronisation verticale", "Oui / Non"],
+      ["Vidéo", "Limite d'images par seconde", "30, 60, 90, 120, 144, 165, 240, illimitée"],
+      ["Vidéo", "Luminosité", "73 à 127 %"],
+      ["Vidéo", "Préréglage de qualité", "Basse, Moyenne, Élevée, Ultra"],
+      ["Vidéo", "Ombres, Textures, Effets et éclairage, Anti-crénelage", "Réglables un par un"],
+      ["Vidéo", "Échelle de résolution", "50 à 100 %"],
+      ["Audio", "Général, Musique, Effets, Ambiance, Interface", "0 à 100 % chacun"],
+      ["Audio", "Couper le son en arrière-plan", "Oui / Non (oui au départ)"],
+      ["Accessibilité", "Taille de l'interface", "80 à 130 %, par pas de 10"],
+      ["Accessibilité", "Effets de vitesse", "Oui / Non"],
+      ["Accessibilité", "Réduire les éclats lumineux", "Oui / Non (calme les tirages du Portail)"]
+    ] },
+    { titre: "Boutons du menu", colonnes: ["Bouton", "Ce qu'il fait"], lignes: [
+      ["Reprendre", "Ferme le menu"],
+      ["Réglages", "Cinq pages : Commandes, Jeu et caméra, Vidéo, Audio, Accessibilité"],
+      ["Débloquer le joueur", "Te remet à un endroit sûr"],
+      ["Sauvegarder et quitter la partie en cours", "Dans un jeu : sauvegarde et retour au hall"],
+      ["Mettre à jour", "Apparaît quand une nouvelle version existe"],
+      ["Se déconnecter", "Oublie ton compte Discord sur ce PC (seulement si le jeu est lancé sans le launcher)"],
+      ["Sauvegarder et quitter", "Garde ta position et ferme le jeu"]
+    ] },
+    { titre: "Astuces de l'écran de chargement", colonnes: ["Astuce"], lignes: [
+      ["TAB ouvre ta montre : téléportation, quêtes du jour, joueurs en ligne."],
+      ["M ouvre la carte de la ville."],
+      ["MAJ pour un dash : pratique pour traverser l'esplanade."],
+      ["La borne de l'Hôtel de Ville garde tes récompenses jusqu'à 8 heures : passe la voir."],
+      ["Les quêtes du jour se récupèrent au guichet de l'Hôtel de Ville."],
+      ["Au Portail, un artéfact n'agit que s'il est équipé."],
+      ["Les touches 1 à 6 affichent une bulle au-dessus de ta tête."],
+      ["Coincé quelque part ? Menu pause, puis « Débloquer le joueur »."],
+      ["La montre change d'onglets selon le bâtiment où tu te trouves."]
+    ] }
+  ] },
+  { id: "touches", titre: "Touches", cartes: [
+    { nom: "Se déplacer", img: "wiki/img/ville/t_zqsd.png", chiffres: [["Touches", "Z Q S D"], ["Aussi", "Flèches"]], secret: false },
+    { nom: "Regarder", img: "wiki/img/ville/t_souris.png", chiffres: [["Caméra", "Souris"]], secret: false },
+    { nom: "Sauter / Jetpack", img: "wiki/img/ville/t_espace.png", chiffres: [["Touche", "ESPACE"]], texte: "Maintenir en l'air pour le jetpack.", secret: false },
+    { nom: "Dash", img: "wiki/img/ville/t_maj.png", chiffres: [["Touche", "MAJ"]], secret: false },
+    { nom: "Interagir", img: "wiki/img/ville/t_e.png", chiffres: [["Touche", "E"]], texte: "Entrer, parler, s'asseoir, récupérer.", secret: false },
+    { nom: "Tenue", img: "wiki/img/ville/t_g.png", chiffres: [["Touche", "G"]], texte: "Dehors : ouvre la montre sur ta tenue.", secret: false },
+    { nom: "Carte et objectifs", img: "wiki/img/ville/t_m.png", chiffres: [["Touche", "M"]], secret: false },
+    { nom: "Montre", img: "wiki/img/ville/t_tab.png", chiffres: [["Touche", "TAB"]], texte: "Ses onglets changent selon le lieu.", secret: false },
+    { nom: "Roue d'émotes", img: "wiki/img/ville/t_t.png", chiffres: [["Touche", "T"]], secret: false },
+    { nom: "Bulles", img: "wiki/img/ville/t_bulles.png", chiffres: [["Touches", "1 à 0"], ["AZERTY", "& é \" ' ( - è _ ç à"]], texte: "Pas en pleine partie : ces touches servent alors au jeu.", secret: false },
+    { nom: "Profil", img: "wiki/img/ville/t_p.png", chiffres: [["Touche", "P"]], texte: "Ouvre la montre directement sur l'onglet Profil.", secret: false },
+    { nom: "Menu", img: "wiki/img/ville/t_echap.png", chiffres: [["Touche", "ÉCHAP"]], secret: false },
+    { nom: "Capturer (Shyns)", img: "wiki/img/ville/t_c.png", chiffres: [["Touche", "C"]], secret: false },
+    { nom: "Flèches", img: "wiki/img/ville/t_fleches.png", chiffres: [["Rôle", "Se déplacer"]], texte: "Les flèches font la même chose que Z Q S D.", secret: false },
+    { nom: "Classe (Eldoria)", chiffres: [["Touche", "V"]], texte: "Parade, changement de forme ou prise de contrôle, selon ta classe.", secret: false },
+    { nom: "Notes du Barde (Eldoria)", chiffres: [["Touches", "1 à 5"]], texte: "Trois notes de suite jouent un morceau.", secret: false },
+    { nom: "Tout changer", img: "wiki/img/ville/reglages_commandes2.jpg", chiffres: [["Menu", "ÉCHAP › Réglages"]], texte: "Chaque action accepte une touche principale et une secondaire.", secret: false }
+  ], tableaux: [
+    { titre: "Toutes les touches", colonnes: ["Action", "Touche", "Seconde touche"], lignes: [
+      ["Avancer", "Z", "Flèche haut"],
+      ["Reculer", "S", "Flèche bas"],
+      ["Aller à gauche", "Q", "Flèche gauche"],
+      ["Aller à droite", "D", "Flèche droite"],
+      ["Sauter / Jetpack (maintenir)", "ESPACE", "—"],
+      ["Dash", "MAJ gauche", "—"],
+      ["Tenue (dans la montre)", "G", "—"],
+      ["Interagir", "E", "—"],
+      ["Profil", "P", "—"],
+      ["Menu", "ÉCHAP", "—"],
+      ["Carte et objectifs", "M", "—"],
+      ["Montre", "TAB", "—"],
+      ["Roue d'émotes", "T", "—"],
+      ["Capturer (Shyns)", "C", "—"],
+      ["Bulles 1 à 10", "1 2 3 4 5 6 7 8 9 0", "& é \" ' ( - è _ ç à, ou pavé numérique"],
+      ["Compétence de classe (Eldoria)", "V", "—"],
+      ["Notes du Barde (Eldoria)", "1 à 5", "& é \" ' ("]
+    ] },
+    { titre: "Dans une discussion", colonnes: ["Moment", "Touche"], lignes: [
+      ["Le texte s'écrit", "N'importe quelle touche ou un clic : tout afficher"],
+      ["Texte affiché", "N'importe quelle touche : suite, ou terminer"],
+      ["Question à choix", "Haut / Bas (ou Z / S) puis Entrée, le chiffre, ou un clic"]
+    ] }
+  ] }
+] };

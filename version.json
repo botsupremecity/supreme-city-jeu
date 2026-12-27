@@ -1,15 +1,15 @@
 {
   "version": "0.4.6",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "c265411bbb9ff6d028300a578c30098c3425e2aaf40588930ee453fae8fddc92",
-  "size": 1247978095,
+  "sha256": "c654f06151d70dc21ec278e9b2016f578fee23cad6daca73bfe8137ef337c18d",
+  "size": 1259992100,
   "notes": [
-    "Nouvelle ville : bâtiments, rues, arbres et horizon refaits, de jour comme de nuit",
-    "Nouveau personnage : six tenues au choix (Mercenaire, Samouraï, Pirate, Blindé, Pilote, Nomade), homme ou femme, avec tes couleurs (montre, Profil puis Tenue)",
-    "Nouvel Hôtel de Ville « Le Cœur » : ville en hologramme, ascenseurs et statues des meilleurs joueurs",
-    "Shyns : nouveau hall « La Serre des Mondes »",
-    "Duels de Shyns : prends une place sur la plateforme et défie un ami",
-    "Portail : grand hall retouché",
-    "Corrections et sécurité améliorée"
+    "Voir les autres joueurs bouger en temps réel, quand on se croise",
+    "Duels de Shyns : le combat ne se coupe plus en plein milieu avec « connexion perdue »",
+    "Raretés des Shyns beaucoup plus fortes : jusqu'à +225 % en Suprême",
+    "Objets des Shyns : une statistique de plus toutes les deux raretés, jusqu'à cinq",
+    "Les premiers casques à choisir dans PROFIL > TENUE",
+    "Le personnage ne reste plus figé après une table du casino ou la montre",
+    "Hôtel de Ville et Portail : ascenseur corrigé, barrières au bord de l'île"
   ]
 }

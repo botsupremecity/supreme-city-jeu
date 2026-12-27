@@ -3308,7 +3308,7 @@ window.WIKI["casino"] = {
      "img": "wiki/img/casino/salle_rotonde.jpg",
      "badge": "Règle",
      "chiffres": [],
-     "texte": "Tirages, cartes et paiements sont décidés par le serveur, jamais par le jeu. Le paquet et les cartes cachées ne quittent pas le serveur.",
+     "texte": "Les mêmes règles et les mêmes chances pour tout le monde.",
      "secret": false,
      "groupe": "Places"
     }

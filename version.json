@@ -1,15 +1,15 @@
 {
   "version": "0.4.6",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "073891cecb5341a888da6aaf34deb391891f0ee94989d7deee8cdd784eca978e",
-  "size": 934484464,
+  "sha256": "c265411bbb9ff6d028300a578c30098c3425e2aaf40588930ee453fae8fddc92",
+  "size": 1247978095,
   "notes": [
-    "Shyns : 176 Shyns redessinés avec de nouveaux noms, versions brillantes, duels à six slots, arène avec spectateurs",
-    "Portail : la cathédrale des étoiles, invocations par 100 et 1 000, jusqu'à 10 exemplaires de chaque artéfact",
-    "Surge : nouveau hall « Le Réacteur », quête de 57 étapes, réglages du jeu",
-    "Eldoria : hall de l'arbre-monde, monstres plus malins, classements dans le hall, renforts en raid",
-    "Ville : jour, nuit et météo de Paris, dix jetpacks, dix dashs et dix trails",
-    "Une grande quête dans chaque lieu pour tout apprendre, casino compris",
-    "Sécurité améliorée et nombreuses corrections"
+    "Nouvelle ville : bâtiments, rues, arbres et horizon refaits, de jour comme de nuit",
+    "Nouveau personnage : six tenues au choix (Mercenaire, Samouraï, Pirate, Blindé, Pilote, Nomade), homme ou femme, avec tes couleurs (montre, Profil puis Tenue)",
+    "Nouvel Hôtel de Ville « Le Cœur » : ville en hologramme, ascenseurs et statues des meilleurs joueurs",
+    "Shyns : nouveau hall « La Serre des Mondes »",
+    "Duels de Shyns : prends une place sur la plateforme et défie un ami",
+    "Portail : grand hall retouché",
+    "Corrections et sécurité améliorée"
   ]
 }

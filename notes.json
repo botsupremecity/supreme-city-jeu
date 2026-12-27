@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.1.5",
+  "date": "2026-12-27",
+  "notes": [
+   "Nouvelle ville : bâtiments, rues, arbres et horizon refaits, de jour comme de nuit",
+   "Nouveau personnage : six tenues au choix (Mercenaire, Samouraï, Pirate, Blindé, Pilote, Nomade), homme ou femme, avec tes couleurs (montre, Profil puis Tenue)",
+   "Nouvel Hôtel de Ville « Le Cœur » : ville en hologramme, ascenseurs et statues des meilleurs joueurs",
+   "Shyns : nouveau hall « La Serre des Mondes »",
+   "Duels de Shyns : prends une place sur la plateforme et défie un ami",
+   "Portail : grand hall retouché",
+   "Corrections et sécurité améliorée"
+  ]
+ },
+ {
   "version": "0.1.4",
   "date": "2026-12-27",
   "notes": [

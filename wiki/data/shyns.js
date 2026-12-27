@@ -11080,7 +11080,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+11 %"
+       "+15 %"
       ],
       [
        "Au niveau 15",
@@ -11103,7 +11103,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+18 %"
+       "+30 %"
       ],
       [
        "Au niveau 15",
@@ -11126,7 +11126,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+26 %"
+       "+50 %"
       ],
       [
        "Au niveau 15",
@@ -11149,7 +11149,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+28 %"
+       "+75 %"
       ],
       [
        "Au niveau 15",
@@ -11173,7 +11173,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+30 %"
+       "+105 %"
       ],
       [
        "Au niveau 15",
@@ -11197,7 +11197,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+32 %"
+       "+140 %"
       ],
       [
        "Au niveau 15",
@@ -11221,7 +11221,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+34 %"
+       "+180 %"
       ],
       [
        "Au niveau 15",
@@ -11245,7 +11245,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Stats",
-       "+36 %"
+       "+225 %"
       ],
       [
        "Au niveau 15",
@@ -11269,6 +11269,19 @@ window.WIKI["shyns"] = {
      "badge": "À savoir",
      "chiffres": [],
      "texte": "Elle est écrite sous les PV, et un Shyn capturé la garde.",
+     "secret": false
+    },
+    {
+     "nom": "Face à bien plus rare que toi",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Shyn sauvage",
+     "chiffres": [
+      [
+       "Premier à jouer",
+       "toi"
+      ]
+     ],
+     "texte": "Tu as toujours le temps de fuir ou de lancer une sphère.",
      "secret": false
     },
     {
@@ -11803,11 +11816,15 @@ window.WIKI["shyns"] = {
        "10"
       ],
       [
+       "Statistiques",
+       "1 à 5"
+      ],
+      [
        "Fusion",
        "jusqu'à +10"
       ]
      ],
-     "texte": "On l'équipe depuis la fiche du Shyn.",
+     "texte": "On l'équipe depuis la fiche du Shyn. Plus l'objet est rare, plus il donne de statistiques.",
      "secret": false
     },
     {
@@ -11849,24 +11866,49 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
+     "nom": "Une statistique de plus toutes les 2 raretés",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Commun",
+       "1 statistique"
+      ],
+      [
+       "Rare",
+       "2 statistiques"
+      ],
+      [
+       "Légendaire",
+       "3 statistiques"
+      ],
+      [
+       "Suprême",
+       "5 statistiques"
+      ]
+     ],
+     "texte": "Les statistiques en plus dépendent du type d'objet, jamais du hasard.",
+     "secret": false
+    },
+    {
      "nom": "Griffe",
      "img": "wiki/img/shyns/rarete_5.png",
      "badge": "Objet",
      "chiffres": [
       [
        "Commun",
-       "+2,2 %"
+       "+5,0 %"
       ],
       [
        "Suprême",
-       "+9,0 %"
+       "+20,0 %"
       ],
       [
        "Suprême +10",
-       "+13,5 %"
+       "+30,0 %"
       ]
      ],
-     "texte": "Bonus d'attaque.",
+     "texte": "Bonus d'attaque. Puis, dans l'ordre : critiques, vitesse, PV, PV rendus.",
      "secret": false
     },
     {
@@ -11876,18 +11918,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+2,2 %"
+       "+5,0 %"
       ],
       [
        "Suprême",
-       "+9,0 %"
+       "+20,0 %"
       ],
       [
        "Suprême +10",
-       "+13,5 %"
+       "+30,0 %"
       ]
      ],
-     "texte": "Bonus de défense.",
+     "texte": "Bonus de défense. Puis, dans l'ordre : PV, bouclier, vitesse, attaque.",
      "secret": false
     },
     {
@@ -11897,18 +11939,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+2,2 %"
+       "+5,0 %"
       ],
       [
        "Suprême",
-       "+9,0 %"
+       "+20,0 %"
       ],
       [
        "Suprême +10",
-       "+13,5 %"
+       "+30,0 %"
       ]
      ],
-     "texte": "Bonus de PV.",
+     "texte": "Bonus de PV. Puis, dans l'ordre : défense, PV rendus, bouclier, attaque.",
      "secret": false
     },
     {
@@ -11918,18 +11960,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+1,5 %"
+       "+3,2 %"
       ],
       [
        "Suprême",
-       "+6,0 %"
+       "+13,0 %"
       ],
       [
        "Suprême +10",
-       "+9,0 %"
+       "+19,5 %"
       ]
      ],
-     "texte": "Bonus de vitesse.",
+     "texte": "Bonus de vitesse. Puis, dans l'ordre : jauge, attaque, critiques, PV.",
      "secret": false
     },
     {
@@ -11939,18 +11981,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+4,0 %"
+       "+6,0 %"
       ],
       [
        "Suprême",
-       "+16,0 %"
+       "+24,0 %"
       ],
       [
        "Suprême +10",
-       "+24,0 %"
+       "+36,0 %"
       ]
      ],
-     "texte": "Bonus de coups critiques.",
+     "texte": "Bonus de coups critiques. Puis, dans l'ordre : attaque, vitesse, PV rendus, jauge.",
      "secret": false
     },
     {
@@ -11960,18 +12002,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+5,5 %"
+       "+6,5 %"
       ],
       [
        "Suprême",
-       "+22,0 %"
+       "+26,0 %"
       ],
       [
        "Suprême +10",
-       "+33,0 %"
+       "+39,0 %"
       ]
      ],
-     "texte": "Bonus des dégâts rendus en PV.",
+     "texte": "Bonus des dégâts rendus en PV. Puis, dans l'ordre : attaque, PV, critiques, défense.",
      "secret": false
     },
     {
@@ -11981,18 +12023,18 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+2,5 %"
+       "+4,5 %"
       ],
       [
        "Suprême",
-       "+10,0 %"
+       "+18,0 %"
       ],
       [
        "Suprême +10",
-       "+15,0 %"
+       "+27,0 %"
       ]
      ],
-     "texte": "Bonus des PV en bouclier au départ.",
+     "texte": "Bonus des PV en bouclier au départ. Puis, dans l'ordre : défense, PV, jauge, vitesse.",
      "secret": false
     },
     {
@@ -12002,24 +12044,24 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Commun",
-       "+6,2 %"
+       "+8,0 %"
       ],
       [
        "Suprême",
-       "+25,0 %"
+       "+32,0 %"
       ],
       [
        "Suprême +10",
-       "+37,5 %"
+       "+48,0 %"
       ]
      ],
-     "texte": "Bonus de jauge au départ.",
+     "texte": "Bonus de jauge au départ. Puis, dans l'ordre : vitesse, critiques, attaque, bouclier.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Bonus selon la rareté (sans fusion)",
+     "titre": "Statistique principale selon la rareté (sans fusion)",
      "colonnes": [
       "Rareté",
       "Griffe",
@@ -12034,113 +12076,190 @@ window.WIKI["shyns"] = {
      "lignes": [
       [
        "Commun",
-       "+2,2 %",
-       "+2,2 %",
-       "+2,2 %",
-       "+1,5 %",
-       "+4,0 %",
-       "+5,5 %",
-       "+2,5 %",
-       "+6,2 %"
+       "+5,0 %",
+       "+5,0 %",
+       "+5,0 %",
+       "+3,2 %",
+       "+6,0 %",
+       "+6,5 %",
+       "+4,5 %",
+       "+8,0 %"
       ],
       [
        "Peu commun",
-       "+3,0 %",
-       "+3,0 %",
-       "+3,0 %",
-       "+2,0 %",
-       "+5,3 %",
-       "+7,3 %",
-       "+3,3 %",
-       "+8,3 %"
+       "+6,7 %",
+       "+6,7 %",
+       "+6,7 %",
+       "+4,3 %",
+       "+8,0 %",
+       "+8,7 %",
+       "+6,0 %",
+       "+10,7 %"
       ],
       [
        "Rare",
-       "+3,7 %",
-       "+3,7 %",
-       "+3,7 %",
-       "+2,5 %",
-       "+6,7 %",
-       "+9,2 %",
-       "+4,2 %",
-       "+10,4 %"
+       "+8,3 %",
+       "+8,3 %",
+       "+8,3 %",
+       "+5,4 %",
+       "+10,0 %",
+       "+10,8 %",
+       "+7,5 %",
+       "+13,3 %"
       ],
       [
        "Épique",
-       "+4,5 %",
-       "+4,5 %",
-       "+4,5 %",
-       "+3,0 %",
-       "+8,0 %",
-       "+11,0 %",
-       "+5,0 %",
-       "+12,5 %"
+       "+10,0 %",
+       "+10,0 %",
+       "+10,0 %",
+       "+6,5 %",
+       "+12,0 %",
+       "+13,0 %",
+       "+9,0 %",
+       "+16,0 %"
       ],
       [
        "Légendaire",
-       "+5,2 %",
-       "+5,2 %",
-       "+5,2 %",
-       "+3,5 %",
-       "+9,3 %",
-       "+12,8 %",
-       "+5,8 %",
-       "+14,6 %"
+       "+11,7 %",
+       "+11,7 %",
+       "+11,7 %",
+       "+7,6 %",
+       "+14,0 %",
+       "+15,2 %",
+       "+10,5 %",
+       "+18,7 %"
       ],
       [
        "Mythique",
-       "+6,0 %",
-       "+6,0 %",
-       "+6,0 %",
-       "+4,0 %",
-       "+10,7 %",
-       "+14,7 %",
-       "+6,7 %",
-       "+16,7 %"
+       "+13,3 %",
+       "+13,3 %",
+       "+13,3 %",
+       "+8,7 %",
+       "+16,0 %",
+       "+17,3 %",
+       "+12,0 %",
+       "+21,3 %"
       ],
       [
        "Divin",
-       "+6,8 %",
-       "+6,8 %",
-       "+6,8 %",
-       "+4,5 %",
-       "+12,0 %",
-       "+16,5 %",
-       "+7,5 %",
-       "+18,8 %"
+       "+15,0 %",
+       "+15,0 %",
+       "+15,0 %",
+       "+9,8 %",
+       "+18,0 %",
+       "+19,5 %",
+       "+13,5 %",
+       "+24,0 %"
       ],
       [
        "Antique",
-       "+7,5 %",
-       "+7,5 %",
-       "+7,5 %",
-       "+5,0 %",
-       "+13,3 %",
-       "+18,3 %",
-       "+8,3 %",
-       "+20,8 %"
+       "+16,7 %",
+       "+16,7 %",
+       "+16,7 %",
+       "+10,8 %",
+       "+20,0 %",
+       "+21,7 %",
+       "+15,0 %",
+       "+26,7 %"
       ],
       [
        "Ancestral",
-       "+8,2 %",
-       "+8,2 %",
-       "+8,2 %",
-       "+5,5 %",
-       "+14,7 %",
-       "+20,2 %",
-       "+9,2 %",
-       "+22,9 %"
+       "+18,3 %",
+       "+18,3 %",
+       "+18,3 %",
+       "+11,9 %",
+       "+22,0 %",
+       "+23,8 %",
+       "+16,5 %",
+       "+29,3 %"
       ],
       [
        "Suprême",
-       "+9,0 %",
-       "+9,0 %",
-       "+9,0 %",
-       "+6,0 %",
-       "+16,0 %",
-       "+22,0 %",
-       "+10,0 %",
-       "+25,0 %"
+       "+20,0 %",
+       "+20,0 %",
+       "+20,0 %",
+       "+13,0 %",
+       "+24,0 %",
+       "+26,0 %",
+       "+18,0 %",
+       "+32,0 %"
+      ]
+     ]
+    },
+    {
+     "titre": "Statistiques d'un objet Suprême (sans fusion)",
+     "colonnes": [
+      "Objet",
+      "Principale",
+      "Dès Rare",
+      "Dès Légendaire",
+      "Dès Divin",
+      "Dès Ancestral"
+     ],
+     "lignes": [
+      [
+       "Griffe",
+       "Attaque +20,0 %",
+       "Critiques +8,4 %",
+       "Vitesse +4,5 %",
+       "PV +7,0 %",
+       "PV rendus +9,1 %"
+      ],
+      [
+       "Plastron",
+       "Défense +20,0 %",
+       "PV +7,0 %",
+       "Bouclier +6,3 %",
+       "Vitesse +4,5 %",
+       "Attaque +7,0 %"
+      ],
+      [
+       "Cœur de néon",
+       "PV +20,0 %",
+       "Défense +7,0 %",
+       "PV rendus +9,1 %",
+       "Bouclier +6,3 %",
+       "Attaque +7,0 %"
+      ],
+      [
+       "Turbine",
+       "Vitesse +13,0 %",
+       "Jauge +11,2 %",
+       "Attaque +7,0 %",
+       "Critiques +8,4 %",
+       "PV +7,0 %"
+      ],
+      [
+       "Viseur",
+       "Critiques +24,0 %",
+       "Attaque +7,0 %",
+       "Vitesse +4,5 %",
+       "PV rendus +9,1 %",
+       "Jauge +11,2 %"
+      ],
+      [
+       "Seringue",
+       "PV rendus +26,0 %",
+       "Attaque +7,0 %",
+       "PV +7,0 %",
+       "Critiques +8,4 %",
+       "Défense +7,0 %"
+      ],
+      [
+       "Bouclier de poche",
+       "Bouclier +18,0 %",
+       "Défense +7,0 %",
+       "PV +7,0 %",
+       "Jauge +11,2 %",
+       "Vitesse +4,5 %"
+      ],
+      [
+       "Pile",
+       "Jauge +32,0 %",
+       "Vitesse +4,5 %",
+       "Critiques +8,4 %",
+       "Attaque +7,0 %",
+       "Bouclier +6,3 %"
       ]
      ]
     }

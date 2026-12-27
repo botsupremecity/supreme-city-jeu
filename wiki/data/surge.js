@@ -9,11 +9,11 @@ window.WIKI["surge"] = {
    "titre": "Aperçu",
    "cartes": [
     {
-     "nom": "Les hologrammes",
+     "nom": "Le Réacteur",
      "img": "wiki/img/surge/cap_hall.jpg",
      "badge": "Hall",
      "chiffres": [],
-     "texte": "Ton personnage et ta carte, en géant. E pour changer.",
+     "texte": "À gauche ton personnage, à droite l'ordinateur des cartes. E pour changer.",
      "secret": false
     },
     {
@@ -13918,7 +13918,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Sauvegarder et quitter",
      "img": "wiki/img/surge/ico_20_bleu.png",
-     "badge": "Échap ou TAB",
+     "badge": "Échap",
      "chiffres": [
       [
        "Sauvegarde auto",
@@ -14139,7 +14139,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Gains du Surge",
      "img": "wiki/img/surge/ico_20_or.png",
-     "badge": "Les 5 réunis",
+     "badge": "Les 5, dix fois chacun",
      "chiffres": [
       [
        "Supremium",
@@ -14152,7 +14152,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Expérience",
      "img": "wiki/img/surge/ico_11_or.png",
-     "badge": "Les 5 réunis",
+     "badge": "Les 5, dix fois chacun",
      "chiffres": [
       [
        "Expérience",
@@ -14165,7 +14165,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Score",
      "img": "wiki/img/surge/ico_21_or.png",
-     "badge": "Les 5 réunis",
+     "badge": "Les 5, dix fois chacun",
      "chiffres": [
       [
        "Score",
@@ -14178,7 +14178,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Butin",
      "img": "wiki/img/surge/ico_16_or.png",
-     "badge": "Les 4 réunis",
+     "badge": "Les 4, dix fois chacun",
      "chiffres": [
       [
        "Objets rares",
@@ -14191,7 +14191,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Rabais",
      "img": "wiki/img/surge/ico_04_or.png",
-     "badge": "Les 4 réunis",
+     "badge": "Les 4, dix fois chacun",
      "chiffres": [
       [
        "Améliorations",
@@ -14204,7 +14204,7 @@ window.WIKI["surge"] = {
     {
      "nom": "Départ",
      "img": "wiki/img/surge/ico_06_or.png",
-     "badge": "Les 4 réunis",
+     "badge": "Les 4, dix fois chacun",
      "chiffres": [
       [
        "Bouclier",
@@ -14220,10 +14220,23 @@ window.WIKI["surge"] = {
      "badge": "Suprême",
      "chiffres": [
       [
-       "Les 27 autres",
+       "1 exemplaire",
+       "×1,01"
+      ],
+      [
+       "10",
        "×1,10"
+      ],
+      [
+       "1 000",
+       "×2,68"
+      ],
+      [
+       "Sans limite",
+       "vers ×3"
       ]
      ],
+     "texte": "Multiplie tous les autres. Aucun autre plafond.",
      "secret": false,
      "groupe": "Artéfacts de la ville (Portail)"
     },

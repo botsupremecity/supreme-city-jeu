@@ -2949,8 +2949,12 @@ window.WIKI["casino"] = {
      "nom": "Gains",
      "chiffres": [
       [
-       "Au plus",
-       "+2 %"
+       "Dix de chaque",
+       "+0,36 %"
+      ],
+      [
+       "Suprême",
+       "Jusqu'à ×3"
       ],
       [
        "Jeux",
@@ -2964,8 +2968,12 @@ window.WIKI["casino"] = {
      "nom": "Jackpot",
      "chiffres": [
       [
-       "Au plus",
-       "+5 %"
+       "Dix de chaque",
+       "+0,89 %"
+      ],
+      [
+       "Suprême",
+       "Jusqu'à ×3"
       ],
       [
        "Jeux",
@@ -2979,8 +2987,12 @@ window.WIKI["casino"] = {
      "nom": "Retour",
      "chiffres": [
       [
-       "Au plus",
-       "1,5 %"
+       "Dix de chaque",
+       "0,27 %"
+      ],
+      [
+       "Suprême",
+       "Jusqu'à ×3"
       ],
       [
        "Jeux",
@@ -2994,8 +3006,12 @@ window.WIKI["casino"] = {
      "nom": "Mise maximale",
      "chiffres": [
       [
-       "Au plus",
-       "+10 %"
+       "Dix de chaque",
+       "+8,1 %"
+      ],
+      [
+       "Suprême",
+       "Jusqu'à ×3"
       ],
       [
        "Jeux",

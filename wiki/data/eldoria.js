@@ -235,7 +235,7 @@ window.WIKI["eldoria"] = {
      "badge": "Onglet",
      "groupe": "La montre",
      "chiffres": [],
-     "texte": "Guide et quêtes du jour. Dans le bâtiment seulement.",
+     "texte": "Quête principale et quêtes du jour. Dans le bâtiment seulement.",
      "secret": false
     },
     {
@@ -552,7 +552,7 @@ window.WIKI["eldoria"] = {
      "img": "wiki/img/eldoria/ic_quete_ffb85c.png",
      "groupe": "Les habitants",
      "chiffres": [],
-     "texte": "Il a une quête pour toi : l'étape du guide, ou les quêtes du jour.",
+     "texte": "Il a les quêtes du jour pour toi.",
      "secret": false
     }
    ]
@@ -7701,10 +7701,6 @@ window.WIKI["eldoria"] = {
       [
        "Dégâts",
        "×1"
-      ],
-      [
-       "Préparation",
-       "0,62 s"
       ]
      ],
      "texte": "Un cône rouge devant lui.",
@@ -7718,13 +7714,9 @@ window.WIKI["eldoria"] = {
       [
        "Dégâts",
        "×1,7"
-      ],
-      [
-       "Préparation",
-       "1,15 s"
       ]
      ],
-     "texte": "Un disque rouge autour de lui, une attaque sur trois.",
+     "texte": "Un disque rouge autour de lui. Il te projette.",
      "secret": false
     },
     {
@@ -7733,62 +7725,75 @@ window.WIKI["eldoria"] = {
      "groupe": "Leurs attaques",
      "chiffres": [
       [
-       "Portée",
-       "17 m"
-      ],
-      [
-       "Préparation",
-       "0,95 s"
+       "Dégâts",
+       "×1"
       ]
      ],
-     "texte": "En ligne droite, pour les monstres à distance.",
+     "texte": "En ligne droite, pour les monstres à distance. Les plus forts tirent en éventail.",
      "secret": false
     },
     {
-     "nom": "Bond",
+     "nom": "Bond et projectile lourd",
      "img": "wiki/img/eldoria/ic_compcharge_ff4c3d.png",
      "groupe": "Leurs attaques",
      "chiffres": [
       [
        "Dégâts",
        "×1,5"
-      ],
-      [
-       "Préparation",
-       "1,25 s"
       ]
      ],
-     "texte": "Champions, boss et titans sautent là où tu te trouves.",
+     "texte": "La zone rouge est posée là où ça retombe.",
      "secret": true
     },
     {
-     "nom": "Double coup",
+     "nom": "Balayage, charge, étoile",
      "img": "wiki/img/eldoria/ic_elite_ff4c3d.png",
      "groupe": "Leurs attaques",
      "chiffres": [
       [
-       "Chance",
-       "50 %"
+       "Dégâts",
+       "×1,2 à ×1,4"
       ]
      ],
-     "texte": "Un élite ou plus fort enchaîne parfois un second coup.",
-     "secret": false
+     "texte": "Réservés aux rangs élevés : plus le rang monte, plus il connaît d'attaques.",
+     "secret": true
     },
     {
-     "nom": "À découvert",
-     "img": "wiki/img/eldoria/ic_malusdefense_ffb85c.png",
+     "nom": "Monstre simple : facile à lire",
+     "img": "wiki/img/eldoria/ic_monstre_ffb85c.png",
      "groupe": "Leurs attaques",
      "chiffres": [
       [
-       "Après un coup",
-       "0,85 s"
+       "Attaques",
+       "2"
       ],
       [
-       "Après un grand coup",
-       "1,25 s"
+       "Pour esquiver",
+       "0,8 s ou 1,15 s"
       ]
      ],
-     "texte": "Un instant sans défense : frappe. 20 % plus court dès l'élite.",
+     "texte": "Deux coups simples, puis un grand coup. La zone rouge ne te suit pas : sors-en.",
+     "secret": false
+    },
+    {
+     "nom": "Coups enchaînés",
+     "img": "wiki/img/eldoria/ic_coupepee_ffb85c.png",
+     "groupe": "Leurs attaques",
+     "chiffres": [
+      [
+       "Élite",
+       "35 %"
+      ],
+      [
+       "Boss",
+       "50 %"
+      ],
+      [
+       "Titan",
+       "55 %"
+      ]
+     ],
+     "texte": "Un monstre simple n'enchaîne jamais.",
      "secret": false
     },
     {
@@ -7822,6 +7827,83 @@ window.WIKI["eldoria"] = {
     }
    ],
    "tableaux": [
+    {
+     "titre": "L'intelligence des ennemis",
+     "colonnes": [
+      "Rang",
+      "Attaques",
+      "La zone te suit",
+      "Pour esquiver un coup simple",
+      "Un coup lourd",
+      "À découvert après"
+     ],
+     "lignes": [
+      [
+       "Monstre",
+       "2",
+       "non",
+       "0,80 s",
+       "1,15 s",
+       "1 à 1,5 s"
+      ],
+      [
+       "Élite",
+       "3",
+       "0,25 s",
+       "0,65 s",
+       "0,90 s",
+       "0,8 à 1,15 s"
+      ],
+      [
+       "Mini-boss",
+       "4",
+       "0,35 s",
+       "0,55 s",
+       "0,78 s",
+       "0,75 à 1,05 s"
+      ],
+      [
+       "Boss de la tour",
+       "5",
+       "0,40 s",
+       "0,50 s",
+       "0,70 s",
+       "0,7 à 1 s"
+      ],
+      [
+       "Boss de donjon",
+       "6",
+       "0,40 s",
+       "0,45 s",
+       "0,62 s",
+       "0,65 à 0,95 s"
+      ],
+      [
+       "Titan",
+       "7",
+       "0,45 s",
+       "0,42 s",
+       "0,58 s",
+       "0,62 à 0,9 s"
+      ],
+      [
+       "Boss de raid",
+       "8",
+       "0,45 s",
+       "0,38 s",
+       "0,52 s",
+       "0,6 à 0,9 s"
+      ],
+      [
+       "Bot Suprême",
+       "9",
+       "0,45 s",
+       "0,33 s",
+       "0,45 s",
+       "0,5 à 0,8 s"
+      ]
+     ]
+    },
     {
      "titre": "Force des ennemis par étage",
      "colonnes": [
@@ -13746,11 +13828,11 @@ window.WIKI["eldoria"] = {
       ],
       [
        "De",
-       "0,2 %"
+       "0 %"
       ],
       [
        "À",
-       "2 %"
+       "0,2 %"
       ]
      ],
      "secret": false
@@ -13766,11 +13848,11 @@ window.WIKI["eldoria"] = {
       ],
       [
        "De",
-       "0,2 %"
+       "0 %"
       ],
       [
        "À",
-       "3 %"
+       "0,3 %"
       ]
      ],
      "secret": false
@@ -13786,11 +13868,11 @@ window.WIKI["eldoria"] = {
       ],
       [
        "De",
-       "0,2 %"
+       "0 %"
       ],
       [
        "À",
-       "3 %"
+       "0,3 %"
       ]
      ],
      "secret": false
@@ -13806,11 +13888,11 @@ window.WIKI["eldoria"] = {
       ],
       [
        "De",
-       "0,2 %"
+       "0 %"
       ],
       [
        "À",
-       "1,5 %"
+       "0,1 %"
       ]
      ],
      "secret": false
@@ -13826,11 +13908,11 @@ window.WIKI["eldoria"] = {
       ],
       [
        "De",
-       "0,3 %"
+       "0 %"
       ],
       [
        "À",
-       "1,5 %"
+       "0,1 %"
       ]
      ],
      "texte": "Des matières en moins à la fabrication (pas pour le pain).",
@@ -13847,22 +13929,11 @@ window.WIKI["eldoria"] = {
       ],
       [
        "De",
-       "0,3 %"
+       "0 %"
       ],
       [
        "À",
-       "2 %"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Plafond",
-     "img": "wiki/img/eldoria/ic_cadenas_ffb85c.png",
-     "chiffres": [
-      [
-       "Gains et butin",
-       "10 % au plus"
+       "0,2 %"
       ]
      ],
      "secret": false
@@ -13873,7 +13944,7 @@ window.WIKI["eldoria"] = {
      "badge": "Commun",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,2 % de Supremium gagné à Eldoria",
+     "texte": "+0,02 % de Supremium gagné à Eldoria",
      "secret": false
     },
     {
@@ -13882,7 +13953,7 @@ window.WIKI["eldoria"] = {
      "badge": "Commun",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,2 % d'expérience à Eldoria",
+     "texte": "+0,02 % d'expérience à Eldoria",
      "secret": false
     },
     {
@@ -13891,7 +13962,7 @@ window.WIKI["eldoria"] = {
      "badge": "Commun",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,2 % de butin à Eldoria",
+     "texte": "+0,02 % de butin à Eldoria",
      "secret": false
     },
     {
@@ -13900,7 +13971,7 @@ window.WIKI["eldoria"] = {
      "badge": "Commun",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,2 % de matières récoltées",
+     "texte": "+0,02 % de matières récoltées",
      "secret": false
     },
     {
@@ -13909,7 +13980,7 @@ window.WIKI["eldoria"] = {
      "badge": "Inhabituel",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "-0,3 % de matières à la fabrication",
+     "texte": "-0,03 % de matières à la fabrication",
      "secret": false
     },
     {
@@ -13918,7 +13989,7 @@ window.WIKI["eldoria"] = {
      "badge": "Inhabituel",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,3 % de vie",
+     "texte": "+0,03 % de vie",
      "secret": false
     },
     {
@@ -13927,7 +13998,7 @@ window.WIKI["eldoria"] = {
      "badge": "Inhabituel",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,3 % de Supremium gagné à Eldoria",
+     "texte": "+0,03 % de Supremium gagné à Eldoria",
      "secret": false
     },
     {
@@ -13936,7 +14007,7 @@ window.WIKI["eldoria"] = {
      "badge": "Inhabituel",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,3 % d'expérience à Eldoria",
+     "texte": "+0,03 % d'expérience à Eldoria",
      "secret": false
     },
     {
@@ -13945,7 +14016,7 @@ window.WIKI["eldoria"] = {
      "badge": "Rare",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,4 % de butin à Eldoria",
+     "texte": "+0,04 % de butin à Eldoria",
      "secret": false
     },
     {
@@ -13954,7 +14025,7 @@ window.WIKI["eldoria"] = {
      "badge": "Rare",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,4 % de matières récoltées",
+     "texte": "+0,04 % de matières récoltées",
      "secret": false
     },
     {
@@ -13963,7 +14034,7 @@ window.WIKI["eldoria"] = {
      "badge": "Rare",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "-0,4 % de matières à la fabrication",
+     "texte": "-0,04 % de matières à la fabrication",
      "secret": false
     },
     {
@@ -13972,7 +14043,7 @@ window.WIKI["eldoria"] = {
      "badge": "Rare",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,4 % de vie",
+     "texte": "+0,04 % de vie",
      "secret": false
     },
     {
@@ -13981,7 +14052,7 @@ window.WIKI["eldoria"] = {
      "badge": "Épique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,6 % de Supremium gagné à Eldoria",
+     "texte": "+0,06 % de Supremium gagné à Eldoria",
      "secret": false
     },
     {
@@ -13990,7 +14061,7 @@ window.WIKI["eldoria"] = {
      "badge": "Épique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,6 % d'expérience à Eldoria",
+     "texte": "+0,06 % d'expérience à Eldoria",
      "secret": false
     },
     {
@@ -13999,7 +14070,7 @@ window.WIKI["eldoria"] = {
      "badge": "Épique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,6 % de butin à Eldoria",
+     "texte": "+0,06 % de butin à Eldoria",
      "secret": false
     },
     {
@@ -14008,7 +14079,7 @@ window.WIKI["eldoria"] = {
      "badge": "Légendaire",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,8 % de matières récoltées",
+     "texte": "+0,08 % de matières récoltées",
      "secret": false
     },
     {
@@ -14017,7 +14088,7 @@ window.WIKI["eldoria"] = {
      "badge": "Légendaire",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "-0,8 % de matières à la fabrication",
+     "texte": "-0,08 % de matières à la fabrication",
      "secret": false
     },
     {
@@ -14026,7 +14097,7 @@ window.WIKI["eldoria"] = {
      "badge": "Légendaire",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+0,8 % de vie",
+     "texte": "+0,08 % de vie",
      "secret": false
     },
     {
@@ -14035,7 +14106,7 @@ window.WIKI["eldoria"] = {
      "badge": "Mythique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+1 % de Supremium gagné à Eldoria",
+     "texte": "+0,1 % de Supremium gagné à Eldoria",
      "secret": false
     },
     {
@@ -14044,7 +14115,7 @@ window.WIKI["eldoria"] = {
      "badge": "Mythique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+1 % d'expérience à Eldoria",
+     "texte": "+0,1 % d'expérience à Eldoria",
      "secret": false
     },
     {
@@ -14053,7 +14124,7 @@ window.WIKI["eldoria"] = {
      "badge": "Mythique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+1 % de butin à Eldoria",
+     "texte": "+0,1 % de butin à Eldoria",
      "secret": false
     },
     {
@@ -14062,7 +14133,7 @@ window.WIKI["eldoria"] = {
      "badge": "Antique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+1,5 % de matières récoltées",
+     "texte": "+0,15 % de matières récoltées",
      "secret": false
     },
     {
@@ -14071,7 +14142,7 @@ window.WIKI["eldoria"] = {
      "badge": "Antique",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "-1,5 % de matières à la fabrication",
+     "texte": "-0,15 % de matières à la fabrication",
      "secret": false
     },
     {
@@ -14080,7 +14151,7 @@ window.WIKI["eldoria"] = {
      "badge": "Céleste",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+2 % de vie",
+     "texte": "+0,2 % de vie",
      "secret": false
     },
     {
@@ -14089,7 +14160,7 @@ window.WIKI["eldoria"] = {
      "badge": "Céleste",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+2 % de Supremium gagné à Eldoria",
+     "texte": "+0,2 % de Supremium gagné à Eldoria",
      "secret": false
     },
     {
@@ -14098,7 +14169,7 @@ window.WIKI["eldoria"] = {
      "badge": "Divin",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+3 % d'expérience à Eldoria",
+     "texte": "+0,3 % d'expérience à Eldoria",
      "secret": false
     },
     {
@@ -14107,7 +14178,7 @@ window.WIKI["eldoria"] = {
      "badge": "Divin",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "+3 % de butin à Eldoria",
+     "texte": "+0,3 % de butin à Eldoria",
      "secret": false
     },
     {
@@ -14116,7 +14187,7 @@ window.WIKI["eldoria"] = {
      "badge": "Suprême",
      "groupe": "La collection",
      "chiffres": [],
-     "texte": "x1,10 sur tous les autres artéfacts de cette catégorie",
+     "texte": "Multiplie tous les autres artéfacts de cette catégorie : x1,01, puis un peu plus à chaque exemplaire (jamais plus de x3)",
      "secret": true
     }
    ]
@@ -14508,19 +14579,19 @@ window.WIKI["eldoria"] = {
    "titre": "Quêtes",
    "cartes": [
     {
-     "nom": "Le guide",
+     "nom": "La quête principale",
      "img": "wiki/img/eldoria/ic_quete_ff40bf.png",
      "chiffres": [
       [
        "Étapes",
-       "48"
+       "62"
       ],
       [
        "À la fois",
        "1"
       ]
      ],
-     "texte": "De la première pièce de la tour jusqu'à l'étage 10 000. L'habitant marqué d'un « ! » donne l'étape.",
+     "texte": "Elle apprend tout le jeu, puis mène jusqu'à l'étage 10 000. Élia, la guide à l'entrée, dit où aller.",
      "secret": false
     },
     {
@@ -14605,10 +14676,24 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Choisir sa classe",
+     "img": "wiki/img/eldoria/ic_personnage_ffb85c.png",
+     "badge": "Étape 1",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "40 % d'un niveau"
+      ]
+     ],
+     "texte": "Grand cristal.",
+     "secret": false
+    },
+    {
      "nom": "Vaincre une pièce de la tour",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 1",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 2",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14618,27 +14703,10 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre le niveau 20",
-     "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 2",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Plante",
-       "6"
-      ],
-      [
-       "Poisson",
-       "2"
-      ]
-     ],
-     "secret": false
-    },
-    {
      "nom": "Placer un point de compétence",
      "img": "wiki/img/eldoria/ic_personnage_ffb85c.png",
      "badge": "Étape 3",
-     "groupe": "Le guide, étape par étape",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14649,10 +14717,37 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Porter un objet",
+     "img": "wiki/img/eldoria/ic_sac_ffb85c.png",
+     "badge": "Étape 4",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "40 % d'un niveau"
+      ]
+     ],
+     "texte": "Touche I : le sac.",
+     "secret": false
+    },
+    {
+     "nom": "Se reposer à l'auberge",
+     "img": "wiki/img/eldoria/ic_vie_ffb85c.png",
+     "badge": "Étape 5",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "40 % d'un niveau"
+      ]
+     ],
+     "secret": false
+    },
+    {
      "nom": "Finir l'étage 1",
      "img": "wiki/img/eldoria/ic_elite_ffb85c.png",
-     "badge": "Étape 4",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 6",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14670,10 +14765,23 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Atteindre le niveau 11",
+     "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
+     "badge": "Étape 7",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Minerai",
+       "6"
+      ]
+     ],
+     "secret": false
+    },
+    {
      "nom": "Porter 3 objets",
      "img": "wiki/img/eldoria/ic_sac_ffb85c.png",
-     "badge": "Étape 5",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 8",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14686,8 +14794,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Améliorer un objet porté",
      "img": "wiki/img/eldoria/ic_flechehaut_ffb85c.png",
-     "badge": "Étape 6",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 9",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14703,8 +14811,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Partir en exploration",
      "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
-     "badge": "Étape 7",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 10",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14721,8 +14829,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Récolter 5 points",
      "img": "wiki/img/eldoria/ic_bucheron_ffb85c.png",
-     "badge": "Étape 8",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 11",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14738,8 +14846,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Choisir une spécialité de récolte",
      "img": "wiki/img/eldoria/ic_mineur_ffb85c.png",
-     "badge": "Étape 9",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 12",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14755,8 +14863,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Choisir une spécialité de transformation",
      "img": "wiki/img/eldoria/ic_forgeron_ffb85c.png",
-     "badge": "Étape 10",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 13",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14772,8 +14880,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Fabriquer un objet",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 11",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 14",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14787,10 +14895,125 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Fabriquer une potion",
+     "img": "wiki/img/eldoria/ic_potion_ffb85c.png",
+     "badge": "Étape 15",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "50 % d'un niveau"
+      ],
+      [
+       "Plante",
+       "3"
+      ],
+      [
+       "Poisson",
+       "1"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Ranger un objet à la banque",
+     "img": "wiki/img/eldoria/ic_coffre_ffb85c.png",
+     "badge": "Étape 16",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "40 % d'un niveau"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Réclamer une quête du jour",
+     "img": "wiki/img/eldoria/ic_quetedujour_ffb85c.png",
+     "badge": "Étape 17",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "50 % d'un niveau"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Voir l'hôtel des ventes",
+     "img": "wiki/img/eldoria/ic_hoteldesventes_ffb85c.png",
+     "badge": "Étape 18",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "40 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "3"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Atteindre le niveau 20",
+     "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
+     "badge": "Étape 19",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Plante",
+       "6"
+      ],
+      [
+       "Poisson",
+       "2"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Rejouer une pièce en mode rapide",
+     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
+     "badge": "Étape 20",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "40 % d'un niveau"
+      ],
+      [
+       "Plante",
+       "12"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Atteindre l'étage 5",
+     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
+     "badge": "Étape 21",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "60 % d'un niveau"
+      ],
+      [
+       "Cuir",
+       "8"
+      ]
+     ],
+     "secret": false
+    },
+    {
      "nom": "Vaincre un boss de donjon",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
-     "badge": "Étape 12",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 22",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14808,27 +15031,42 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre l'étage 5",
-     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 13",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Manger un pain",
+     "img": "wiki/img/eldoria/ic_pain_ffb85c.png",
+     "badge": "Étape 23",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
-       "60 % d'un niveau"
+       "50 % d'un niveau"
       ],
       [
-       "Cuir",
+       "Plante",
        "8"
       ]
      ],
+     "texte": "Énergie.",
+     "secret": false
+    },
+    {
+     "nom": "Manger un plat",
+     "img": "wiki/img/eldoria/ic_ragout_ffb85c.png",
+     "badge": "Étape 24",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "50 % d'un niveau"
+      ]
+     ],
+     "texte": "Bonus de 20 minutes.",
      "secret": false
     },
     {
      "nom": "Poser une rune sur un objet",
      "img": "wiki/img/eldoria/ic_rune_ffb85c.png",
-     "badge": "Étape 14",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 25",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14848,8 +15086,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Affronter le Bot Suprême",
      "img": "wiki/img/eldoria/ic_evenement_ffb85c.png",
-     "badge": "Étape 15",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 26",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -14864,10 +15102,141 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Vaincre le mini-boss de l'étage 10",
+     "img": "wiki/img/eldoria/ic_miniboss_ffb85c.png",
+     "badge": "Étape 27",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "80 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "12"
+      ],
+      [
+       "Essence",
+       "8"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Donjons : 10 niveaux vaincus",
+     "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
+     "badge": "Étape 28",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "80 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "12"
+      ],
+      [
+       "Essence",
+       "8"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Fabriquer 10 objets",
+     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
+     "badge": "Étape 29",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "60 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "8"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Porter 10 objets",
+     "img": "wiki/img/eldoria/ic_plastron_ffb85c.png",
+     "badge": "Étape 30",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "60 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "12"
+      ],
+      [
+       "Essence",
+       "8"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Métier au niveau 5",
+     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
+     "badge": "Étape 31",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "50 % d'un niveau"
+      ],
+      [
+       "Poisson",
+       "10"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Métier au niveau 10",
+     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
+     "badge": "Étape 32",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "60 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "12"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Fabriquer un outil de palier 1",
+     "img": "wiki/img/eldoria/ic_forgeron_ffb85c.png",
+     "badge": "Étape 33",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "60 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "10"
+      ]
+     ],
+     "secret": false
+    },
+    {
      "nom": "Atteindre le niveau 100",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 16",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 34",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Essence",
@@ -14889,115 +15258,18 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Vaincre le mini-boss de l'étage 10",
-     "img": "wiki/img/eldoria/ic_miniboss_ffb85c.png",
-     "badge": "Étape 17",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Battre l'instructeur : première évolution",
+     "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
+     "badge": "Étape 35",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
-       "Expérience",
-       "80 % d'un niveau"
+       "Essence",
+       "14"
       ],
       [
        "Minerai",
-       "12"
-      ],
-      [
-       "Essence",
-       "8"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Métier au niveau 5",
-     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 18",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "50 % d'un niveau"
-      ],
-      [
-       "Poisson",
-       "10"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Fabriquer 10 objets",
-     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 19",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "60 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "8"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Porter 10 objets",
-     "img": "wiki/img/eldoria/ic_plastron_ffb85c.png",
-     "badge": "Étape 20",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "60 % d'un niveau"
-      ],
-      [
-       "Minerai",
-       "12"
-      ],
-      [
-       "Essence",
-       "8"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Donjons : 10 niveaux vaincus",
-     "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
-     "badge": "Étape 21",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "80 % d'un niveau"
-      ],
-      [
-       "Minerai",
-       "12"
-      ],
-      [
-       "Essence",
-       "8"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Fabriquer un outil de palier 1",
-     "img": "wiki/img/eldoria/ic_forgeron_ffb85c.png",
-     "badge": "Étape 22",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "60 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "10"
+       "6"
       ]
      ],
      "secret": false
@@ -15005,8 +15277,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Atteindre l'étage 25",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 23",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 36",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -15020,10 +15292,142 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Relancer les lignes d'un objet",
+     "img": "wiki/img/eldoria/ic_rune_ffb85c.png",
+     "badge": "Étape 37",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "60 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "10"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Améliorations : +20 au total",
+     "img": "wiki/img/eldoria/ic_flechehaut_ffb85c.png",
+     "badge": "Étape 38",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "80 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "18"
+      ],
+      [
+       "Essence",
+       "12"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Atteindre l'étage 50",
+     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
+     "badge": "Étape 39",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "100 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "15"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Donjons : 50 niveaux vaincus",
+     "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
+     "badge": "Étape 40",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "100 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "24"
+      ],
+      [
+       "Essence",
+       "16"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Récolter 100 points",
+     "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
+     "badge": "Étape 41",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "80 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "20"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Vaincre le boss de l'étage 100",
+     "img": "wiki/img/eldoria/ic_boss_ffb85c.png",
+     "badge": "Étape 42",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "150 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "30"
+      ],
+      [
+       "Essence",
+       "20"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Vaincre un raid",
+     "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
+     "badge": "Étape 43",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "150 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "25"
+      ]
+     ],
+     "texte": "Dans la zone des âmes.",
+     "secret": false
+    },
+    {
      "nom": "Atteindre le niveau 200",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 24",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 44",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Minerai",
@@ -15045,142 +15449,82 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Métier au niveau 10",
-     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 25",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "60 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "12"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Améliorations : +20 au total",
-     "img": "wiki/img/eldoria/ic_flechehaut_ffb85c.png",
-     "badge": "Étape 26",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "80 % d'un niveau"
-      ],
-      [
-       "Minerai",
-       "18"
-      ],
-      [
-       "Essence",
-       "12"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Atteindre l'étage 50",
-     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 27",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "100 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "15"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Donjons : 50 niveaux vaincus",
+     "nom": "Donjons : 200 niveaux vaincus",
      "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
-     "badge": "Étape 28",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 45",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "150 % d'un niveau"
+      ],
+      [
+       "Minerai",
+       "36"
+      ],
+      [
+       "Essence",
+       "24"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Atteindre l'étage 250",
+     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
+     "badge": "Étape 46",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "150 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "30"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Métier au niveau 25",
+     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
+     "badge": "Étape 47",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
        "100 % d'un niveau"
       ],
       [
-       "Minerai",
-       "24"
-      ],
-      [
        "Essence",
-       "16"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Récolter 100 points",
-     "img": "wiki/img/eldoria/ic_exploration_ffb85c.png",
-     "badge": "Étape 29",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "80 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "20"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Vaincre le boss de l'étage 100",
-     "img": "wiki/img/eldoria/ic_boss_ffb85c.png",
-     "badge": "Étape 30",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "150 % d'un niveau"
-      ],
-      [
-       "Minerai",
        "30"
-      ],
-      [
-       "Essence",
-       "20"
       ]
      ],
      "secret": false
     },
     {
-     "nom": "Vaincre un raid",
-     "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
-     "badge": "Étape 31",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Atteindre l'étage 500",
+     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
+     "badge": "Étape 48",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
-       "150 % d'un niveau"
+       "200 % d'un niveau"
       ],
       [
        "Essence",
-       "25"
+       "40"
       ]
      ],
-     "texte": "Dans la zone des âmes.",
      "secret": false
     },
     {
      "nom": "Atteindre le niveau 400",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 32",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 49",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Minerai",
@@ -15202,69 +15546,35 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Métier au niveau 25",
-     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 33",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Vaincre 10 raids",
+     "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
+     "badge": "Étape 50",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
-       "100 % d'un niveau"
+       "200 % d'un niveau"
       ],
       [
        "Essence",
-       "30"
+       "40"
       ]
      ],
      "secret": false
     },
     {
-     "nom": "Atteindre l'étage 250",
-     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 34",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Vaincre le titan de l'étage 1000",
+     "img": "wiki/img/eldoria/ic_titan_ffb85c.png",
+     "badge": "Étape 51",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
-       "150 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "30"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Donjons : 200 niveaux vaincus",
-     "img": "wiki/img/eldoria/ic_donjon_ffb85c.png",
-     "badge": "Étape 35",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "150 % d'un niveau"
+       "300 % d'un niveau"
       ],
       [
        "Minerai",
-       "36"
-      ],
-      [
-       "Essence",
-       "24"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Vaincre 10 raids",
-     "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
-     "badge": "Étape 36",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "200 % d'un niveau"
+       "60"
       ],
       [
        "Essence",
@@ -15274,10 +15584,28 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre l'étage 500",
-     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 37",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Battre l'instructeur : évolution finale",
+     "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
+     "badge": "Étape 52",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Essence",
+       "50"
+      ],
+      [
+       "Minerai",
+       "30"
+      ]
+     ],
+     "texte": "Niveau 500.",
+     "secret": false
+    },
+    {
+     "nom": "Métier au niveau 50",
+     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
+     "badge": "Étape 53",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -15285,7 +15613,7 @@ window.WIKI["eldoria"] = {
       ],
       [
        "Essence",
-       "40"
+       "60"
       ]
      ],
      "secret": false
@@ -15293,8 +15621,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Atteindre le niveau 600",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 38",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 54",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Minerai",
@@ -15316,39 +15644,18 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Vaincre le titan de l'étage 1000",
-     "img": "wiki/img/eldoria/ic_titan_ffb85c.png",
-     "badge": "Étape 39",
-     "groupe": "Le guide, étape par étape",
+     "nom": "Atteindre l'étage 2500",
+     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
+     "badge": "Étape 55",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
        "300 % d'un niveau"
       ],
       [
-       "Minerai",
-       "60"
-      ],
-      [
        "Essence",
-       "40"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Métier au niveau 50",
-     "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 40",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "200 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "60"
+       "80"
       ]
      ],
      "secret": false
@@ -15356,8 +15663,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Atteindre le niveau 800",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 41",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 56",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Minerai",
@@ -15379,44 +15686,10 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
-     "nom": "Atteindre l'étage 2500",
-     "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 42",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "300 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "80"
-      ]
-     ],
-     "secret": false
-    },
-    {
-     "nom": "Vaincre 50 raids",
-     "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
-     "badge": "Étape 43",
-     "groupe": "Le guide, étape par étape",
-     "chiffres": [
-      [
-       "Expérience",
-       "300 % d'un niveau"
-      ],
-      [
-       "Essence",
-       "100"
-      ]
-     ],
-     "secret": false
-    },
-    {
      "nom": "Atteindre l'étage 5000",
      "img": "wiki/img/eldoria/ic_tour_ffb85c.png",
-     "badge": "Étape 44",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 57",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Expérience",
@@ -15430,10 +15703,27 @@ window.WIKI["eldoria"] = {
      "secret": false
     },
     {
+     "nom": "Vaincre 50 raids",
+     "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
+     "badge": "Étape 58",
+     "groupe": "La quête principale, étape par étape",
+     "chiffres": [
+      [
+       "Expérience",
+       "300 % d'un niveau"
+      ],
+      [
+       "Essence",
+       "100"
+      ]
+     ],
+     "secret": false
+    },
+    {
      "nom": "Atteindre le niveau 1000",
      "img": "wiki/img/eldoria/ic_niveau_ffb85c.png",
-     "badge": "Étape 45",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 59",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Minerai",
@@ -15457,8 +15747,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Métier au niveau 100",
      "img": "wiki/img/eldoria/ic_fabrication_ffb85c.png",
-     "badge": "Étape 46",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 60",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Essence",
@@ -15470,8 +15760,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Vaincre les 100 raids",
      "img": "wiki/img/eldoria/ic_raid_ffb85c.png",
-     "badge": "Étape 47",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 61",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Essence",
@@ -15483,8 +15773,8 @@ window.WIKI["eldoria"] = {
     {
      "nom": "Atteindre le sommet : étage 10 000",
      "img": "wiki/img/eldoria/ic_titan_ff40bf.png",
-     "badge": "Étape 48",
-     "groupe": "Le guide, étape par étape",
+     "badge": "Étape 62",
+     "groupe": "La quête principale, étape par étape",
      "chiffres": [
       [
        "Essence",

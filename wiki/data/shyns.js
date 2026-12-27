@@ -10,7 +10,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Le Pr. Helix t'offre ton premier Shyn",
-     "img": "wiki/img/shyns/premier_shyn.jpg",
+     "img": "wiki/img/shyns/premier_shyn2.jpg",
      "badge": "Départ",
      "chiffres": [
       [
@@ -24,14 +24,18 @@ window.WIKI["shyns"] = {
       [
        "Rareté",
        "Rare"
+      ],
+      [
+       "En plus",
+       "20 sphères, 3 potions"
       ]
      ],
      "texte": "Au Laboratoire Helix du Quartier des Néons. Ce choix est définitif.",
      "secret": false
     },
     {
-     "nom": "Phénix Bio",
-     "img": "wiki/img/shyns/phoenix.png",
+     "nom": "Chouflam",
+     "img": "wiki/img/shyns/fornaxis.png",
      "badge": "Feu",
      "chiffres": [
       [
@@ -39,20 +43,20 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
-       "Attaques",
-       "Braise, Flammèche"
-      ],
-      [
        "Bat le type",
        "Plante"
+      ],
+      [
+       "Devient",
+       "Rapaflam puis Immorflam"
       ]
      ],
-     "texte": "Renaît de ses cendres numériques.",
+     "texte": "Niche dans les antennes et réchauffe l'air autour de lui.",
      "secret": false
     },
     {
-     "nom": "Hydramort",
-     "img": "wiki/img/shyns/hydre_mut.png",
+     "nom": "Hydrinou",
+     "img": "wiki/img/shyns/hydraflux.png",
      "badge": "Eau",
      "chiffres": [
       [
@@ -60,20 +64,20 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
-       "Attaques",
-       "Jet, Vague"
-      ],
-      [
        "Bat le type",
        "Feu"
+      ],
+      [
+       "Devient",
+       "Hydronde puis Hydroyal"
       ]
      ],
-     "texte": "Hydre à têtes multiples des marais.",
+     "texte": "Se glisse entre les câbles et laisse des flaques derrière lui.",
      "secret": false
     },
     {
-     "nom": "Ronce-Acier",
-     "img": "wiki/img/shyns/ronce.png",
+     "nom": "Ronchou",
+     "img": "wiki/img/shyns/roncelame.png",
      "badge": "Plante",
      "chiffres": [
       [
@@ -81,20 +85,20 @@ window.WIKI["shyns"] = {
        "Racines"
       ],
       [
-       "Attaques",
-       "Fouet, Épines"
-      ],
-      [
        "Bat le type",
        "Eau"
+      ],
+      [
+       "Devient",
+       "Ronceliane puis Roncereine"
       ]
      ],
-     "texte": "Plante carnivore modifiée en labo.",
+     "texte": "Pousse dans les serres oubliées et sent la serre après l'arrosage.",
      "secret": false
     },
     {
      "nom": "1 · Hautes herbes",
-     "img": "wiki/img/shyns/route.jpg",
+     "img": "wiki/img/shyns/route2.jpg",
      "badge": "Étape 1",
      "chiffres": [
       [
@@ -107,12 +111,12 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "2 · Sphère",
-     "img": "wiki/img/shyns/capture_bouton.jpg",
+     "img": "wiki/img/shyns/capture2.jpg",
      "badge": "Étape 2",
      "chiffres": [
       [
        "Touche",
-       "C (réglable)"
+       "C"
       ]
      ],
      "texte": "Affaiblis-le, puis capture-le.",
@@ -120,7 +124,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "3 · Donjons",
-     "img": "wiki/img/shyns/distorsion_portail.jpg",
+     "img": "wiki/img/shyns/distorsion_portail2.jpg",
      "badge": "Étape 3",
      "chiffres": [
       [
@@ -128,12 +132,12 @@ window.WIKI["shyns"] = {
        "aux croisements"
       ]
      ],
-     "texte": "Aux croisements : expérience et Supremium.",
+     "texte": "Expérience, Supremium, objets à équiper et cristaux.",
      "secret": false
     },
     {
      "nom": "4 · Champion",
-     "img": "wiki/img/shyns/arene.jpg",
+     "img": "wiki/img/shyns/arene2.jpg",
      "badge": "Étape 4",
      "chiffres": [
       [
@@ -145,65 +149,45 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Ton équipe",
-     "img": "wiki/img/shyns/stockage.jpg",
+     "nom": "Une équipe de trois",
+     "img": "wiki/img/shyns/equipe2.jpg",
      "chiffres": [
-      [
-       "Au départ",
-       "2 places"
-      ],
       [
        "Maximum",
-       "5 places"
+       "3 Shyns"
       ],
       [
-       "+1 place",
-       "par Relais doré"
+       "En combat",
+       "tous ensemble"
+      ],
+      [
+       "Les autres",
+       "au Stockage"
       ]
      ],
-     "texte": "Chaque Relais doré vaincu ajoute une place dans l'équipe.",
-     "secret": false
-    },
-    {
-     "nom": "Shyns envoyés au combat",
-     "img": "wiki/img/shyns/combat_a_trois.jpg",
-     "chiffres": [
-      [
-       "Sans badge",
-       "1"
-      ],
-      [
-       "1 badge",
-       "2"
-      ],
-      [
-       "2 badges et +",
-       "3"
-      ]
-     ],
-     "texte": "Un de plus par badge. Le premier de la liste entre en premier.",
+     "texte": "Tes trois Shyns se battent côte à côte dès le début. Avec un ou deux, tu te bats à un ou deux.",
      "secret": false
     },
     {
      "nom": "Se soigner",
-     "img": "wiki/img/shyns/centre_de_soin.jpg",
+     "img": "wiki/img/shyns/centre_de_soin2.jpg",
      "badge": "Gratuit",
      "chiffres": [
       [
-       "Prix",
-       "0"
+       "Centre de Soin",
+       "en ville"
       ],
       [
-       "Où",
-       "en ville"
+       "Potions",
+       "hors combat"
       ]
      ],
-     "texte": "On ne se soigne qu'en ville. Les PV sont conservés entre les combats.",
+     "texte": "Les PV sont conservés entre les combats. Les potions du sac dépannent sur la route.",
      "secret": false
     },
     {
      "nom": "Défaite",
-     "img": "wiki/img/shyns/centre_de_soin.jpg",
+     "img": "wiki/img/shyns/centre_de_soin2.jpg",
      "chiffres": [],
      "texte": "Ton équipe est soignée et tu es ramené à la dernière ville où tu t'es soigné.",
      "secret": false
@@ -229,53 +213,19 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Évolution : Néo-",
-     "img": "wiki/img/shyns/braisor.png",
-     "badge": "Niveau 16",
-     "chiffres": [
-      [
-       "Stats",
-       "+12 %"
-      ],
-      [
-       "Taille",
-       "×1,18"
-      ]
-     ],
-     "texte": "Le Shyn prend le préfixe « Néo- ». Pas pour les légendaires.",
-     "secret": false
-    },
-    {
-     "nom": "Évolution : Archi-",
-     "img": "wiki/img/shyns/ignivore.png",
-     "badge": "Niveau 32",
-     "chiffres": [
-      [
-       "Stats",
-       "+25 %"
-      ],
-      [
-       "Taille",
-       "×1,38"
-      ]
-     ],
-     "texte": "Le Shyn prend le préfixe « Archi- ». Pas pour les légendaires.",
-     "secret": false
-    },
-    {
      "nom": "Ton Shyn te suit",
-     "img": "wiki/img/shyns/quartier_des_neons.jpg",
+     "img": "wiki/img/shyns/voltyx.png",
      "chiffres": [],
      "texte": "Le premier Shyn de l'équipe te suit au quartier et sur les routes.",
      "secret": false
     },
     {
      "nom": "Stockage",
-     "img": "wiki/img/shyns/stockage_salle.jpg",
+     "img": "wiki/img/shyns/stockage_salle2.jpg",
      "chiffres": [
       [
        "Réserve",
-       "200 Shyns"
+       "300 Shyns"
       ],
       [
        "Surnom",
@@ -286,25 +236,8 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Chiffres du Shynodex",
-     "img": "wiki/img/shyns/shynodex_ecran.jpg",
-     "badge": "À savoir",
-     "chiffres": [
-      [
-       "Niveau",
-       "1"
-      ],
-      [
-       "Rareté",
-       "Commun"
-      ]
-     ],
-     "texte": "Les PV, Attaque, Défense et Vitesse du Shynodex sont donnés au niveau 1, sans évolution.",
-     "secret": false
-    },
-    {
      "nom": "Nova t'accueille",
-     "img": "wiki/img/shyns/quartier_des_neons.jpg",
+     "img": "wiki/img/shyns/quartier2.jpg",
      "badge": "Tout début",
      "chiffres": [
       [
@@ -325,23 +258,15 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Sans Shyn, tout est fermé",
-     "img": "wiki/img/shyns/porte_route.jpg",
+     "img": "wiki/img/shyns/porte_route2.jpg",
      "badge": "À savoir",
      "chiffres": [],
      "texte": "La Route 1, le Centre de Soin, le Stockage et le Centre Social ne s'ouvrent qu'une fois ton premier Shyn reçu.",
      "secret": false
     },
     {
-     "nom": "Sauvegarde",
-     "img": "wiki/img/shyns/montre_carte.jpg",
-     "badge": "Automatique",
-     "chiffres": [],
-     "texte": "Ta partie est enregistrée après chaque combat, chaque capture et chaque achat. Le bouton « Sauvegarder et quitter » te ramène à la station Shyns.",
-     "secret": false
-    },
-    {
      "nom": "Point de retour",
-     "img": "wiki/img/shyns/centre_de_soin.jpg",
+     "img": "wiki/img/shyns/centre_de_soin2.jpg",
      "badge": "À savoir",
      "chiffres": [],
      "texte": "Te soigner dans une ville en fait ton point de retour : après une défaite, tu y es ramené, équipe soignée.",
@@ -455,157 +380,6 @@ window.WIKI["shyns"] = {
      ]
     },
     {
-     "titre": "Croissance des statistiques",
-     "colonnes": [
-      "Niveau",
-      "PV",
-      "Attaque, Défense, Vitesse",
-      "Stade"
-     ],
-     "lignes": [
-      [
-       "1",
-       "×1,0",
-       "×1,00",
-       "base"
-      ],
-      [
-       "5",
-       "×1,4",
-       "×1,20",
-       "base"
-      ],
-      [
-       "10",
-       "×1,9",
-       "×1,45",
-       "base"
-      ],
-      [
-       "16",
-       "×2,5",
-       "×1,75",
-       "Néo- (+12 %)"
-      ],
-      [
-       "20",
-       "×2,9",
-       "×1,95",
-       "Néo- (+12 %)"
-      ],
-      [
-       "32",
-       "×4,1",
-       "×2,55",
-       "Archi- (+25 %)"
-      ],
-      [
-       "50",
-       "×5,9",
-       "×3,45",
-       "Archi- (+25 %)"
-      ],
-      [
-       "75",
-       "×8,4",
-       "×4,70",
-       "Archi- (+25 %)"
-      ],
-      [
-       "100",
-       "×10,9",
-       "×5,95",
-       "Archi- (+25 %)"
-      ]
-     ]
-    },
-    {
-     "titre": "Stades d'évolution",
-     "colonnes": [
-      "Stade",
-      "Niveau",
-      "Nom",
-      "Statistiques",
-      "Taille"
-     ],
-     "lignes": [
-      [
-       "1",
-       "1",
-       "nom de l'espèce",
-       "×1",
-       "×1"
-      ],
-      [
-       "2",
-       "16",
-       "Néo-",
-       "×1,12",
-       "×1,18"
-      ],
-      [
-       "3",
-       "32",
-       "Archi-",
-       "×1,25",
-       "×1,38"
-      ],
-      [
-       "Légendaire",
-       "—",
-       "pas d'évolution",
-       "×1",
-       "×1"
-      ]
-     ]
-    },
-    {
-     "titre": "Shyns envoyés au combat",
-     "colonnes": [
-      "Badges",
-      "Shyns à la fois"
-     ],
-     "lignes": [
-      [
-       "0",
-       "1"
-      ],
-      [
-       "1",
-       "2"
-      ],
-      [
-       "2 à 10",
-       "3"
-      ]
-     ]
-    },
-    {
-     "titre": "Places dans l'équipe",
-     "colonnes": [
-      "Relais dorés conquis",
-      "Places"
-     ],
-     "lignes": [
-      [
-       "0",
-       "2"
-      ],
-      [
-       "1",
-       "3"
-      ],
-      [
-       "2",
-       "4"
-      ],
-      [
-       "3 et plus",
-       "5"
-      ]
-     ]
-    },
-    {
      "titre": "Apprentissage des attaques",
      "colonnes": [
       "Niveau",
@@ -626,42 +400,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "14",
-       "Ultime"
-      ]
-     ]
-    },
-    {
-     "titre": "Multiplicateur de palier",
-     "colonnes": [
-      "Palier",
-      "Statistiques",
-      "Taux de capture",
-      "Espèces"
-     ],
-     "lignes": [
-      [
-       "1",
-       "×1",
-       "120",
-       "63"
-      ],
-      [
-       "2",
-       "×1,12",
-       "80",
-       "48"
-      ],
-      [
-       "3",
-       "×1,25",
-       "45",
-       "53"
-      ],
-      [
-       "Légendaire",
-       "×1,5",
-       "12",
-       "12"
+       "Ultime, propre à l'espèce"
       ]
      ]
     }
@@ -672,7 +411,7 @@ window.WIKI["shyns"] = {
    "titre": "Shynodex",
    "cartes": [
     {
-     "nom": "Phénix Bio",
+     "nom": "Immorflam",
      "img": "wiki/img/shyns/phoenix.png",
      "badge": "Feu",
      "chiffres": [
@@ -681,23 +420,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Renaissance ardente"
+      ],
+      [
        "PV · Att",
-       "45 · 28"
+       "339 · 140"
       ],
       [
        "Déf · Vit",
-       "21 · 31"
-      ],
-      [
-       "Où",
-       "Labo du Pr. Helix"
+       "97 · 154"
       ]
      ],
-     "texte": "Renaît de ses cendres numériques.",
+     "texte": "Renaît de ses cendres numériques. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Hydramort",
+     "nom": "Hydroyal",
      "img": "wiki/img/shyns/hydre_mut.png",
      "badge": "Eau",
      "chiffres": [
@@ -706,23 +445,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Cent morsures"
+      ],
+      [
        "PV · Att",
-       "50 · 29"
+       "416 · 132"
       ],
       [
        "Déf · Vit",
-       "23 · 26"
-      ],
-      [
-       "Où",
-       "Labo du Pr. Helix"
+       "111 · 124"
       ]
      ],
-     "texte": "Hydre à têtes multiples des marais.",
+     "texte": "Hydre à têtes multiples des marais. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Ronce-Acier",
+     "nom": "Roncereine",
      "img": "wiki/img/shyns/ronce.png",
      "badge": "Plante",
      "chiffres": [
@@ -731,23 +470,23 @@ window.WIKI["shyns"] = {
        "Racines"
       ],
       [
+       "Ultime",
+       "Mâchoire d'acier"
+      ],
+      [
        "PV · Att",
-       "58 · 24"
+       "494 · 111"
       ],
       [
        "Déf · Vit",
-       "29 · 20"
-      ],
-      [
-       "Où",
-       "Labo du Pr. Helix"
+       "130 · 104"
       ]
      ],
-     "texte": "Plante carnivore modifiée en labo.",
+     "texte": "Plante carnivore modifiée en labo. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Braisor",
+     "nom": "Toubraise",
      "img": "wiki/img/shyns/braisor.png",
      "badge": "Feu",
      "chiffres": [
@@ -756,23 +495,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Charge de braise"
+      ],
+      [
        "PV · Att",
-       "44 · 21"
+       "400 · 114"
       ],
       [
        "Déf · Vit",
-       "21 · 19"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "116 · 89"
       ]
      ],
-     "texte": "Garde son territoire et réchauffe l'air autour de lui.",
+     "texte": "Garde son territoire et réchauffe l'air autour de lui. Évolue en Crobraise dès le niveau 14.",
      "secret": false
     },
     {
-     "nom": "Fornaxis",
+     "nom": "Chouflam",
      "img": "wiki/img/shyns/fornaxis.png",
      "badge": "Feu",
      "chiffres": [
@@ -781,23 +520,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Bec de fournaise"
+      ],
+      [
        "PV · Att",
-       "36 · 22"
+       "315 · 116"
       ],
       [
        "Déf · Vit",
-       "17 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "96 · 130"
       ]
      ],
-     "texte": "Niche dans les antennes et réchauffe l'air autour de lui.",
+     "texte": "Niche dans les antennes et réchauffe l'air autour de lui. Évolue en Rapaflam dès le niveau 18.",
      "secret": false
     },
     {
-     "nom": "Magmatron",
+     "nom": "Boulave",
      "img": "wiki/img/shyns/magmatron.png",
      "badge": "Feu",
      "chiffres": [
@@ -806,23 +545,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Goutte de magma"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "452 · 97"
       ],
       [
        "Déf · Vit",
-       "22 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "125 · 83"
       ]
      ],
-     "texte": "Rebondit sans bruit et réchauffe l'air autour de lui.",
+     "texte": "Rebondit sans bruit et réchauffe l'air autour de lui. Évolue en Cognelave dès le niveau 33.",
      "secret": false
     },
     {
-     "nom": "Cindraq",
+     "nom": "Cognelave",
      "img": "wiki/img/shyns/cindraq.png",
      "badge": "Feu",
      "chiffres": [
@@ -831,23 +570,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Poing de cendre"
+      ],
+      [
        "PV · Att",
-       "52 · 21"
+       "485 · 115"
       ],
       [
        "Déf · Vit",
-       "25 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "141 · 75"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et réchauffe l'air autour de lui.",
+     "texte": "Avance lentement mais sûrement et réchauffe l'air autour de lui. Évolue en Carapalave dès le niveau 61.",
      "secret": false
     },
     {
-     "nom": "Pyrothorax",
+     "nom": "Vipyro",
      "img": "wiki/img/shyns/pyrothorax.png",
      "badge": "Feu",
      "chiffres": [
@@ -856,23 +595,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Collerette incendiaire"
+      ],
+      [
        "PV · Att",
-       "45 · 26"
+       "355 · 131"
       ],
       [
        "Déf · Vit",
-       "20 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "103 · 125"
       ]
      ],
-     "texte": "S'enroule autour des pylônes et réchauffe l'air autour de lui.",
+     "texte": "S'enroule autour des pylônes et réchauffe l'air autour de lui. Évolue en Dracopyro dès le niveau 64.",
      "secret": false
     },
     {
-     "nom": "Flammyre",
+     "nom": "Renartison",
      "img": "wiki/img/shyns/flammyre.png",
      "badge": "Feu",
      "chiffres": [
@@ -881,23 +620,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Valse des flammes"
+      ],
+      [
        "PV · Att",
-       "45 · 25"
+       "402 · 126"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "114 · 120"
       ]
      ],
-     "texte": "Aime se mesurer aux autres et laisse une traînée de braises.",
+     "texte": "Aime se mesurer aux autres et laisse une traînée de braises. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Surtison",
+     "nom": "Scaracendre",
      "img": "wiki/img/shyns/surtison.png",
      "badge": "Feu",
      "chiffres": [
@@ -906,23 +645,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Dard brûlant"
+      ],
+      [
        "PV · Att",
-       "40 · 26"
+       "375 · 147"
       ],
       [
        "Déf · Vit",
-       "20 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "100 · 132"
       ]
      ],
-     "texte": "Grimpe sur les façades et laisse une traînée de braises.",
+     "texte": "Grimpe sur les façades et laisse une traînée de braises. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Calorix",
+     "nom": "Calorbite",
      "img": "wiki/img/shyns/calorix.png",
      "badge": "Feu",
      "chiffres": [
@@ -931,23 +670,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Surchauffe"
+      ],
+      [
        "PV · Att",
-       "43 · 26"
+       "353 · 125"
       ],
       [
        "Déf · Vit",
-       "28 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "123 · 124"
       ]
      ],
-     "texte": "Flotte sans jamais se poser et réchauffe l'air autour de lui.",
+     "texte": "Flotte sans jamais se poser et réchauffe l'air autour de lui. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Ignivore",
+     "nom": "Crobraise",
      "img": "wiki/img/shyns/ignivore.png",
      "badge": "Feu",
      "chiffres": [
@@ -956,23 +695,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Festin de lave"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "438 · 115"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "121 · 104"
       ]
      ],
-     "texte": "Court dans les ruelles et réchauffe l'air autour de lui.",
+     "texte": "Court dans les ruelles et réchauffe l'air autour de lui. Évolue en Rugibraise dès le niveau 29.",
      "secret": false
     },
     {
-     "nom": "Marémence",
+     "nom": "Petibulle",
      "img": "wiki/img/shyns/maremence.png",
      "badge": "Eau",
      "chiffres": [
@@ -981,23 +720,23 @@ window.WIKI["shyns"] = {
        "Courant"
       ],
       [
+       "Ultime",
+       "Petite marée"
+      ],
+      [
        "PV · Att",
-       "40 · 20"
+       "393 · 113"
       ],
       [
        "Déf · Vit",
-       "19 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "96 · 113"
       ]
      ],
-     "texte": "Remonte les caniveaux et aime la pluie.",
+     "texte": "Remonte les caniveaux et aime la pluie. Évolue en Dauphibulle dès le niveau 13.",
      "secret": false
     },
     {
-     "nom": "Abyssome",
+     "nom": "Abyssou",
      "img": "wiki/img/shyns/abyssome.png",
      "badge": "Eau",
      "chiffres": [
@@ -1006,23 +745,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Lanterne des fonds"
+      ],
+      [
        "PV · Att",
-       "42 · 19"
+       "434 · 113"
       ],
       [
        "Déf · Vit",
-       "19 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "107 · 121"
       ]
      ],
-     "texte": "Dérive dans la brume et aime la pluie.",
+     "texte": "Dérive dans la brume et aime la pluie. Évolue en Médabysse dès le niveau 36.",
      "secret": false
     },
     {
-     "nom": "Hydraflux",
+     "nom": "Hydrinou",
      "img": "wiki/img/shyns/hydraflux.png",
      "badge": "Eau",
      "chiffres": [
@@ -1031,23 +770,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Jet torsadé"
+      ],
+      [
        "PV · Att",
-       "40 · 23"
+       "399 · 117"
       ],
       [
        "Déf · Vit",
-       "18 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "92 · 109"
       ]
      ],
-     "texte": "Se glisse entre les câbles et laisse des flaques derrière lui.",
+     "texte": "Se glisse entre les câbles et laisse des flaques derrière lui. Évolue en Hydronde dès le niveau 20.",
      "secret": false
     },
     {
-     "nom": "Ondelame",
+     "nom": "Ondouille",
      "img": "wiki/img/shyns/ondelame.png",
      "badge": "Eau",
      "chiffres": [
@@ -1056,23 +795,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Goutte tranchante"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "463 · 99"
       ],
       [
        "Déf · Vit",
-       "22 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "117 · 85"
       ]
      ],
-     "texte": "Rebondit sans bruit et aime la pluie.",
+     "texte": "Rebondit sans bruit et aime la pluie. Évolue en Geysonde dès le niveau 30.",
      "secret": false
     },
     {
-     "nom": "Pluviotron",
+     "nom": "Nuagneau",
      "img": "wiki/img/shyns/pluviotron.png",
      "badge": "Eau",
      "chiffres": [
@@ -1081,23 +820,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Averse battante"
+      ],
+      [
        "PV · Att",
-       "49 · 24"
+       "460 · 114"
       ],
       [
        "Déf · Vit",
-       "24 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "119 · 108"
       ]
      ],
-     "texte": "Garde son territoire et aime la pluie.",
+     "texte": "Garde son territoire et aime la pluie. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Courantis",
+     "nom": "Dauphibulle",
      "img": "wiki/img/shyns/courantis.png",
      "badge": "Eau",
      "chiffres": [
@@ -1106,23 +845,23 @@ window.WIKI["shyns"] = {
        "Courant"
       ],
       [
+       "Ultime",
+       "Lame de courant"
+      ],
+      [
        "PV · Att",
-       "45 · 22"
+       "383 · 122"
       ],
       [
        "Déf · Vit",
-       "21 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "113 · 121"
       ]
      ],
-     "texte": "Remonte les caniveaux et aime la pluie.",
+     "texte": "Remonte les caniveaux et aime la pluie. Évolue en Nautibulle dès le niveau 27.",
      "secret": false
     },
     {
-     "nom": "Brisombre",
+     "nom": "Libellonde",
      "img": "wiki/img/shyns/brisombre.png",
      "badge": "Eau",
      "chiffres": [
@@ -1131,23 +870,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Brise d'écume"
+      ],
+      [
        "PV · Att",
-       "40 · 26"
+       "330 · 141"
       ],
       [
        "Déf · Vit",
-       "20 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "101 · 139"
       ]
      ],
-     "texte": "Vit en essaim sous les ponts et aime la pluie.",
+     "texte": "Vit en essaim sous les ponts et aime la pluie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Nautilix",
+     "nom": "Nautibulle",
      "img": "wiki/img/shyns/nautilix.png",
      "badge": "Eau",
      "chiffres": [
@@ -1156,23 +895,23 @@ window.WIKI["shyns"] = {
        "Courant"
       ],
       [
+       "Ultime",
+       "Étreinte spirale"
+      ],
+      [
        "PV · Att",
-       "50 · 25"
+       "398 · 116"
       ],
       [
        "Déf · Vit",
-       "24 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "119 · 126"
       ]
      ],
-     "texte": "Remonte les caniveaux et aime la pluie.",
+     "texte": "Remonte les caniveaux et aime la pluie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Geysir",
+     "nom": "Geysonde",
      "img": "wiki/img/shyns/geysir.png",
      "badge": "Eau",
      "chiffres": [
@@ -1181,23 +920,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Colonne bouillante"
+      ],
+      [
        "PV · Att",
-       "63 · 21"
+       "506 · 111"
       ],
       [
        "Déf · Vit",
-       "28 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "125 · 94"
       ]
      ],
-     "texte": "Se cache dans les recoins et laisse des flaques derrière lui.",
+     "texte": "Se cache dans les recoins et laisse des flaques derrière lui. Évolue en Colossonde dès le niveau 58.",
      "secret": false
     },
     {
-     "nom": "Méduzy",
+     "nom": "Médabysse",
      "img": "wiki/img/shyns/meduzy.png",
      "badge": "Eau",
      "chiffres": [
@@ -1206,23 +945,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Voile urticant"
+      ],
+      [
        "PV · Att",
-       "53 · 24"
+       "465 · 115"
       ],
       [
        "Déf · Vit",
-       "24 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "115 · 124"
       ]
      ],
-     "texte": "Ondule au-dessus du sol et aime la pluie.",
+     "texte": "Ondule au-dessus du sol et aime la pluie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Torrentek",
+     "nom": "Hydronde",
      "img": "wiki/img/shyns/torrentek.png",
      "badge": "Eau",
      "chiffres": [
@@ -1231,23 +970,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Crue soudaine"
+      ],
+      [
        "PV · Att",
-       "50 · 29"
+       "446 · 127"
       ],
       [
        "Déf · Vit",
-       "23 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "100 · 120"
       ]
      ],
-     "texte": "S'enroule autour des pylônes et laisse des flaques derrière lui.",
+     "texte": "S'enroule autour des pylônes et laisse des flaques derrière lui. Évolue en Hydroyal dès le niveau 41.",
      "secret": false
     },
     {
-     "nom": "Givromar",
+     "nom": "Goélécho",
      "img": "wiki/img/shyns/givromar.png",
      "badge": "Eau",
      "chiffres": [
@@ -1256,23 +995,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Plongeon glacé"
+      ],
+      [
        "PV · Att",
-       "45 · 28"
+       "388 · 129"
       ],
       [
        "Déf · Vit",
-       "21 · 31"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "101 · 146"
       ]
      ],
-     "texte": "Plane au-dessus des toits et laisse des flaques derrière lui.",
+     "texte": "Plane au-dessus des toits et laisse des flaques derrière lui. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Cascador",
+     "nom": "Colossonde",
      "img": "wiki/img/shyns/cascador.png",
      "badge": "Eau",
      "chiffres": [
@@ -1281,23 +1020,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Mur d'eau"
+      ],
+      [
        "PV · Att",
-       "65 · 26"
+       "491 · 135"
       ],
       [
        "Déf · Vit",
-       "31 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "139 · 86"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et aime la pluie.",
+     "texte": "Avance lentement mais sûrement et aime la pluie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Roncelame",
+     "nom": "Ronchou",
      "img": "wiki/img/shyns/roncelame.png",
      "badge": "Plante",
      "chiffres": [
@@ -1306,23 +1045,23 @@ window.WIKI["shyns"] = {
        "Racines"
       ],
       [
+       "Ultime",
+       "Fouet de ronces"
+      ],
+      [
        "PV · Att",
-       "46 · 19"
+       "468 · 99"
       ],
       [
        "Déf · Vit",
-       "23 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "117 · 83"
       ]
      ],
-     "texte": "Pousse dans les serres oubliées et sent la serre après l'arrosage.",
+     "texte": "Pousse dans les serres oubliées et sent la serre après l'arrosage. Évolue en Ronceliane dès le niveau 19.",
      "secret": false
     },
     {
-     "nom": "Sporidian",
+     "nom": "Sporigolo",
      "img": "wiki/img/shyns/sporidian.png",
      "badge": "Plante",
      "chiffres": [
@@ -1331,23 +1070,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Nuage de spores"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "454 · 99"
       ],
       [
        "Déf · Vit",
-       "22 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "116 · 88"
       ]
      ],
-     "texte": "Rebondit sans bruit et verdit tout ce qu'il touche.",
+     "texte": "Rebondit sans bruit et verdit tout ce qu'il touche. Évolue en Sporiflette dès le niveau 12.",
      "secret": false
     },
     {
-     "nom": "Mycélink",
+     "nom": "Fourmignon",
      "img": "wiki/img/shyns/mycelink.png",
      "badge": "Plante",
      "chiffres": [
@@ -1356,23 +1095,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Réseau souterrain"
+      ],
+      [
        "PV · Att",
-       "36 · 23"
+       "344 · 137"
       ],
       [
        "Déf · Vit",
-       "18 · 23"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "105 · 126"
       ]
      ],
-     "texte": "Vit en essaim sous les ponts et sent la serre après l'arrosage.",
+     "texte": "Vit en essaim sous les ponts et sent la serre après l'arrosage. Évolue en Mantignon dès le niveau 37.",
      "secret": false
     },
     {
-     "nom": "Pollentia",
+     "nom": "Pétalou",
      "img": "wiki/img/shyns/pollentia.png",
      "badge": "Plante",
      "chiffres": [
@@ -1381,23 +1120,23 @@ window.WIKI["shyns"] = {
        "Racines"
       ],
       [
+       "Ultime",
+       "Tempête de pollen"
+      ],
+      [
        "PV · Att",
-       "46 · 19"
+       "438 · 105"
       ],
       [
        "Déf · Vit",
-       "23 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "132 · 97"
       ]
      ],
-     "texte": "Suit la lumière des néons et sent la serre après l'arrosage.",
+     "texte": "Suit la lumière des néons et sent la serre après l'arrosage. Évolue en Papétale dès le niveau 15 sur une route qui mène au Bio-Dôme.",
      "secret": false
     },
     {
-     "nom": "Bourgeonix",
+     "nom": "Cervert",
      "img": "wiki/img/shyns/bourgeonix.png",
      "badge": "Plante",
      "chiffres": [
@@ -1406,23 +1145,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Éclosion brusque"
+      ],
+      [
        "PV · Att",
-       "49 · 24"
+       "450 · 121"
       ],
       [
        "Déf · Vit",
-       "24 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "112 · 109"
       ]
      ],
-     "texte": "Court dans les ruelles et sent la serre après l'arrosage.",
+     "texte": "Court dans les ruelles et sent la serre après l'arrosage. Évolue en Dracovert dès le niveau 63.",
      "secret": false
     },
     {
-     "nom": "Lianetron",
+     "nom": "Ronceliane",
      "img": "wiki/img/shyns/lianetron.png",
      "badge": "Plante",
      "chiffres": [
@@ -1431,23 +1170,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Nœud de lianes"
+      ],
+      [
        "PV · Att",
-       "45 · 26"
+       "399 · 132"
       ],
       [
        "Déf · Vit",
-       "20 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "107 · 122"
       ]
      ],
-     "texte": "Se glisse entre les câbles et sent la serre après l'arrosage.",
+     "texte": "Se glisse entre les câbles et sent la serre après l'arrosage. Évolue en Roncereine dès le niveau 40.",
      "secret": false
     },
     {
-     "nom": "Chloronyx",
+     "nom": "Griffeuille",
      "img": "wiki/img/shyns/chloronyx.png",
      "badge": "Plante",
      "chiffres": [
@@ -1456,23 +1195,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Sève toxique"
+      ],
+      [
        "PV · Att",
-       "45 · 25"
+       "393 · 135"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "121 · 106"
       ]
      ],
-     "texte": "Marche comme un dresseur et sent la serre après l'arrosage.",
+     "texte": "Marche comme un dresseur et sent la serre après l'arrosage. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Fungicore",
+     "nom": "Sporogre",
      "img": "wiki/img/shyns/fungicore.png",
      "badge": "Plante",
      "chiffres": [
@@ -1481,23 +1220,23 @@ window.WIKI["shyns"] = {
        "Racines"
       ],
       [
+       "Ultime",
+       "Racine noire"
+      ],
+      [
        "PV · Att",
-       "58 · 24"
+       "446 · 115"
       ],
       [
        "Déf · Vit",
-       "29 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "142 · 90"
       ]
      ],
-     "texte": "Suit la lumière des néons et verdit tout ce qu'il touche.",
+     "texte": "Suit la lumière des néons et verdit tout ce qu'il touche. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Vrilnet",
+     "nom": "Mantignon",
      "img": "wiki/img/shyns/vrilnet.png",
      "badge": "Plante",
      "chiffres": [
@@ -1506,23 +1245,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Vrille perçante"
+      ],
+      [
        "PV · Att",
-       "45 · 29"
+       "379 · 128"
       ],
       [
        "Déf · Vit",
-       "23 · 29"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "100 · 150"
       ]
      ],
-     "texte": "Vit en essaim sous les ponts et sent la serre après l'arrosage.",
+     "texte": "Vit en essaim sous les ponts et sent la serre après l'arrosage. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Synaptor",
+     "nom": "Fourmivolt",
      "img": "wiki/img/shyns/synaptor.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1531,23 +1270,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Court-circuit"
+      ],
+      [
        "PV · Att",
-       "36 · 23"
+       "331 · 127"
       ],
       [
        "Déf · Vit",
-       "18 · 23"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "109 · 128"
       ]
      ],
-     "texte": "Vit en essaim sous les ponts et se charge pendant l'orage.",
+     "texte": "Vit en essaim sous les ponts et se charge pendant l'orage. Évolue en Papivolt dès le niveau 20.",
      "secret": false
     },
     {
-     "nom": "Voltyx",
+     "nom": "Voltourson",
      "img": "wiki/img/shyns/voltyx.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1556,23 +1295,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Bond éclair"
+      ],
+      [
        "PV · Att",
-       "44 · 21"
+       "395 · 117"
       ],
       [
        "Déf · Vit",
-       "21 · 19"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "125 · 112"
       ]
      ],
-     "texte": "Garde son territoire et fait grésiller les lampadaires.",
+     "texte": "Garde son territoire et fait grésiller les lampadaires. Évolue en Tonnours dès le niveau 39.",
      "secret": false
     },
     {
-     "nom": "Fulguron",
+     "nom": "Foudraile",
      "img": "wiki/img/shyns/fulguron.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1581,23 +1320,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Piqué foudroyant"
+      ],
+      [
        "PV · Att",
-       "36 · 22"
+       "348 · 122"
       ],
       [
        "Déf · Vit",
-       "17 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "93 · 152"
       ]
      ],
-     "texte": "Plane au-dessus des toits et fait grésiller les lampadaires.",
+     "texte": "Plane au-dessus des toits et fait grésiller les lampadaires. Évolue en Tonnaile dès le niveau 31.",
      "secret": false
     },
     {
-     "nom": "Arqflux",
+     "nom": "Couleuvolt",
      "img": "wiki/img/shyns/arqflux.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1606,23 +1345,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Arc serpentin"
+      ],
+      [
        "PV · Att",
-       "40 · 23"
+       "361 · 131"
       ],
       [
        "Déf · Vit",
-       "18 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "109 · 114"
       ]
      ],
-     "texte": "Se glisse entre les câbles et se charge pendant l'orage.",
+     "texte": "Se glisse entre les câbles et se charge pendant l'orage. Évolue en Dragovolt dès le niveau 67.",
      "secret": false
     },
     {
-     "nom": "Neurotesla",
+     "nom": "Cérébrille",
      "img": "wiki/img/shyns/neurotesla.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1631,23 +1370,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Migraine magnétique"
+      ],
+      [
        "PV · Att",
-       "38 · 24"
+       "325 · 123"
       ],
       [
        "Déf · Vit",
-       "25 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "123 · 135"
       ]
      ],
-     "texte": "Tourne sur lui-même et fait grésiller les lampadaires.",
+     "texte": "Tourne sur lui-même et fait grésiller les lampadaires. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Orageon",
+     "nom": "Grognuage",
      "img": "wiki/img/shyns/orageonx.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1656,23 +1395,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Gros nuage noir"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "528 · 104"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "124 · 93"
       ]
      ],
-     "texte": "Se cache dans les recoins et fait grésiller les lampadaires.",
+     "texte": "Se cache dans les recoins et fait grésiller les lampadaires. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Ampyre",
+     "nom": "Vampère",
      "img": "wiki/img/shyns/ampyre.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1681,23 +1420,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Couronne d'arcs"
+      ],
+      [
        "PV · Att",
-       "45 · 25"
+       "378 · 129"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "118 · 115"
       ]
      ],
-     "texte": "Marche comme un dresseur et fait grésiller les lampadaires.",
+     "texte": "Marche comme un dresseur et fait grésiller les lampadaires. Évolue en Titampère dès le niveau 60.",
      "secret": false
     },
     {
-     "nom": "Statikron",
+     "nom": "Titampère",
      "img": "wiki/img/shyns/statikron.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1706,23 +1445,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Poing de tonnerre"
+      ],
+      [
        "PV · Att",
-       "65 · 26"
+       "537 · 129"
       ],
       [
        "Déf · Vit",
-       "31 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "136 · 81"
       ]
      ],
-     "texte": "Ressemble à un tas de pièces et fait grésiller les lampadaires.",
+     "texte": "Ressemble à un tas de pièces et fait grésiller les lampadaires. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Griffude",
+     "nom": "Tonnaile",
      "img": "wiki/img/shyns/griffude.png",
      "badge": "Foudre",
      "chiffres": [
@@ -1731,23 +1470,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Serres d'orage"
+      ],
+      [
        "PV · Att",
-       "45 · 28"
+       "330 · 123"
       ],
       [
        "Déf · Vit",
-       "21 · 31"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "102 · 155"
       ]
      ],
-     "texte": "Plane au-dessus des toits et fait grésiller les lampadaires.",
+     "texte": "Plane au-dessus des toits et fait grésiller les lampadaires. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Ferraillon",
+     "nom": "Ferrouaf",
      "img": "wiki/img/shyns/ferraillonx.png",
      "badge": "Métal",
      "chiffres": [
@@ -1756,23 +1495,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Morsure de rouille"
+      ],
+      [
        "PV · Att",
-       "44 · 21"
+       "422 · 120"
       ],
       [
        "Déf · Vit",
-       "21 · 19"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "112 · 113"
       ]
      ],
-     "texte": "Garde son territoire et rouille s'il s'ennuie.",
+     "texte": "Garde son territoire et rouille s'il s'ennuie. Évolue en Ferroféroce dès le niveau 38.",
      "secret": false
     },
     {
-     "nom": "Servomek",
+     "nom": "Cognebot",
      "img": "wiki/img/shyns/servomek.png",
      "badge": "Métal",
      "chiffres": [
@@ -1781,23 +1520,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Double marteau"
+      ],
+      [
        "PV · Att",
-       "40 · 22"
+       "393 · 122"
       ],
       [
        "Déf · Vit",
-       "20 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "114 · 121"
       ]
      ],
-     "texte": "Aime se mesurer aux autres et brille sous les néons.",
+     "texte": "Aime se mesurer aux autres et brille sous les néons. Évolue en Titanobot dès le niveau 65.",
      "secret": false
     },
     {
-     "nom": "Dronix",
+     "nom": "Hélicœil",
      "img": "wiki/img/shyns/dronix.png",
      "badge": "Métal",
      "chiffres": [
@@ -1806,23 +1545,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Tir croisé"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "348 · 119"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "136 · 112"
       ]
      ],
-     "texte": "Tourne sur lui-même et brille sous les néons.",
+     "texte": "Tourne sur lui-même et brille sous les néons. Évolue en Vigilœil dès le niveau 30.",
      "secret": false
     },
     {
-     "nom": "Rouagor",
+     "nom": "Clouboum",
      "img": "wiki/img/shyns/rouagor.png",
      "badge": "Métal",
      "chiffres": [
@@ -1831,23 +1570,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Engrenage broyeur"
+      ],
+      [
        "PV · Att",
-       "52 · 21"
+       "510 · 120"
       ],
       [
        "Déf · Vit",
-       "25 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "130 · 71"
       ]
      ],
-     "texte": "Ressemble à un tas de pièces et rouille s'il s'ennuie.",
+     "texte": "Ressemble à un tas de pièces et rouille s'il s'ennuie. Évolue en Enclumboum dès le niveau 57.",
      "secret": false
     },
     {
-     "nom": "Lamacier",
+     "nom": "Scaralame",
      "img": "wiki/img/shyns/lamacier.png",
      "badge": "Métal",
      "chiffres": [
@@ -1856,23 +1595,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Mille lames"
+      ],
+      [
        "PV · Att",
-       "40 · 26"
+       "365 · 124"
       ],
       [
        "Déf · Vit",
-       "20 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "107 · 124"
       ]
      ],
-     "texte": "Vit en essaim sous les ponts et rouille s'il s'ennuie.",
+     "texte": "Vit en essaim sous les ponts et rouille s'il s'ennuie. Évolue en Papilame dès le niveau 24 en gagnant avec un objet équipé.",
      "secret": false
     },
     {
-     "nom": "Boulonn",
+     "nom": "Boulourd",
      "img": "wiki/img/shyns/boulonn.png",
      "badge": "Métal",
      "chiffres": [
@@ -1881,23 +1620,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Boulon perdu"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "480 · 103"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "144 · 88"
       ]
      ],
-     "texte": "Rebondit sans bruit et rouille s'il s'ennuie.",
+     "texte": "Rebondit sans bruit et rouille s'il s'ennuie. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Voltane",
+     "nom": "Ferpent",
      "img": "wiki/img/shyns/voltane.png",
      "badge": "Métal",
      "chiffres": [
@@ -1906,23 +1645,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Ressort tendu"
+      ],
+      [
        "PV · Att",
-       "45 · 26"
+       "358 · 120"
       ],
       [
        "Déf · Vit",
-       "20 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "114 · 118"
       ]
      ],
-     "texte": "Se glisse entre les câbles et brille sous les néons.",
+     "texte": "Se glisse entre les câbles et brille sous les néons. Évolue en Ferdragon dès le niveau 72.",
      "secret": false
     },
     {
-     "nom": "Enclumor",
+     "nom": "Enclumboum",
      "img": "wiki/img/shyns/enclumor.png",
      "badge": "Métal",
      "chiffres": [
@@ -1931,23 +1670,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Coup d'enclume"
+      ],
+      [
        "PV · Att",
-       "65 · 26"
+       "506 · 124"
       ],
       [
        "Déf · Vit",
-       "31 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "148 · 85"
       ]
      ],
-     "texte": "Ressemble à un tas de pièces et rouille s'il s'ennuie.",
+     "texte": "Ressemble à un tas de pièces et rouille s'il s'ennuie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Cryolame",
+     "nom": "Glaglami",
      "img": "wiki/img/shyns/cryolame.png",
      "badge": "Glace",
      "chiffres": [
@@ -1956,23 +1695,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Estoc de givre"
+      ],
+      [
        "PV · Att",
-       "40 · 22"
+       "346 · 120"
       ],
       [
        "Déf · Vit",
-       "20 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "104 · 111"
       ]
      ],
-     "texte": "Aime se mesurer aux autres et givre les vitres.",
+     "texte": "Aime se mesurer aux autres et givre les vitres. Évolue en Glagolem dès le niveau 34.",
      "secret": false
     },
     {
-     "nom": "Givranor",
+     "nom": "Oursorbet",
      "img": "wiki/img/shyns/givranor.png",
      "badge": "Glace",
      "chiffres": [
@@ -1981,23 +1720,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Museau froid"
+      ],
+      [
        "PV · Att",
-       "44 · 21"
+       "450 · 112"
       ],
       [
        "Déf · Vit",
-       "21 · 19"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "109 · 108"
       ]
      ],
-     "texte": "Court dans les ruelles et n'aime pas les radiateurs.",
+     "texte": "Court dans les ruelles et n'aime pas les radiateurs. Évolue en Oursberg dès le niveau 25.",
      "secret": false
     },
     {
-     "nom": "Permafléau",
+     "nom": "Glagolem",
      "img": "wiki/img/shyns/permafleau.png",
      "badge": "Glace",
      "chiffres": [
@@ -2006,23 +1745,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Fléau gelé"
+      ],
+      [
        "PV · Att",
-       "52 · 21"
+       "511 · 114"
       ],
       [
        "Déf · Vit",
-       "25 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "138 · 70"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et n'aime pas les radiateurs.",
+     "texte": "Avance lentement mais sûrement et n'aime pas les radiateurs. Évolue en Glagéant dès le niveau 62.",
      "secret": false
     },
     {
-     "nom": "Blizztek",
+     "nom": "Flocœil",
      "img": "wiki/img/shyns/blizztek.png",
      "badge": "Glace",
      "chiffres": [
@@ -2031,23 +1770,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Orbite polaire"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "323 · 107"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "119 · 114"
       ]
      ],
-     "texte": "Flotte sans jamais se poser et givre les vitres.",
+     "texte": "Flotte sans jamais se poser et givre les vitres. Évolue en Flocouette dès le niveau 22.",
      "secret": false
     },
     {
-     "nom": "Gélidron",
+     "nom": "Flocouette",
      "img": "wiki/img/shyns/gelidron.png",
      "badge": "Glace",
      "chiffres": [
@@ -2056,23 +1795,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Plume de verglas"
+      ],
+      [
        "PV · Att",
-       "40 · 25"
+       "383 · 117"
       ],
       [
        "Déf · Vit",
-       "19 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "100 · 149"
       ]
      ],
-     "texte": "Niche dans les antennes et n'aime pas les radiateurs.",
+     "texte": "Niche dans les antennes et n'aime pas les radiateurs. Évolue en Floconaigle dès le niveau 43.",
      "secret": false
     },
     {
-     "nom": "Frimasyn",
+     "nom": "Frimaduse",
      "img": "wiki/img/shyns/frimasyn.png",
      "badge": "Glace",
      "chiffres": [
@@ -2081,23 +1820,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Pluie de stalactites"
+      ],
+      [
        "PV · Att",
-       "47 · 21"
+       "401 · 117"
       ],
       [
        "Déf · Vit",
-       "21 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "119 · 122"
       ]
      ],
-     "texte": "Dérive dans la brume et givre les vitres.",
+     "texte": "Dérive dans la brume et givre les vitres. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Cristalgel",
+     "nom": "Cristadou",
      "img": "wiki/img/shyns/cristalgel.png",
      "badge": "Glace",
      "chiffres": [
@@ -2106,23 +1845,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Éclat cristallin"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "488 · 94"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "142 · 97"
       ]
      ],
-     "texte": "Se cache dans les recoins et givre les vitres.",
+     "texte": "Se cache dans les recoins et givre les vitres. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Névexis",
+     "nom": "Serpineige",
      "img": "wiki/img/shyns/nevexis.png",
      "badge": "Glace",
      "chiffres": [
@@ -2131,23 +1870,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Avalanche"
+      ],
+      [
        "PV · Att",
-       "50 · 29"
+       "417 · 119"
       ],
       [
        "Déf · Vit",
-       "23 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "97 · 121"
       ]
      ],
-     "texte": "S'enroule autour des pylônes et givre les vitres.",
+     "texte": "S'enroule autour des pylônes et givre les vitres. Évolue en Dragoneige dès le niveau 69.",
      "secret": false
     },
     {
-     "nom": "Boréalux",
+     "nom": "Floconaigle",
      "img": "wiki/img/shyns/borealux.png",
      "badge": "Glace",
      "chiffres": [
@@ -2156,23 +1895,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Rideau d'aurore"
+      ],
+      [
        "PV · Att",
-       "45 · 28"
+       "392 · 119"
       ],
       [
        "Déf · Vit",
-       "21 · 31"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "100 · 155"
       ]
      ],
-     "texte": "Niche dans les antennes et n'aime pas les radiateurs.",
+     "texte": "Niche dans les antennes et n'aime pas les radiateurs. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Glacyre",
+     "nom": "Scorpigivre",
      "img": "wiki/img/shyns/glacyre.png",
      "badge": "Glace",
      "chiffres": [
@@ -2181,23 +1920,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Aiguille de glace"
+      ],
+      [
        "PV · Att",
-       "45 · 29"
+       "362 · 143"
       ],
       [
        "Déf · Vit",
-       "23 · 29"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "100 · 128"
       ]
      ],
-     "texte": "Grimpe sur les façades et n'aime pas les radiateurs.",
+     "texte": "Grimpe sur les façades et n'aime pas les radiateurs. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Congélis",
+     "nom": "Frigorque",
      "img": "wiki/img/shyns/congelis.png",
      "badge": "Glace",
      "chiffres": [
@@ -2206,23 +1945,23 @@ window.WIKI["shyns"] = {
        "Courant"
       ],
       [
+       "Ultime",
+       "Corne de narval"
+      ],
+      [
        "PV · Att",
-       "50 · 25"
+       "409 · 111"
       ],
       [
        "Déf · Vit",
-       "24 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "119 · 125"
       ]
      ],
-     "texte": "Remonte les caniveaux et givre les vitres.",
+     "texte": "Remonte les caniveaux et givre les vitres. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Verglaz",
+     "nom": "Oursberg",
      "img": "wiki/img/shyns/verglaz.png",
      "badge": "Glace",
      "chiffres": [
@@ -2231,23 +1970,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Glissade furieuse"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "402 · 121"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "123 · 115"
       ]
      ],
-     "texte": "Garde son territoire et givre les vitres.",
+     "texte": "Garde son territoire et givre les vitres. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Banquisar",
+     "nom": "Glagéant",
      "img": "wiki/img/shyns/banquisar.png",
      "badge": "Glace",
      "chiffres": [
@@ -2256,23 +1995,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Fracas de banquise"
+      ],
+      [
        "PV · Att",
-       "65 · 26"
+       "499 · 119"
       ],
       [
        "Déf · Vit",
-       "31 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "161 · 77"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et n'aime pas les radiateurs.",
+     "texte": "Avance lentement mais sûrement et n'aime pas les radiateurs. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Basaltek",
+     "nom": "Rocopain",
      "img": "wiki/img/shyns/basaltek.png",
      "badge": "Terre",
      "chiffres": [
@@ -2281,23 +2020,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Poing de basalte"
+      ],
+      [
        "PV · Att",
-       "52 · 21"
+       "484 · 101"
       ],
       [
        "Déf · Vit",
-       "25 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "132 · 62"
       ]
      ],
-     "texte": "Ressemble à un tas de pièces et collectionne les cailloux.",
+     "texte": "Ressemble à un tas de pièces et collectionne les cailloux. Évolue en Rocogne dès le niveau 32.",
      "secret": false
     },
     {
-     "nom": "Sismodon",
+     "nom": "Cornapierre",
      "img": "wiki/img/shyns/sismodon.png",
      "badge": "Terre",
      "chiffres": [
@@ -2306,23 +2045,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Réplique sismique"
+      ],
+      [
        "PV · Att",
-       "44 · 21"
+       "411 · 117"
       ],
       [
        "Déf · Vit",
-       "21 · 19"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "131 · 111"
       ]
      ],
-     "texte": "Garde son territoire et fait trembler les pavés.",
+     "texte": "Garde son territoire et fait trembler les pavés. Évolue en Tauropierre dès le niveau 42.",
      "secret": false
     },
     {
-     "nom": "Granotron",
+     "nom": "Scarocaille",
      "img": "wiki/img/shyns/granotron.png",
      "badge": "Terre",
      "chiffres": [
@@ -2331,23 +2070,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Grain de sable"
+      ],
+      [
        "PV · Att",
-       "36 · 23"
+       "327 · 121"
       ],
       [
        "Déf · Vit",
-       "18 · 23"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "107 · 137"
       ]
      ],
-     "texte": "Vit en essaim sous les ponts et collectionne les cailloux.",
+     "texte": "Vit en essaim sous les ponts et collectionne les cailloux. Évolue en Scarasilex dès le niveau 23.",
      "secret": false
     },
     {
-     "nom": "Tectonyx",
+     "nom": "Serpaillou",
      "img": "wiki/img/shyns/tectonyx.png",
      "badge": "Terre",
      "chiffres": [
@@ -2356,23 +2095,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Faille ouverte"
+      ],
+      [
        "PV · Att",
-       "40 · 23"
+       "400 · 123"
       ],
       [
        "Déf · Vit",
-       "18 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "93 · 125"
       ]
      ],
-     "texte": "Se glisse entre les câbles et fait trembler les pavés.",
+     "texte": "Se glisse entre les câbles et fait trembler les pavés. Évolue en Dracaillou dès le niveau 71.",
      "secret": false
     },
     {
-     "nom": "Ferrolithe",
+     "nom": "Rocogne",
      "img": "wiki/img/shyns/ferrolithe.png",
      "badge": "Terre",
      "chiffres": [
@@ -2381,23 +2120,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Boulets jumeaux"
+      ],
+      [
        "PV · Att",
-       "45 · 25"
+       "419 · 127"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "115 · 105"
       ]
      ],
-     "texte": "Aime se mesurer aux autres et collectionne les cailloux.",
+     "texte": "Aime se mesurer aux autres et collectionne les cailloux. Évolue en Rocolosse dès le niveau 66.",
      "secret": false
     },
     {
-     "nom": "Quartzyne",
+     "nom": "Quartune",
      "img": "wiki/img/shyns/quartzyne.png",
      "badge": "Terre",
      "chiffres": [
@@ -2406,23 +2145,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Prisme de quartz"
+      ],
+      [
        "PV · Att",
-       "38 · 24"
+       "355 · 131"
       ],
       [
        "Déf · Vit",
-       "25 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "129 · 125"
       ]
      ],
-     "texte": "Tourne sur lui-même et fait trembler les pavés.",
+     "texte": "Tourne sur lui-même et fait trembler les pavés. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Sablitron",
+     "nom": "Dodune",
      "img": "wiki/img/shyns/sablitron.png",
      "badge": "Terre",
      "chiffres": [
@@ -2431,23 +2170,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Coulée de sable"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "473 · 110"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "126 · 95"
       ]
      ],
-     "texte": "Rebondit sans bruit et collectionne les cailloux.",
+     "texte": "Rebondit sans bruit et collectionne les cailloux. Évolue en Quartune dès le niveau 35 en gagnant dans un donjon.",
      "secret": false
     },
     {
-     "nom": "Mégalithor",
+     "nom": "Rocolosse",
      "img": "wiki/img/shyns/megalithor.png",
      "badge": "Terre",
      "chiffres": [
@@ -2456,23 +2195,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Pierre levée"
+      ],
+      [
        "PV · Att",
-       "65 · 26"
+       "558 · 120"
       ],
       [
        "Déf · Vit",
-       "31 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "137 · 82"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et collectionne les cailloux.",
+     "texte": "Avance lentement mais sûrement et collectionne les cailloux. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Cratovore",
+     "nom": "Tauropierre",
      "img": "wiki/img/shyns/cratovore.png",
      "badge": "Terre",
      "chiffres": [
@@ -2481,23 +2220,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Impact de météore"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "437 · 122"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "134 · 106"
       ]
      ],
-     "texte": "Court dans les ruelles et fait trembler les pavés.",
+     "texte": "Court dans les ruelles et fait trembler les pavés. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Silexon",
+     "nom": "Scarasilex",
      "img": "wiki/img/shyns/silexon.png",
      "badge": "Terre",
      "chiffres": [
@@ -2506,23 +2245,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Pointe de silex"
+      ],
+      [
        "PV · Att",
-       "45 · 29"
+       "358 · 140"
       ],
       [
        "Déf · Vit",
-       "23 · 29"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "111 · 122"
       ]
      ],
-     "texte": "Grimpe sur les façades et collectionne les cailloux.",
+     "texte": "Grimpe sur les façades et collectionne les cailloux. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Prismène",
+     "nom": "Prismixel",
      "img": "wiki/img/shyns/prismene.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2531,23 +2270,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Rayon décomposé"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "329 · 121"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "130 · 121"
       ]
      ],
-     "texte": "Tourne sur lui-même et éblouit quand il est content.",
+     "texte": "Tourne sur lui-même et éblouit quand il est content. Évolue en Scintixel dès le niveau 28.",
      "secret": false
     },
     {
-     "nom": "Aurorix",
+     "nom": "Piaurore",
      "img": "wiki/img/shyns/aurorix.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2556,23 +2295,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Premier rayon"
+      ],
+      [
        "PV · Att",
-       "36 · 22"
+       "286 · 118"
       ],
       [
        "Déf · Vit",
-       "17 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "94 · 139"
       ]
      ],
-     "texte": "Niche dans les antennes et éblouit quand il est content.",
+     "texte": "Niche dans les antennes et éblouit quand il est content. Évolue en Chataurore dès le niveau 24.",
      "secret": false
     },
     {
-     "nom": "Photonyx",
+     "nom": "Lumiduse",
      "img": "wiki/img/shyns/photonyx.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2581,23 +2320,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Lampe aveuglante"
+      ],
+      [
        "PV · Att",
-       "42 · 19"
+       "399 · 117"
       ],
       [
        "Déf · Vit",
-       "19 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "118 · 118"
       ]
      ],
-     "texte": "Ondule au-dessus du sol et éclaire les impasses.",
+     "texte": "Ondule au-dessus du sol et éclaire les impasses. Évolue en Auréoduse dès le niveau 33.",
      "secret": false
     },
     {
-     "nom": "Éclatron",
+     "nom": "Robrille",
      "img": "wiki/img/shyns/eclatron.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2606,23 +2345,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Marteau de l'aube"
+      ],
+      [
        "PV · Att",
-       "40 · 22"
+       "385 · 126"
       ],
       [
        "Déf · Vit",
-       "20 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "113 · 124"
       ]
      ],
-     "texte": "Marche comme un dresseur et éclaire les impasses.",
+     "texte": "Marche comme un dresseur et éclaire les impasses. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Halogène",
+     "nom": "Bouloupiote",
      "img": "wiki/img/shyns/halogene.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2631,23 +2370,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Pleins feux"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "555 · 96"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "121 · 96"
       ]
      ],
-     "texte": "Rebondit sans bruit et éclaire les impasses.",
+     "texte": "Rebondit sans bruit et éclaire les impasses. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Luxarion",
+     "nom": "Solionceau",
      "img": "wiki/img/shyns/luxarion.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2656,23 +2395,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Corne de lumière"
+      ],
+      [
        "PV · Att",
-       "49 · 24"
+       "395 · 118"
       ],
       [
        "Déf · Vit",
-       "24 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "123 · 103"
       ]
      ],
-     "texte": "Garde son territoire et éblouit quand il est content.",
+     "texte": "Garde son territoire et éblouit quand il est content. Évolue en Dragoleil dès le niveau 68.",
      "secret": false
     },
     {
-     "nom": "Nimbulux",
+     "nom": "Auréoduse",
      "img": "wiki/img/shyns/nimbulux.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2681,23 +2420,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Halo pesant"
+      ],
+      [
        "PV · Att",
-       "47 · 21"
+       "457 · 118"
       ],
       [
        "Déf · Vit",
-       "21 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "107 · 130"
       ]
      ],
-     "texte": "Dérive dans la brume et éblouit quand il est content.",
+     "texte": "Dérive dans la brume et éblouit quand il est content. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Scintibot",
+     "nom": "Scintixel",
      "img": "wiki/img/shyns/scintibot.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2706,23 +2445,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Mille éclats"
+      ],
+      [
        "PV · Att",
-       "43 · 26"
+       "330 · 123"
       ],
       [
        "Déf · Vit",
-       "28 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "123 · 134"
       ]
      ],
-     "texte": "Tourne sur lui-même et éblouit quand il est content.",
+     "texte": "Tourne sur lui-même et éblouit quand il est content. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Solandre",
+     "nom": "Tournesire",
      "img": "wiki/img/shyns/solandre.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2731,23 +2470,23 @@ window.WIKI["shyns"] = {
        "Racines"
       ],
       [
+       "Ultime",
+       "Coup de soleil"
+      ],
+      [
        "PV · Att",
-       "58 · 24"
+       "452 · 113"
       ],
       [
        "Déf · Vit",
-       "29 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "144 · 87"
       ]
      ],
-     "texte": "Suit la lumière des néons et éclaire les impasses.",
+     "texte": "Suit la lumière des néons et éclaire les impasses. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Gloryphe",
+     "nom": "Frelueur",
      "img": "wiki/img/shyns/gloryphe.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2756,23 +2495,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Glyphe ardent"
+      ],
+      [
        "PV · Att",
-       "45 · 29"
+       "374 · 128"
       ],
       [
        "Déf · Vit",
-       "23 · 29"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "115 · 125"
       ]
      ],
-     "texte": "Grimpe sur les façades et éclaire les impasses.",
+     "texte": "Grimpe sur les façades et éclaire les impasses. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Radialux",
+     "nom": "Aiglaurore",
      "img": "wiki/img/shyns/radialux.png",
      "badge": "Lumière",
      "chiffres": [
@@ -2781,23 +2520,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Couronne solaire"
+      ],
+      [
        "PV · Att",
-       "45 · 28"
+       "375 · 124"
       ],
       [
        "Déf · Vit",
-       "21 · 31"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "110 · 146"
       ]
      ],
-     "texte": "Plane au-dessus des toits et éblouit quand il est content.",
+     "texte": "Plane au-dessus des toits et éblouit quand il est content. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Nyxram",
+     "nom": "Cornuit",
      "img": "wiki/img/shyns/nyxram.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2806,23 +2545,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Sommeil lourd"
+      ],
+      [
        "PV · Att",
-       "40 · 23"
+       "348 · 126"
       ],
       [
        "Déf · Vit",
-       "18 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "93 · 113"
       ]
      ],
-     "texte": "S'enroule autour des pylônes et n'apparaît que la nuit.",
+     "texte": "S'enroule autour des pylônes et n'apparaît que la nuit. Évolue en Cobranuit dès le niveau 20.",
      "secret": false
     },
     {
-     "nom": "Corruptix",
+     "nom": "Diabulle",
      "img": "wiki/img/shyns/corruptix.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2831,23 +2570,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Tache d'encre"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "455 · 88"
       ],
       [
        "Déf · Vit",
-       "22 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "121 · 94"
       ]
      ],
-     "texte": "Se cache dans les recoins et n'apparaît que la nuit.",
+     "texte": "Se cache dans les recoins et n'apparaît que la nuit. Évolue en Fantobulle dès le niveau 29.",
      "secret": false
     },
     {
-     "nom": "Glitchaos",
+     "nom": "Chenibug",
      "img": "wiki/img/shyns/glitchaos.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2856,23 +2595,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Écran bleu"
+      ],
+      [
        "PV · Att",
-       "36 · 23"
+       "344 · 125"
       ],
       [
        "Déf · Vit",
-       "18 · 23"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "96 · 148"
       ]
      ],
-     "texte": "Grimpe sur les façades et n'apparaît que la nuit.",
+     "texte": "Grimpe sur les façades et n'apparaît que la nuit. Évolue en Crabug dès le niveau 36 après cinq victoires de suite sans K.O..",
      "secret": false
     },
     {
-     "nom": "Umbryte",
+     "nom": "Ninjombre",
      "img": "wiki/img/shyns/umbryte.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2881,23 +2620,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Cape d'illusions"
+      ],
+      [
        "PV · Att",
-       "40 · 22"
+       "393 · 132"
       ],
       [
        "Déf · Vit",
-       "20 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "121 · 108"
       ]
      ],
-     "texte": "Marche comme un dresseur et éteint les écrans sur son passage.",
+     "texte": "Marche comme un dresseur et éteint les écrans sur son passage. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Malvore",
+     "nom": "Crocombre",
      "img": "wiki/img/shyns/malvore.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2906,23 +2645,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Mauvais tour"
+      ],
+      [
        "PV · Att",
-       "49 · 24"
+       "403 · 108"
       ],
       [
        "Déf · Vit",
-       "24 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "117 · 113"
       ]
      ],
-     "texte": "Court dans les ruelles et éteint les écrans sur son passage.",
+     "texte": "Court dans les ruelles et éteint les écrans sur son passage. Évolue en Dracombre dès le niveau 73.",
      "secret": false
     },
     {
-     "nom": "Néanther",
+     "nom": "Néantacule",
      "img": "wiki/img/shyns/neanther.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2931,23 +2670,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Trou noir"
+      ],
+      [
        "PV · Att",
-       "47 · 21"
+       "401 · 110"
       ],
       [
        "Déf · Vit",
-       "21 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "113 · 136"
       ]
      ],
-     "texte": "Dérive dans la brume et éteint les écrans sur son passage.",
+     "texte": "Dérive dans la brume et éteint les écrans sur son passage. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Spectrode",
+     "nom": "Fantobulle",
      "img": "wiki/img/shyns/spectrode.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2956,23 +2695,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Frisson"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "497 · 98"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "131 · 102"
       ]
      ],
-     "texte": "Se cache dans les recoins et n'apparaît que la nuit.",
+     "texte": "Se cache dans les recoins et n'apparaît que la nuit. Évolue en Lugubulle dès le niveau 59.",
      "secret": false
     },
     {
-     "nom": "Crypterr",
+     "nom": "Cryptocube",
      "img": "wiki/img/shyns/crypterr.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -2981,23 +2720,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Regard scellé"
+      ],
+      [
        "PV · Att",
-       "43 · 26"
+       "350 · 115"
       ],
       [
        "Déf · Vit",
-       "28 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "132 · 128"
       ]
      ],
-     "texte": "Tourne sur lui-même et éteint les écrans sur son passage.",
+     "texte": "Tourne sur lui-même et éteint les écrans sur son passage. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Abyssaure",
+     "nom": "Basilinuit",
      "img": "wiki/img/shyns/abyssaure.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -3006,23 +2745,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Remous d'ombre"
+      ],
+      [
        "PV · Att",
-       "50 · 29"
+       "400 · 137"
       ],
       [
        "Déf · Vit",
-       "23 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "110 · 125"
       ]
      ],
-     "texte": "S'enroule autour des pylônes et n'apparaît que la nuit.",
+     "texte": "S'enroule autour des pylônes et n'apparaît que la nuit. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Bouclor",
+     "nom": "Bouclidule",
      "img": "wiki/img/shyns/bouclor.png",
      "badge": "Temps",
      "chiffres": [
@@ -3031,23 +2770,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Retour arrière"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "315 · 133"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "118 · 135"
       ]
      ],
-     "texte": "Tourne sur lui-même et arrive toujours un peu en avance.",
+     "texte": "Tourne sur lui-même et arrive toujours un peu en avance. Évolue en Clepsydule dès le niveau 47.",
      "secret": false
     },
     {
-     "nom": "Latenxis",
+     "nom": "Serpenlent",
      "img": "wiki/img/shyns/latenxis.png",
      "badge": "Temps",
      "chiffres": [
@@ -3056,23 +2795,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Coup en retard"
+      ],
+      [
        "PV · Att",
-       "40 · 23"
+       "345 · 121"
       ],
       [
        "Déf · Vit",
-       "18 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "100 · 114"
       ]
      ],
-     "texte": "Se glisse entre les câbles et arrive toujours un peu en avance.",
+     "texte": "Se glisse entre les câbles et arrive toujours un peu en avance. Évolue en Serpentemps dès le niveau 17.",
      "secret": false
     },
     {
-     "nom": "Chronarque",
+     "nom": "Tictounet",
      "img": "wiki/img/shyns/chronarque.png",
      "badge": "Temps",
      "chiffres": [
@@ -3081,23 +2820,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Clé du temps"
+      ],
+      [
        "PV · Att",
-       "40 · 22"
+       "374 · 132"
       ],
       [
        "Déf · Vit",
-       "20 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "107 · 118"
       ]
      ],
-     "texte": "Aime se mesurer aux autres et répète parfois le même geste.",
+     "texte": "Aime se mesurer aux autres et répète parfois le même geste. Évolue en Tictaureau dès le niveau 60.",
      "secret": false
     },
     {
-     "nom": "Paquetyl",
+     "nom": "Fourmicolis",
      "img": "wiki/img/shyns/paquetyl.png",
      "badge": "Temps",
      "chiffres": [
@@ -3106,23 +2845,23 @@ window.WIKI["shyns"] = {
        "Dard"
       ],
       [
+       "Ultime",
+       "Livraison express"
+      ],
+      [
        "PV · Att",
-       "36 · 23"
+       "339 · 140"
       ],
       [
        "Déf · Vit",
-       "18 · 23"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "106 · 128"
       ]
      ],
-     "texte": "Grimpe sur les façades et arrive toujours un peu en avance.",
+     "texte": "Grimpe sur les façades et arrive toujours un peu en avance. Évolue en Lévricolis dès le niveau 55 avec un comportement Épique.",
      "secret": false
     },
     {
-     "nom": "Nœudrax",
+     "nom": "Éternaconda",
      "img": "wiki/img/shyns/noeudrax.png",
      "badge": "Temps",
      "chiffres": [
@@ -3131,23 +2870,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Nœud coulant"
+      ],
+      [
        "PV · Att",
-       "45 · 26"
+       "418 · 128"
       ],
       [
        "Déf · Vit",
-       "20 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "113 · 114"
       ]
      ],
-     "texte": "Se glisse entre les câbles et répète parfois le même geste.",
+     "texte": "Se glisse entre les câbles et répète parfois le même geste. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Sablion",
+     "nom": "Sabloupiot",
      "img": "wiki/img/shyns/sablion.png",
      "badge": "Temps",
      "chiffres": [
@@ -3156,23 +2895,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Cuisson lente"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "481 · 98"
       ],
       [
        "Déf · Vit",
-       "25 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "135 · 95"
       ]
      ],
-     "texte": "Se cache dans les recoins et répète parfois le même geste.",
+     "texte": "Se cache dans les recoins et répète parfois le même geste. Évolue en Sablortue dès le niveau 41.",
      "secret": false
     },
     {
-     "nom": "Cyclorne",
+     "nom": "Tictaureau",
      "img": "wiki/img/shyns/cyclorne.png",
      "badge": "Temps",
      "chiffres": [
@@ -3181,23 +2920,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Minuit sonné"
+      ],
+      [
        "PV · Att",
-       "58 · 24"
+       "522 · 131"
       ],
       [
        "Déf · Vit",
-       "28 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "145 · 76"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et arrive toujours un peu en avance.",
+     "texte": "Avance lentement mais sûrement et arrive toujours un peu en avance. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Reversium",
+     "nom": "Clepsydule",
      "img": "wiki/img/shyns/reversium.png",
      "badge": "Temps",
      "chiffres": [
@@ -3206,23 +2945,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Sablier renversé"
+      ],
+      [
        "PV · Att",
-       "53 · 24"
+       "428 · 109"
       ],
       [
        "Déf · Vit",
-       "24 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "112 · 143"
       ]
      ],
-     "texte": "Dérive dans la brume et répète parfois le même geste.",
+     "texte": "Dérive dans la brume et répète parfois le même geste. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Relayn",
+     "nom": "Lévricolis",
      "img": "wiki/img/shyns/relayn.png",
      "badge": "Temps",
      "chiffres": [
@@ -3231,23 +2970,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Signal relayé"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "463 · 134"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "121 · 115"
       ]
      ],
-     "texte": "Court dans les ruelles et répète parfois le même geste.",
+     "texte": "Court dans les ruelles et répète parfois le même geste. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Horaflux",
+     "nom": "Horaleine",
      "img": "wiki/img/shyns/horaflux.png",
      "badge": "Temps",
      "chiffres": [
@@ -3256,23 +2995,23 @@ window.WIKI["shyns"] = {
        "Courant"
       ],
       [
+       "Ultime",
+       "Marée des heures"
+      ],
+      [
        "PV · Att",
-       "50 · 25"
+       "421 · 121"
       ],
       [
        "Déf · Vit",
-       "24 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "113 · 119"
       ]
      ],
-     "texte": "Nage dans les canalisations et répète parfois le même geste.",
+     "texte": "Nage dans les canalisations et répète parfois le même geste. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Instantar",
+     "nom": "Aiglinstant",
      "img": "wiki/img/shyns/instantar.png",
      "badge": "Temps",
      "chiffres": [
@@ -3281,23 +3020,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Instant figé"
+      ],
+      [
        "PV · Att",
-       "45 · 28"
+       "334 · 134"
       ],
       [
        "Déf · Vit",
-       "21 · 31"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "93 · 152"
       ]
      ],
-     "texte": "Plane au-dessus des toits et répète parfois le même geste.",
+     "texte": "Plane au-dessus des toits et répète parfois le même geste. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Octet",
+     "nom": "Cubidule",
      "img": "wiki/img/shyns/octet.png",
      "badge": "Temps",
      "chiffres": [
@@ -3306,23 +3045,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Huit de suite"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "286 · 117"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "109 · 125"
       ]
      ],
-     "texte": "Tourne sur lui-même et arrive toujours un peu en avance.",
+     "texte": "Tourne sur lui-même et arrive toujours un peu en avance. Évolue en Bouclidule dès le niveau 25.",
      "secret": false
     },
     {
-     "nom": "Pourriel",
+     "nom": "Champouah",
      "img": "wiki/img/shyns/pourriel.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -3331,23 +3070,23 @@ window.WIKI["shyns"] = {
        "Spores"
       ],
       [
+       "Ultime",
+       "Message indésirable"
+      ],
+      [
        "PV · Att",
-       "48 · 18"
+       "480 · 100"
       ],
       [
        "Déf · Vit",
-       "21 · 17"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "131 · 104"
       ]
      ],
-     "texte": "Sème ses spores au vent et éteint les écrans sur son passage.",
+     "texte": "Sème ses spores au vent et éteint les écrans sur son passage. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Robotron",
+     "nom": "Crabricole",
      "img": "wiki/img/shyns/robotron.png",
      "badge": "Métal",
      "chiffres": [
@@ -3356,23 +3095,23 @@ window.WIKI["shyns"] = {
        "Pinces"
       ],
       [
+       "Ultime",
+       "Pince hydraulique"
+      ],
+      [
        "PV · Att",
-       "42 · 22"
+       "381 · 110"
       ],
       [
        "Déf · Vit",
-       "24 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "120 · 93"
       ]
      ],
-     "texte": "Pince tout ce qui brille et rouille s'il s'ennuie.",
+     "texte": "Pince tout ce qui brille et rouille s'il s'ennuie. Évolue en Crabiston dès le niveau 23.",
      "secret": false
     },
     {
-     "nom": "Chiffre",
+     "nom": "Vampicode",
      "img": "wiki/img/shyns/chiffre.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -3381,23 +3120,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Code brisé"
+      ],
+      [
        "PV · Att",
-       "38 · 25"
+       "317 · 135"
       ],
       [
        "Déf · Vit",
-       "19 · 29"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "93 · 149"
       ]
      ],
-     "texte": "Sort à la tombée de la nuit et éteint les écrans sur son passage.",
+     "texte": "Sort à la tombée de la nuit et éteint les écrans sur son passage. Évolue en Cryptocube dès le niveau 32.",
      "secret": false
     },
     {
-     "nom": "Spectre",
+     "nom": "Lugubulle",
      "img": "wiki/img/shyns/spectre.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -3406,23 +3145,23 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Main froide"
+      ],
+      [
        "PV · Att",
-       "47 · 21"
+       "470 · 112"
       ],
       [
        "Déf · Vit",
-       "21 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "117 · 137"
       ]
      ],
-     "texte": "Dérive dans la brume et éteint les écrans sur son passage.",
+     "texte": "Dérive dans la brume et éteint les écrans sur son passage. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Rootkit",
+     "nom": "Crabug",
      "img": "wiki/img/shyns/rootkit.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -3431,23 +3170,23 @@ window.WIKI["shyns"] = {
        "Pinces"
       ],
       [
+       "Ultime",
+       "Prise de contrôle"
+      ],
+      [
        "PV · Att",
-       "53 · 28"
+       "457 · 123"
       ],
       [
        "Déf · Vit",
-       "30 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "144 · 88"
       ]
      ],
-     "texte": "Marche de côté le long des quais et n'apparaît que la nuit.",
+     "texte": "Marche de côté le long des quais et n'apparaît que la nuit. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Volt",
+     "nom": "Zigzaile",
      "img": "wiki/img/shyns/volt.png",
      "badge": "Foudre",
      "chiffres": [
@@ -3456,23 +3195,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Griffe électrique"
+      ],
+      [
        "PV · Att",
-       "34 · 22"
+       "287 · 117"
       ],
       [
        "Déf · Vit",
-       "17 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "91 · 143"
       ]
      ],
-     "texte": "Sort à la tombée de la nuit et se charge pendant l'orage.",
+     "texte": "Sort à la tombée de la nuit et se charge pendant l'orage. Évolue en Foudraile dès le niveau 16.",
      "secret": false
     },
     {
-     "nom": "Étincelle",
+     "nom": "Champitison",
      "img": "wiki/img/shyns/etincelle.png",
      "badge": "Feu",
      "chiffres": [
@@ -3481,23 +3220,23 @@ window.WIKI["shyns"] = {
        "Spores"
       ],
       [
+       "Ultime",
+       "Poudre aux yeux"
+      ],
+      [
        "PV · Att",
-       "48 · 18"
+       "523 · 96"
       ],
       [
        "Déf · Vit",
-       "21 · 17"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "119 · 93"
       ]
      ],
-     "texte": "Sème ses spores au vent et laisse une traînée de braises.",
+     "texte": "Sème ses spores au vent et laisse une traînée de braises. Évolue en Renartison dès le niveau 21.",
      "secret": false
     },
     {
-     "nom": "Joule",
+     "nom": "Crabajoule",
      "img": "wiki/img/shyns/joule.png",
      "badge": "Foudre",
      "chiffres": [
@@ -3506,23 +3245,23 @@ window.WIKI["shyns"] = {
        "Pinces"
       ],
       [
+       "Ultime",
+       "Pince à haute tension"
+      ],
+      [
        "PV · Att",
-       "47 · 25"
+       "379 · 121"
       ],
       [
        "Déf · Vit",
-       "27 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "149 · 88"
       ]
      ],
-     "texte": "Pince tout ce qui brille et fait grésiller les lampadaires.",
+     "texte": "Pince tout ce qui brille et fait grésiller les lampadaires. Évolue en Tortujoule dès le niveau 42.",
      "secret": false
     },
     {
-     "nom": "Ampère",
+     "nom": "Robampère",
      "img": "wiki/img/shyns/ampere.png",
      "badge": "Foudre",
      "chiffres": [
@@ -3531,23 +3270,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Montée en tension"
+      ],
+      [
        "PV · Att",
-       "45 · 25"
+       "382 · 121"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "103 · 100"
       ]
      ],
-     "texte": "Marche comme un dresseur et fait grésiller les lampadaires.",
+     "texte": "Marche comme un dresseur et fait grésiller les lampadaires. Évolue en Vampère dès le niveau 35.",
      "secret": false
     },
     {
-     "nom": "Plasma",
+     "nom": "Rapaflam",
      "img": "wiki/img/shyns/plasma.png",
      "badge": "Feu",
      "chiffres": [
@@ -3556,23 +3295,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Rafale ionisée"
+      ],
+      [
        "PV · Att",
-       "43 · 28"
+       "323 · 136"
       ],
       [
        "Déf · Vit",
-       "21 · 33"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "94 · 153"
       ]
      ],
-     "texte": "Sort à la tombée de la nuit et laisse une traînée de braises.",
+     "texte": "Sort à la tombée de la nuit et laisse une traînée de braises. Évolue en Immorflam dès le niveau 38.",
      "secret": false
     },
     {
-     "nom": "Tesla",
+     "nom": "Tonnours",
      "img": "wiki/img/shyns/tesla.png",
      "badge": "Foudre",
      "chiffres": [
@@ -3581,23 +3320,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Bobine folle"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "486 · 124"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "113 · 110"
       ]
      ],
-     "texte": "Garde son territoire et se charge pendant l'orage.",
+     "texte": "Garde son territoire et se charge pendant l'orage. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Servo",
+     "nom": "Bricolbot",
      "img": "wiki/img/shyns/servo.png",
      "badge": "Métal",
      "chiffres": [
@@ -3606,23 +3345,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Coup de bielle"
+      ],
+      [
        "PV · Att",
-       "40 · 22"
+       "364 · 121"
       ],
       [
        "Déf · Vit",
-       "20 · 20"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "110 · 99"
       ]
      ],
-     "texte": "Marche comme un dresseur et rouille s'il s'ennuie.",
+     "texte": "Marche comme un dresseur et rouille s'il s'ennuie. Évolue en Cognebot dès le niveau 31.",
      "secret": false
     },
     {
-     "nom": "Piston",
+     "nom": "Crabiston",
      "img": "wiki/img/shyns/piston.png",
      "badge": "Métal",
      "chiffres": [
@@ -3631,23 +3370,23 @@ window.WIKI["shyns"] = {
        "Pinces"
       ],
       [
+       "Ultime",
+       "Course du piston"
+      ],
+      [
        "PV · Att",
-       "47 · 25"
+       "414 · 132"
       ],
       [
        "Déf · Vit",
-       "27 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "128 · 97"
       ]
      ],
-     "texte": "Pince tout ce qui brille et rouille s'il s'ennuie.",
+     "texte": "Pince tout ce qui brille et rouille s'il s'ennuie. Évolue en Carablinde dès le niveau 45.",
      "secret": false
     },
     {
-     "nom": "Engrenage",
+     "nom": "Tournœil",
      "img": "wiki/img/shyns/engrenage.png",
      "badge": "Métal",
      "chiffres": [
@@ -3656,23 +3395,23 @@ window.WIKI["shyns"] = {
        "Ciblage"
       ],
       [
+       "Ultime",
+       "Dent d'acier"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "320 · 108"
       ],
       [
        "Déf · Vit",
-       "22 · 22"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "112 · 122"
       ]
      ],
-     "texte": "Flotte sans jamais se poser et rouille s'il s'ennuie.",
+     "texte": "Flotte sans jamais se poser et rouille s'il s'ennuie. Évolue en Hélicœil dès le niveau 15.",
      "secret": false
     },
     {
-     "nom": "Vigie",
+     "nom": "Vigilœil",
      "img": "wiki/img/shyns/drone_v.png",
      "badge": "Métal",
      "chiffres": [
@@ -3681,23 +3420,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Œil de la vigie"
+      ],
+      [
        "PV · Att",
-       "38 · 25"
+       "366 · 123"
       ],
       [
        "Déf · Vit",
-       "19 · 29"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "99 · 148"
       ]
      ],
-     "texte": "Sort à la tombée de la nuit et rouille s'il s'ennuie.",
+     "texte": "Sort à la tombée de la nuit et rouille s'il s'ennuie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Titan",
+     "nom": "Titanobot",
      "img": "wiki/img/shyns/titan.png",
      "badge": "Métal",
      "chiffres": [
@@ -3706,23 +3445,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Poids du titan"
+      ],
+      [
        "PV · Att",
-       "65 · 26"
+       "525 · 130"
       ],
       [
        "Déf · Vit",
-       "31 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "141 · 79"
       ]
      ],
-     "texte": "Avance lentement mais sûrement et brille sous les néons.",
+     "texte": "Avance lentement mais sûrement et brille sous les néons. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Sentinelle",
+     "nom": "Ferroféroce",
      "img": "wiki/img/shyns/sentinel.png",
      "badge": "Métal",
      "chiffres": [
@@ -3731,23 +3470,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Garde de fer"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "412 · 125"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "137 · 106"
       ]
      ],
-     "texte": "Garde son territoire et brille sous les néons.",
+     "texte": "Garde son territoire et brille sous les néons. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Hélice",
+     "nom": "Feuillibou",
      "img": "wiki/img/shyns/helice.png",
      "badge": "Plante",
      "chiffres": [
@@ -3756,23 +3495,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Lame d'érable"
+      ],
+      [
        "PV · Att",
-       "34 · 22"
+       "349 · 117"
       ],
       [
        "Déf · Vit",
-       "17 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "94 · 162"
       ]
      ],
-     "texte": "Dort la tête en bas sous les passerelles et sent la serre après l'arrosage.",
+     "texte": "Dort la tête en bas sous les passerelles et sent la serre après l'arrosage. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Spore",
+     "nom": "Sporiflette",
      "img": "wiki/img/shyns/spore.png",
      "badge": "Plante",
      "chiffres": [
@@ -3781,23 +3520,23 @@ window.WIKI["shyns"] = {
        "Spores"
       ],
       [
+       "Ultime",
+       "Chapeau sauteur"
+      ],
+      [
        "PV · Att",
-       "48 · 18"
+       "462 · 112"
       ],
       [
        "Déf · Vit",
-       "21 · 17"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "127 · 95"
       ]
      ],
-     "texte": "Pousse dans les caves humides et verdit tout ce qu'il touche.",
+     "texte": "Pousse dans les caves humides et verdit tout ce qu'il touche. Évolue en Sporogre dès le niveau 26.",
      "secret": false
     },
     {
-     "nom": "Mutant",
+     "nom": "Crabizarre",
      "img": "wiki/img/shyns/mutant.png",
      "badge": "Terre",
      "chiffres": [
@@ -3806,23 +3545,23 @@ window.WIKI["shyns"] = {
        "Pinces"
       ],
       [
+       "Ultime",
+       "Pince difforme"
+      ],
+      [
        "PV · Att",
-       "47 · 25"
+       "456 · 121"
       ],
       [
        "Déf · Vit",
-       "27 · 18"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "135 · 87"
       ]
      ],
-     "texte": "Marche de côté le long des quais et collectionne les cailloux.",
+     "texte": "Marche de côté le long des quais et collectionne les cailloux. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Venin",
+     "nom": "Cobranuit",
      "img": "wiki/img/shyns/venin.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -3831,23 +3570,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Double crochet"
+      ],
+      [
        "PV · Att",
-       "45 · 26"
+       "371 · 141"
       ],
       [
        "Déf · Vit",
-       "20 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "99 · 129"
       ]
      ],
-     "texte": "Se glisse entre les câbles et n'apparaît que la nuit.",
+     "texte": "Se glisse entre les câbles et n'apparaît que la nuit. Évolue en Basilinuit dès le niveau 44.",
      "secret": false
     },
     {
-     "nom": "Chimère",
+     "nom": "Rugibraise",
      "img": "wiki/img/shyns/chimera.png",
      "badge": "Feu",
      "chiffres": [
@@ -3856,23 +3595,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Triple rugissement"
+      ],
+      [
        "PV · Att",
-       "55 · 26"
+       "398 · 112"
       ],
       [
        "Déf · Vit",
-       "26 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "134 · 115"
       ]
      ],
-     "texte": "Court dans les ruelles et laisse une traînée de braises.",
+     "texte": "Court dans les ruelles et laisse une traînée de braises. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Pixel",
+     "nom": "Champixel",
      "img": "wiki/img/shyns/pixel.png",
      "badge": "Lumière",
      "chiffres": [
@@ -3881,23 +3620,23 @@ window.WIKI["shyns"] = {
        "Spores"
       ],
       [
+       "Ultime",
+       "Flash saturé"
+      ],
+      [
        "PV · Att",
-       "48 · 18"
+       "447 · 96"
       ],
       [
        "Déf · Vit",
-       "21 · 17"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "117 · 92"
       ]
      ],
-     "texte": "Pousse dans les caves humides et éclaire les impasses.",
+     "texte": "Pousse dans les caves humides et éclaire les impasses. Évolue en Prismixel dès le niveau 13.",
      "secret": false
     },
     {
-     "nom": "Nœud",
+     "nom": "Serpentemps",
      "img": "wiki/img/shyns/noeud.png",
      "badge": "Temps",
      "chiffres": [
@@ -3906,23 +3645,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Boucle serrée"
+      ],
+      [
        "PV · Att",
-       "45 · 26"
+       "395 · 140"
       ],
       [
        "Déf · Vit",
-       "20 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "97 · 117"
       ]
      ],
-     "texte": "S'enroule autour des pylônes et répète parfois le même geste.",
+     "texte": "S'enroule autour des pylônes et répète parfois le même geste. Évolue en Éternaconda dès le niveau 31.",
      "secret": false
     },
     {
-     "nom": "Hexa",
+     "nom": "Crabigloo",
      "img": "wiki/img/shyns/hexa.png",
      "badge": "Glace",
      "chiffres": [
@@ -3931,23 +3670,23 @@ window.WIKI["shyns"] = {
        "Pinces"
       ],
       [
+       "Ultime",
+       "Prison à six faces"
+      ],
+      [
        "PV · Att",
-       "42 · 22"
+       "422 · 129"
       ],
       [
        "Déf · Vit",
-       "24 · 16"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "122 · 94"
       ]
      ],
-     "texte": "Pince tout ce qui brille et n'aime pas les radiateurs.",
+     "texte": "Pince tout ce qui brille et n'aime pas les radiateurs. Évolue en Tortigloo dès le niveau 40.",
      "secret": false
     },
     {
-     "nom": "Écho",
+     "nom": "Échouïe",
      "img": "wiki/img/shyns/echo.png",
      "badge": "Eau",
      "chiffres": [
@@ -3956,23 +3695,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Onde de sonar"
+      ],
+      [
        "PV · Att",
-       "34 · 22"
+       "336 · 127"
       ],
       [
        "Déf · Vit",
-       "17 · 26"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "95 · 149"
       ]
      ],
-     "texte": "Dort la tête en bas sous les passerelles et aime la pluie.",
+     "texte": "Dort la tête en bas sous les passerelles et aime la pluie. Évolue en Goélécho dès le niveau 32.",
      "secret": false
     },
     {
-     "nom": "Sigma",
+     "nom": "Champimage",
      "img": "wiki/img/shyns/sigma.png",
      "badge": "Temps",
      "chiffres": [
@@ -3981,23 +3720,23 @@ window.WIKI["shyns"] = {
        "Spores"
       ],
       [
+       "Ultime",
+       "Somme finale"
+      ],
+      [
        "PV · Att",
-       "60 · 23"
+       "500 · 99"
       ],
       [
        "Déf · Vit",
-       "26 · 21"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "123 · 108"
       ]
      ],
-     "texte": "Pousse dans les caves humides et répète parfois le même geste.",
+     "texte": "Pousse dans les caves humides et répète parfois le même geste. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Oméga",
+     "nom": "Chataurore",
      "img": "wiki/img/shyns/omega.png",
      "badge": "Lumière",
      "chiffres": [
@@ -4006,23 +3745,23 @@ window.WIKI["shyns"] = {
        "Vol vif"
       ],
       [
+       "Ultime",
+       "Dernier mot"
+      ],
+      [
        "PV · Att",
-       "43 · 28"
+       "371 · 126"
       ],
       [
        "Déf · Vit",
-       "21 · 33"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "94 · 149"
       ]
      ],
-     "texte": "Dort la tête en bas sous les passerelles et éblouit quand il est content.",
+     "texte": "Dort la tête en bas sous les passerelles et éblouit quand il est content. Évolue en Aiglaurore dès le niveau 46.",
      "secret": false
     },
     {
-     "nom": "Pyrolis",
+     "nom": "Dracopyro",
      "img": "wiki/img/shyns/pyrolis.png",
      "badge": "Feu",
      "chiffres": [
@@ -4031,23 +3770,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle du brasier"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "468 · 138"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "119 · 111"
       ]
      ],
-     "texte": "Niche au sommet des tours et réchauffe l'air autour de lui.",
+     "texte": "Niche au sommet des tours et réchauffe l'air autour de lui. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Cendrille",
+     "nom": "Papicendre",
      "img": "wiki/img/shyns/cendrille.png",
      "badge": "Feu",
      "chiffres": [
@@ -4056,23 +3795,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Battement gris"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "356 · 125"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "98 · 142"
       ]
      ],
-     "texte": "Volette autour des enseignes et réchauffe l'air autour de lui.",
+     "texte": "Volette autour des enseignes et réchauffe l'air autour de lui. Évolue en Scaracendre dès le niveau 34.",
      "secret": false
     },
     {
-     "nom": "Magmate",
+     "nom": "Carapalave",
      "img": "wiki/img/shyns/magmate.png",
      "badge": "Feu",
      "chiffres": [
@@ -4081,23 +3820,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Éruption dorsale"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "512 · 98"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 16–26"
+       "171 · 85"
       ]
      ],
-     "texte": "Ne se presse jamais et laisse une traînée de braises.",
+     "texte": "Ne se presse jamais et laisse une traînée de braises. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Aquarel",
+     "nom": "Papillonde",
      "img": "wiki/img/shyns/aquarel.png",
      "badge": "Eau",
      "chiffres": [
@@ -4106,23 +3845,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Pluie de couleurs"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "335 · 116"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "108 · 139"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et laisse des flaques derrière lui.",
+     "texte": "Laisse une poudre brillante derrière lui et laisse des flaques derrière lui. Évolue en Libellonde dès le niveau 17.",
      "secret": false
     },
     {
-     "nom": "Carapleu",
+     "nom": "Carondée",
      "img": "wiki/img/shyns/carapleu.png",
      "badge": "Eau",
      "chiffres": [
@@ -4131,23 +3870,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Bouclier de corail"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "477 · 93"
       ],
       [
        "Déf · Vit",
-       "27 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "159 · 67"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et laisse des flaques derrière lui.",
+     "texte": "Porte sa maison sur le dos et laisse des flaques derrière lui. Évolue en Dragondée dès le niveau 70.",
      "secret": false
     },
     {
-     "nom": "Léviagon",
+     "nom": "Dragondée",
      "img": "wiki/img/shyns/leviagon.png",
      "badge": "Eau",
      "chiffres": [
@@ -4156,23 +3895,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Colère des mers"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "459 · 133"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "115 · 123"
       ]
      ],
-     "texte": "Garde jalousement son territoire et laisse des flaques derrière lui.",
+     "texte": "Garde jalousement son territoire et laisse des flaques derrière lui. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Mousselin",
+     "nom": "Tortuvert",
      "img": "wiki/img/shyns/mousselin.png",
      "badge": "Plante",
      "chiffres": [
@@ -4181,23 +3920,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Tapis de mousse"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "437 · 93"
       ],
       [
        "Déf · Vit",
-       "27 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "138 · 78"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et verdit tout ce qu'il touche.",
+     "texte": "Porte sa maison sur le dos et verdit tout ce qu'il touche. Évolue en Cervert dès le niveau 28.",
      "secret": false
     },
     {
-     "nom": "Florale",
+     "nom": "Papétale",
      "img": "wiki/img/shyns/florale.png",
      "badge": "Plante",
      "chiffres": [
@@ -4206,23 +3945,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Danse des pétales"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "370 · 127"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 1–26"
+       "105 · 137"
       ]
      ],
-     "texte": "Volette autour des enseignes et verdit tout ce qu'il touche.",
+     "texte": "Volette autour des enseignes et verdit tout ce qu'il touche. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Sylvagon",
+     "nom": "Dracovert",
      "img": "wiki/img/shyns/sylvagon.png",
      "badge": "Plante",
      "chiffres": [
@@ -4231,23 +3970,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle des bois"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "457 · 137"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34 et + (rare)"
+       "124 · 108"
       ]
      ],
-     "texte": "Niche au sommet des tours et sent la serre après l'arrosage.",
+     "texte": "Niche au sommet des tours et sent la serre après l'arrosage. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Fulgur",
+     "nom": "Dragovolt",
      "img": "wiki/img/shyns/fulgur.png",
      "badge": "Foudre",
      "chiffres": [
@@ -4256,23 +3995,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle de foudre"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "409 · 148"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "124 · 113"
       ]
      ],
-     "texte": "Niche au sommet des tours et fait grésiller les lampadaires.",
+     "texte": "Niche au sommet des tours et fait grésiller les lampadaires. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Statik",
+     "nom": "Papivolt",
      "img": "wiki/img/shyns/statik.png",
      "badge": "Foudre",
      "chiffres": [
@@ -4281,23 +4020,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Ailes chargées"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "366 · 120"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "112 · 139"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et fait grésiller les lampadaires.",
+     "texte": "Laisse une poudre brillante derrière lui et fait grésiller les lampadaires. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Dynamo",
+     "nom": "Tortujoule",
      "img": "wiki/img/shyns/dynamo.png",
      "badge": "Foudre",
      "chiffres": [
@@ -4306,23 +4045,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Tour de turbine"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "559 · 105"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "149 · 72"
       ]
      ],
-     "texte": "Ne se presse jamais et fait grésiller les lampadaires.",
+     "texte": "Ne se presse jamais et fait grésiller les lampadaires. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Blindor",
+     "nom": "Carablinde",
      "img": "wiki/img/shyns/blindor.png",
      "badge": "Métal",
      "chiffres": [
@@ -4331,23 +4070,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Charge blindée"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "530 · 93"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "163 · 78"
       ]
      ],
-     "texte": "Ne se presse jamais et brille sous les néons.",
+     "texte": "Ne se presse jamais et brille sous les néons. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Chromaile",
+     "nom": "Papilame",
      "img": "wiki/img/shyns/chromaile.png",
      "badge": "Métal",
      "chiffres": [
@@ -4356,23 +4095,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Reflet coupant"
+      ],
+      [
        "PV · Att",
-       "38 · 24"
+       "307 · 123"
       ],
       [
        "Déf · Vit",
-       "20 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "111 · 154"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et rouille s'il s'ennuie.",
+     "texte": "Laisse une poudre brillante derrière lui et rouille s'il s'ennuie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Ferragon",
+     "nom": "Ferdragon",
      "img": "wiki/img/shyns/ferragon.png",
      "badge": "Métal",
      "chiffres": [
@@ -4381,23 +4120,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle de limaille"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "404 · 150"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "116 · 121"
       ]
      ],
-     "texte": "Niche au sommet des tours et rouille s'il s'ennuie.",
+     "texte": "Niche au sommet des tours et rouille s'il s'ennuie. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Givrelle",
+     "nom": "Givrillon",
      "img": "wiki/img/shyns/givrelle.png",
      "badge": "Glace",
      "chiffres": [
@@ -4406,23 +4145,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Souffle de flocons"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "342 · 114"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "110 · 137"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et givre les vitres.",
+     "texte": "Laisse une poudre brillante derrière lui et givre les vitres. Évolue en Scorpigivre dès le niveau 19.",
      "secret": false
     },
     {
-     "nom": "Banquise",
+     "nom": "Tortigloo",
      "img": "wiki/img/shyns/banquise.png",
      "badge": "Glace",
      "chiffres": [
@@ -4431,23 +4170,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Dérive des glaces"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "539 · 94"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "163 · 74"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et n'aime pas les radiateurs.",
+     "texte": "Porte sa maison sur le dos et n'aime pas les radiateurs. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Cryodrake",
+     "nom": "Dragoneige",
      "img": "wiki/img/shyns/cryodrake.png",
      "badge": "Glace",
      "chiffres": [
@@ -4456,23 +4195,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle polaire"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "455 · 153"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "113 · 106"
       ]
      ],
-     "texte": "Garde jalousement son territoire et givre les vitres.",
+     "texte": "Garde jalousement son territoire et givre les vitres. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Rocaille",
+     "nom": "Carapierre",
      "img": "wiki/img/shyns/rocaille.png",
      "badge": "Terre",
      "chiffres": [
@@ -4481,23 +4220,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Roulé-boulé"
+      ],
+      [
        "PV · Att",
-       "50 · 17"
+       "486 · 89"
       ],
       [
        "Déf · Vit",
-       "27 · 13"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "133 · 71"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et fait trembler les pavés.",
+     "texte": "Porte sa maison sur le dos et fait trembler les pavés. Évolue en Cornapierre dès le niveau 21.",
      "secret": false
     },
     {
-     "nom": "Poussier",
+     "nom": "Papoussière",
      "img": "wiki/img/shyns/poussier.png",
      "badge": "Terre",
      "chiffres": [
@@ -4506,23 +4245,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Tourbillon sec"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "349 · 124"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 27–58"
+       "100 · 150"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et fait trembler les pavés.",
+     "texte": "Laisse une poudre brillante derrière lui et fait trembler les pavés. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Terragon",
+     "nom": "Dracaillou",
      "img": "wiki/img/shyns/terragon.png",
      "badge": "Terre",
      "chiffres": [
@@ -4531,23 +4270,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle de poussière"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "463 · 150"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 34–58"
+       "111 · 108"
       ]
      ],
-     "texte": "Niche au sommet des tours et fait trembler les pavés.",
+     "texte": "Niche au sommet des tours et fait trembler les pavés. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Lucelle",
+     "nom": "Papilueur",
      "img": "wiki/img/shyns/lucelle.png",
      "badge": "Lumière",
      "chiffres": [
@@ -4556,23 +4295,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Lueur d'été"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "311 · 132"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "94 · 144"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et éblouit quand il est content.",
+     "texte": "Laisse une poudre brillante derrière lui et éblouit quand il est content. Évolue en Frelueur dès le niveau 22.",
      "secret": false
     },
     {
-     "nom": "Solcarap",
+     "nom": "Carasoleil",
      "img": "wiki/img/shyns/solcarap.png",
      "badge": "Lumière",
      "chiffres": [
@@ -4581,23 +4320,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Carapace de midi"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "500 · 94"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "166 · 70"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et éblouit quand il est content.",
+     "texte": "Porte sa maison sur le dos et éblouit quand il est content. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Auragon",
+     "nom": "Dragoleil",
      "img": "wiki/img/shyns/auragon.png",
      "badge": "Lumière",
      "chiffres": [
@@ -4606,23 +4345,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle d'or"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "472 · 151"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "108 · 107"
       ]
      ],
-     "texte": "Niche au sommet des tours et éclaire les impasses.",
+     "texte": "Niche au sommet des tours et éclaire les impasses. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Noctule",
+     "nom": "Noctucode",
      "img": "wiki/img/shyns/noctule.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -4631,23 +4370,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Poudre de nuit"
+      ],
+      [
        "PV · Att",
-       "38 · 24"
+       "323 · 118"
       ],
       [
        "Déf · Vit",
-       "20 · 28"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "96 · 128"
       ]
      ],
-     "texte": "Volette autour des enseignes et n'apparaît que la nuit.",
+     "texte": "Volette autour des enseignes et n'apparaît que la nuit. Évolue en Vampicode dès le niveau 18.",
      "secret": false
     },
     {
-     "nom": "Ombrecarap",
+     "nom": "Torténèbre",
      "img": "wiki/img/shyns/ombrecarap.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -4656,23 +4395,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Mille regards"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "476 · 99"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "165 · 73"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et n'apparaît que la nuit.",
+     "texte": "Porte sa maison sur le dos et n'apparaît que la nuit. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Nyxdrake",
+     "nom": "Dracombre",
      "img": "wiki/img/shyns/nyxdrake.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -4681,23 +4420,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle du néant"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "468 · 129"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "126 · 113"
       ]
      ],
-     "texte": "Niche au sommet des tours et éteint les écrans sur son passage.",
+     "texte": "Niche au sommet des tours et éteint les écrans sur son passage. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Sablier",
+     "nom": "Sablortue",
      "img": "wiki/img/shyns/sablier.png",
      "badge": "Temps",
      "chiffres": [
@@ -4706,23 +4445,23 @@ window.WIKI["shyns"] = {
        "Carapace"
       ],
       [
+       "Ultime",
+       "Heure perdue"
+      ],
+      [
        "PV · Att",
-       "56 · 19"
+       "522 · 101"
       ],
       [
        "Déf · Vit",
-       "30 · 15"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "159 · 76"
       ]
      ],
-     "texte": "Porte sa maison sur le dos et répète parfois le même geste.",
+     "texte": "Porte sa maison sur le dos et répète parfois le même geste. Dernier stade de sa famille.",
      "secret": false
     },
     {
-     "nom": "Éphémère",
+     "nom": "Papinstant",
      "img": "wiki/img/shyns/ephemere.png",
      "badge": "Temps",
      "chiffres": [
@@ -4731,23 +4470,23 @@ window.WIKI["shyns"] = {
        "Poudre"
       ],
       [
+       "Ultime",
+       "Un seul jour"
+      ],
+      [
        "PV · Att",
-       "34 · 21"
+       "311 · 135"
       ],
       [
        "Déf · Vit",
-       "18 · 25"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "97 · 138"
       ]
      ],
-     "texte": "Laisse une poudre brillante derrière lui et arrive toujours un peu en avance.",
+     "texte": "Laisse une poudre brillante derrière lui et arrive toujours un peu en avance. Évolue en Aiglinstant dès le niveau 26 en mettant K.O. un ennemi avant qu'il ait joué.",
      "secret": false
     },
     {
-     "nom": "Chronodrake",
+     "nom": "Dragonheure",
      "img": "wiki/img/shyns/chronodrake.png",
      "badge": "Temps",
      "chiffres": [
@@ -4756,23 +4495,23 @@ window.WIKI["shyns"] = {
        "Souffle"
       ],
       [
+       "Ultime",
+       "Souffle des siècles"
+      ],
+      [
        "PV · Att",
-       "55 · 30"
+       "456 · 126"
       ],
       [
        "Déf · Vit",
-       "25 · 24"
-      ],
-      [
-       "Sauvage",
-       "zones niv. 59–95"
+       "107 · 109"
       ]
      ],
-     "texte": "Niche au sommet des tours et arrive toujours un peu en avance.",
+     "texte": "Niche au sommet des tours et arrive toujours un peu en avance. N'évolue pas.",
      "secret": false
     },
     {
-     "nom": "Sylvagéon",
+     "nom": "Majesylve",
      "img": "wiki/img/shyns/leg_sylvageon.png",
      "badge": "Plante",
      "chiffres": [
@@ -4781,23 +4520,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Cœur de la forêt"
+      ],
+      [
        "PV · Att",
-       "66 · 32"
+       "436 · 127"
       ],
       [
        "Déf · Vit",
-       "32 · 29"
-      ],
-      [
-       "Où",
-       "Grotte, Bio-Dôme"
+       "136 · 116"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Pyrogénis",
+     "nom": "Solphénix",
      "img": "wiki/img/shyns/leg_pyrogenis.png",
      "badge": "Feu",
      "chiffres": [
@@ -4806,23 +4545,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Aube de feu"
+      ],
+      [
        "PV · Att",
-       "54 · 33"
+       "364 · 135"
       ],
       [
        "Déf · Vit",
-       "26 · 38"
-      ],
-      [
-       "Où",
-       "Grotte, Magmapolis"
+       "103 · 163"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Abyssaleth",
+     "nom": "Abyssorque",
      "img": "wiki/img/shyns/leg_abyssaleth.png",
      "badge": "Eau",
      "chiffres": [
@@ -4831,23 +4570,23 @@ window.WIKI["shyns"] = {
        "Courant"
       ],
       [
+       "Ultime",
+       "Pression des abysses"
+      ],
+      [
        "PV · Att",
-       "60 · 30"
+       "440 · 131"
       ],
       [
        "Déf · Vit",
-       "29 · 33"
-      ],
-      [
-       "Où",
-       "Grotte, Hydropole"
+       "108 · 140"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Voltgeist",
+     "nom": "Fantonnerre",
      "img": "wiki/img/shyns/leg_voltgeist.png",
      "badge": "Foudre",
      "chiffres": [
@@ -4856,23 +4595,23 @@ window.WIKI["shyns"] = {
        "Élastique"
       ],
       [
+       "Ultime",
+       "Nuit d'orage"
+      ],
+      [
        "PV · Att",
-       "75 · 26"
+       "524 · 109"
       ],
       [
        "Déf · Vit",
-       "33 · 24"
-      ],
-      [
-       "Où",
-       "Grotte, Cité Voltaïque"
+       "146 · 99"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Chromégis",
+     "nom": "Chevacier",
      "img": "wiki/img/shyns/leg_chromegis.png",
      "badge": "Métal",
      "chiffres": [
@@ -4881,23 +4620,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Lance de l'égide"
+      ],
+      [
        "PV · Att",
-       "60 · 33"
+       "385 · 141"
       ],
       [
        "Déf · Vit",
-       "30 · 30"
-      ],
-      [
-       "Où",
-       "Grotte, Mécanopolis"
+       "129 · 125"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Cryonarque",
+     "nom": "Cristalion",
      "img": "wiki/img/shyns/leg_cryonarque.png",
      "badge": "Glace",
      "chiffres": [
@@ -4906,23 +4645,23 @@ window.WIKI["shyns"] = {
        "Charge"
       ],
       [
+       "Ultime",
+       "Hiver sans fin"
+      ],
+      [
        "PV · Att",
-       "66 · 32"
+       "478 · 129"
       ],
       [
        "Déf · Vit",
-       "32 · 29"
-      ],
-      [
-       "Où",
-       "Grotte, Cryosphère"
+       "129 · 110"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Tectonyx l'Ancien",
+     "nom": "Montaureau",
      "img": "wiki/img/shyns/leg_tectonyx.png",
      "badge": "Terre",
      "chiffres": [
@@ -4931,23 +4670,23 @@ window.WIKI["shyns"] = {
        "Roc"
       ],
       [
+       "Ultime",
+       "Réveil de la montagne"
+      ],
+      [
        "PV · Att",
-       "78 · 32"
+       "562 · 129"
       ],
       [
        "Déf · Vit",
-       "38 · 20"
-      ],
-      [
-       "Où",
-       "Grotte, Tellurion"
+       "141 · 73"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Aurélios",
+     "nom": "Solaigle",
      "img": "wiki/img/shyns/leg_aurelios.png",
      "badge": "Lumière",
      "chiffres": [
@@ -4956,23 +4695,23 @@ window.WIKI["shyns"] = {
        "Célérité"
       ],
       [
+       "Ultime",
+       "Zénith absolu"
+      ],
+      [
        "PV · Att",
-       "54 · 33"
+       "402 · 136"
       ],
       [
        "Déf · Vit",
-       "26 · 38"
-      ],
-      [
-       "Où",
-       "Grotte, Le Zénith"
+       "110 · 143"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Nihiléon",
+     "nom": "Cosmorsure",
      "img": "wiki/img/shyns/leg_nihileon.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -4981,23 +4720,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Fin de toute chose"
+      ],
+      [
        "PV · Att",
-       "60 · 35"
+       "436 · 142"
       ],
       [
        "Déf · Vit",
-       "27 · 32"
-      ],
-      [
-       "Où",
-       "Grotte, L'Abysse"
+       "110 · 127"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Chronovore",
+     "nom": "Dévoretemps",
      "img": "wiki/img/shyns/leg_chronovore.png",
      "badge": "Temps",
      "chiffres": [
@@ -5006,23 +4745,23 @@ window.WIKI["shyns"] = {
        "Venin"
       ],
       [
+       "Ultime",
+       "Dévoreur d'heures"
+      ],
+      [
        "PV · Att",
-       "60 · 35"
+       "423 · 143"
       ],
       [
        "Déf · Vit",
-       "27 · 32"
-      ],
-      [
-       "Où",
-       "Grotte, Le Nexus"
+       "105 · 135"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Panthéos",
+     "nom": "Séraphauve",
      "img": "wiki/img/shyns/leg_pantheos.png",
      "badge": "Lumière",
      "chiffres": [
@@ -5031,23 +4770,23 @@ window.WIKI["shyns"] = {
        "Garde"
       ],
       [
+       "Ultime",
+       "Jugement clair"
+      ],
+      [
        "PV · Att",
-       "60 · 33"
+       "423 · 148"
       ],
       [
        "Déf · Vit",
-       "30 · 30"
-      ],
-      [
-       "Où",
-       "grotte cachée"
+       "121 · 114"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
     },
     {
-     "nom": "Éternarque",
+     "nom": "Éterméduse",
      "img": "wiki/img/shyns/leg_eternarque.png",
      "badge": "Temps",
      "chiffres": [
@@ -5056,2292 +4795,2894 @@ window.WIKI["shyns"] = {
        "Voile"
       ],
       [
+       "Ultime",
+       "Éternité"
+      ],
+      [
        "PV · Att",
-       "63 · 29"
+       "486 · 120"
       ],
       [
        "Déf · Vit",
-       "29 · 32"
-      ],
-      [
-       "Où",
-       "grotte cachée"
+       "117 · 127"
       ]
      ],
-     "texte": "Shyn légendaire : on ne le croise qu'une fois.",
+     "texte": "Shyn légendaire : on ne le croise qu'une fois. Légendaire : n'évolue pas.",
      "secret": true
+    },
+    {
+     "nom": "Chiffres des fiches",
+     "img": "wiki/img/shyns/shynodex2.jpg",
+     "badge": "À savoir",
+     "chiffres": [
+      [
+       "Niveau",
+       "50"
+      ],
+      [
+       "Rareté",
+       "Commun"
+      ]
+     ],
+     "texte": "PV, Attaque, Défense et Vitesse sont donnés au niveau 50, sans objet.",
+     "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Espèces par type et par palier",
-     "colonnes": [
-      "Type",
-      "Palier 1",
-      "Palier 2",
-      "Palier 3",
-      "Légendaires",
-      "Total"
-     ],
-     "lignes": [
-      [
-       "Feu",
-       "6",
-       "4",
-       "6",
-       "1",
-       "17"
-      ],
-      [
-       "Eau",
-       "7",
-       "3",
-       "8",
-       "1",
-       "19"
-      ],
-      [
-       "Plante",
-       "8",
-       "3",
-       "4",
-       "1",
-       "16"
-      ],
-      [
-       "Foudre",
-       "6",
-       "6",
-       "4",
-       "1",
-       "17"
-      ],
-      [
-       "Métal",
-       "7",
-       "7",
-       "4",
-       "1",
-       "19"
-      ],
-      [
-       "Glace",
-       "6",
-       "4",
-       "7",
-       "1",
-       "18"
-      ],
-      [
-       "Terre",
-       "6",
-       "4",
-       "4",
-       "1",
-       "15"
-      ],
-      [
-       "Lumière",
-       "6",
-       "4",
-       "6",
-       "2",
-       "18"
-      ],
-      [
-       "Ténèbres",
-       "5",
-       "8",
-       "4",
-       "1",
-       "18"
-      ],
-      [
-       "Temps",
-       "6",
-       "5",
-       "6",
-       "2",
-       "19"
-      ]
-     ]
-    },
-    {
-     "titre": "Où trouver les Shyns sauvages",
-     "colonnes": [
-      "Types",
-      "Palier 1",
-      "Palier 2",
-      "Palier 3"
-     ],
-     "lignes": [
-      [
-       "Feu, Eau, Plante",
-       "zones niv. 1–26",
-       "zones niv. 16–26",
-       "zones niv. 34 et + (1 Shyn sur 5)"
-      ],
-      [
-       "Foudre, Métal, Glace, Terre",
-       "zones niv. 27–58",
-       "zones niv. 27–58",
-       "zones niv. 34–58"
-      ],
-      [
-       "Lumière, Ténèbres, Temps",
-       "zones niv. 59 et +",
-       "zones niv. 59 et +",
-       "zones niv. 59 et +"
-      ]
-     ]
-    },
-    {
-     "titre": "Fréquence dans les hautes herbes",
-     "colonnes": [
-      "Palier",
-      "Poids au tirage"
-     ],
-     "lignes": [
-      [
-       "1",
-       "6"
-      ],
-      [
-       "2",
-       "3"
-      ],
-      [
-       "3",
-       "1"
-      ]
-     ]
-    },
-    {
-     "titre": "Liste complète",
+     "titre": "Liste complète (niveau 50, Commun)",
      "colonnes": [
       "N°",
       "Nom",
       "Type",
       "Silhouette",
-      "Palier",
       "PV",
       "Att",
       "Déf",
       "Vit",
+      "Évolution",
       "Où"
      ],
      "lignes": [
       [
        "001",
-       "Phénix Bio",
+       "Immorflam",
        "Feu",
        "Oiseau",
-       "3",
-       "45",
-       "28",
-       "21",
-       "31",
-       "Labo du Pr. Helix"
+       "339",
+       "140",
+       "97",
+       "154",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "002",
-       "Hydramort",
+       "Hydroyal",
        "Eau",
        "Serpent",
-       "3",
-       "50",
-       "29",
-       "23",
-       "26",
-       "Labo du Pr. Helix"
+       "416",
+       "132",
+       "111",
+       "124",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "003",
-       "Ronce-Acier",
+       "Roncereine",
        "Plante",
        "Végétal",
-       "3",
-       "58",
-       "24",
-       "29",
-       "20",
-       "Labo du Pr. Helix"
+       "494",
+       "111",
+       "130",
+       "104",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "004",
-       "Braisor",
+       "Toubraise",
        "Feu",
        "Quadrupède",
-       "1",
-       "44",
-       "21",
-       "21",
-       "19",
-       "zones niv. 1–26"
+       "400",
+       "114",
+       "116",
+       "89",
+       "niv. 14",
+       "surtout niv. 1–26"
       ],
       [
        "005",
-       "Fornaxis",
+       "Chouflam",
        "Feu",
        "Oiseau",
-       "1",
-       "36",
-       "22",
-       "17",
-       "25",
-       "zones niv. 1–26"
+       "315",
+       "116",
+       "96",
+       "130",
+       "niv. 18",
+       "surtout niv. 1–26"
       ],
       [
        "006",
-       "Magmatron",
+       "Boulave",
        "Feu",
        "Blob",
-       "1",
-       "50",
-       "17",
-       "22",
-       "16",
-       "zones niv. 1–26"
+       "452",
+       "97",
+       "125",
+       "83",
+       "niv. 33",
+       "surtout niv. 1–26"
       ],
       [
        "007",
-       "Cindraq",
+       "Cognelave",
        "Feu",
        "Golem",
-       "1",
-       "52",
-       "21",
-       "25",
-       "13",
-       "zones niv. 1–26"
+       "485",
+       "115",
+       "141",
+       "75",
+       "niv. 61",
+       "surtout niv. 1–26"
       ],
       [
        "008",
-       "Pyrothorax",
+       "Vipyro",
        "Feu",
        "Serpent",
-       "2",
-       "45",
-       "26",
-       "20",
-       "24",
-       "zones niv. 16–26"
+       "355",
+       "131",
+       "103",
+       "125",
+       "niv. 64",
+       "surtout niv. 1–26"
       ],
       [
        "009",
-       "Flammyre",
+       "Renartison",
        "Feu",
        "Bipède",
-       "2",
-       "45",
-       "25",
-       "22",
-       "22",
-       "zones niv. 16–26"
+       "402",
+       "126",
+       "114",
+       "120",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "010",
-       "Surtison",
+       "Scaracendre",
        "Feu",
        "Insecte",
-       "2",
-       "40",
-       "26",
-       "20",
-       "26",
-       "zones niv. 16–26"
+       "375",
+       "147",
+       "100",
+       "132",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "011",
-       "Calorix",
+       "Calorbite",
        "Feu",
        "Drone",
-       "3",
-       "43",
-       "26",
-       "28",
-       "28",
-       "zones niv. 34 et + (rare)"
+       "353",
+       "125",
+       "123",
+       "124",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "012",
-       "Ignivore",
+       "Crobraise",
        "Feu",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 34 et + (rare)"
+       "438",
+       "115",
+       "121",
+       "104",
+       "niv. 29",
+       "surtout niv. 1–26"
       ],
       [
        "013",
-       "Marémence",
+       "Petibulle",
        "Eau",
        "Poisson",
-       "1",
-       "40",
-       "20",
-       "19",
-       "22",
-       "zones niv. 1–26"
+       "393",
+       "113",
+       "96",
+       "113",
+       "niv. 13",
+       "surtout niv. 1–26"
       ],
       [
        "014",
-       "Abyssome",
+       "Abyssou",
        "Eau",
        "Méduse",
-       "1",
-       "42",
-       "19",
-       "19",
-       "21",
-       "zones niv. 1–26"
+       "434",
+       "113",
+       "107",
+       "121",
+       "niv. 36",
+       "surtout niv. 1–26"
       ],
       [
        "015",
-       "Hydraflux",
+       "Hydrinou",
        "Eau",
        "Serpent",
-       "1",
-       "40",
-       "23",
-       "18",
-       "21",
-       "zones niv. 1–26"
+       "399",
+       "117",
+       "92",
+       "109",
+       "niv. 20",
+       "surtout niv. 1–26"
       ],
       [
        "016",
-       "Ondelame",
+       "Ondouille",
        "Eau",
        "Blob",
-       "1",
-       "50",
-       "17",
-       "22",
-       "16",
-       "zones niv. 1–26"
+       "463",
+       "99",
+       "117",
+       "85",
+       "niv. 30",
+       "surtout niv. 1–26"
       ],
       [
        "017",
-       "Pluviotron",
+       "Nuagneau",
        "Eau",
        "Quadrupède",
-       "2",
-       "49",
-       "24",
-       "24",
-       "21",
-       "zones niv. 16–26"
+       "460",
+       "114",
+       "119",
+       "108",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "018",
-       "Courantis",
+       "Dauphibulle",
        "Eau",
        "Poisson",
-       "2",
-       "45",
-       "22",
-       "21",
-       "25",
-       "zones niv. 16–26"
+       "383",
+       "122",
+       "113",
+       "121",
+       "niv. 27",
+       "surtout niv. 1–26"
       ],
       [
        "019",
-       "Brisombre",
+       "Libellonde",
        "Eau",
        "Insecte",
-       "2",
-       "40",
-       "26",
-       "20",
-       "26",
-       "zones niv. 16–26"
+       "330",
+       "141",
+       "101",
+       "139",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "020",
-       "Nautilix",
+       "Nautibulle",
        "Eau",
        "Poisson",
-       "3",
-       "50",
-       "25",
-       "24",
-       "28",
-       "zones niv. 34 et + (rare)"
+       "398",
+       "116",
+       "119",
+       "126",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "021",
-       "Geysir",
+       "Geysonde",
        "Eau",
        "Blob",
-       "3",
-       "63",
-       "21",
-       "28",
-       "20",
-       "zones niv. 34 et + (rare)"
+       "506",
+       "111",
+       "125",
+       "94",
+       "niv. 58",
+       "surtout niv. 1–26"
       ],
       [
        "022",
-       "Méduzy",
+       "Médabysse",
        "Eau",
        "Méduse",
-       "3",
-       "53",
-       "24",
-       "24",
-       "26",
-       "zones niv. 34 et + (rare)"
+       "465",
+       "115",
+       "115",
+       "124",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "023",
-       "Torrentek",
+       "Hydronde",
        "Eau",
        "Serpent",
-       "3",
-       "50",
-       "29",
-       "23",
-       "26",
-       "zones niv. 34 et + (rare)"
+       "446",
+       "127",
+       "100",
+       "120",
+       "niv. 41",
+       "surtout niv. 1–26"
       ],
       [
        "024",
-       "Givromar",
+       "Goélécho",
        "Eau",
        "Oiseau",
-       "3",
-       "45",
-       "28",
-       "21",
-       "31",
-       "zones niv. 34 et + (rare)"
+       "388",
+       "129",
+       "101",
+       "146",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "025",
-       "Cascador",
+       "Colossonde",
        "Eau",
        "Golem",
-       "3",
-       "65",
-       "26",
-       "31",
-       "16",
-       "zones niv. 34 et + (rare)"
+       "491",
+       "135",
+       "139",
+       "86",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "026",
-       "Roncelame",
+       "Ronchou",
        "Plante",
        "Végétal",
-       "1",
-       "46",
-       "19",
-       "23",
-       "16",
-       "zones niv. 1–26"
+       "468",
+       "99",
+       "117",
+       "83",
+       "niv. 19",
+       "surtout niv. 1–26"
       ],
       [
        "027",
-       "Sporidian",
+       "Sporigolo",
        "Plante",
        "Blob",
-       "1",
-       "50",
-       "17",
-       "22",
-       "16",
-       "zones niv. 1–26"
+       "454",
+       "99",
+       "116",
+       "88",
+       "niv. 12",
+       "surtout niv. 1–26"
       ],
       [
        "028",
-       "Mycélink",
+       "Fourmignon",
        "Plante",
        "Insecte",
-       "1",
-       "36",
-       "23",
-       "18",
-       "23",
-       "zones niv. 1–26"
+       "344",
+       "137",
+       "105",
+       "126",
+       "niv. 37",
+       "surtout niv. 1–26"
       ],
       [
        "029",
-       "Pollentia",
+       "Pétalou",
        "Plante",
        "Végétal",
-       "1",
-       "46",
-       "19",
-       "23",
-       "16",
-       "zones niv. 1–26"
+       "438",
+       "105",
+       "132",
+       "97",
+       "niv. 15",
+       "surtout niv. 1–26"
       ],
       [
        "030",
-       "Bourgeonix",
+       "Cervert",
        "Plante",
        "Quadrupède",
-       "2",
-       "49",
-       "24",
-       "24",
-       "21",
-       "zones niv. 16–26"
+       "450",
+       "121",
+       "112",
+       "109",
+       "niv. 63",
+       "surtout niv. 1–26"
       ],
       [
        "031",
-       "Lianetron",
+       "Ronceliane",
        "Plante",
        "Serpent",
-       "2",
-       "45",
-       "26",
-       "20",
-       "24",
-       "zones niv. 16–26"
+       "399",
+       "132",
+       "107",
+       "122",
+       "niv. 40",
+       "surtout niv. 1–26"
       ],
       [
        "032",
-       "Chloronyx",
+       "Griffeuille",
        "Plante",
        "Bipède",
-       "2",
-       "45",
-       "25",
-       "22",
-       "22",
-       "zones niv. 16–26"
+       "393",
+       "135",
+       "121",
+       "106",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "033",
-       "Fungicore",
+       "Sporogre",
        "Plante",
        "Végétal",
-       "3",
-       "58",
-       "24",
-       "29",
-       "20",
-       "zones niv. 34 et + (rare)"
+       "446",
+       "115",
+       "142",
+       "90",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "034",
-       "Vrilnet",
+       "Mantignon",
        "Plante",
        "Insecte",
-       "3",
-       "45",
-       "29",
-       "23",
-       "29",
-       "zones niv. 34 et + (rare)"
+       "379",
+       "128",
+       "100",
+       "150",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "035",
-       "Synaptor",
+       "Fourmivolt",
        "Foudre",
        "Insecte",
-       "1",
-       "36",
-       "23",
-       "18",
-       "23",
-       "zones niv. 27–58"
+       "331",
+       "127",
+       "109",
+       "128",
+       "niv. 20",
+       "surtout niv. 27–58"
       ],
       [
        "036",
-       "Voltyx",
+       "Voltourson",
        "Foudre",
        "Quadrupède",
-       "1",
-       "44",
-       "21",
-       "21",
-       "19",
-       "zones niv. 27–58"
+       "395",
+       "117",
+       "125",
+       "112",
+       "niv. 39",
+       "surtout niv. 27–58"
       ],
       [
        "037",
-       "Fulguron",
+       "Foudraile",
        "Foudre",
        "Oiseau",
-       "1",
-       "36",
-       "22",
-       "17",
-       "25",
-       "zones niv. 27–58"
+       "348",
+       "122",
+       "93",
+       "152",
+       "niv. 31",
+       "surtout niv. 27–58"
       ],
       [
        "038",
-       "Arqflux",
+       "Couleuvolt",
        "Foudre",
        "Serpent",
-       "1",
-       "40",
-       "23",
-       "18",
-       "21",
-       "zones niv. 27–58"
+       "361",
+       "131",
+       "109",
+       "114",
+       "niv. 67",
+       "surtout niv. 27–58"
       ],
       [
        "039",
-       "Neurotesla",
+       "Cérébrille",
        "Foudre",
        "Drone",
-       "2",
-       "38",
-       "24",
-       "25",
-       "25",
-       "zones niv. 27–58"
+       "325",
+       "123",
+       "123",
+       "135",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "040",
-       "Orageon",
+       "Grognuage",
        "Foudre",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 27–58"
+       "528",
+       "104",
+       "124",
+       "93",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "041",
-       "Ampyre",
+       "Vampère",
        "Foudre",
        "Bipède",
-       "2",
-       "45",
-       "25",
-       "22",
-       "22",
-       "zones niv. 27–58"
+       "378",
+       "129",
+       "118",
+       "115",
+       "niv. 60",
+       "surtout niv. 27–58"
       ],
       [
        "042",
-       "Statikron",
+       "Titampère",
        "Foudre",
        "Golem",
-       "3",
-       "65",
-       "26",
-       "31",
-       "16",
-       "zones niv. 34–58"
+       "537",
+       "129",
+       "136",
+       "81",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "043",
-       "Griffude",
+       "Tonnaile",
        "Foudre",
        "Oiseau",
-       "3",
-       "45",
-       "28",
-       "21",
-       "31",
-       "zones niv. 34–58"
+       "330",
+       "123",
+       "102",
+       "155",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "044",
-       "Ferraillon",
+       "Ferrouaf",
        "Métal",
        "Quadrupède",
-       "1",
-       "44",
-       "21",
-       "21",
-       "19",
-       "zones niv. 27–58"
+       "422",
+       "120",
+       "112",
+       "113",
+       "niv. 38",
+       "surtout niv. 27–58"
       ],
       [
        "045",
-       "Servomek",
+       "Cognebot",
        "Métal",
        "Bipède",
-       "1",
-       "40",
-       "22",
-       "20",
-       "20",
-       "zones niv. 27–58"
+       "393",
+       "122",
+       "114",
+       "121",
+       "niv. 65",
+       "surtout niv. 27–58"
       ],
       [
        "046",
-       "Dronix",
+       "Hélicœil",
        "Métal",
        "Drone",
-       "1",
-       "34",
-       "21",
-       "22",
-       "22",
-       "zones niv. 27–58"
+       "348",
+       "119",
+       "136",
+       "112",
+       "niv. 30",
+       "surtout niv. 27–58"
       ],
       [
        "047",
-       "Rouagor",
+       "Clouboum",
        "Métal",
        "Golem",
-       "1",
-       "52",
-       "21",
-       "25",
-       "13",
-       "zones niv. 27–58"
+       "510",
+       "120",
+       "130",
+       "71",
+       "niv. 57",
+       "surtout niv. 27–58"
       ],
       [
        "048",
-       "Lamacier",
+       "Scaralame",
        "Métal",
        "Insecte",
-       "2",
-       "40",
-       "26",
-       "20",
-       "26",
-       "zones niv. 27–58"
+       "365",
+       "124",
+       "107",
+       "124",
+       "niv. 24",
+       "surtout niv. 27–58"
       ],
       [
        "049",
-       "Boulonn",
+       "Boulourd",
        "Métal",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 27–58"
+       "480",
+       "103",
+       "144",
+       "88",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "050",
-       "Voltane",
+       "Ferpent",
        "Métal",
        "Serpent",
-       "2",
-       "45",
-       "26",
-       "20",
-       "24",
-       "zones niv. 27–58"
+       "358",
+       "120",
+       "114",
+       "118",
+       "niv. 72",
+       "surtout niv. 27–58"
       ],
       [
        "051",
-       "Enclumor",
+       "Enclumboum",
        "Métal",
        "Golem",
-       "3",
-       "65",
-       "26",
-       "31",
-       "16",
-       "zones niv. 34–58"
+       "506",
+       "124",
+       "148",
+       "85",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "052",
-       "Cryolame",
+       "Glaglami",
        "Glace",
        "Bipède",
-       "1",
-       "40",
-       "22",
-       "20",
-       "20",
-       "zones niv. 27–58"
+       "346",
+       "120",
+       "104",
+       "111",
+       "niv. 34",
+       "surtout niv. 27–58"
       ],
       [
        "053",
-       "Givranor",
+       "Oursorbet",
        "Glace",
        "Quadrupède",
-       "1",
-       "44",
-       "21",
-       "21",
-       "19",
-       "zones niv. 27–58"
+       "450",
+       "112",
+       "109",
+       "108",
+       "niv. 25",
+       "surtout niv. 27–58"
       ],
       [
        "054",
-       "Permafléau",
+       "Glagolem",
        "Glace",
        "Golem",
-       "1",
-       "52",
-       "21",
-       "25",
-       "13",
-       "zones niv. 27–58"
+       "511",
+       "114",
+       "138",
+       "70",
+       "niv. 62",
+       "surtout niv. 27–58"
       ],
       [
        "055",
-       "Blizztek",
+       "Flocœil",
        "Glace",
        "Drone",
-       "1",
-       "34",
-       "21",
-       "22",
-       "22",
-       "zones niv. 27–58"
+       "323",
+       "107",
+       "119",
+       "114",
+       "niv. 22",
+       "surtout niv. 27–58"
       ],
       [
        "056",
-       "Gélidron",
+       "Flocouette",
        "Glace",
        "Oiseau",
-       "2",
-       "40",
-       "25",
-       "19",
-       "28",
-       "zones niv. 27–58"
+       "383",
+       "117",
+       "100",
+       "149",
+       "niv. 43",
+       "surtout niv. 27–58"
       ],
       [
        "057",
-       "Frimasyn",
+       "Frimaduse",
        "Glace",
        "Méduse",
-       "2",
-       "47",
-       "21",
-       "21",
-       "24",
-       "zones niv. 27–58"
+       "401",
+       "117",
+       "119",
+       "122",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "058",
-       "Cristalgel",
+       "Cristadou",
        "Glace",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 27–58"
+       "488",
+       "94",
+       "142",
+       "97",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "059",
-       "Névexis",
+       "Serpineige",
        "Glace",
        "Serpent",
-       "3",
-       "50",
-       "29",
-       "23",
-       "26",
-       "zones niv. 34–58"
+       "417",
+       "119",
+       "97",
+       "121",
+       "niv. 69",
+       "surtout niv. 27–58"
       ],
       [
        "060",
-       "Boréalux",
+       "Floconaigle",
        "Glace",
        "Oiseau",
-       "3",
-       "45",
-       "28",
-       "21",
-       "31",
-       "zones niv. 34–58"
+       "392",
+       "119",
+       "100",
+       "155",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "061",
-       "Glacyre",
+       "Scorpigivre",
        "Glace",
        "Insecte",
-       "3",
-       "45",
-       "29",
-       "23",
-       "29",
-       "zones niv. 34–58"
+       "362",
+       "143",
+       "100",
+       "128",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "062",
-       "Congélis",
+       "Frigorque",
        "Glace",
        "Poisson",
-       "3",
-       "50",
-       "25",
-       "24",
-       "28",
-       "zones niv. 34–58"
+       "409",
+       "111",
+       "119",
+       "125",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "063",
-       "Verglaz",
+       "Oursberg",
        "Glace",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 34–58"
+       "402",
+       "121",
+       "123",
+       "115",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "064",
-       "Banquisar",
+       "Glagéant",
        "Glace",
        "Golem",
-       "3",
-       "65",
-       "26",
-       "31",
-       "16",
-       "zones niv. 34–58"
+       "499",
+       "119",
+       "161",
+       "77",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "065",
-       "Basaltek",
+       "Rocopain",
        "Terre",
        "Golem",
-       "1",
-       "52",
-       "21",
-       "25",
-       "13",
-       "zones niv. 27–58"
+       "484",
+       "101",
+       "132",
+       "62",
+       "niv. 32",
+       "surtout niv. 27–58"
       ],
       [
        "066",
-       "Sismodon",
+       "Cornapierre",
        "Terre",
        "Quadrupède",
-       "1",
-       "44",
-       "21",
-       "21",
-       "19",
-       "zones niv. 27–58"
+       "411",
+       "117",
+       "131",
+       "111",
+       "niv. 42",
+       "surtout niv. 27–58"
       ],
       [
        "067",
-       "Granotron",
+       "Scarocaille",
        "Terre",
        "Insecte",
-       "1",
-       "36",
-       "23",
-       "18",
-       "23",
-       "zones niv. 27–58"
+       "327",
+       "121",
+       "107",
+       "137",
+       "niv. 23",
+       "surtout niv. 27–58"
       ],
       [
        "068",
-       "Tectonyx",
+       "Serpaillou",
        "Terre",
        "Serpent",
-       "1",
-       "40",
-       "23",
-       "18",
-       "21",
-       "zones niv. 27–58"
+       "400",
+       "123",
+       "93",
+       "125",
+       "niv. 71",
+       "surtout niv. 27–58"
       ],
       [
        "069",
-       "Ferrolithe",
+       "Rocogne",
        "Terre",
        "Bipède",
-       "2",
-       "45",
-       "25",
-       "22",
-       "22",
-       "zones niv. 27–58"
+       "419",
+       "127",
+       "115",
+       "105",
+       "niv. 66",
+       "surtout niv. 27–58"
       ],
       [
        "070",
-       "Quartzyne",
+       "Quartune",
        "Terre",
        "Drone",
-       "2",
-       "38",
-       "24",
-       "25",
-       "25",
-       "zones niv. 27–58"
+       "355",
+       "131",
+       "129",
+       "125",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "071",
-       "Sablitron",
+       "Dodune",
        "Terre",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 27–58"
+       "473",
+       "110",
+       "126",
+       "95",
+       "niv. 35",
+       "surtout niv. 27–58"
       ],
       [
        "072",
-       "Mégalithor",
+       "Rocolosse",
        "Terre",
        "Golem",
-       "3",
-       "65",
-       "26",
-       "31",
-       "16",
-       "zones niv. 34–58"
+       "558",
+       "120",
+       "137",
+       "82",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "073",
-       "Cratovore",
+       "Tauropierre",
        "Terre",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 34–58"
+       "437",
+       "122",
+       "134",
+       "106",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "074",
-       "Silexon",
+       "Scarasilex",
        "Terre",
        "Insecte",
-       "3",
-       "45",
-       "29",
-       "23",
-       "29",
-       "zones niv. 34–58"
+       "358",
+       "140",
+       "111",
+       "122",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "075",
-       "Prismène",
+       "Prismixel",
        "Lumière",
        "Drone",
-       "1",
-       "34",
-       "21",
-       "22",
-       "22",
-       "zones niv. 59–95"
+       "329",
+       "121",
+       "130",
+       "121",
+       "niv. 28",
+       "surtout niv. 59 et +"
       ],
       [
        "076",
-       "Aurorix",
+       "Piaurore",
        "Lumière",
        "Oiseau",
-       "1",
-       "36",
-       "22",
-       "17",
-       "25",
-       "zones niv. 59–95"
+       "286",
+       "118",
+       "94",
+       "139",
+       "niv. 24",
+       "surtout niv. 59 et +"
       ],
       [
        "077",
-       "Photonyx",
+       "Lumiduse",
        "Lumière",
        "Méduse",
-       "1",
-       "42",
-       "19",
-       "19",
-       "21",
-       "zones niv. 59–95"
+       "399",
+       "117",
+       "118",
+       "118",
+       "niv. 33",
+       "surtout niv. 59 et +"
       ],
       [
        "078",
-       "Éclatron",
+       "Robrille",
        "Lumière",
        "Bipède",
-       "1",
-       "40",
-       "22",
-       "20",
-       "20",
-       "zones niv. 59–95"
+       "385",
+       "126",
+       "113",
+       "124",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "079",
-       "Halogène",
+       "Bouloupiote",
        "Lumière",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 59–95"
+       "555",
+       "96",
+       "121",
+       "96",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "080",
-       "Luxarion",
+       "Solionceau",
        "Lumière",
        "Quadrupède",
-       "2",
-       "49",
-       "24",
-       "24",
-       "21",
-       "zones niv. 59–95"
+       "395",
+       "118",
+       "123",
+       "103",
+       "niv. 68",
+       "surtout niv. 59 et +"
       ],
       [
        "081",
-       "Nimbulux",
+       "Auréoduse",
        "Lumière",
        "Méduse",
-       "2",
-       "47",
-       "21",
-       "21",
-       "24",
-       "zones niv. 59–95"
+       "457",
+       "118",
+       "107",
+       "130",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "082",
-       "Scintibot",
+       "Scintixel",
        "Lumière",
        "Drone",
-       "3",
-       "43",
-       "26",
-       "28",
-       "28",
-       "zones niv. 59–95"
+       "330",
+       "123",
+       "123",
+       "134",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "083",
-       "Solandre",
+       "Tournesire",
        "Lumière",
        "Végétal",
-       "3",
-       "58",
-       "24",
-       "29",
-       "20",
-       "zones niv. 59–95"
+       "452",
+       "113",
+       "144",
+       "87",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "084",
-       "Gloryphe",
+       "Frelueur",
        "Lumière",
        "Insecte",
-       "3",
-       "45",
-       "29",
-       "23",
-       "29",
-       "zones niv. 59–95"
+       "374",
+       "128",
+       "115",
+       "125",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "085",
-       "Radialux",
+       "Aiglaurore",
        "Lumière",
        "Oiseau",
-       "3",
-       "45",
-       "28",
-       "21",
-       "31",
-       "zones niv. 59–95"
+       "375",
+       "124",
+       "110",
+       "146",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "086",
-       "Nyxram",
+       "Cornuit",
        "Ténèbres",
        "Serpent",
-       "1",
-       "40",
-       "23",
-       "18",
-       "21",
-       "zones niv. 59–95"
+       "348",
+       "126",
+       "93",
+       "113",
+       "niv. 20",
+       "surtout niv. 59 et +"
       ],
       [
        "087",
-       "Corruptix",
+       "Diabulle",
        "Ténèbres",
        "Blob",
-       "1",
-       "50",
-       "17",
-       "22",
-       "16",
-       "zones niv. 59–95"
+       "455",
+       "88",
+       "121",
+       "94",
+       "niv. 29",
+       "surtout niv. 59 et +"
       ],
       [
        "088",
-       "Glitchaos",
+       "Chenibug",
        "Ténèbres",
        "Insecte",
-       "1",
-       "36",
-       "23",
-       "18",
-       "23",
-       "zones niv. 59–95"
+       "344",
+       "125",
+       "96",
+       "148",
+       "niv. 36",
+       "surtout niv. 59 et +"
       ],
       [
        "089",
-       "Umbryte",
+       "Ninjombre",
        "Ténèbres",
        "Bipède",
-       "1",
-       "40",
-       "22",
-       "20",
-       "20",
-       "zones niv. 59–95"
+       "393",
+       "132",
+       "121",
+       "108",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "090",
-       "Malvore",
+       "Crocombre",
        "Ténèbres",
        "Quadrupède",
-       "2",
-       "49",
-       "24",
-       "24",
-       "21",
-       "zones niv. 59–95"
+       "403",
+       "108",
+       "117",
+       "113",
+       "niv. 73",
+       "surtout niv. 59 et +"
       ],
       [
        "091",
-       "Néanther",
+       "Néantacule",
        "Ténèbres",
        "Méduse",
-       "2",
-       "47",
-       "21",
-       "21",
-       "24",
-       "zones niv. 59–95"
+       "401",
+       "110",
+       "113",
+       "136",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "092",
-       "Spectrode",
+       "Fantobulle",
        "Ténèbres",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 59–95"
+       "497",
+       "98",
+       "131",
+       "102",
+       "niv. 59",
+       "surtout niv. 59 et +"
       ],
       [
        "093",
-       "Crypterr",
+       "Cryptocube",
        "Ténèbres",
        "Drone",
-       "3",
-       "43",
-       "26",
-       "28",
-       "28",
-       "zones niv. 59–95"
+       "350",
+       "115",
+       "132",
+       "128",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "094",
-       "Abyssaure",
+       "Basilinuit",
        "Ténèbres",
        "Serpent",
-       "3",
-       "50",
-       "29",
-       "23",
-       "26",
-       "zones niv. 59–95"
+       "400",
+       "137",
+       "110",
+       "125",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "095",
-       "Bouclor",
+       "Bouclidule",
        "Temps",
        "Drone",
-       "1",
-       "34",
-       "21",
-       "22",
-       "22",
-       "zones niv. 59–95"
+       "315",
+       "133",
+       "118",
+       "135",
+       "niv. 47",
+       "surtout niv. 59 et +"
       ],
       [
        "096",
-       "Latenxis",
+       "Serpenlent",
        "Temps",
        "Serpent",
-       "1",
-       "40",
-       "23",
-       "18",
-       "21",
-       "zones niv. 59–95"
+       "345",
+       "121",
+       "100",
+       "114",
+       "niv. 17",
+       "surtout niv. 59 et +"
       ],
       [
        "097",
-       "Chronarque",
+       "Tictounet",
        "Temps",
        "Bipède",
-       "1",
-       "40",
-       "22",
-       "20",
-       "20",
-       "zones niv. 59–95"
+       "374",
+       "132",
+       "107",
+       "118",
+       "niv. 60",
+       "surtout niv. 59 et +"
       ],
       [
        "098",
-       "Paquetyl",
+       "Fourmicolis",
        "Temps",
        "Insecte",
-       "1",
-       "36",
-       "23",
-       "18",
-       "23",
-       "zones niv. 59–95"
+       "339",
+       "140",
+       "106",
+       "128",
+       "niv. 55",
+       "surtout niv. 59 et +"
       ],
       [
        "099",
-       "Nœudrax",
+       "Éternaconda",
        "Temps",
        "Serpent",
-       "2",
-       "45",
-       "26",
-       "20",
-       "24",
-       "zones niv. 59–95"
+       "418",
+       "128",
+       "113",
+       "114",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "100",
-       "Sablion",
+       "Sabloupiot",
        "Temps",
        "Blob",
-       "2",
-       "56",
-       "19",
-       "25",
-       "18",
-       "zones niv. 59–95"
+       "481",
+       "98",
+       "135",
+       "95",
+       "niv. 41",
+       "surtout niv. 59 et +"
       ],
       [
        "101",
-       "Cyclorne",
+       "Tictaureau",
        "Temps",
        "Golem",
-       "2",
-       "58",
-       "24",
-       "28",
-       "15",
-       "zones niv. 59–95"
+       "522",
+       "131",
+       "145",
+       "76",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "102",
-       "Reversium",
+       "Clepsydule",
        "Temps",
        "Méduse",
-       "3",
-       "53",
-       "24",
-       "24",
-       "26",
-       "zones niv. 59–95"
+       "428",
+       "109",
+       "112",
+       "143",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "103",
-       "Relayn",
+       "Lévricolis",
        "Temps",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 59–95"
+       "463",
+       "134",
+       "121",
+       "115",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "104",
-       "Horaflux",
+       "Horaleine",
        "Temps",
        "Poisson",
-       "3",
-       "50",
-       "25",
-       "24",
-       "28",
-       "zones niv. 59–95"
+       "421",
+       "121",
+       "113",
+       "119",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "105",
-       "Instantar",
+       "Aiglinstant",
        "Temps",
        "Oiseau",
-       "3",
-       "45",
-       "28",
-       "21",
-       "31",
-       "zones niv. 59–95"
+       "334",
+       "134",
+       "93",
+       "152",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "106",
-       "Octet",
+       "Cubidule",
        "Temps",
        "Drone",
-       "1",
-       "34",
-       "21",
-       "22",
-       "22",
-       "zones niv. 59–95"
+       "286",
+       "117",
+       "109",
+       "125",
+       "niv. 25",
+       "surtout niv. 59 et +"
       ],
       [
        "107",
-       "Pourriel",
+       "Champouah",
        "Ténèbres",
        "Champignon",
-       "1",
-       "48",
-       "18",
-       "21",
-       "17",
-       "zones niv. 59–95"
+       "480",
+       "100",
+       "131",
+       "104",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "108",
-       "Robotron",
+       "Crabricole",
        "Métal",
        "Crabe",
-       "1",
-       "42",
-       "22",
-       "24",
-       "16",
-       "zones niv. 27–58"
+       "381",
+       "110",
+       "120",
+       "93",
+       "niv. 23",
+       "surtout niv. 27–58"
       ],
       [
        "109",
-       "Chiffre",
+       "Vampicode",
        "Ténèbres",
        "Volant",
-       "2",
-       "38",
-       "25",
-       "19",
-       "29",
-       "zones niv. 59–95"
+       "317",
+       "135",
+       "93",
+       "149",
+       "niv. 32",
+       "surtout niv. 59 et +"
       ],
       [
        "110",
-       "Spectre",
+       "Lugubulle",
        "Ténèbres",
        "Méduse",
-       "2",
-       "47",
-       "21",
-       "21",
-       "24",
-       "zones niv. 59–95"
+       "470",
+       "112",
+       "117",
+       "137",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "111",
-       "Rootkit",
+       "Crabug",
        "Ténèbres",
        "Crabe",
-       "3",
-       "53",
-       "28",
-       "30",
-       "20",
-       "zones niv. 59–95"
+       "457",
+       "123",
+       "144",
+       "88",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "112",
-       "Volt",
+       "Zigzaile",
        "Foudre",
        "Volant",
-       "1",
-       "34",
-       "22",
-       "17",
-       "26",
-       "zones niv. 27–58"
+       "287",
+       "117",
+       "91",
+       "143",
+       "niv. 16",
+       "surtout niv. 27–58"
       ],
       [
        "113",
-       "Étincelle",
+       "Champitison",
        "Feu",
        "Champignon",
-       "1",
-       "48",
-       "18",
-       "21",
-       "17",
-       "zones niv. 1–26"
+       "523",
+       "96",
+       "119",
+       "93",
+       "niv. 21",
+       "surtout niv. 1–26"
       ],
       [
        "114",
-       "Joule",
+       "Crabajoule",
        "Foudre",
        "Crabe",
-       "2",
-       "47",
-       "25",
-       "27",
-       "18",
-       "zones niv. 27–58"
+       "379",
+       "121",
+       "149",
+       "88",
+       "niv. 42",
+       "surtout niv. 27–58"
       ],
       [
        "115",
-       "Ampère",
+       "Robampère",
        "Foudre",
        "Bipède",
-       "2",
-       "45",
-       "25",
-       "22",
-       "22",
-       "zones niv. 27–58"
+       "382",
+       "121",
+       "103",
+       "100",
+       "niv. 35",
+       "surtout niv. 27–58"
       ],
       [
        "116",
-       "Plasma",
+       "Rapaflam",
        "Feu",
        "Volant",
-       "3",
-       "43",
-       "28",
-       "21",
-       "33",
-       "zones niv. 34 et + (rare)"
+       "323",
+       "136",
+       "94",
+       "153",
+       "niv. 38",
+       "surtout niv. 1–26"
       ],
       [
        "117",
-       "Tesla",
+       "Tonnours",
        "Foudre",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 34–58"
+       "486",
+       "124",
+       "113",
+       "110",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "118",
-       "Servo",
+       "Bricolbot",
        "Métal",
        "Bipède",
-       "1",
-       "40",
-       "22",
-       "20",
-       "20",
-       "zones niv. 27–58"
+       "364",
+       "121",
+       "110",
+       "99",
+       "niv. 31",
+       "surtout niv. 27–58"
       ],
       [
        "119",
-       "Piston",
+       "Crabiston",
        "Métal",
        "Crabe",
-       "2",
-       "47",
-       "25",
-       "27",
-       "18",
-       "zones niv. 27–58"
+       "414",
+       "132",
+       "128",
+       "97",
+       "niv. 45",
+       "surtout niv. 27–58"
       ],
       [
        "120",
-       "Engrenage",
+       "Tournœil",
        "Métal",
        "Drone",
-       "1",
-       "34",
-       "21",
-       "22",
-       "22",
-       "zones niv. 27–58"
+       "320",
+       "108",
+       "112",
+       "122",
+       "niv. 15",
+       "surtout niv. 27–58"
       ],
       [
        "121",
-       "Vigie",
+       "Vigilœil",
        "Métal",
        "Volant",
-       "2",
-       "38",
-       "25",
-       "19",
-       "29",
-       "zones niv. 27–58"
+       "366",
+       "123",
+       "99",
+       "148",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "122",
-       "Titan",
+       "Titanobot",
        "Métal",
        "Golem",
-       "3",
-       "65",
-       "26",
-       "31",
-       "16",
-       "zones niv. 34–58"
+       "525",
+       "130",
+       "141",
+       "79",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "123",
-       "Sentinelle",
+       "Ferroféroce",
        "Métal",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 34–58"
+       "412",
+       "125",
+       "137",
+       "106",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "124",
-       "Hélice",
+       "Feuillibou",
        "Plante",
        "Volant",
-       "1",
-       "34",
-       "22",
-       "17",
-       "26",
-       "zones niv. 1–26"
+       "349",
+       "117",
+       "94",
+       "162",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "125",
-       "Spore",
+       "Sporiflette",
        "Plante",
        "Champignon",
-       "1",
-       "48",
-       "18",
-       "21",
-       "17",
-       "zones niv. 1–26"
+       "462",
+       "112",
+       "127",
+       "95",
+       "niv. 26",
+       "surtout niv. 1–26"
       ],
       [
        "126",
-       "Mutant",
+       "Crabizarre",
        "Terre",
        "Crabe",
-       "2",
-       "47",
-       "25",
-       "27",
-       "18",
-       "zones niv. 27–58"
+       "456",
+       "121",
+       "135",
+       "87",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "127",
-       "Venin",
+       "Cobranuit",
        "Ténèbres",
        "Serpent",
-       "2",
-       "45",
-       "26",
-       "20",
-       "24",
-       "zones niv. 59–95"
+       "371",
+       "141",
+       "99",
+       "129",
+       "niv. 44",
+       "surtout niv. 59 et +"
       ],
       [
        "128",
-       "Chimère",
+       "Rugibraise",
        "Feu",
        "Quadrupède",
-       "3",
-       "55",
-       "26",
-       "26",
-       "24",
-       "zones niv. 34 et + (rare)"
+       "398",
+       "112",
+       "134",
+       "115",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "129",
-       "Pixel",
+       "Champixel",
        "Lumière",
        "Champignon",
-       "1",
-       "48",
-       "18",
-       "21",
-       "17",
-       "zones niv. 59–95"
+       "447",
+       "96",
+       "117",
+       "92",
+       "niv. 13",
+       "surtout niv. 59 et +"
       ],
       [
        "130",
-       "Nœud",
+       "Serpentemps",
        "Temps",
        "Serpent",
-       "2",
-       "45",
-       "26",
-       "20",
-       "24",
-       "zones niv. 59–95"
+       "395",
+       "140",
+       "97",
+       "117",
+       "niv. 31",
+       "surtout niv. 59 et +"
       ],
       [
        "131",
-       "Hexa",
+       "Crabigloo",
        "Glace",
        "Crabe",
-       "1",
-       "42",
-       "22",
-       "24",
-       "16",
-       "zones niv. 27–58"
+       "422",
+       "129",
+       "122",
+       "94",
+       "niv. 40",
+       "surtout niv. 27–58"
       ],
       [
        "132",
-       "Écho",
+       "Échouïe",
        "Eau",
        "Volant",
-       "1",
-       "34",
-       "22",
-       "17",
-       "26",
-       "zones niv. 1–26"
+       "336",
+       "127",
+       "95",
+       "149",
+       "niv. 32",
+       "surtout niv. 1–26"
       ],
       [
        "133",
-       "Sigma",
+       "Champimage",
        "Temps",
        "Champignon",
-       "3",
-       "60",
-       "23",
-       "26",
-       "21",
-       "zones niv. 59–95"
+       "500",
+       "99",
+       "123",
+       "108",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "134",
-       "Oméga",
+       "Chataurore",
        "Lumière",
        "Volant",
-       "3",
-       "43",
-       "28",
-       "21",
-       "33",
-       "zones niv. 59–95"
+       "371",
+       "126",
+       "94",
+       "149",
+       "niv. 46",
+       "surtout niv. 59 et +"
       ],
       [
        "135",
-       "Pyrolis",
+       "Dracopyro",
        "Feu",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34 et + (rare)"
+       "468",
+       "138",
+       "119",
+       "111",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "136",
-       "Cendrille",
+       "Papicendre",
        "Feu",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 1–26"
+       "356",
+       "125",
+       "98",
+       "142",
+       "niv. 34",
+       "surtout niv. 1–26"
       ],
       [
        "137",
-       "Magmate",
+       "Carapalave",
        "Feu",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 16–26"
+       "512",
+       "98",
+       "171",
+       "85",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "138",
-       "Aquarel",
+       "Papillonde",
        "Eau",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 1–26"
+       "335",
+       "116",
+       "108",
+       "139",
+       "niv. 17",
+       "surtout niv. 1–26"
       ],
       [
        "139",
-       "Carapleu",
+       "Carondée",
        "Eau",
        "Tortue",
-       "1",
-       "50",
-       "17",
-       "27",
-       "13",
-       "zones niv. 1–26"
+       "477",
+       "93",
+       "159",
+       "67",
+       "niv. 70",
+       "surtout niv. 1–26"
       ],
       [
        "140",
-       "Léviagon",
+       "Dragondée",
        "Eau",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34 et + (rare)"
+       "459",
+       "133",
+       "115",
+       "123",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "141",
-       "Mousselin",
+       "Tortuvert",
        "Plante",
        "Tortue",
-       "1",
-       "50",
-       "17",
-       "27",
-       "13",
-       "zones niv. 1–26"
+       "437",
+       "93",
+       "138",
+       "78",
+       "niv. 28",
+       "surtout niv. 1–26"
       ],
       [
        "142",
-       "Florale",
+       "Papétale",
        "Plante",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 1–26"
+       "370",
+       "127",
+       "105",
+       "137",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "143",
-       "Sylvagon",
+       "Dracovert",
        "Plante",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34 et + (rare)"
+       "457",
+       "137",
+       "124",
+       "108",
+       "—",
+       "surtout niv. 1–26"
       ],
       [
        "144",
-       "Fulgur",
+       "Dragovolt",
        "Foudre",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34–58"
+       "409",
+       "148",
+       "124",
+       "113",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "145",
-       "Statik",
+       "Papivolt",
        "Foudre",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 27–58"
+       "366",
+       "120",
+       "112",
+       "139",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "146",
-       "Dynamo",
+       "Tortujoule",
        "Foudre",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 27–58"
+       "559",
+       "105",
+       "149",
+       "72",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "147",
-       "Blindor",
+       "Carablinde",
        "Métal",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 27–58"
+       "530",
+       "93",
+       "163",
+       "78",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "148",
-       "Chromaile",
+       "Papilame",
        "Métal",
        "Papillon",
-       "2",
-       "38",
-       "24",
-       "20",
-       "28",
-       "zones niv. 27–58"
+       "307",
+       "123",
+       "111",
+       "154",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "149",
-       "Ferragon",
+       "Ferdragon",
        "Métal",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34–58"
+       "404",
+       "150",
+       "116",
+       "121",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "150",
-       "Givrelle",
+       "Givrillon",
        "Glace",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 27–58"
+       "342",
+       "114",
+       "110",
+       "137",
+       "niv. 19",
+       "surtout niv. 27–58"
       ],
       [
        "151",
-       "Banquise",
+       "Tortigloo",
        "Glace",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 27–58"
+       "539",
+       "94",
+       "163",
+       "74",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "152",
-       "Cryodrake",
+       "Dragoneige",
        "Glace",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34–58"
+       "455",
+       "153",
+       "113",
+       "106",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "153",
-       "Rocaille",
+       "Carapierre",
        "Terre",
        "Tortue",
-       "1",
-       "50",
-       "17",
-       "27",
-       "13",
-       "zones niv. 27–58"
+       "486",
+       "89",
+       "133",
+       "71",
+       "niv. 21",
+       "surtout niv. 27–58"
       ],
       [
        "154",
-       "Poussier",
+       "Papoussière",
        "Terre",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 27–58"
+       "349",
+       "124",
+       "100",
+       "150",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "155",
-       "Terragon",
+       "Dracaillou",
        "Terre",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 34–58"
+       "463",
+       "150",
+       "111",
+       "108",
+       "—",
+       "surtout niv. 27–58"
       ],
       [
        "156",
-       "Lucelle",
+       "Papilueur",
        "Lumière",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 59–95"
+       "311",
+       "132",
+       "94",
+       "144",
+       "niv. 22",
+       "surtout niv. 59 et +"
       ],
       [
        "157",
-       "Solcarap",
+       "Carasoleil",
        "Lumière",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 59–95"
+       "500",
+       "94",
+       "166",
+       "70",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "158",
-       "Auragon",
+       "Dragoleil",
        "Lumière",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 59–95"
+       "472",
+       "151",
+       "108",
+       "107",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "159",
-       "Noctule",
+       "Noctucode",
        "Ténèbres",
        "Papillon",
-       "2",
-       "38",
-       "24",
-       "20",
-       "28",
-       "zones niv. 59–95"
+       "323",
+       "118",
+       "96",
+       "128",
+       "niv. 18",
+       "surtout niv. 59 et +"
       ],
       [
        "160",
-       "Ombrecarap",
+       "Torténèbre",
        "Ténèbres",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 59–95"
+       "476",
+       "99",
+       "165",
+       "73",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "161",
-       "Nyxdrake",
+       "Dracombre",
        "Ténèbres",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 59–95"
+       "468",
+       "129",
+       "126",
+       "113",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "162",
-       "Sablier",
+       "Sablortue",
        "Temps",
        "Tortue",
-       "2",
-       "56",
-       "19",
-       "30",
-       "15",
-       "zones niv. 59–95"
+       "522",
+       "101",
+       "159",
+       "76",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "163",
-       "Éphémère",
+       "Papinstant",
        "Temps",
        "Papillon",
-       "1",
-       "34",
-       "21",
-       "18",
-       "25",
-       "zones niv. 59–95"
+       "311",
+       "135",
+       "97",
+       "138",
+       "niv. 26",
+       "surtout niv. 59 et +"
       ],
       [
        "164",
-       "Chronodrake",
+       "Dragonheure",
        "Temps",
        "Dragon",
-       "3",
-       "55",
-       "30",
-       "25",
-       "24",
-       "zones niv. 59–95"
+       "456",
+       "126",
+       "107",
+       "109",
+       "—",
+       "surtout niv. 59 et +"
       ],
       [
        "165",
-       "Sylvagéon",
+       "Majesylve",
        "Plante",
        "Quadrupède",
-       "Lég.",
-       "66",
-       "32",
-       "32",
-       "29",
+       "436",
+       "127",
+       "136",
+       "116",
+       "—",
        "Grotte, Bio-Dôme"
       ],
       [
        "166",
-       "Pyrogénis",
+       "Solphénix",
        "Feu",
        "Oiseau",
-       "Lég.",
-       "54",
-       "33",
-       "26",
-       "38",
+       "364",
+       "135",
+       "103",
+       "163",
+       "—",
        "Grotte, Magmapolis"
       ],
       [
        "167",
-       "Abyssaleth",
+       "Abyssorque",
        "Eau",
        "Poisson",
-       "Lég.",
-       "60",
-       "30",
-       "29",
-       "33",
+       "440",
+       "131",
+       "108",
+       "140",
+       "—",
        "Grotte, Hydropole"
       ],
       [
        "168",
-       "Voltgeist",
+       "Fantonnerre",
        "Foudre",
        "Blob",
-       "Lég.",
-       "75",
-       "26",
-       "33",
-       "24",
+       "524",
+       "109",
+       "146",
+       "99",
+       "—",
        "Grotte, Cité Voltaïque"
       ],
       [
        "169",
-       "Chromégis",
+       "Chevacier",
        "Métal",
        "Bipède",
-       "Lég.",
-       "60",
-       "33",
-       "30",
-       "30",
+       "385",
+       "141",
+       "129",
+       "125",
+       "—",
        "Grotte, Mécanopolis"
       ],
       [
        "170",
-       "Cryonarque",
+       "Cristalion",
        "Glace",
        "Quadrupède",
-       "Lég.",
-       "66",
-       "32",
-       "32",
-       "29",
+       "478",
+       "129",
+       "129",
+       "110",
+       "—",
        "Grotte, Cryosphère"
       ],
       [
        "171",
-       "Tectonyx l'Ancien",
+       "Montaureau",
        "Terre",
        "Golem",
-       "Lég.",
-       "78",
-       "32",
-       "38",
-       "20",
+       "562",
+       "129",
+       "141",
+       "73",
+       "—",
        "Grotte, Tellurion"
       ],
       [
        "172",
-       "Aurélios",
+       "Solaigle",
        "Lumière",
        "Oiseau",
-       "Lég.",
-       "54",
-       "33",
-       "26",
-       "38",
+       "402",
+       "136",
+       "110",
+       "143",
+       "—",
        "Grotte, Le Zénith"
       ],
       [
        "173",
-       "Nihiléon",
+       "Cosmorsure",
        "Ténèbres",
        "Serpent",
-       "Lég.",
-       "60",
-       "35",
-       "27",
-       "32",
+       "436",
+       "142",
+       "110",
+       "127",
+       "—",
        "Grotte, L'Abysse"
       ],
       [
        "174",
-       "Chronovore",
+       "Dévoretemps",
        "Temps",
        "Serpent",
-       "Lég.",
-       "60",
-       "35",
-       "27",
-       "32",
+       "423",
+       "143",
+       "105",
+       "135",
+       "—",
        "Grotte, Le Nexus"
       ],
       [
        "175",
-       "Panthéos",
+       "Séraphauve",
        "Lumière",
        "Bipède",
-       "Lég.",
-       "60",
-       "33",
-       "30",
-       "30",
-       "Grotte cachée"
+       "423",
+       "148",
+       "121",
+       "114",
+       "—",
+       "As d'une ligue"
       ],
       [
        "176",
-       "Éternarque",
+       "Éterméduse",
        "Temps",
        "Méduse",
-       "Lég.",
-       "63",
-       "29",
-       "29",
-       "32",
-       "Grotte cachée"
+       "486",
+       "120",
+       "117",
+       "127",
+       "—",
+       "As d'une ligue"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evolutions",
+   "titre": "Évolutions",
+   "cartes": [
+    {
+     "nom": "De zéro à deux évolutions",
+     "img": "wiki/img/shyns/equipe2.jpg",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Familles de 3",
+       "25"
+      ],
+      [
+       "Familles de 2",
+       "33"
+      ],
+      [
+       "Sans évolution",
+       "23"
+      ],
+      [
+       "Légendaires",
+       "12"
+      ]
+     ],
+     "texte": "Un Shyn qui évolue change de forme et de nom. Il garde sa rareté, son comportement et son objet.",
+     "secret": false
+    },
+    {
+     "nom": "Précoce, régulier, tardif",
+     "img": "wiki/img/shyns/braisor.png",
+     "badge": "Profil",
+     "chiffres": [
+      [
+       "Précoce",
+       "fort tôt"
+      ],
+      [
+       "Régulier",
+       "solide partout"
+      ],
+      [
+       "Tardif",
+       "très fort à la fin"
+      ]
+     ],
+     "texte": "Avant d'évoluer, un Shyn se rapproche peu à peu de la force du stade suivant.",
+     "secret": false
+    },
+    {
+     "nom": "Les évolutions spéciales",
+     "img": "wiki/img/shyns/distorsion_portail2.jpg",
+     "badge": "Condition",
+     "chiffres": [
+      [
+       "Familles",
+       "6"
+      ]
+     ],
+     "texte": "Certaines demandent un exploit en plus du niveau : un donjon, un objet équipé, cinq victoires de suite… La fiche du Shyn le dit.",
+     "secret": false
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Toutes les familles",
+     "colonnes": [
+      "Type",
+      "Départ",
+      "Puis",
+      "Puis",
+      "Profil",
+      "Condition spéciale"
+     ],
+     "lignes": [
+      [
+       "Feu",
+       "Toubraise",
+       "Crobraise (niv. 14)",
+       "Rugibraise (niv. 29)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Feu",
+       "Chouflam",
+       "Rapaflam (niv. 18)",
+       "Immorflam (niv. 38)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Feu",
+       "Boulave",
+       "Cognelave (niv. 33)",
+       "Carapalave (niv. 61)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Feu",
+       "Vipyro",
+       "Dracopyro (niv. 64)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Feu",
+       "Calorbite",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Feu",
+       "Champitison",
+       "Renartison (niv. 21)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Feu",
+       "Papicendre",
+       "Scaracendre (niv. 34)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Eau",
+       "Petibulle",
+       "Dauphibulle (niv. 13)",
+       "Nautibulle (niv. 27)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Eau",
+       "Abyssou",
+       "Médabysse (niv. 36)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Eau",
+       "Hydrinou",
+       "Hydronde (niv. 20)",
+       "Hydroyal (niv. 41)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Eau",
+       "Ondouille",
+       "Geysonde (niv. 30)",
+       "Colossonde (niv. 58)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Eau",
+       "Nuagneau",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Eau",
+       "Échouïe",
+       "Goélécho (niv. 32)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Eau",
+       "Papillonde",
+       "Libellonde (niv. 17)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Eau",
+       "Carondée",
+       "Dragondée (niv. 70)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Plante",
+       "Ronchou",
+       "Ronceliane (niv. 19)",
+       "Roncereine (niv. 40)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Plante",
+       "Sporigolo",
+       "Sporiflette (niv. 12)",
+       "Sporogre (niv. 26)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Plante",
+       "Fourmignon",
+       "Mantignon (niv. 37)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Plante",
+       "Pétalou",
+       "Papétale (niv. 15)",
+       "—",
+       "Précoce",
+       "Papétale : sur une route qui mène au Bio-Dôme"
+      ],
+      [
+       "Plante",
+       "Griffeuille",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Plante",
+       "Feuillibou",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Plante",
+       "Tortuvert",
+       "Cervert (niv. 28)",
+       "Dracovert (niv. 63)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Fourmivolt",
+       "Papivolt (niv. 20)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Voltourson",
+       "Tonnours (niv. 39)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Couleuvolt",
+       "Dragovolt (niv. 67)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Cérébrille",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Grognuage",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Zigzaile",
+       "Foudraile (niv. 16)",
+       "Tonnaile (niv. 31)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Crabajoule",
+       "Tortujoule (niv. 42)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Foudre",
+       "Robampère",
+       "Vampère (niv. 35)",
+       "Titampère (niv. 60)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Métal",
+       "Ferrouaf",
+       "Ferroféroce (niv. 38)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Métal",
+       "Clouboum",
+       "Enclumboum (niv. 57)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Métal",
+       "Scaralame",
+       "Papilame (niv. 24)",
+       "—",
+       "Précoce",
+       "Papilame : en gagnant avec un objet équipé"
+      ],
+      [
+       "Métal",
+       "Boulourd",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Métal",
+       "Ferpent",
+       "Ferdragon (niv. 72)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Métal",
+       "Crabricole",
+       "Crabiston (niv. 23)",
+       "Carablinde (niv. 45)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Métal",
+       "Bricolbot",
+       "Cognebot (niv. 31)",
+       "Titanobot (niv. 65)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Métal",
+       "Tournœil",
+       "Hélicœil (niv. 15)",
+       "Vigilœil (niv. 30)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Glace",
+       "Glaglami",
+       "Glagolem (niv. 34)",
+       "Glagéant (niv. 62)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Glace",
+       "Oursorbet",
+       "Oursberg (niv. 25)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Glace",
+       "Flocœil",
+       "Flocouette (niv. 22)",
+       "Floconaigle (niv. 43)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Glace",
+       "Frimaduse",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Glace",
+       "Cristadou",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Glace",
+       "Serpineige",
+       "Dragoneige (niv. 69)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Glace",
+       "Frigorque",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Glace",
+       "Crabigloo",
+       "Tortigloo (niv. 40)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Glace",
+       "Givrillon",
+       "Scorpigivre (niv. 19)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Terre",
+       "Rocopain",
+       "Rocogne (niv. 32)",
+       "Rocolosse (niv. 66)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Terre",
+       "Scarocaille",
+       "Scarasilex (niv. 23)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Terre",
+       "Serpaillou",
+       "Dracaillou (niv. 71)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Terre",
+       "Dodune",
+       "Quartune (niv. 35)",
+       "—",
+       "Régulier",
+       "Quartune : en gagnant dans un donjon"
+      ],
+      [
+       "Terre",
+       "Crabizarre",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Terre",
+       "Carapierre",
+       "Cornapierre (niv. 21)",
+       "Tauropierre (niv. 42)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Terre",
+       "Papoussière",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Piaurore",
+       "Chataurore (niv. 24)",
+       "Aiglaurore (niv. 46)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Lumiduse",
+       "Auréoduse (niv. 33)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Robrille",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Bouloupiote",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Solionceau",
+       "Dragoleil (niv. 68)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Tournesire",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Champixel",
+       "Prismixel (niv. 13)",
+       "Scintixel (niv. 28)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Papilueur",
+       "Frelueur (niv. 22)",
+       "—",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Lumière",
+       "Carasoleil",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Cornuit",
+       "Cobranuit (niv. 20)",
+       "Basilinuit (niv. 44)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Diabulle",
+       "Fantobulle (niv. 29)",
+       "Lugubulle (niv. 59)",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Chenibug",
+       "Crabug (niv. 36)",
+       "—",
+       "Régulier",
+       "Crabug : après cinq victoires de suite sans K.O."
+      ],
+      [
+       "Ténèbres",
+       "Ninjombre",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Crocombre",
+       "Dracombre (niv. 73)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Néantacule",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Champouah",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Noctucode",
+       "Vampicode (niv. 18)",
+       "Cryptocube (niv. 32)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Ténèbres",
+       "Torténèbre",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Temps",
+       "Serpenlent",
+       "Serpentemps (niv. 17)",
+       "Éternaconda (niv. 31)",
+       "Précoce",
+       "—"
+      ],
+      [
+       "Temps",
+       "Tictounet",
+       "Tictaureau (niv. 60)",
+       "—",
+       "Tardif",
+       "—"
+      ],
+      [
+       "Temps",
+       "Fourmicolis",
+       "Lévricolis (niv. 55)",
+       "—",
+       "Tardif",
+       "Lévricolis : avec un comportement Épique"
+      ],
+      [
+       "Temps",
+       "Sabloupiot",
+       "Sablortue (niv. 41)",
+       "—",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Temps",
+       "Horaleine",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Temps",
+       "Cubidule",
+       "Bouclidule (niv. 25)",
+       "Clepsydule (niv. 47)",
+       "Régulier",
+       "—"
+      ],
+      [
+       "Temps",
+       "Champimage",
+       "—",
+       "—",
+       "Seul",
+       "—"
+      ],
+      [
+       "Temps",
+       "Papinstant",
+       "Aiglinstant (niv. 26)",
+       "—",
+       "Précoce",
+       "Aiglinstant : en mettant K.O. un ennemi avant qu'il ait joué"
+      ],
+      [
+       "Temps",
+       "Dragonheure",
+       "—",
+       "—",
+       "Seul",
+       "—"
       ]
      ]
     }
@@ -7390,7 +7731,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "niv. 1–26 ; palier 3 : niv. 34 et +"
+       "surtout niv. 1–26"
       ]
      ],
      "secret": false
@@ -7413,7 +7754,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "niv. 1–26 ; palier 3 : niv. 34 et +"
+       "surtout niv. 1–26"
       ]
      ],
      "secret": false
@@ -7436,7 +7777,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "niv. 1–26 ; palier 3 : niv. 34 et +"
+       "surtout niv. 1–26"
       ]
      ],
      "secret": false
@@ -7459,7 +7800,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 27–58"
+       "surtout niv. 27–58"
       ]
      ],
      "secret": false
@@ -7482,7 +7823,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 27–58"
+       "surtout niv. 27–58"
       ]
      ],
      "secret": false
@@ -7505,7 +7846,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 27–58"
+       "surtout niv. 27–58"
       ]
      ],
      "secret": false
@@ -7528,7 +7869,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 27–58"
+       "surtout niv. 27–58"
       ]
      ],
      "secret": false
@@ -7551,7 +7892,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 59 et +"
+       "surtout niv. 59 et +"
       ]
      ],
      "secret": false
@@ -7574,7 +7915,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 59 et +"
+       "surtout niv. 59 et +"
       ]
      ],
      "secret": false
@@ -7597,7 +7938,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Sauvages",
-       "zones niv. 59 et +"
+       "surtout niv. 59 et +"
       ]
      ],
      "secret": false
@@ -7634,7 +7975,7 @@ window.WIKI["shyns"] = {
        "Eau",
        "Eau",
        "Magmapolis",
-       "niv. 1–26 ; palier 3 : niv. 34 et +"
+       "niv. 1–26"
       ],
       [
        "Eau",
@@ -7642,7 +7983,7 @@ window.WIKI["shyns"] = {
        "Plante",
        "Plante",
        "Hydropole",
-       "niv. 1–26 ; palier 3 : niv. 34 et +"
+       "niv. 1–26"
       ],
       [
        "Plante",
@@ -7650,7 +7991,7 @@ window.WIKI["shyns"] = {
        "Feu",
        "Feu",
        "Bio-Dôme",
-       "niv. 1–26 ; palier 3 : niv. 34 et +"
+       "niv. 1–26"
       ],
       [
        "Foudre",
@@ -7773,7 +8114,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "50"
+       "52"
       ],
       [
        "Recharge",
@@ -7809,32 +8150,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Attaque +30 % pendant 3 tours. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Brasier",
-     "img": "wiki/img/shyns/type_feu.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Feu"
-      ],
-      [
-       "Puissance",
-       "68"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Frappe tous les ennemis. Cible : tous les ennemis.",
+     "texte": "Toute l'équipe : attaque +22 % pendant 3 tours. Cible : toute l'équipe.",
      "secret": false
     },
     {
@@ -7884,7 +8200,7 @@ window.WIKI["shyns"] = {
        "niv. 3"
       ]
      ],
-     "texte": "Ralentit la cible. Cible : 1 ennemi.",
+     "texte": "Ralentit la cible et recule sa jauge de 20 %. Cible : 1 ennemi.",
      "secret": false
     },
     {
@@ -7909,32 +8225,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Soigne l'allié le plus faible (30 %). Cible : allié le plus faible.",
-     "secret": false
-    },
-    {
-     "nom": "Déluge",
-     "img": "wiki/img/shyns/type_eau.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Eau"
-      ],
-      [
-       "Puissance",
-       "68"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Frappe tous les ennemis. Cible : tous les ennemis.",
+     "texte": "Soigne toute l'équipe (16 % des PV). Cible : toute l'équipe.",
      "secret": false
     },
     {
@@ -7948,7 +8239,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "30"
+       "33"
       ],
       [
        "Recharge",
@@ -7973,7 +8264,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "48"
+       "51"
       ],
       [
        "Recharge",
@@ -7984,7 +8275,7 @@ window.WIKI["shyns"] = {
        "niv. 3"
       ]
      ],
-     "texte": "Rend la moitié des dégâts en PV. Cible : 1 ennemi.",
+     "texte": "Rend 40 % des dégâts en PV. Cible : 1 ennemi.",
      "secret": false
     },
     {
@@ -8009,32 +8300,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Bouclier de 25 % des PV. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Floraison",
-     "img": "wiki/img/shyns/type_plante.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Plante"
-      ],
-      [
-       "Puissance",
-       "86"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Très gros coup sur une cible. Cible : 1 ennemi.",
+     "texte": "Bouclier de 22 % des PV. Cible : soi-même.",
      "secret": false
     },
     {
@@ -8084,7 +8350,7 @@ window.WIKI["shyns"] = {
        "niv. 3"
       ]
      ],
-     "texte": "35 % de chances d'étourdir. Cible : 1 ennemi.",
+     "texte": "28 % de chances d'étourdir. Cible : 1 ennemi.",
      "secret": false
     },
     {
@@ -8109,32 +8375,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Vitesse +40 % pendant 3 tours. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Tonnerre",
-     "img": "wiki/img/shyns/type_foudre.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Foudre"
-      ],
-      [
-       "Puissance",
-       "68"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Frappe tous les ennemis. Cible : tous les ennemis.",
+     "texte": "Toute l'équipe : vitesse +20 % pendant 2 tours, jauge avancée de 12 %. Cible : toute l'équipe.",
      "secret": false
     },
     {
@@ -8209,32 +8450,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Défense +40 % pendant 3 tours. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Marteau",
-     "img": "wiki/img/shyns/type_metal.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Métal"
-      ],
-      [
-       "Puissance",
-       "90"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Très gros coup sur une cible. Cible : 1 ennemi.",
+     "texte": "Toute l'équipe : défense +18 % pendant 3 tours. Cible : toute l'équipe.",
      "secret": false
     },
     {
@@ -8248,7 +8464,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "30"
+       "31"
       ],
       [
        "Recharge",
@@ -8309,32 +8525,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Bouclier de 30 % des PV. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Blizzard",
-     "img": "wiki/img/shyns/type_glace.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Glace"
-      ],
-      [
-       "Puissance",
-       "66"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Frappe tous les ennemis. Cible : tous les ennemis.",
+     "texte": "Bouclier de 26 % des PV. Cible : soi-même.",
      "secret": false
     },
     {
@@ -8348,7 +8539,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "30"
+       "31"
       ],
       [
        "Recharge",
@@ -8373,7 +8564,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "52"
+       "54"
       ],
       [
        "Recharge",
@@ -8409,32 +8600,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Défense +40 % pendant 3 tours. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Séisme",
-     "img": "wiki/img/shyns/type_terre.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Terre"
-      ],
-      [
-       "Puissance",
-       "70"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Frappe tous les ennemis. Cible : tous les ennemis.",
+     "texte": "Toute l'équipe : défense +25 % pendant 3 tours. Cible : toute l'équipe.",
      "secret": false
     },
     {
@@ -8448,7 +8614,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "30"
+       "31"
       ],
       [
        "Recharge",
@@ -8473,7 +8639,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "50"
+       "51"
       ],
       [
        "Recharge",
@@ -8502,39 +8668,14 @@ window.WIKI["shyns"] = {
       ],
       [
        "Recharge",
-       "3 tours"
+       "4 tours"
       ],
       [
        "Apprise",
        "niv. 8"
       ]
      ],
-     "texte": "Soigne l'allié le plus faible (35 %). Cible : allié le plus faible.",
-     "secret": false
-    },
-    {
-     "nom": "Nova",
-     "img": "wiki/img/shyns/type_lumiere.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Lumière"
-      ],
-      [
-       "Puissance",
-       "88"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Très gros coup sur une cible. Cible : 1 ennemi.",
+     "texte": "Soigne l'allié le plus faible (27 % des PV). Cible : allié le plus faible.",
      "secret": false
     },
     {
@@ -8573,7 +8714,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Puissance",
-       "50"
+       "52"
       ],
       [
        "Recharge",
@@ -8584,7 +8725,7 @@ window.WIKI["shyns"] = {
        "niv. 3"
       ]
      ],
-     "texte": "Rend la moitié des dégâts en PV. Cible : 1 ennemi.",
+     "texte": "Rend 55 % des dégâts en PV. Cible : 1 ennemi.",
      "secret": false
     },
     {
@@ -8609,32 +8750,7 @@ window.WIKI["shyns"] = {
        "niv. 8"
       ]
      ],
-     "texte": "Attaque +30 % pendant 3 tours. Cible : soi-même.",
-     "secret": false
-    },
-    {
-     "nom": "Néant",
-     "img": "wiki/img/shyns/type_tenebres.png",
-     "badge": "Ultime",
-     "chiffres": [
-      [
-       "Type",
-       "Ténèbres"
-      ],
-      [
-       "Puissance",
-       "88"
-      ],
-      [
-       "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
-      ]
-     ],
-     "texte": "Très gros coup sur une cible. Cible : 1 ennemi.",
+     "texte": "Tous les ennemis : attaque -25 %. Cible : tous les ennemis.",
      "secret": false
     },
     {
@@ -8684,7 +8800,7 @@ window.WIKI["shyns"] = {
        "niv. 3"
       ]
      ],
-     "texte": "35 % de chances d'étourdir. Cible : 1 ennemi.",
+     "texte": "Recule la jauge de la cible de 30 %. Cible : 1 ennemi.",
      "secret": false
     },
     {
@@ -8702,69 +8818,40 @@ window.WIKI["shyns"] = {
       ],
       [
        "Recharge",
-       "3 tours"
+       "4 tours"
       ],
       [
        "Apprise",
        "niv. 8"
       ]
      ],
-     "texte": "Rend 35 % de ses PV. Cible : soi-même.",
+     "texte": "Rend 30 % de ses PV et avance sa jauge de 25 %. Cible : soi-même.",
      "secret": false
     },
     {
-     "nom": "Paradoxe",
-     "img": "wiki/img/shyns/type_temps.png",
-     "badge": "Ultime",
+     "nom": "Ultime : une par espèce",
+     "img": "wiki/img/shyns/phoenix.png",
+     "badge": "Niveau 14",
      "chiffres": [
       [
-       "Type",
-       "Temps"
+       "Espèces",
+       "176"
       ],
       [
-       "Puissance",
-       "68"
+       "Formes",
+       "20"
       ],
       [
        "Recharge",
-       "4 tours"
-      ],
-      [
-       "Apprise",
-       "niv. 14"
+       "3 ou 4 tours"
       ]
      ],
-     "texte": "Frappe tous les ennemis. Cible : tous les ennemis.",
-     "secret": false
-    },
-    {
-     "nom": "Recharge",
-     "img": "wiki/img/shyns/type_temps.png",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Base",
-       "aucune"
-      ],
-      [
-       "Forte",
-       "2 tours"
-      ],
-      [
-       "Soutien",
-       "3 tours"
-      ],
-      [
-       "Ultime",
-       "4 tours"
-      ]
-     ],
-     "texte": "Après usage, l'attaque est indisponible pendant ce nombre de tours du Shyn.",
+     "texte": "Chaque Shyn a son attaque ultime à lui, avec son propre nom. Son effet est écrit dans le tableau et sur sa fiche.",
      "secret": false
     },
     {
      "nom": "Calcul des dégâts",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -8784,13 +8871,13 @@ window.WIKI["shyns"] = {
        "±10 %"
       ]
      ],
-     "texte": "Dégâts = puissance × Attaque ÷ Défense × (0,30 + 0,02 × niveau) × avantage de type × critique. Au moins 1 PV.",
+     "texte": "Puissance × Attaque ÷ Défense × niveau × avantage de type × critique.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Toutes les attaques",
+     "titre": "Attaques de type",
      "colonnes": [
       "Type",
       "Attaque",
@@ -8810,17 +8897,17 @@ window.WIKI["shyns"] = {
        "30",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Feu",
        "Flammèche",
        "Forte",
        "3",
-       "50",
+       "52",
        "2 tours",
        "1 ennemi",
-       "brûle 7 % des PV par tour, 3 tours"
+       "Brûle la cible pendant 3 tours."
       ],
       [
        "Feu",
@@ -8829,18 +8916,8 @@ window.WIKI["shyns"] = {
        "8",
        "—",
        "3 tours",
-       "soi-même",
-       "Attaque +30 %, 3 tours"
-      ],
-      [
-       "Feu",
-       "Brasier",
-       "Ultime",
-       "14",
-       "68",
-       "4 tours",
-       "tous les ennemis",
-       "—"
+       "toute l'équipe",
+       "Toute l'équipe : attaque +22 % pendant 3 tours."
       ],
       [
        "Eau",
@@ -8850,7 +8927,7 @@ window.WIKI["shyns"] = {
        "30",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Eau",
@@ -8860,7 +8937,7 @@ window.WIKI["shyns"] = {
        "50",
        "2 tours",
        "1 ennemi",
-       "Vitesse −25 %, 2 tours"
+       "Ralentit la cible et recule sa jauge de 20 %."
       ],
       [
        "Eau",
@@ -8869,38 +8946,28 @@ window.WIKI["shyns"] = {
        "8",
        "—",
        "3 tours",
-       "allié le plus faible",
-       "soigne 30 % des PV"
-      ],
-      [
-       "Eau",
-       "Déluge",
-       "Ultime",
-       "14",
-       "68",
-       "4 tours",
-       "tous les ennemis",
-       "—"
+       "toute l'équipe",
+       "Soigne toute l'équipe (16 % des PV)."
       ],
       [
        "Plante",
        "Fouet",
        "Base",
        "1",
-       "30",
+       "33",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Plante",
        "Épines",
        "Forte",
        "3",
-       "48",
+       "51",
        "2 tours",
        "1 ennemi",
-       "rend 50 % des dégâts en PV"
+       "Rend 40 % des dégâts en PV."
       ],
       [
        "Plante",
@@ -8910,17 +8977,7 @@ window.WIKI["shyns"] = {
        "—",
        "3 tours",
        "soi-même",
-       "bouclier de 25 % des PV"
-      ],
-      [
-       "Plante",
-       "Floraison",
-       "Ultime",
-       "14",
-       "86",
-       "4 tours",
-       "1 ennemi",
-       "—"
+       "Bouclier de 22 % des PV."
       ],
       [
        "Foudre",
@@ -8930,7 +8987,7 @@ window.WIKI["shyns"] = {
        "30",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Foudre",
@@ -8940,7 +8997,7 @@ window.WIKI["shyns"] = {
        "48",
        "2 tours",
        "1 ennemi",
-       "35 % de chances d'étourdir 1 tour"
+       "28 % de chances d'étourdir."
       ],
       [
        "Foudre",
@@ -8949,18 +9006,8 @@ window.WIKI["shyns"] = {
        "8",
        "—",
        "3 tours",
-       "soi-même",
-       "Vitesse +40 %, 3 tours"
-      ],
-      [
-       "Foudre",
-       "Tonnerre",
-       "Ultime",
-       "14",
-       "68",
-       "4 tours",
-       "tous les ennemis",
-       "—"
+       "toute l'équipe",
+       "Toute l'équipe : vitesse +20 % pendant 2 tours, jauge avancée de 12 %."
       ],
       [
        "Métal",
@@ -8970,7 +9017,7 @@ window.WIKI["shyns"] = {
        "30",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Métal",
@@ -8980,7 +9027,7 @@ window.WIKI["shyns"] = {
        "52",
        "2 tours",
        "1 ennemi",
-       "Défense −25 %, 2 tours"
+       "Baisse la défense de la cible."
       ],
       [
        "Métal",
@@ -8989,28 +9036,18 @@ window.WIKI["shyns"] = {
        "8",
        "—",
        "3 tours",
-       "soi-même",
-       "Défense +40 %, 3 tours"
-      ],
-      [
-       "Métal",
-       "Marteau",
-       "Ultime",
-       "14",
-       "90",
-       "4 tours",
-       "1 ennemi",
-       "—"
+       "toute l'équipe",
+       "Toute l'équipe : défense +18 % pendant 3 tours."
       ],
       [
        "Glace",
        "Givre",
        "Base",
        "1",
-       "30",
+       "31",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Glace",
@@ -9020,7 +9057,7 @@ window.WIKI["shyns"] = {
        "50",
        "2 tours",
        "1 ennemi",
-       "Vitesse −30 %, 2 tours"
+       "Ralentit la cible."
       ],
       [
        "Glace",
@@ -9030,37 +9067,27 @@ window.WIKI["shyns"] = {
        "—",
        "3 tours",
        "soi-même",
-       "bouclier de 30 % des PV"
-      ],
-      [
-       "Glace",
-       "Blizzard",
-       "Ultime",
-       "14",
-       "66",
-       "4 tours",
-       "tous les ennemis",
-       "—"
+       "Bouclier de 26 % des PV."
       ],
       [
        "Terre",
        "Caillou",
        "Base",
        "1",
-       "30",
+       "31",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Terre",
        "Secousse",
        "Forte",
        "3",
-       "52",
+       "54",
        "2 tours",
        "1 ennemi",
-       "Attaque −25 %, 2 tours"
+       "Baisse l'attaque de la cible."
       ],
       [
        "Terre",
@@ -9069,38 +9096,28 @@ window.WIKI["shyns"] = {
        "8",
        "—",
        "3 tours",
-       "soi-même",
-       "Défense +40 %, 3 tours"
-      ],
-      [
-       "Terre",
-       "Séisme",
-       "Ultime",
-       "14",
-       "70",
-       "4 tours",
-       "tous les ennemis",
-       "—"
+       "toute l'équipe",
+       "Toute l'équipe : défense +25 % pendant 3 tours."
       ],
       [
        "Lumière",
        "Rayon",
        "Base",
        "1",
-       "30",
+       "31",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Lumière",
        "Éclat pur",
        "Forte",
        "3",
-       "50",
+       "51",
        "2 tours",
        "1 ennemi",
-       "Attaque −25 %, 2 tours"
+       "Baisse l'attaque de la cible."
       ],
       [
        "Lumière",
@@ -9108,19 +9125,9 @@ window.WIKI["shyns"] = {
        "Soutien",
        "8",
        "—",
-       "3 tours",
-       "allié le plus faible",
-       "soigne 35 % des PV"
-      ],
-      [
-       "Lumière",
-       "Nova",
-       "Ultime",
-       "14",
-       "88",
        "4 tours",
-       "1 ennemi",
-       "—"
+       "allié le plus faible",
+       "Soigne l'allié le plus faible (27 % des PV)."
       ],
       [
        "Ténèbres",
@@ -9130,17 +9137,17 @@ window.WIKI["shyns"] = {
        "30",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Ténèbres",
        "Morsure",
        "Forte",
        "3",
-       "50",
+       "52",
        "2 tours",
        "1 ennemi",
-       "rend 50 % des dégâts en PV"
+       "Rend 55 % des dégâts en PV."
       ],
       [
        "Ténèbres",
@@ -9149,18 +9156,8 @@ window.WIKI["shyns"] = {
        "8",
        "—",
        "3 tours",
-       "soi-même",
-       "Attaque +30 %, 3 tours"
-      ],
-      [
-       "Ténèbres",
-       "Néant",
-       "Ultime",
-       "14",
-       "88",
-       "4 tours",
-       "1 ennemi",
-       "—"
+       "tous les ennemis",
+       "Tous les ennemis : attaque -25 %."
       ],
       [
        "Temps",
@@ -9170,7 +9167,7 @@ window.WIKI["shyns"] = {
        "30",
        "aucune",
        "1 ennemi",
-       "—"
+       "Attaque de base."
       ],
       [
        "Temps",
@@ -9180,7 +9177,7 @@ window.WIKI["shyns"] = {
        "46",
        "2 tours",
        "1 ennemi",
-       "35 % de chances d'étourdir 1 tour"
+       "Recule la jauge de la cible de 30 %."
       ],
       [
        "Temps",
@@ -9188,64 +9185,1430 @@ window.WIKI["shyns"] = {
        "Soutien",
        "8",
        "—",
-       "3 tours",
-       "soi-même",
-       "rend 35 % de ses PV"
-      ],
-      [
-       "Temps",
-       "Paradoxe",
-       "Ultime",
-       "14",
-       "68",
        "4 tours",
-       "tous les ennemis",
-       "—"
+       "soi-même",
+       "Rend 30 % de ses PV et avance sa jauge de 25 %."
       ]
      ]
     },
     {
-     "titre": "Multiplicateur de dégâts selon le niveau",
+     "titre": "Les 176 ultimes",
      "colonnes": [
-      "Niveau de l'attaquant",
-      "Multiplicateur"
+      "Shyn",
+      "Type",
+      "Ultime",
+      "Puissance",
+      "Cible",
+      "Effet"
      ],
      "lignes": [
       [
-       "1",
-       "×0,32"
+       "Immorflam",
+       "Feu",
+       "Renaissance ardente",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
       ],
       [
-       "5",
-       "×0,40"
+       "Hydroyal",
+       "Eau",
+       "Cent morsures",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
       ],
       [
-       "10",
-       "×0,50"
+       "Roncereine",
+       "Plante",
+       "Mâchoire d'acier",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
       ],
       [
-       "16",
-       "×0,62"
+       "Toubraise",
+       "Feu",
+       "Charge de braise",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
       ],
       [
-       "25",
-       "×0,80"
+       "Chouflam",
+       "Feu",
+       "Bec de fournaise",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
       ],
       [
-       "32",
-       "×0,94"
+       "Boulave",
+       "Feu",
+       "Goutte de magma",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
       ],
       [
-       "50",
-       "×1,30"
+       "Cognelave",
+       "Feu",
+       "Poing de cendre",
+       "88",
+       "1 ennemi",
+       "Très gros coup sur une cible."
       ],
       [
-       "75",
-       "×1,80"
+       "Vipyro",
+       "Feu",
+       "Collerette incendiaire",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
       ],
       [
-       "100",
-       "×2,30"
+       "Renartison",
+       "Feu",
+       "Valse des flammes",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Scaracendre",
+       "Feu",
+       "Dard brûlant",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Calorbite",
+       "Feu",
+       "Surchauffe",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Crobraise",
+       "Feu",
+       "Festin de lave",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Petibulle",
+       "Eau",
+       "Petite marée",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Abyssou",
+       "Eau",
+       "Lanterne des fonds",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Hydrinou",
+       "Eau",
+       "Jet torsadé",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Ondouille",
+       "Eau",
+       "Goutte tranchante",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Nuagneau",
+       "Eau",
+       "Averse battante",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Dauphibulle",
+       "Eau",
+       "Lame de courant",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Libellonde",
+       "Eau",
+       "Brise d'écume",
+       "88",
+       "1 ennemi",
+       "Très gros coup sur une cible."
+      ],
+      [
+       "Nautibulle",
+       "Eau",
+       "Étreinte spirale",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Geysonde",
+       "Eau",
+       "Colonne bouillante",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Médabysse",
+       "Eau",
+       "Voile urticant",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Hydronde",
+       "Eau",
+       "Crue soudaine",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Goélécho",
+       "Eau",
+       "Plongeon glacé",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Colossonde",
+       "Eau",
+       "Mur d'eau",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Ronchou",
+       "Plante",
+       "Fouet de ronces",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Sporigolo",
+       "Plante",
+       "Nuage de spores",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Fourmignon",
+       "Plante",
+       "Réseau souterrain",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Pétalou",
+       "Plante",
+       "Tempête de pollen",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Cervert",
+       "Plante",
+       "Éclosion brusque",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Ronceliane",
+       "Plante",
+       "Nœud de lianes",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Griffeuille",
+       "Plante",
+       "Sève toxique",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Sporogre",
+       "Plante",
+       "Racine noire",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Mantignon",
+       "Plante",
+       "Vrille perçante",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Fourmivolt",
+       "Foudre",
+       "Court-circuit",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Voltourson",
+       "Foudre",
+       "Bond éclair",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Foudraile",
+       "Foudre",
+       "Piqué foudroyant",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Couleuvolt",
+       "Foudre",
+       "Arc serpentin",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Cérébrille",
+       "Foudre",
+       "Migraine magnétique",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Grognuage",
+       "Foudre",
+       "Gros nuage noir",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Vampère",
+       "Foudre",
+       "Couronne d'arcs",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Titampère",
+       "Foudre",
+       "Poing de tonnerre",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Tonnaile",
+       "Foudre",
+       "Serres d'orage",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Ferrouaf",
+       "Métal",
+       "Morsure de rouille",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Cognebot",
+       "Métal",
+       "Double marteau",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et recule leur jauge de 10 %."
+      ],
+      [
+       "Hélicœil",
+       "Métal",
+       "Tir croisé",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Clouboum",
+       "Métal",
+       "Engrenage broyeur",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Scaralame",
+       "Métal",
+       "Mille lames",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Boulourd",
+       "Métal",
+       "Boulon perdu",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Ferpent",
+       "Métal",
+       "Ressort tendu",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Enclumboum",
+       "Métal",
+       "Coup d'enclume",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Glaglami",
+       "Glace",
+       "Estoc de givre",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Oursorbet",
+       "Glace",
+       "Museau froid",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Glagolem",
+       "Glace",
+       "Fléau gelé",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Flocœil",
+       "Glace",
+       "Orbite polaire",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Flocouette",
+       "Glace",
+       "Plume de verglas",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Frimaduse",
+       "Glace",
+       "Pluie de stalactites",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Cristadou",
+       "Glace",
+       "Éclat cristallin",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Serpineige",
+       "Glace",
+       "Avalanche",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Floconaigle",
+       "Glace",
+       "Rideau d'aurore",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Scorpigivre",
+       "Glace",
+       "Aiguille de glace",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Frigorque",
+       "Glace",
+       "Corne de narval",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Oursberg",
+       "Glace",
+       "Glissade furieuse",
+       "88",
+       "1 ennemi",
+       "Très gros coup sur une cible."
+      ],
+      [
+       "Glagéant",
+       "Glace",
+       "Fracas de banquise",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Rocopain",
+       "Terre",
+       "Poing de basalte",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Cornapierre",
+       "Terre",
+       "Réplique sismique",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Scarocaille",
+       "Terre",
+       "Grain de sable",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Serpaillou",
+       "Terre",
+       "Faille ouverte",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Rocogne",
+       "Terre",
+       "Boulets jumeaux",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Quartune",
+       "Terre",
+       "Prisme de quartz",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Dodune",
+       "Terre",
+       "Coulée de sable",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Rocolosse",
+       "Terre",
+       "Pierre levée",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Tauropierre",
+       "Terre",
+       "Impact de météore",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Scarasilex",
+       "Terre",
+       "Pointe de silex",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Prismixel",
+       "Lumière",
+       "Rayon décomposé",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Piaurore",
+       "Lumière",
+       "Premier rayon",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Lumiduse",
+       "Lumière",
+       "Lampe aveuglante",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Robrille",
+       "Lumière",
+       "Marteau de l'aube",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Bouloupiote",
+       "Lumière",
+       "Pleins feux",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Solionceau",
+       "Lumière",
+       "Corne de lumière",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Auréoduse",
+       "Lumière",
+       "Halo pesant",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Scintixel",
+       "Lumière",
+       "Mille éclats",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Tournesire",
+       "Lumière",
+       "Coup de soleil",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Frelueur",
+       "Lumière",
+       "Glyphe ardent",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Aiglaurore",
+       "Lumière",
+       "Couronne solaire",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Cornuit",
+       "Ténèbres",
+       "Sommeil lourd",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Diabulle",
+       "Ténèbres",
+       "Tache d'encre",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Chenibug",
+       "Ténèbres",
+       "Écran bleu",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Ninjombre",
+       "Ténèbres",
+       "Cape d'illusions",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Crocombre",
+       "Ténèbres",
+       "Mauvais tour",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Néantacule",
+       "Ténèbres",
+       "Trou noir",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Fantobulle",
+       "Ténèbres",
+       "Frisson",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Cryptocube",
+       "Ténèbres",
+       "Regard scellé",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Basilinuit",
+       "Ténèbres",
+       "Remous d'ombre",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Bouclidule",
+       "Temps",
+       "Retour arrière",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Serpenlent",
+       "Temps",
+       "Coup en retard",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et recule leur jauge de 10 %."
+      ],
+      [
+       "Tictounet",
+       "Temps",
+       "Clé du temps",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Fourmicolis",
+       "Temps",
+       "Livraison express",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Éternaconda",
+       "Temps",
+       "Nœud coulant",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Sabloupiot",
+       "Temps",
+       "Cuisson lente",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Tictaureau",
+       "Temps",
+       "Minuit sonné",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Clepsydule",
+       "Temps",
+       "Sablier renversé",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Lévricolis",
+       "Temps",
+       "Signal relayé",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Horaleine",
+       "Temps",
+       "Marée des heures",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Aiglinstant",
+       "Temps",
+       "Instant figé",
+       "88",
+       "1 ennemi",
+       "Très gros coup sur une cible."
+      ],
+      [
+       "Cubidule",
+       "Temps",
+       "Huit de suite",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Champouah",
+       "Ténèbres",
+       "Message indésirable",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Crabricole",
+       "Métal",
+       "Pince hydraulique",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Vampicode",
+       "Ténèbres",
+       "Code brisé",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Lugubulle",
+       "Ténèbres",
+       "Main froide",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Crabug",
+       "Ténèbres",
+       "Prise de contrôle",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et recule leur jauge de 10 %."
+      ],
+      [
+       "Zigzaile",
+       "Foudre",
+       "Griffe électrique",
+       "88",
+       "1 ennemi",
+       "Très gros coup sur une cible."
+      ],
+      [
+       "Champitison",
+       "Feu",
+       "Poudre aux yeux",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Crabajoule",
+       "Foudre",
+       "Pince à haute tension",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Robampère",
+       "Foudre",
+       "Montée en tension",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Rapaflam",
+       "Feu",
+       "Rafale ionisée",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Tonnours",
+       "Foudre",
+       "Bobine folle",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Bricolbot",
+       "Métal",
+       "Coup de bielle",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Crabiston",
+       "Métal",
+       "Course du piston",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Tournœil",
+       "Métal",
+       "Dent d'acier",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Vigilœil",
+       "Métal",
+       "Œil de la vigie",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Titanobot",
+       "Métal",
+       "Poids du titan",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Ferroféroce",
+       "Métal",
+       "Garde de fer",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Feuillibou",
+       "Plante",
+       "Lame d'érable",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Sporiflette",
+       "Plante",
+       "Chapeau sauteur",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et recule leur jauge de 10 %."
+      ],
+      [
+       "Crabizarre",
+       "Terre",
+       "Pince difforme",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Cobranuit",
+       "Ténèbres",
+       "Double crochet",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Rugibraise",
+       "Feu",
+       "Triple rugissement",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Champixel",
+       "Lumière",
+       "Flash saturé",
+       "84",
+       "1 ennemi",
+       "Rejoue aussitôt s'il met K.O."
+      ],
+      [
+       "Serpentemps",
+       "Temps",
+       "Boucle serrée",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Crabigloo",
+       "Glace",
+       "Prison à six faces",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et recule leur jauge de 10 %."
+      ],
+      [
+       "Échouïe",
+       "Eau",
+       "Onde de sonar",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Champimage",
+       "Temps",
+       "Somme finale",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Chataurore",
+       "Lumière",
+       "Dernier mot",
+       "76",
+       "1 ennemi",
+       "45 % de chances d'étourdir."
+      ],
+      [
+       "Dracopyro",
+       "Feu",
+       "Souffle du brasier",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Papicendre",
+       "Feu",
+       "Battement gris",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Carapalave",
+       "Feu",
+       "Éruption dorsale",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Papillonde",
+       "Eau",
+       "Pluie de couleurs",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Carondée",
+       "Eau",
+       "Bouclier de corail",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et recule leur jauge de 10 %."
+      ],
+      [
+       "Dragondée",
+       "Eau",
+       "Colère des mers",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Tortuvert",
+       "Plante",
+       "Tapis de mousse",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Papétale",
+       "Plante",
+       "Danse des pétales",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Dracovert",
+       "Plante",
+       "Souffle des bois",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Dragovolt",
+       "Foudre",
+       "Souffle de foudre",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Papivolt",
+       "Foudre",
+       "Ailes chargées",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Tortujoule",
+       "Foudre",
+       "Tour de turbine",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Carablinde",
+       "Métal",
+       "Charge blindée",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Papilame",
+       "Métal",
+       "Reflet coupant",
+       "41",
+       "tous les ennemis",
+       "Frappe et brûle tous les ennemis."
+      ],
+      [
+       "Ferdragon",
+       "Métal",
+       "Souffle de limaille",
+       "74",
+       "1 ennemi",
+       "Frappe et se protège (bouclier de 15 % des PV)."
+      ],
+      [
+       "Givrillon",
+       "Glace",
+       "Souffle de flocons",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Tortigloo",
+       "Glace",
+       "Dérive des glaces",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Dragoneige",
+       "Glace",
+       "Souffle polaire",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Carapierre",
+       "Terre",
+       "Roulé-boulé",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Papoussière",
+       "Terre",
+       "Tourbillon sec",
+       "76",
+       "1 ennemi",
+       "Baisse la défense de 30 %."
+      ],
+      [
+       "Dracaillou",
+       "Terre",
+       "Souffle de poussière",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Papilueur",
+       "Lumière",
+       "Lueur d'été",
+       "82",
+       "1 ennemi",
+       "+45 % sur une cible presque intacte."
+      ],
+      [
+       "Carasoleil",
+       "Lumière",
+       "Carapace de midi",
+       "88",
+       "1 ennemi",
+       "Très gros coup sur une cible."
+      ],
+      [
+       "Dragoleil",
+       "Lumière",
+       "Souffle d'or",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Noctucode",
+       "Ténèbres",
+       "Poudre de nuit",
+       "52",
+       "tous les ennemis",
+       "Frappe tous les ennemis."
+      ],
+      [
+       "Torténèbre",
+       "Ténèbres",
+       "Mille regards",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Dracombre",
+       "Ténèbres",
+       "Souffle du néant",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Sablortue",
+       "Temps",
+       "Heure perdue",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Papinstant",
+       "Temps",
+       "Un seul jour",
+       "72",
+       "1 ennemi",
+       "Recule la jauge de la cible de 45 %."
+      ],
+      [
+       "Dragonheure",
+       "Temps",
+       "Souffle des siècles",
+       "78",
+       "1 ennemi",
+       "Rend 40 % des dégâts en PV."
+      ],
+      [
+       "Majesylve",
+       "Plante",
+       "Cœur de la forêt",
+       "76",
+       "1 ennemi",
+       "+45 % sur une cible qui a un effet négatif."
+      ],
+      [
+       "Solphénix",
+       "Feu",
+       "Aube de feu",
+       "72",
+       "1 ennemi",
+       "+60 % sur une cible sous la moitié de ses PV."
+      ],
+      [
+       "Abyssorque",
+       "Eau",
+       "Pression des abysses",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Fantonnerre",
+       "Foudre",
+       "Nuit d'orage",
+       "43",
+       "tous les ennemis",
+       "Frappe et ralentit tous les ennemis."
+      ],
+      [
+       "Chevacier",
+       "Métal",
+       "Lance de l'égide",
+       "76",
+       "1 ennemi",
+       "Baisse la vitesse de 35 %."
+      ],
+      [
+       "Cristalion",
+       "Glace",
+       "Hiver sans fin",
+       "45",
+       "tous les ennemis",
+       "Frappe tous les ennemis et baisse leur attaque."
+      ],
+      [
+       "Montaureau",
+       "Terre",
+       "Réveil de la montagne",
+       "78",
+       "1 ennemi",
+       "Gros coup, prêt un tour plus tôt."
+      ],
+      [
+       "Solaigle",
+       "Lumière",
+       "Zénith absolu",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
+      ],
+      [
+       "Cosmorsure",
+       "Ténèbres",
+       "Fin de toute chose",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Dévoretemps",
+       "Temps",
+       "Dévoreur d'heures",
+       "80",
+       "1 ennemi",
+       "Baisse l'attaque de 30 %."
+      ],
+      [
+       "Séraphauve",
+       "Lumière",
+       "Jugement clair",
+       "67",
+       "1 ennemi",
+       "Ignore 30 % de la défense."
+      ],
+      [
+       "Éterméduse",
+       "Temps",
+       "Éternité",
+       "68",
+       "1 ennemi",
+       "Brûle fort pendant 3 tours."
       ]
      ]
     }
@@ -9257,7 +10620,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Célérité",
-     "img": "wiki/img/shyns/fornaxis.png",
+     "img": "wiki/img/shyns/phoenix.png",
      "badge": "Oiseau",
      "chiffres": [
       [
@@ -9266,15 +10629,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Fornaxis"
-      ],
-      [
-       "PV · Att",
-       "×0,90 · ×1,10"
-      ],
-      [
-       "Déf · Vit",
-       "×0,85 · ×1,25"
+       "Immorflam"
       ]
      ],
      "texte": "Agit en premier au début du combat.",
@@ -9282,7 +10637,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Venin",
-     "img": "wiki/img/shyns/pyrothorax.png",
+     "img": "wiki/img/shyns/hydre_mut.png",
      "badge": "Serpent",
      "chiffres": [
       [
@@ -9291,15 +10646,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Pyrothorax"
-      ],
-      [
-       "PV · Att",
-       "×1,00 · ×1,15"
-      ],
-      [
-       "Déf · Vit",
-       "×0,90 · ×1,05"
+       "Hydroyal"
       ]
      ],
      "texte": "Ses attaques ont 20 % de chances de brûler.",
@@ -9316,15 +10663,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Braisor"
-      ],
-      [
-       "PV · Att",
-       "×1,10 · ×1,05"
-      ],
-      [
-       "Déf · Vit",
-       "×1,05 · ×0,95"
+       "Toubraise"
       ]
      ],
      "texte": "Sa première attaque frappe 30 % plus fort.",
@@ -9341,15 +10680,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Flammyre"
-      ],
-      [
-       "PV · Att",
-       "×1,00 · ×1,10"
-      ],
-      [
-       "Déf · Vit",
-       "×1,00 · ×1,00"
+       "Renartison"
       ]
      ],
      "texte": "Subit 10 % de dégâts en moins.",
@@ -9366,15 +10697,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Magmatron"
-      ],
-      [
-       "PV · Att",
-       "×1,25 · ×0,85"
-      ],
-      [
-       "Déf · Vit",
-       "×1,10 · ×0,80"
+       "Boulave"
       ]
      ],
      "texte": "Récupère 5 % de ses PV à chacun de ses tours.",
@@ -9391,15 +10714,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Calorix"
-      ],
-      [
-       "PV · Att",
-       "×0,85 · ×1,05"
-      ],
-      [
-       "Déf · Vit",
-       "×1,10 · ×1,10"
+       "Calorbite"
       ]
      ],
      "texte": "Coups critiques deux fois plus fréquents.",
@@ -9407,7 +10722,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Racines",
-     "img": "wiki/img/shyns/roncelame.png",
+     "img": "wiki/img/shyns/ronce.png",
      "badge": "Végétal",
      "chiffres": [
       [
@@ -9416,15 +10731,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Roncelame"
-      ],
-      [
-       "PV · Att",
-       "×1,15 · ×0,95"
-      ],
-      [
-       "Déf · Vit",
-       "×1,15 · ×0,80"
+       "Roncereine"
       ]
      ],
      "texte": "Commence le combat avec un bouclier.",
@@ -9441,15 +10748,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Marémence"
-      ],
-      [
-       "PV · Att",
-       "×1,00 · ×1,00"
-      ],
-      [
-       "Déf · Vit",
-       "×0,95 · ×1,10"
+       "Petibulle"
       ]
      ],
      "texte": "Vitesse augmentée de 15 %.",
@@ -9466,15 +10765,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Surtison"
-      ],
-      [
-       "PV · Att",
-       "×0,90 · ×1,15"
-      ],
-      [
-       "Déf · Vit",
-       "×0,90 · ×1,15"
+       "Scaracendre"
       ]
      ],
      "texte": "Frappe 25 % plus fort les cibles blessées.",
@@ -9491,15 +10782,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Abyssome"
-      ],
-      [
-       "PV · Att",
-       "×1,05 · ×0,95"
-      ],
-      [
-       "Déf · Vit",
-       "×0,95 · ×1,05"
+       "Abyssou"
       ]
      ],
      "texte": "Esquive 15 % des attaques.",
@@ -9516,15 +10799,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Cindraq"
-      ],
-      [
-       "PV · Att",
-       "×1,30 · ×1,05"
-      ],
-      [
-       "Déf · Vit",
-       "×1,25 · ×0,65"
+       "Cognelave"
       ]
      ],
      "texte": "Insensible à l'étourdissement, subit 15 % de dégâts en moins.",
@@ -9541,15 +10816,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Robotron"
-      ],
-      [
-       "PV · Att",
-       "×1,05 · ×1,10"
-      ],
-      [
-       "Déf · Vit",
-       "×1,20 · ×0,80"
+       "Crabricole"
       ]
      ],
      "texte": "Renvoie 10 % des dégâts reçus à l'attaquant.",
@@ -9566,15 +10833,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Chiffre"
-      ],
-      [
-       "PV · Att",
-       "×0,85 · ×1,10"
-      ],
-      [
-       "Déf · Vit",
-       "×0,85 · ×1,30"
+       "Vampicode"
       ]
      ],
      "texte": "Démarre le combat presque prêt et esquive 10 % des attaques.",
@@ -9591,15 +10850,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Pourriel"
-      ],
-      [
-       "PV · Att",
-       "×1,20 · ×0,90"
-      ],
-      [
-       "Déf · Vit",
-       "×1,05 · ×0,85"
+       "Champouah"
       ]
      ],
      "texte": "Quand il est frappé, 20 % de chances de ralentir l'attaquant.",
@@ -9616,15 +10867,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Magmate"
-      ],
-      [
-       "PV · Att",
-       "×1,25 · ×0,85"
-      ],
-      [
-       "Déf · Vit",
-       "×1,35 · ×0,65"
+       "Carapalave"
       ]
      ],
      "texte": "Subit 25 % de dégâts en moins tant que ses PV dépassent la moitié.",
@@ -9641,15 +10884,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Cendrille"
-      ],
-      [
-       "PV · Att",
-       "×0,85 · ×1,05"
-      ],
-      [
-       "Déf · Vit",
-       "×0,90 · ×1,25"
+       "Papicendre"
       ]
      ],
      "texte": "Quand il attaque, 20 % de chances de ralentir la cible.",
@@ -9666,228 +10901,123 @@ window.WIKI["shyns"] = {
       ],
       [
        "Exemple",
-       "Pyrolis"
-      ],
-      [
-       "PV · Att",
-       "×1,10 · ×1,20"
-      ],
-      [
-       "Déf · Vit",
-       "×1,00 · ×0,95"
+       "Dracopyro"
       ]
      ],
      "texte": "Inflige 12 % de dégâts en plus.",
-     "secret": false
-    },
-    {
-     "nom": "Statistiques de base",
-     "img": "wiki/img/shyns/dronix.png",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "PV",
-       "40 × silhouette"
-      ],
-      [
-       "Attaque",
-       "20 × silhouette"
-      ],
-      [
-       "Défense",
-       "20 × silhouette"
-      ],
-      [
-       "Vitesse",
-       "20 × silhouette"
-      ]
-     ],
-     "texte": "Au niveau 1. S'y ajoutent le palier de l'espèce, la rareté et le stade d'évolution.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Silhouettes, talents et statistiques",
+     "titre": "Silhouettes et talents",
      "colonnes": [
       "Silhouette",
       "Talent",
-      "Effet exact",
-      "PV",
-      "Att",
-      "Déf",
-      "Vit",
+      "Effet",
       "Espèces"
      ],
      "lignes": [
       [
        "Oiseau",
        "Célérité",
-       "Jauge de tour remplie à 99 % au début du combat.",
-       "×0,90",
-       "×1,10",
-       "×0,85",
-       "×1,25",
+       "Agit en premier au début du combat.",
        "12"
       ],
       [
        "Serpent",
        "Venin",
-       "20 % de chances d'empoisonner : 6 % des PV par tour, 2 tours (attaques sans autre effet).",
-       "×1,00",
-       "×1,15",
-       "×0,90",
-       "×1,05",
+       "Ses attaques ont 20 % de chances de brûler.",
        "17"
       ],
       [
        "Quadrupède",
        "Charge",
-       "Première attaque du combat : dégâts ×1,3.",
-       "×1,10",
-       "×1,05",
-       "×1,05",
-       "×0,95",
+       "Sa première attaque frappe 30 % plus fort.",
        "18"
       ],
       [
        "Bipède",
        "Garde",
-       "Dégâts reçus ×0,9.",
-       "×1,00",
-       "×1,10",
-       "×1,00",
-       "×1,00",
+       "Subit 10 % de dégâts en moins.",
        "13"
       ],
       [
        "Blob",
        "Élastique",
-       "+5 % de ses PV au début de chacun de ses tours.",
-       "×1,25",
-       "×0,85",
-       "×1,10",
-       "×0,80",
+       "Récupère 5 % de ses PV à chacun de ses tours.",
        "13"
       ],
       [
        "Drone",
        "Ciblage",
-       "25 % de coups critiques au lieu de 12 %.",
-       "×0,85",
-       "×1,05",
-       "×1,10",
-       "×1,10",
+       "Coups critiques deux fois plus fréquents.",
        "11"
       ],
       [
        "Végétal",
        "Racines",
-       "Bouclier de 15 % de ses PV au début du combat.",
-       "×1,15",
-       "×0,95",
-       "×1,15",
-       "×0,80",
+       "Commence le combat avec un bouclier.",
        "5"
       ],
       [
        "Poisson",
        "Courant",
-       "Vitesse ×1,15 pendant tout le combat.",
-       "×1,00",
-       "×1,00",
-       "×0,95",
-       "×1,10",
+       "Vitesse augmentée de 15 %.",
        "6"
       ],
       [
        "Insecte",
        "Dard",
-       "Dégâts ×1,25 sur une cible sous la moitié de ses PV.",
-       "×0,90",
-       "×1,15",
-       "×0,90",
-       "×1,15",
+       "Frappe 25 % plus fort les cibles blessées.",
        "12"
       ],
       [
        "Méduse",
        "Voile",
-       "15 % de chances d'esquiver chaque attaque.",
-       "×1,05",
-       "×0,95",
-       "×0,95",
-       "×1,05",
+       "Esquive 15 % des attaques.",
        "9"
       ],
       [
        "Golem",
        "Roc",
-       "Jamais étourdi ; dégâts reçus ×0,85.",
-       "×1,30",
-       "×1,05",
-       "×1,25",
-       "×0,65",
+       "Insensible à l'étourdissement, subit 15 % de dégâts en moins.",
        "12"
       ],
       [
        "Crabe",
        "Pinces",
-       "Renvoie 10 % des dégâts reçus (l'attaquant garde au moins 1 PV).",
-       "×1,05",
-       "×1,10",
-       "×1,20",
-       "×0,80",
+       "Renvoie 10 % des dégâts reçus à l'attaquant.",
        "6"
       ],
       [
        "Volant",
        "Vol vif",
-       "Jauge remplie à 70 % au début ; 10 % d'esquive.",
-       "×0,85",
-       "×1,10",
-       "×0,85",
-       "×1,30",
+       "Démarre le combat presque prêt et esquive 10 % des attaques.",
        "7"
       ],
       [
        "Champignon",
        "Spores",
-       "Frappé : 20 % de chances de ralentir l'attaquant (Vitesse −20 %, 2 tours).",
-       "×1,20",
-       "×0,90",
-       "×1,05",
-       "×0,85",
+       "Quand il est frappé, 20 % de chances de ralentir l'attaquant.",
        "5"
       ],
       [
        "Tortue",
        "Carapace",
-       "Dégâts reçus ×0,75 tant que ses PV dépassent la moitié.",
-       "×1,25",
-       "×0,85",
-       "×1,35",
-       "×0,65",
+       "Subit 25 % de dégâts en moins tant que ses PV dépassent la moitié.",
        "10"
       ],
       [
        "Papillon",
        "Poudre",
-       "En attaquant : 20 % de chances de ralentir la cible (Vitesse −20 %, 2 tours).",
-       "×0,85",
-       "×1,05",
-       "×0,90",
-       "×1,25",
+       "Quand il attaque, 20 % de chances de ralentir la cible.",
        "10"
       ],
       [
        "Dragon",
        "Souffle",
-       "Dégâts infligés ×1,12.",
-       "×1,10",
-       "×1,20",
-       "×1,00",
-       "×0,95",
+       "Inflige 12 % de dégâts en plus.",
        "10"
       ]
      ]
@@ -9907,15 +11037,18 @@ window.WIKI["shyns"] = {
        "normales"
       ],
       [
-       "Niv. 15 et −",
-       "77 %"
+       "Au niveau 15",
+       "77,0 %"
       ],
       [
-       "Niv. 70 et +",
-       "19 %"
+       "Au niveau 70",
+       "18,2 %"
+      ],
+      [
+       "Au niveau 100",
+       "17,4 %"
       ]
      ],
-     "texte": "Chance qu'un Shyn sauvage ou capturé ait cette rareté, selon son niveau.",
      "secret": false
     },
     {
@@ -9927,15 +11060,18 @@ window.WIKI["shyns"] = {
        "+5 %"
       ],
       [
-       "Niv. 15 et −",
-       "19 %"
+       "Au niveau 15",
+       "19,0 %"
       ],
       [
-       "Niv. 70 et +",
-       "28 %"
+       "Au niveau 70",
+       "26,8 %"
+      ],
+      [
+       "Au niveau 100",
+       "25,6 %"
       ]
      ],
-     "texte": "Chance qu'un Shyn sauvage ou capturé ait cette rareté, selon son niveau.",
      "secret": false
     },
     {
@@ -9947,15 +11083,18 @@ window.WIKI["shyns"] = {
        "+11 %"
       ],
       [
-       "Niv. 15 et −",
+       "Au niveau 15",
        "3,5 %"
       ],
       [
-       "Niv. 70 et +",
-       "30 %"
+       "Au niveau 70",
+       "28,7 %"
+      ],
+      [
+       "Au niveau 100",
+       "27,4 %"
       ]
      ],
-     "texte": "Chance qu'un Shyn sauvage ou capturé ait cette rareté, selon son niveau.",
      "secret": false
     },
     {
@@ -9967,15 +11106,18 @@ window.WIKI["shyns"] = {
        "+18 %"
       ],
       [
-       "Niv. 15 et −",
-       "0,4 %"
+       "Au niveau 15",
+       "0,40 %"
       ],
       [
-       "Niv. 70 et +",
-       "21,5 %"
+       "Au niveau 70",
+       "20,5 %"
+      ],
+      [
+       "Au niveau 100",
+       "19,7 %"
       ]
      ],
-     "texte": "Chance qu'un Shyn sauvage ou capturé ait cette rareté, selon son niveau.",
      "secret": false
     },
     {
@@ -9987,44 +11129,185 @@ window.WIKI["shyns"] = {
        "+26 %"
       ],
       [
-       "Niv. 15 et −",
-       "0,1 %"
+       "Au niveau 15",
+       "0,10 %"
       ],
       [
-       "Niv. 70 et +",
-       "1,5 %"
+       "Au niveau 70",
+       "3,3 %"
+      ],
+      [
+       "Au niveau 100",
+       "5,0 %"
       ]
      ],
-     "texte": "Chance qu'un Shyn sauvage ou capturé ait cette rareté, selon son niveau.",
      "secret": false
     },
     {
-     "nom": "La rareté se joue à la capture",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "nom": "Mythique",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "chiffres": [
+      [
+       "Stats",
+       "+28 %"
+      ],
+      [
+       "Au niveau 15",
+       "—"
+      ],
+      [
+       "Au niveau 70",
+       "1,4 %"
+      ],
+      [
+       "Au niveau 100",
+       "2,7 %"
+      ]
+     ],
+     "texte": "Seulement au-dessus du niveau 40.",
+     "secret": false
+    },
+    {
+     "nom": "Divin",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "chiffres": [
+      [
+       "Stats",
+       "+30 %"
+      ],
+      [
+       "Au niveau 15",
+       "—"
+      ],
+      [
+       "Au niveau 70",
+       "0,67 %"
+      ],
+      [
+       "Au niveau 100",
+       "1,3 %"
+      ]
+     ],
+     "texte": "Seulement au-dessus du niveau 40.",
+     "secret": false
+    },
+    {
+     "nom": "Antique",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "chiffres": [
+      [
+       "Stats",
+       "+32 %"
+      ],
+      [
+       "Au niveau 15",
+       "—"
+      ],
+      [
+       "Au niveau 70",
+       "0,29 %"
+      ],
+      [
+       "Au niveau 100",
+       "0,55 %"
+      ]
+     ],
+     "texte": "Seulement au-dessus du niveau 40.",
+     "secret": false
+    },
+    {
+     "nom": "Ancestral",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "chiffres": [
+      [
+       "Stats",
+       "+34 %"
+      ],
+      [
+       "Au niveau 15",
+       "—"
+      ],
+      [
+       "Au niveau 70",
+       "0,12 %"
+      ],
+      [
+       "Au niveau 100",
+       "0,23 %"
+      ]
+     ],
+     "texte": "Seulement au-dessus du niveau 40.",
+     "secret": false
+    },
+    {
+     "nom": "Suprême",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "chiffres": [
+      [
+       "Stats",
+       "+36 %"
+      ],
+      [
+       "Au niveau 15",
+       "—"
+      ],
+      [
+       "Au niveau 70",
+       "0,04 %"
+      ],
+      [
+       "Au niveau 100",
+       "0,07 %"
+      ]
+     ],
+     "texte": "Seulement au-dessus du niveau 40.",
+     "secret": false
+    },
+    {
+     "nom": "La rareté se voit en combat",
+     "img": "wiki/img/shyns/capture2.jpg",
      "badge": "À savoir",
      "chiffres": [],
-     "texte": "Plus le Shyn est de haut niveau, plus il a de chances d'être Rare, Épique ou Légendaire.",
+     "texte": "Elle est écrite sous les PV, et un Shyn capturé la garde.",
      "secret": false
     },
     {
-     "nom": "Rareté à la capture",
-     "img": "wiki/img/shyns/sphere.jpg",
-     "badge": "Règle",
-     "chiffres": [],
-     "texte": "La rareté d'un Shyn capturé est retirée au moment de la capture, selon son niveau : ce n'est pas forcément celle du Shyn sauvage affronté.",
+     "nom": "Shiny",
+     "img": "wiki/img/shyns/hydraflux.png",
+     "badge": "Couleurs rares",
+     "chiffres": [
+      [
+       "Chance",
+       "1 sur 2 000"
+      ],
+      [
+       "Force",
+       "la même"
+      ],
+      [
+       "Leurre étoilé",
+       "×3, 30 min"
+      ]
+     ],
+     "texte": "Un shiny a d'autres couleurs. Un premier t'est offert au choix après ton premier Relais doré.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Chances de rareté selon le niveau du Shyn",
+     "titre": "Chances selon le niveau du Shyn sauvage",
      "colonnes": [
       "Niveau",
       "Commun",
       "Peu commun",
       "Rare",
       "Épique",
-      "Légendaire"
+      "Légendaire",
+      "Mythique",
+      "Divin",
+      "Antique",
+      "Ancestral",
+      "Suprême"
      ],
      "lignes": [
       [
@@ -10032,32 +11315,39 @@ window.WIKI["shyns"] = {
        "77,0 %",
        "19,0 %",
        "3,5 %",
-       "0,4 %",
-       "0,1 %"
+       "0,40 %",
+       "0,10 %",
+       "—",
+       "—",
+       "—",
+       "—",
+       "—"
       ],
       [
        "15",
        "77,0 %",
        "19,0 %",
        "3,5 %",
-       "0,4 %",
-       "0,1 %"
+       "0,40 %",
+       "0,10 %",
+       "—",
+       "—",
+       "—",
+       "—",
+       "—"
       ],
       [
-       "20",
-       "71,7 %",
-       "19,8 %",
-       "5,9 %",
-       "2,3 %",
-       "0,2 %"
-      ],
-      [
-       "30",
-       "61,2 %",
-       "21,5 %",
-       "10,7 %",
-       "6,2 %",
-       "0,5 %"
+       "25",
+       "66,5 %",
+       "20,6 %",
+       "8,3 %",
+       "4,2 %",
+       "0,35 %",
+       "—",
+       "—",
+       "—",
+       "—",
+       "—"
       ],
       [
        "40",
@@ -10065,117 +11355,792 @@ window.WIKI["shyns"] = {
        "23,1 %",
        "15,5 %",
        "10,0 %",
-       "0,7 %"
+       "0,74 %",
+       "—",
+       "—",
+       "—",
+       "—",
+       "—"
       ],
       [
        "50",
-       "40,1 %",
-       "24,7 %",
-       "20,4 %",
-       "13,8 %",
-       "1,0 %"
+       "39,5 %",
+       "24,3 %",
+       "20,1 %",
+       "13,6 %",
+       "1,6 %",
+       "0,49 %",
+       "0,23 %",
+       "0,10 %",
+       "0,04 %",
+       "0,01 %"
       ],
       [
        "60",
-       "29,5 %",
-       "26,4 %",
-       "25,2 %",
-       "17,7 %",
-       "1,2 %"
+       "28,7 %",
+       "25,6 %",
+       "24,4 %",
+       "17,1 %",
+       "2,5 %",
+       "0,97 %",
+       "0,45 %",
+       "0,19 %",
+       "0,08 %",
+       "0,03 %"
       ],
       [
        "70",
-       "19,0 %",
-       "28,0 %",
-       "30,0 %",
-       "21,5 %",
-       "1,5 %"
+       "18,2 %",
+       "26,8 %",
+       "28,7 %",
+       "20,5 %",
+       "3,3 %",
+       "1,4 %",
+       "0,67 %",
+       "0,29 %",
+       "0,12 %",
+       "0,04 %"
+      ],
+      [
+       "80",
+       "17,9 %",
+       "26,4 %",
+       "28,2 %",
+       "20,2 %",
+       "3,9 %",
+       "1,9 %",
+       "0,88 %",
+       "0,38 %",
+       "0,16 %",
+       "0,05 %"
+      ],
+      [
+       "90",
+       "17,6 %",
+       "26,0 %",
+       "27,8 %",
+       "19,9 %",
+       "4,5 %",
+       "2,3 %",
+       "1,1 %",
+       "0,46 %",
+       "0,19 %",
+       "0,06 %"
       ],
       [
        "100",
-       "19,0 %",
-       "28,0 %",
-       "30,0 %",
-       "21,5 %",
-       "1,5 %"
+       "17,4 %",
+       "25,6 %",
+       "27,4 %",
+       "19,7 %",
+       "5,0 %",
+       "2,7 %",
+       "1,3 %",
+       "0,55 %",
+       "0,23 %",
+       "0,07 %"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "comportements",
+   "titre": "Comportements",
+   "cartes": [
+    {
+     "nom": "Un comportement par Shyn",
+     "img": "wiki/img/shyns/equipe2.jpg",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Comportements",
+       "30"
+      ],
+      [
+       "Paliers",
+       "10"
+      ]
+     ],
+     "texte": "Tiré à la rencontre, à part de la rareté. Il change sa façon de se battre.",
+     "secret": false
     },
     {
-     "titre": "Bonus de statistiques",
+     "nom": "Monter de palier",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Cristaux d'humeur",
+     "chiffres": [
+      [
+       "Vers Peu commun",
+       "70 %"
+      ],
+      [
+       "Vers Légendaire",
+       "42 %"
+      ],
+      [
+       "Vers Suprême",
+       "10 %"
+      ]
+     ],
+     "texte": "Il faut le cristal du palier suivant. Raté : seul le cristal est perdu. Un cristal du même palier donne un autre comportement, à coup sûr.",
+     "secret": false
+    },
+    {
+     "nom": "Joueur",
+     "img": "wiki/img/shyns/rarete_1.png",
+     "badge": "Commun",
+     "chiffres": [],
+     "texte": "Sa première attaque avance sa jauge de 25 %.",
+     "secret": false
+    },
+    {
+     "nom": "Prudent",
+     "img": "wiki/img/shyns/rarete_1.png",
+     "badge": "Commun",
+     "chiffres": [],
+     "texte": "Blessé (moins de la moitié des PV), subit 12 % de dégâts en moins.",
+     "secret": false
+    },
+    {
+     "nom": "Têtu",
+     "img": "wiki/img/shyns/rarete_1.png",
+     "badge": "Commun",
+     "chiffres": [],
+     "texte": "Les effets négatifs durent un tour de moins sur lui.",
+     "secret": false
+    },
+    {
+     "nom": "Vif",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Peu commun",
+     "chiffres": [],
+     "texte": "Commence avec 20 % de jauge en plus.",
+     "secret": false
+    },
+    {
+     "nom": "Rancunier",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Peu commun",
+     "chiffres": [],
+     "texte": "Après un coup critique reçu, sa prochaine attaque frappe deux fois plus fort.",
+     "secret": false
+    },
+    {
+     "nom": "Gourmand",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Peu commun",
+     "chiffres": [],
+     "texte": "Commence avec un bouclier de 6 % des PV.",
+     "secret": false
+    },
+    {
+     "nom": "Opportuniste",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Rare",
+     "chiffres": [],
+     "texte": "+15 % de dégâts sur une cible affaiblie ; ses coups forts affaiblissent souvent.",
+     "secret": false
+    },
+    {
+     "nom": "Protecteur",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Rare",
+     "chiffres": [],
+     "texte": "Une fois par combat, protège un allié qui passe sous 40 % de PV.",
+     "secret": false
+    },
+    {
+     "nom": "Tenace",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Rare",
+     "chiffres": [],
+     "texte": "Récupère 2 % de ses PV à chacun de ses tours.",
+     "secret": false
+    },
+    {
+     "nom": "Sanguin",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Épique",
+     "chiffres": [],
+     "texte": "Récupère 20 % des dégâts qu'il inflige.",
+     "secret": false
+    },
+    {
+     "nom": "Meneur",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Épique",
+     "chiffres": [],
+     "texte": "Toute l'équipe gagne 3 % de vitesse tant qu'il est debout.",
+     "secret": false
+    },
+    {
+     "nom": "Vengeur",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Épique",
+     "chiffres": [],
+     "texte": "Quand un allié tombe : jauge +30 % et attaque +10 %.",
+     "secret": false
+    },
+    {
+     "nom": "Survivant",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Légendaire",
+     "chiffres": [],
+     "texte": "Une fois par combat, survit à un coup mortel avec 1 PV, mais sa jauge se vide.",
+     "secret": false
+    },
+    {
+     "nom": "Conquérant",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Légendaire",
+     "chiffres": [],
+     "texte": "Quand il met K.O., il rejoue et récupère 10 % de ses PV.",
+     "secret": false
+    },
+    {
+     "nom": "Stratège",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Légendaire",
+     "chiffres": [],
+     "texte": "+12 % de coups critiques ; chacun réduit ses recharges d'un tour.",
+     "secret": false
+    },
+    {
+     "nom": "Double frappe",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Mythique",
+     "chiffres": [],
+     "texte": "Une attaque sur quatre frappe une deuxième fois, à demi-puissance.",
+     "secret": false
+    },
+    {
+     "nom": "Épineux",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Mythique",
+     "chiffres": [],
+     "texte": "Renvoie 18 % des dégâts reçus.",
+     "secret": false
+    },
+    {
+     "nom": "Régénérant",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Mythique",
+     "chiffres": [],
+     "texte": "Récupère 4,5 % de ses PV à chacun de ses tours.",
+     "secret": false
+    },
+    {
+     "nom": "Horloger",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Divin",
+     "chiffres": [],
+     "texte": "Chacune de ses attaques recule la jauge de la cible de 18 %.",
+     "secret": false
+    },
+    {
+     "nom": "Gardien",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Divin",
+     "chiffres": [],
+     "texte": "Commence avec un bouclier de 12 %, et en donne un de 6 % aux alliés.",
+     "secret": false
+    },
+    {
+     "nom": "Furieux",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Divin",
+     "chiffres": [],
+     "texte": "Plus il est blessé, plus il frappe fort (jusqu'à +75 %).",
+     "secret": false
+    },
+    {
+     "nom": "Riposteur",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Antique",
+     "chiffres": [],
+     "texte": "Une fois sur deux, répond à une attaque par son attaque de base.",
+     "secret": false
+    },
+    {
+     "nom": "Insaisissable",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Antique",
+     "chiffres": [],
+     "texte": "Esquive 18 % des attaques.",
+     "secret": false
+    },
+    {
+     "nom": "Briseur",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Antique",
+     "chiffres": [],
+     "texte": "Ignore 20 % de la défense de sa cible.",
+     "secret": false
+    },
+    {
+     "nom": "Phénix",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Ancestral",
+     "chiffres": [],
+     "texte": "La première fois qu'il tombe, se relève avec 28 % de ses PV.",
+     "secret": false
+    },
+    {
+     "nom": "Cœur d'équipe",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Ancestral",
+     "chiffres": [],
+     "texte": "À chacun de ses tours, toute l'équipe récupère 4,5 % de ses PV.",
+     "secret": false
+    },
+    {
+     "nom": "Dévoreur",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Ancestral",
+     "chiffres": [],
+     "texte": "Chaque K.O. lui rend 40 % de ses PV, et son attaque monte de 35 %.",
+     "secret": false
+    },
+    {
+     "nom": "Maître du temps",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Suprême",
+     "chiffres": [],
+     "texte": "Après une attaque, une chance sur quatre de rejouer aussitôt.",
+     "secret": false
+    },
+    {
+     "nom": "Immortel",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Suprême",
+     "chiffres": [],
+     "texte": "La première fois qu'il tombe, se relève avec 38 % de ses PV.",
+     "secret": false
+    },
+    {
+     "nom": "Cataclysme",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Suprême",
+     "chiffres": [],
+     "texte": "Ses attaques sur une cible touchent aussi les autres ennemis (45 % des dégâts).",
+     "secret": false
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Monter d'un palier",
+     "colonnes": [
+      "Vers",
+      "Chance",
+      "Prix du cristal"
+     ],
+     "lignes": [
+      [
+       "Peu commun",
+       "70 %",
+       "10 000"
+      ],
+      [
+       "Rare",
+       "60 %",
+       "20 000"
+      ],
+      [
+       "Épique",
+       "50 %",
+       "40 000"
+      ],
+      [
+       "Légendaire",
+       "42 %",
+       "80 000"
+      ],
+      [
+       "Mythique",
+       "35 %",
+       "160 000"
+      ],
+      [
+       "Divin",
+       "28 %",
+       "320 000"
+      ],
+      [
+       "Antique",
+       "22 %",
+       "640 000"
+      ],
+      [
+       "Ancestral",
+       "16 %",
+       "1 250 000"
+      ],
+      [
+       "Suprême",
+       "10 %",
+       "2 500 000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equipement",
+   "titre": "Équipement",
+   "cartes": [
+    {
+     "nom": "Un objet par Shyn",
+     "img": "wiki/img/shyns/fusion.jpg",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Objets",
+       "8"
+      ],
+      [
+       "Raretés",
+       "10"
+      ],
+      [
+       "Fusion",
+       "jusqu'à +10"
+      ]
+     ],
+     "texte": "On l'équipe depuis la fiche du Shyn.",
+     "secret": false
+    },
+    {
+     "nom": "Où les trouver",
+     "img": "wiki/img/shyns/portail_violet.png",
+     "badge": "Distorsions",
+     "chiffres": [
+      [
+       "Chance",
+       "5 %"
+      ],
+      [
+       "Garanti",
+       "à la 15e sans rien"
+      ],
+      [
+       "Cristal d'humeur",
+       "25 %"
+      ]
+     ],
+     "texte": "Plus le donjon est de haut niveau, plus l'objet est rare.",
+     "secret": false
+    },
+    {
+     "nom": "Fusionner",
+     "img": "wiki/img/shyns/fusion.jpg",
+     "badge": "Sac",
+     "chiffres": [
+      [
+       "Par fusion",
+       "+5 % de sa valeur"
+      ],
+      [
+       "Au plus",
+       "+10"
+      ]
+     ],
+     "texte": "Deux objets de même rareté : on garde celui qu'on choisit, les « + » des deux s'additionnent, plus un.",
+     "secret": false
+    },
+    {
+     "nom": "Griffe",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+2,2 %"
+      ],
+      [
+       "Suprême",
+       "+9,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+13,5 %"
+      ]
+     ],
+     "texte": "Bonus d'attaque.",
+     "secret": false
+    },
+    {
+     "nom": "Plastron",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+2,2 %"
+      ],
+      [
+       "Suprême",
+       "+9,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+13,5 %"
+      ]
+     ],
+     "texte": "Bonus de défense.",
+     "secret": false
+    },
+    {
+     "nom": "Cœur de néon",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+2,2 %"
+      ],
+      [
+       "Suprême",
+       "+9,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+13,5 %"
+      ]
+     ],
+     "texte": "Bonus de PV.",
+     "secret": false
+    },
+    {
+     "nom": "Turbine",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+1,5 %"
+      ],
+      [
+       "Suprême",
+       "+6,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+9,0 %"
+      ]
+     ],
+     "texte": "Bonus de vitesse.",
+     "secret": false
+    },
+    {
+     "nom": "Viseur",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+4,0 %"
+      ],
+      [
+       "Suprême",
+       "+16,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+24,0 %"
+      ]
+     ],
+     "texte": "Bonus de coups critiques.",
+     "secret": false
+    },
+    {
+     "nom": "Seringue",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+5,5 %"
+      ],
+      [
+       "Suprême",
+       "+22,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+33,0 %"
+      ]
+     ],
+     "texte": "Bonus des dégâts rendus en PV.",
+     "secret": false
+    },
+    {
+     "nom": "Bouclier de poche",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+2,5 %"
+      ],
+      [
+       "Suprême",
+       "+10,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+15,0 %"
+      ]
+     ],
+     "texte": "Bonus des PV en bouclier au départ.",
+     "secret": false
+    },
+    {
+     "nom": "Pile",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Objet",
+     "chiffres": [
+      [
+       "Commun",
+       "+6,2 %"
+      ],
+      [
+       "Suprême",
+       "+25,0 %"
+      ],
+      [
+       "Suprême +10",
+       "+37,5 %"
+      ]
+     ],
+     "texte": "Bonus de jauge au départ.",
+     "secret": false
+    }
+   ],
+   "tableaux": [
+    {
+     "titre": "Bonus selon la rareté (sans fusion)",
      "colonnes": [
       "Rareté",
-      "PV, Attaque, Défense, Vitesse"
+      "Griffe",
+      "Plastron",
+      "Cœur de néon",
+      "Turbine",
+      "Viseur",
+      "Seringue",
+      "Bouclier de poche",
+      "Pile"
      ],
      "lignes": [
       [
        "Commun",
-       "×1,00"
+       "+2,2 %",
+       "+2,2 %",
+       "+2,2 %",
+       "+1,5 %",
+       "+4,0 %",
+       "+5,5 %",
+       "+2,5 %",
+       "+6,2 %"
       ],
       [
        "Peu commun",
-       "×1,05"
+       "+3,0 %",
+       "+3,0 %",
+       "+3,0 %",
+       "+2,0 %",
+       "+5,3 %",
+       "+7,3 %",
+       "+3,3 %",
+       "+8,3 %"
       ],
       [
        "Rare",
-       "×1,11"
+       "+3,7 %",
+       "+3,7 %",
+       "+3,7 %",
+       "+2,5 %",
+       "+6,7 %",
+       "+9,2 %",
+       "+4,2 %",
+       "+10,4 %"
       ],
       [
        "Épique",
-       "×1,18"
+       "+4,5 %",
+       "+4,5 %",
+       "+4,5 %",
+       "+3,0 %",
+       "+8,0 %",
+       "+11,0 %",
+       "+5,0 %",
+       "+12,5 %"
       ],
       [
        "Légendaire",
-       "×1,26"
-      ]
-     ]
-    },
-    {
-     "titre": "Rareté des adversaires",
-     "colonnes": [
-      "Adversaire",
-      "Rareté"
-     ],
-     "lignes": [
-      [
-       "Shyn sauvage",
-       "tirée selon son niveau"
+       "+5,2 %",
+       "+5,2 %",
+       "+5,2 %",
+       "+3,5 %",
+       "+9,3 %",
+       "+12,8 %",
+       "+5,8 %",
+       "+14,6 %"
       ],
       [
-       "Dresseurs de la Route 1 à 3",
-       "Commun"
+       "Mythique",
+       "+6,0 %",
+       "+6,0 %",
+       "+6,0 %",
+       "+4,0 %",
+       "+10,7 %",
+       "+14,7 %",
+       "+6,7 %",
+       "+16,7 %"
       ],
       [
-       "Dresseurs des autres routes",
-       "Peu commun"
+       "Divin",
+       "+6,8 %",
+       "+6,8 %",
+       "+6,8 %",
+       "+4,5 %",
+       "+12,0 %",
+       "+16,5 %",
+       "+7,5 %",
+       "+18,8 %"
       ],
       [
-       "Sous-fifres d'arène",
-       "Peu commun"
+       "Antique",
+       "+7,5 %",
+       "+7,5 %",
+       "+7,5 %",
+       "+5,0 %",
+       "+13,3 %",
+       "+18,3 %",
+       "+8,3 %",
+       "+20,8 %"
       ],
       [
-       "Champions : équipe",
-       "Commun (badges 1–8), Peu commun (9–10)"
+       "Ancestral",
+       "+8,2 %",
+       "+8,2 %",
+       "+8,2 %",
+       "+5,5 %",
+       "+14,7 %",
+       "+20,2 %",
+       "+9,2 %",
+       "+22,9 %"
       ],
       [
-       "Champions : as",
-       "Peu commun (badges 1–8), Rare (9–10)"
-      ],
-      [
-       "Gardiens de donjon",
-       "Rare, le dernier Épique"
-      ],
-      [
-       "Maîtres des ligues",
-       "Peu commun, as Rare"
-      ],
-      [
-       "Légendaire de grotte",
-       "Légendaire"
-      ],
-      [
-       "Premier Shyn",
-       "Rare"
+       "Suprême",
+       "+9,0 %",
+       "+9,0 %",
+       "+9,0 %",
+       "+6,0 %",
+       "+16,0 %",
+       "+22,0 %",
+       "+10,0 %",
+       "+25,0 %"
       ]
      ]
     }
@@ -10187,71 +12152,175 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Le bouton CAPTURER",
-     "img": "wiki/img/shyns/capture_bouton.jpg",
-     "badge": "Touche C, réglable",
-     "chiffres": [
-      [
-       "Chance maximale",
-       "99 %"
-      ]
-     ],
+     "img": "wiki/img/shyns/capture2.jpg",
+     "badge": "Touche C",
+     "chiffres": [],
      "texte": "Plus il brille, plus ta sphère a de chances. Il lance la sphère la mieux adaptée.",
      "secret": false
     },
     {
      "nom": "Simple Sphère",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/rarete_1.png",
      "badge": "Sphère",
      "chiffres": [
       [
        "Prix",
-       "300 Supremium"
+       "300"
       ],
       [
        "Capture",
        "×1,0"
       ]
      ],
-     "texte": "Capture un Shyn sauvage affaibli.",
      "secret": false
     },
     {
-     "nom": "Super Sphère",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "nom": "Sphère Renforcée",
+     "img": "wiki/img/shyns/rarete_2.png",
      "badge": "Sphère",
      "chiffres": [
       [
        "Prix",
-       "1 500 Supremium"
+       "700"
+      ],
+      [
+       "Capture",
+       "×1,3"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Super Sphère",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "1 500"
       ],
       [
        "Capture",
        "×1,6"
       ]
      ],
-     "texte": "Capture plus sûre (x1,6).",
      "secret": false
     },
     {
-     "nom": "Hyper Sphère",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "nom": "Sphère Polie",
+     "img": "wiki/img/shyns/rarete_4.png",
      "badge": "Sphère",
      "chiffres": [
       [
        "Prix",
-       "8 000 Supremium"
+       "3 500"
+      ],
+      [
+       "Capture",
+       "×2,0"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Hyper Sphère",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "8 000"
       ],
       [
        "Capture",
        "×2,5"
       ]
      ],
-     "texte": "Capture très sûre (x2,5).",
+     "secret": false
+    },
+    {
+     "nom": "Sphère Mythique",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "18 000"
+      ],
+      [
+       "Capture",
+       "×3,1"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Sphère Divine",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "40 000"
+      ],
+      [
+       "Capture",
+       "×3,8"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Sphère Antique",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "90 000"
+      ],
+      [
+       "Capture",
+       "×4,7"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Sphère Ancestrale",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "200 000"
+      ],
+      [
+       "Capture",
+       "×6,0"
+      ]
+     ],
+     "secret": false
+    },
+    {
+     "nom": "Sphère Suprême",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "500 000"
+      ],
+      [
+       "Capture",
+       "à coup sûr"
+      ]
+     ],
      "secret": false
     },
     {
      "nom": "Affaiblis-le d'abord",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "chiffres": [
       [
        "PV pleins",
@@ -10282,104 +12351,8 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Espèces de palier 1",
-     "img": "wiki/img/shyns/braisor.png",
-     "chiffres": [
-      [
-       "Simple, PV pleins",
-       "46 %"
-      ],
-      [
-       "Super, PV pleins",
-       "74 %"
-      ],
-      [
-       "Hyper, PV pleins",
-       "99 %"
-      ],
-      [
-       "Espèces",
-       "63"
-      ]
-     ],
-     "texte": "Chance de capture avec chaque sphère quand le Shyn a tous ses PV.",
-     "secret": false
-    },
-    {
-     "nom": "Espèces de palier 2",
-     "img": "wiki/img/shyns/flammyre.png",
-     "chiffres": [
-      [
-       "Simple, PV pleins",
-       "31 %"
-      ],
-      [
-       "Super, PV pleins",
-       "49 %"
-      ],
-      [
-       "Hyper, PV pleins",
-       "77 %"
-      ],
-      [
-       "Espèces",
-       "48"
-      ]
-     ],
-     "texte": "Chance de capture avec chaque sphère quand le Shyn a tous ses PV.",
-     "secret": false
-    },
-    {
-     "nom": "Espèces de palier 3",
-     "img": "wiki/img/shyns/ignivore.png",
-     "chiffres": [
-      [
-       "Simple, PV pleins",
-       "17 %"
-      ],
-      [
-       "Super, PV pleins",
-       "28 %"
-      ],
-      [
-       "Hyper, PV pleins",
-       "43 %"
-      ],
-      [
-       "Espèces",
-       "53"
-      ]
-     ],
-     "texte": "Chance de capture avec chaque sphère quand le Shyn a tous ses PV.",
-     "secret": false
-    },
-    {
-     "nom": "Légendaires",
-     "img": "wiki/img/shyns/leg_pyrogenis.png",
-     "chiffres": [
-      [
-       "Simple, PV pleins",
-       "5 %"
-      ],
-      [
-       "Super, PV pleins",
-       "7 %"
-      ],
-      [
-       "Hyper, PV pleins",
-       "12 %"
-      ],
-      [
-       "Espèces",
-       "12"
-      ]
-     ],
-     "texte": "Chance de capture avec chaque sphère quand le Shyn a tous ses PV.",
-     "secret": true
-    },
-    {
      "nom": "Capture réussie",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Gain",
      "chiffres": [
       [
@@ -10387,103 +12360,22 @@ window.WIKI["shyns"] = {
        "300"
       ]
      ],
-     "texte": "Le Shyn rejoint l'équipe, ou le Stockage si elle est complète.",
+     "texte": "Le Shyn rejoint l'équipe, ou le Stockage si elle est complète. Réussie ou non, la sphère est consommée et prend le tour.",
      "secret": false
     },
     {
      "nom": "Dresseurs et gardiens",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "chiffres": [],
      "texte": "On ne capture que les Shyns sauvages : pas ceux des dresseurs, champions ou gardiens.",
-     "secret": false
-    },
-    {
-     "nom": "Les cinq effets qui aident",
-     "img": "wiki/img/shyns/type_tenebres.png",
-     "badge": "+12 % chacun",
-     "chiffres": [
-      [
-       "Brûlure",
-       "oui"
-      ],
-      [
-       "Étourdissement",
-       "oui"
-      ],
-      [
-       "Attaque en baisse",
-       "oui"
-      ],
-      [
-       "Défense, Vitesse",
-       "en baisse : oui"
-      ]
-     ],
-     "texte": "Chaque effet négatif présent sur le Shyn sauvage multiplie la chance : ×1,12 avec un effet, jusqu'à ×1,60 avec les cinq.",
-     "secret": false
-    },
-    {
-     "nom": "Capture rapide",
-     "img": "wiki/img/shyns/capture_bouton.jpg",
-     "badge": "Touche C",
-     "chiffres": [
-      [
-       "Seuil",
-       "75 %"
-      ]
-     ],
-     "texte": "Le bouton lance la sphère la moins précieuse qui donne au moins 75 % de chances ; sinon, la meilleure que tu possèdes.",
-     "secret": false
-    },
-    {
-     "nom": "Le bouton s'allume",
-     "img": "wiki/img/shyns/capture_bouton.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "PV perdus",
-       "jusqu'à 75 %"
-      ],
-      [
-       "Par effet négatif",
-       "+20 %"
-      ]
-     ],
-     "texte": "L'éclat du bouton suit les PV perdus par le Shyn sauvage et ses effets négatifs.",
-     "secret": false
-    },
-    {
-     "nom": "Lancer une sphère prend le tour",
-     "img": "wiki/img/shyns/sphere.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Sphère",
-       "consommée"
-      ]
-     ],
-     "texte": "Réussie ou non, la sphère est consommée et le tour de ton Shyn est passé.",
-     "secret": false
-    },
-    {
-     "nom": "Stockage plein",
-     "img": "wiki/img/shyns/stockage.jpg",
-     "badge": "Limite",
-     "chiffres": [
-      [
-       "Réserve",
-       "200 Shyns"
-      ]
-     ],
-     "texte": "Si l'équipe et la réserve de 200 Shyns sont pleines, la capture est impossible.",
      "secret": false
     }
    ],
    "tableaux": [
     {
-     "titre": "Chance de capture (sans effet négatif)",
+     "titre": "Chance de capture (raretés Commun à Légendaire)",
      "colonnes": [
-      "Espèce",
+      "Shyn",
       "Sphère",
       "PV 100 %",
       "PV 75 %",
@@ -10494,38 +12386,58 @@ window.WIKI["shyns"] = {
      ],
      "lignes": [
       [
-       "Palier 1",
-       "Simple",
+       "Premier stade",
+       "Simple Sphère",
        "46 %",
        "58 %",
        "69 %",
        "81 %",
-       "99 %",
-       "99 %"
+       "100 %",
+       "100 %"
       ],
       [
-       "Palier 1",
-       "Super",
+       "Premier stade",
+       "Super Sphère",
        "74 %",
        "92 %",
-       "99 %",
-       "99 %",
-       "99 %",
-       "99 %"
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
       ],
       [
-       "Palier 1",
-       "Hyper",
-       "99 %",
-       "99 %",
-       "99 %",
-       "99 %",
-       "99 %",
-       "99 %"
+       "Premier stade",
+       "Hyper Sphère",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
       ],
       [
-       "Palier 2",
-       "Simple",
+       "Premier stade",
+       "Sphère Divine",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Premier stade",
+       "Sphère Ancestrale",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Stade du milieu, sans évolution",
+       "Simple Sphère",
        "31 %",
        "38 %",
        "46 %",
@@ -10534,28 +12446,98 @@ window.WIKI["shyns"] = {
        "90 %"
       ],
       [
-       "Palier 2",
-       "Super",
+       "Stade du milieu, sans évolution",
+       "Super Sphère",
        "49 %",
        "62 %",
        "74 %",
        "86 %",
-       "99 %",
-       "99 %"
+       "100 %",
+       "100 %"
       ],
       [
-       "Palier 2",
-       "Hyper",
+       "Stade du milieu, sans évolution",
+       "Hyper Sphère",
        "77 %",
        "96 %",
-       "99 %",
-       "99 %",
-       "99 %",
-       "99 %"
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
       ],
       [
-       "Palier 3",
-       "Simple",
+       "Stade du milieu, sans évolution",
+       "Sphère Divine",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Stade du milieu, sans évolution",
+       "Sphère Ancestrale",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 2",
+       "Simple Sphère",
+       "23 %",
+       "29 %",
+       "35 %",
+       "40 %",
+       "62 %",
+       "68 %"
+      ],
+      [
+       "Dernier stade de 2",
+       "Super Sphère",
+       "37 %",
+       "46 %",
+       "55 %",
+       "65 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 2",
+       "Hyper Sphère",
+       "58 %",
+       "72 %",
+       "87 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 2",
+       "Sphère Divine",
+       "88 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 2",
+       "Sphère Ancestrale",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 3",
+       "Simple Sphère",
        "17 %",
        "22 %",
        "26 %",
@@ -10564,8 +12546,8 @@ window.WIKI["shyns"] = {
        "51 %"
       ],
       [
-       "Palier 3",
-       "Super",
+       "Dernier stade de 3",
+       "Super Sphère",
        "28 %",
        "35 %",
        "42 %",
@@ -10574,18 +12556,38 @@ window.WIKI["shyns"] = {
        "81 %"
       ],
       [
-       "Palier 3",
-       "Hyper",
+       "Dernier stade de 3",
+       "Hyper Sphère",
        "43 %",
        "54 %",
        "65 %",
        "76 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 3",
+       "Sphère Divine",
+       "66 %",
+       "82 %",
        "99 %",
-       "99 %"
+       "100 %",
+       "100 %",
+       "100 %"
+      ],
+      [
+       "Dernier stade de 3",
+       "Sphère Ancestrale",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %",
+       "100 %"
       ],
       [
        "Légendaire",
-       "Simple",
+       "Simple Sphère",
        "5 %",
        "6 %",
        "7 %",
@@ -10595,7 +12597,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Légendaire",
-       "Super",
+       "Super Sphère",
        "7 %",
        "9 %",
        "11 %",
@@ -10605,75 +12607,62 @@ window.WIKI["shyns"] = {
       ],
       [
        "Légendaire",
-       "Hyper",
+       "Hyper Sphère",
        "12 %",
        "14 %",
        "17 %",
        "20 %",
        "31 %",
        "34 %"
+      ],
+      [
+       "Légendaire",
+       "Sphère Divine",
+       "18 %",
+       "22 %",
+       "26 %",
+       "31 %",
+       "47 %",
+       "51 %"
+      ],
+      [
+       "Légendaire",
+       "Sphère Ancestrale",
+       "28 %",
+       "35 %",
+       "42 %",
+       "48 %",
+       "75 %",
+       "81 %"
       ]
      ]
     },
     {
-     "titre": "Bonus des effets négatifs",
+     "titre": "Les hautes raretés résistent",
      "colonnes": [
-      "Effets sur le Shyn",
+      "Rareté du Shyn",
       "Chance"
      ],
      "lignes": [
       [
-       "0",
-       "×1,00"
+       "Mythique",
+       "×0,8"
       ],
       [
-       "1",
-       "×1,12"
+       "Divin",
+       "×0,7"
       ],
       [
-       "2",
-       "×1,24"
+       "Antique",
+       "×0,6"
       ],
       [
-       "3",
-       "×1,36"
+       "Ancestral",
+       "×0,5"
       ],
       [
-       "4",
-       "×1,48"
-      ],
-      [
-       "5",
-       "×1,60"
-      ]
-     ]
-    },
-    {
-     "titre": "Sphères",
-     "colonnes": [
-      "Sphère",
-      "Prix",
-      "Multiplicateur",
-      "En vente"
-     ],
-     "lignes": [
-      [
-       "Simple Sphère",
-       "300",
-       "×1,0",
-       "partout"
-      ],
-      [
-       "Super Sphère",
-       "1 500",
-       "×1,6",
-       "dès Magmapolis"
-      ],
-      [
-       "Hyper Sphère",
-       "8 000",
-       "×2,5",
-       "dès Cité Voltaïque"
+       "Suprême",
+       "×0,4"
       ]
      ]
     }
@@ -10685,9 +12674,51 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "À qui le tour ?",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat_trois2.jpg",
      "chiffres": [],
-     "texte": "Chaque Shyn joue quand sa jauge est pleine : plus il est rapide, plus il joue souvent.",
+     "texte": "Chaque Shyn joue quand sa jauge est pleine : plus il est rapide, plus il joue souvent. Les prochains tours s'affichent en haut de l'écran.",
+     "secret": false
+    },
+    {
+     "nom": "Avancer ou reculer une jauge",
+     "img": "wiki/img/shyns/type_temps.png",
+     "badge": "Effet",
+     "chiffres": [
+      [
+       "Vague",
+       "−20 %"
+      ],
+      [
+       "Décalage",
+       "−30 %"
+      ],
+      [
+       "Surcharge",
+       "équipe +12 %"
+      ],
+      [
+       "Rembobinage",
+       "+25 %"
+      ]
+     ],
+     "texte": "Reculer la jauge d'un ennemi, c'est jouer avant lui.",
+     "secret": false
+    },
+    {
+     "nom": "Attaques de zone",
+     "img": "wiki/img/shyns/type_eau.png",
+     "badge": "Règle",
+     "chiffres": [
+      [
+       "Sur chacun",
+       "41 à 52"
+      ],
+      [
+       "Gros coup seul",
+       "67 à 88"
+      ]
+     ],
+     "texte": "Certaines ultimes touchent tous les ennemis, moins fort que sur une seule cible.",
      "secret": false
     },
     {
@@ -10711,12 +12742,12 @@ window.WIKI["shyns"] = {
        "Ultime"
       ]
      ],
-     "texte": "Chaque Shyn a les quatre attaques de son type.",
+     "texte": "Trois attaques de son type, puis une ultime qui n'est qu'à lui.",
      "secret": false
     },
     {
      "nom": "Coup critique",
-     "img": "wiki/img/shyns/combat_a_trois.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "chiffres": [
       [
        "Chance",
@@ -10755,7 +12786,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Flammèche",
-       "7 % des PV / tour"
+       "8 % des PV / tour"
       ],
       [
        "Durée",
@@ -10774,8 +12805,8 @@ window.WIKI["shyns"] = {
      "badge": "Effet",
      "chiffres": [
       [
-       "Arc, Décalage",
-       "35 % de chances"
+       "Arc",
+       "28 % de chances"
       ],
       [
        "Durée",
@@ -10792,11 +12823,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Racines",
-       "25 % des PV"
-      ],
-      [
-       "Carapace",
-       "30 % des PV"
+       "22 % des PV"
       ],
       [
        "Talent Racines",
@@ -10807,75 +12834,51 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Hausses et baisses",
-     "img": "wiki/img/shyns/type_metal.png",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Attaque",
-       "±25 à 30 %"
-      ],
-      [
-       "Défense",
-       "±25 à 40 %"
-      ],
-      [
-       "Vitesse",
-       "±25 à 40 %"
-      ],
-      [
-       "Durée",
-       "2 à 3 tours"
-      ]
-     ],
-     "secret": false
-    },
-    {
      "nom": "Ennemis en groupe",
-     "img": "wiki/img/shyns/route_lointaine.jpg",
+     "img": "wiki/img/shyns/route_lointaine2.jpg",
      "chiffres": [
       [
        "Route 1",
-       "jamais"
+       "un seul"
       ],
       [
        "Ensuite",
-       "5 % à 45 %"
+       "un ou deux"
       ],
       [
-       "À trois",
-       "dès le niv. 19"
+       "Dès le niv. 10",
+       "un à trois"
       ]
      ],
-     "texte": "Sur les routes lointaines, les Shyns sauvages sortent à deux ou à trois.",
+     "texte": "Jamais plus de sauvages que de Shyns debout dans ton équipe.",
      "secret": false
     },
     {
-     "nom": "Objets en combat",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
+     "nom": "Pas de remplaçant",
+     "img": "wiki/img/shyns/equipe2.jpg",
      "chiffres": [
       [
-       "Potion",
-       "40 PV"
+       "Changer d'équipe",
+       "hors combat"
       ],
       [
-       "Super Potion",
-       "120 PV"
-      ],
-      [
-       "Hyper Potion",
-       "400 PV"
-      ],
-      [
-       "Rappel",
-       "ranime à 50 %"
+       "Shyn K.O.",
+       "reste K.O."
       ]
      ],
+     "texte": "Un Shyn K.O. ne revient pas avant la fin du combat.",
+     "secret": false
+    },
+    {
+     "nom": "Potions et rappels",
+     "img": "wiki/img/shyns/fusion.jpg",
+     "chiffres": [],
+     "texte": "Dans le sac, hors combat, et entre deux gardiens d'un donjon. Jamais pendant un combat.",
      "secret": false
     },
     {
      "nom": "Fuir",
-     "img": "wiki/img/shyns/route.jpg",
+     "img": "wiki/img/shyns/route2.jpg",
      "chiffres": [],
      "texte": "On peut fuir un Shyn sauvage. Pas un dresseur.",
      "secret": false
@@ -10894,12 +12897,12 @@ window.WIKI["shyns"] = {
        "12 × niveaux ennemis"
       ],
       [
-       "Shyn K.O.",
-       "moitié"
+       "2 ou 3 ennemis",
+       "×0,75 ou ×0,6"
       ],
       [
-       "Avant niv. 10",
-       "doublée"
+       "Shyn K.O.",
+       "moitié"
       ]
      ],
      "texte": "Un Shyn bien plus fort que ses adversaires n'apprend presque plus rien.",
@@ -10907,7 +12910,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Hautes herbes calmes",
-     "img": "wiki/img/shyns/route.jpg",
+     "img": "wiki/img/shyns/route2.jpg",
      "chiffres": [
       [
        "+10 niveaux",
@@ -10920,232 +12923,9 @@ window.WIKI["shyns"] = {
      ],
      "texte": "Moins de rencontres quand ton équipe dépasse de loin le niveau du lieu.",
      "secret": false
-    },
-    {
-     "nom": "Début du combat",
-     "img": "wiki/img/shyns/combat.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Jauge de départ",
-       "0 à 25 %"
-      ],
-      [
-       "Célérité",
-       "99 %"
-      ],
-      [
-       "Vol vif",
-       "70 %"
-      ]
-     ],
-     "texte": "Chaque Shyn démarre avec une jauge de tour en partie remplie, au hasard. Elle se remplit ensuite selon sa Vitesse.",
-     "secret": false
-    },
-    {
-     "nom": "Renforts",
-     "img": "wiki/img/shyns/combat_a_trois.jpg",
-     "badge": "Règle",
-     "chiffres": [],
-     "texte": "Il y a autant d'ennemis en jeu que d'alliés. Quand un Shyn tombe, le suivant de l'équipe entre à sa place.",
-     "secret": false
-    },
-    {
-     "nom": "Esquive",
-     "img": "wiki/img/shyns/abyssome.png",
-     "badge": "Talents",
-     "chiffres": [
-      [
-       "Voile",
-       "15 %"
-      ],
-      [
-       "Vol vif",
-       "10 %"
-      ]
-     ],
-     "texte": "Seuls ces deux talents permettent d'esquiver une attaque.",
-     "secret": false
-    },
-    {
-     "nom": "Vol de vie",
-     "img": "wiki/img/shyns/type_plante.png",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Épines",
-       "50 % des dégâts"
-      ],
-      [
-       "Morsure",
-       "50 % des dégâts"
-      ]
-     ],
-     "texte": "L'attaquant récupère en PV la moitié des dégâts infligés.",
-     "secret": false
-    },
-    {
-     "nom": "Soins",
-     "img": "wiki/img/shyns/type_eau.png",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Source",
-       "30 % des PV"
-      ],
-      [
-       "Aura",
-       "35 % des PV"
-      ],
-      [
-       "Rembobinage",
-       "35 % de ses PV"
-      ],
-      [
-       "Élastique",
-       "5 % par tour"
-      ]
-     ],
-     "texte": "Source et Aura soignent l'allié en jeu le plus faible.",
-     "secret": false
-    },
-    {
-     "nom": "Comment jouent les ennemis",
-     "img": "wiki/img/shyns/donjon_combat.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Attaque spéciale",
-       "70 % du temps"
-      ],
-      [
-       "Vise le plus faible",
-       "1 fois sur 2"
-      ]
-     ],
-     "texte": "Ils ne se soignent que sous 55 % de PV et ne refont pas de bouclier s'il en reste un.",
-     "secret": false
-    },
-    {
-     "nom": "Vitesse du combat",
-     "img": "wiki/img/shyns/combat.jpg",
-     "badge": "Bouton",
-     "chiffres": [
-      [
-       "Vitesse",
-       "×1 ou ×2"
-      ]
-     ],
-     "texte": "Le bouton VITESSE accélère les animations. Le réglage est gardé.",
-     "secret": false
-    },
-    {
-     "nom": "Utiliser un objet",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
-     "badge": "Règle",
-     "chiffres": [],
-     "texte": "Un objet prend le tour du Shyn. Une potion ne marche pas sur un Shyn K.O. ou à pleins PV ; un Rappel seulement sur un Shyn K.O.",
-     "secret": false
-    },
-    {
-     "nom": "PV conservés",
-     "img": "wiki/img/shyns/centre_de_soin.jpg",
-     "badge": "Règle",
-     "chiffres": [],
-     "texte": "Après un combat, tes Shyns gardent leurs PV. Un Shyn K.O. le reste jusqu'au prochain soin ou Rappel.",
-     "secret": false
     }
    ],
    "tableaux": [
-    {
-     "titre": "Chances de tomber sur plusieurs Shyns sauvages",
-     "colonnes": [
-      "Niveau de la zone",
-      "Groupe",
-      "Dont à trois"
-     ],
-     "lignes": [
-      [
-       "1–2",
-       "0 %",
-       "—"
-      ],
-      [
-       "3–10",
-       "5 %",
-       "—"
-      ],
-      [
-       "11–18",
-       "10 %",
-       "—"
-      ],
-      [
-       "19–26",
-       "15 %",
-       "1 sur 3"
-      ],
-      [
-       "27–34",
-       "20 %",
-       "1 sur 3"
-      ],
-      [
-       "35–42",
-       "25 %",
-       "1 sur 3"
-      ],
-      [
-       "43–50",
-       "30 %",
-       "1 sur 3"
-      ],
-      [
-       "51–58",
-       "35 %",
-       "1 sur 3"
-      ],
-      [
-       "59–66",
-       "40 %",
-       "1 sur 3"
-      ],
-      [
-       "67–95",
-       "45 %",
-       "1 sur 3"
-      ]
-     ]
-    },
-    {
-     "titre": "Expérience gagnée",
-     "colonnes": [
-      "Situation",
-      "Expérience"
-     ],
-     "lignes": [
-      [
-       "Shyn sauvage battu ou capturé",
-       "8 × somme des niveaux ennemis"
-      ],
-      [
-       "Dresseur, champion, gardien",
-       "12 × somme des niveaux ennemis"
-      ],
-      [
-       "Shyn K.O. à la fin",
-       "moitié"
-      ],
-      [
-       "Shyn sous le niveau 10",
-       "doublée"
-      ],
-      [
-       "Shyn qui n'a pas combattu",
-       "rien"
-      ]
-     ]
-    },
     {
      "titre": "Expérience réduite quand ton Shyn est trop fort",
      "colonnes": [
@@ -11186,104 +12966,6 @@ window.WIKI["shyns"] = {
        "5 %"
       ]
      ]
-    },
-    {
-     "titre": "Effets et durées",
-     "colonnes": [
-      "Effet",
-      "Source",
-      "Valeur",
-      "Durée"
-     ],
-     "lignes": [
-      [
-       "Brûlure",
-       "Flammèche",
-       "7 % des PV max par tour",
-       "3 tours"
-      ],
-      [
-       "Poison",
-       "talent Venin (20 %)",
-       "6 % des PV max par tour",
-       "2 tours"
-      ],
-      [
-       "Étourdissement",
-       "Arc, Décalage (35 %)",
-       "passe son tour",
-       "1 tour"
-      ],
-      [
-       "Ralentissement",
-       "Vague / Éclat",
-       "Vitesse −25 % / −30 %",
-       "2 tours"
-      ],
-      [
-       "Ralentissement",
-       "talents Poudre, Spores (20 %)",
-       "Vitesse −20 %",
-       "2 tours"
-      ],
-      [
-       "Attaque en baisse",
-       "Secousse, Éclat pur",
-       "−25 %",
-       "2 tours"
-      ],
-      [
-       "Défense en baisse",
-       "Lame",
-       "−25 %",
-       "2 tours"
-      ],
-      [
-       "Attaque en hausse",
-       "Ardeur, Malice",
-       "+30 %",
-       "3 tours"
-      ],
-      [
-       "Défense en hausse",
-       "Blindage, Rempart",
-       "+40 %",
-       "3 tours"
-      ],
-      [
-       "Vitesse en hausse",
-       "Surcharge",
-       "+40 %",
-       "3 tours"
-      ],
-      [
-       "Bouclier",
-       "Racines / Carapace",
-       "25 % / 30 % des PV",
-       "jusqu'à épuisement"
-      ]
-     ]
-    },
-    {
-     "titre": "Rencontres dans les hautes herbes",
-     "colonnes": [
-      "Avance de ton meilleur Shyn sur la zone",
-      "Distance entre deux rencontres"
-     ],
-     "lignes": [
-      [
-       "moins de 10 niveaux",
-       "7 à 19 m"
-      ],
-      [
-       "10 à 19 niveaux",
-       "14 à 38 m"
-      ],
-      [
-       "20 niveaux et plus",
-       "21 à 57 m"
-      ]
-     ]
     }
    ]
   },
@@ -11318,7 +13000,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Quartier des Néons",
-     "img": "wiki/img/shyns/quartier_des_neons.jpg",
+     "img": "wiki/img/shyns/quartier2.jpg",
      "badge": "Départ",
      "chiffres": [
       [
@@ -11343,7 +13025,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Bio-Dôme",
-     "img": "wiki/img/shyns/ville_bio_dome.jpg",
+     "img": "wiki/img/shyns/ville_bio_dome2.jpg",
      "badge": "Badge 1",
      "chiffres": [
       [
@@ -11368,7 +13050,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Magmapolis",
-     "img": "wiki/img/shyns/ville_magmapolis.jpg",
+     "img": "wiki/img/shyns/ville_magmapolis2.jpg",
      "badge": "Badge 2",
      "chiffres": [
       [
@@ -11418,7 +13100,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Cité Voltaïque",
-     "img": "wiki/img/shyns/ville_cite_voltaique.jpg",
+     "img": "wiki/img/shyns/ville_cite_voltaique2.jpg",
      "badge": "Badge 4",
      "chiffres": [
       [
@@ -11468,7 +13150,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Cryosphère",
-     "img": "wiki/img/shyns/ville_cryosphere.jpg",
+     "img": "wiki/img/shyns/ville_cryosphere2.jpg",
      "badge": "Badge 6",
      "chiffres": [
       [
@@ -11543,7 +13225,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "L'Abysse",
-     "img": "wiki/img/shyns/ville_abysse.jpg",
+     "img": "wiki/img/shyns/ville_abysse2.jpg",
      "badge": "Badge 9",
      "chiffres": [
       [
@@ -11568,7 +13250,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Le Nexus",
-     "img": "wiki/img/shyns/ville_nexus.jpg",
+     "img": "wiki/img/shyns/ville_nexus2.jpg",
      "badge": "Badge 10",
      "chiffres": [
       [
@@ -11593,7 +13275,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Centre de Soin",
-     "img": "wiki/img/shyns/centre_de_soin.jpg",
+     "img": "wiki/img/shyns/centre_de_soin2.jpg",
      "badge": "En ville",
      "chiffres": [
       [
@@ -11614,24 +13296,28 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Boutique",
-     "img": "wiki/img/shyns/boutique.jpg",
+     "img": "wiki/img/shyns/boutique2.jpg",
      "badge": "En ville",
      "chiffres": [
       [
-       "Super",
-       "dès Magmapolis"
+       "Quartier des Néons",
+       "raretés 1 et 2"
       ],
       [
-       "Hyper",
-       "dès Cité Voltaïque"
+       "Chaque ville",
+       "une rareté de plus"
+      ],
+      [
+       "Dès Le Nexus",
+       "jusqu'à Suprême"
       ]
      ],
-     "texte": "Les articles arrivent petit à petit, de ville en ville.",
+     "texte": "Sphères, potions, rappels et cristaux d'humeur.",
      "secret": false
     },
     {
      "nom": "Arène",
-     "img": "wiki/img/shyns/arene.jpg",
+     "img": "wiki/img/shyns/arene2.jpg",
      "badge": "En ville",
      "chiffres": [
       [
@@ -11648,7 +13334,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Grotte",
-     "img": "wiki/img/shyns/grotte.jpg",
+     "img": "wiki/img/shyns/grotte2.jpg",
      "badge": "En ville",
      "chiffres": [
       [
@@ -11665,7 +13351,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Téléporteur de ville",
-     "img": "wiki/img/shyns/montre_teleporteurs.jpg",
+     "img": "wiki/img/shyns/montre_teleporteurs2.jpg",
      "chiffres": [
       [
        "Lieux",
@@ -11677,7 +13363,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Habitants",
-     "img": "wiki/img/shyns/ville_bio_dome.jpg",
+     "img": "wiki/img/shyns/ville_bio_dome2.jpg",
      "chiffres": [
       [
        "Par ville",
@@ -11694,31 +13380,31 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Simple Sphère",
-       "100"
+       "300"
       ],
       [
        "Potion",
-       "80"
+       "200"
       ],
       [
-       "Rappel",
-       "300"
+       "Petit Rappel",
+       "200"
       ]
      ],
-     "texte": "La boutique de la place de départ ne vend que les articles de base.",
+     "texte": "La boutique de la place de départ vend les raretés 1 et 2.",
      "secret": false
     },
     {
      "nom": "Centre Social",
-     "img": "wiki/img/shyns/stockage.jpg",
+     "img": "wiki/img/shyns/equipe2.jpg",
      "badge": "Quartier des Néons",
      "chiffres": [],
-     "texte": "On y consulte son équipe : ordre d'entrée en combat, surnoms, mise en réserve.",
+     "texte": "On y consulte son équipe : surnoms, fiches, mise en réserve.",
      "secret": false
     },
     {
      "nom": "Laboratoire Helix",
-     "img": "wiki/img/shyns/premier_shyn.jpg",
+     "img": "wiki/img/shyns/premier_shyn2.jpg",
      "badge": "Quartier des Néons",
      "chiffres": [
       [
@@ -11731,7 +13417,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Entrer dans une ville",
-     "img": "wiki/img/shyns/porte_ville.jpg",
+     "img": "wiki/img/shyns/porte_ville2.jpg",
      "badge": "Portes",
      "chiffres": [],
      "texte": "Chaque carte a une porte sur chaque bord qui mène à la carte voisine. Le nom de la zone s'affiche à l'arrivée.",
@@ -11758,8 +13444,8 @@ window.WIKI["shyns"] = {
        "Plante",
        "Championne Sylve",
        "10",
-       "Sylvagéon niv. 12",
-       "Simple",
+       "Majesylve niv. 12",
+       "raretés 1 à 2",
        "non"
       ],
       [
@@ -11768,8 +13454,8 @@ window.WIKI["shyns"] = {
        "Feu",
        "Champion Brasier",
        "18",
-       "Pyrogénis niv. 20",
-       "Simple, Super",
+       "Solphénix niv. 20",
+       "raretés 1 à 3",
        "non"
       ],
       [
@@ -11778,8 +13464,8 @@ window.WIKI["shyns"] = {
        "Eau",
        "Championne Marée",
        "26",
-       "Abyssaleth niv. 28",
-       "Simple, Super",
+       "Abyssorque niv. 28",
+       "raretés 1 à 4",
        "oui"
       ],
       [
@@ -11788,8 +13474,8 @@ window.WIKI["shyns"] = {
        "Foudre",
        "Champion Voltage",
        "34",
-       "Voltgeist niv. 36",
-       "Simple, Super, Hyper",
+       "Fantonnerre niv. 36",
+       "raretés 1 à 5",
        "oui"
       ],
       [
@@ -11798,8 +13484,8 @@ window.WIKI["shyns"] = {
        "Métal",
        "Champion Rouage",
        "42",
-       "Chromégis niv. 44",
-       "Simple, Super, Hyper",
+       "Chevacier niv. 44",
+       "raretés 1 à 6",
        "oui"
       ],
       [
@@ -11808,8 +13494,8 @@ window.WIKI["shyns"] = {
        "Glace",
        "Champion Gel",
        "50",
-       "Cryonarque niv. 52",
-       "Simple, Super, Hyper",
+       "Cristalion niv. 52",
+       "raretés 1 à 7",
        "oui"
       ],
       [
@@ -11818,8 +13504,8 @@ window.WIKI["shyns"] = {
        "Terre",
        "Champion Séisme",
        "58",
-       "Tectonyx l'Ancien niv. 60",
-       "Simple, Super, Hyper",
+       "Montaureau niv. 60",
+       "raretés 1 à 8",
        "oui"
       ],
       [
@@ -11828,8 +13514,8 @@ window.WIKI["shyns"] = {
        "Lumière",
        "Championne Éclat",
        "66",
-       "Aurélios niv. 68",
-       "Simple, Super, Hyper",
+       "Solaigle niv. 68",
+       "raretés 1 à 9",
        "oui"
       ],
       [
@@ -11838,8 +13524,8 @@ window.WIKI["shyns"] = {
        "Ténèbres",
        "Maîtresse Ombre",
        "74",
-       "Nihiléon niv. 76",
-       "Simple, Super, Hyper",
+       "Cosmorsure niv. 76",
+       "raretés 1 à 10",
        "oui"
       ],
       [
@@ -11848,8 +13534,8 @@ window.WIKI["shyns"] = {
        "Temps",
        "Championne Nova",
        "82",
-       "Chronovore niv. 84",
-       "Simple, Super, Hyper",
+       "Dévoretemps niv. 84",
+       "raretés 1 à 10",
        "oui"
       ]
      ]
@@ -11875,7 +13561,7 @@ window.WIKI["shyns"] = {
       [
        "Quartier des Néons",
        "Bazar Central",
-       "Simple Sphère, Potion, Rappel"
+       "sphères, potions, rappels et cristaux de raretés 1 et 2"
       ],
       [
        "Quartier des Néons",
@@ -11885,7 +13571,7 @@ window.WIKI["shyns"] = {
       [
        "Quartier des Néons",
        "Stockage",
-       "réserve de 200 Shyns"
+       "réserve de 300 Shyns"
       ],
       [
        "Villes à badge",
@@ -11978,7 +13664,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Routes",
-     "img": "wiki/img/shyns/route.jpg",
+     "img": "wiki/img/shyns/route2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -11999,7 +13685,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Croisements",
-     "img": "wiki/img/shyns/croisement.jpg",
+     "img": "wiki/img/shyns/croisement2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -12041,7 +13727,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Portes de la place",
-     "img": "wiki/img/shyns/porte_route.jpg",
+     "img": "wiki/img/shyns/porte_route2.jpg",
      "badge": "Badges",
      "chiffres": [
       [
@@ -12057,7 +13743,7 @@ window.WIKI["shyns"] = {
        "6 badges"
       ]
      ],
-     "texte": "Elles s'ouvrent aussi, pour de bon et dans les deux sens, dès que tu arrives par la route.",
+     "texte": "Elles s'ouvrent aussi dès que tu les prends dans l'autre sens.",
      "secret": false
     },
     {
@@ -12076,13 +13762,9 @@ window.WIKI["shyns"] = {
       [
        "Niv. 59 et +",
        "Lumière à Temps"
-      ],
-      [
-       "Niv. 34 et +",
-       "1 sur 5 : Feu, Eau, Plante"
       ]
      ],
-     "texte": "Palier 2 dès les zones de niveau 16, palier 3 dès le niveau 34. À partir de là, un Shyn sauvage sur cinq est un Feu, Eau ou Plante de palier 3.",
+     "texte": "Une rencontre sur cinq vient des types d'avant. Avant le niveau 58, une sur douze est de Lumière, Ténèbres ou Temps.",
      "secret": false
     },
     {
@@ -13255,7 +14937,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Massifs à traverser",
-     "img": "wiki/img/shyns/route.jpg",
+     "img": "wiki/img/shyns/route2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -13272,7 +14954,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Dresseur qui te repère",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Règle",
      "chiffres": [],
      "texte": "Les dresseurs se tiennent sur le chemin. Quand l'un d'eux te repère, le combat est lancé après sa réplique.",
@@ -13280,44 +14962,10 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Bio-Dôme vers la Route 36",
-     "img": "wiki/img/shyns/route_lointaine.jpg",
+     "img": "wiki/img/shyns/route_lointaine2.jpg",
      "badge": "Porte",
      "chiffres": [],
      "texte": "Cette porte ne s'ouvre que de l'autre côté : arrive par la route, et elle restera ouverte des deux côtés.",
-     "secret": false
-    },
-    {
-     "nom": "Shyns visibles dans les herbes",
-     "img": "wiki/img/shyns/route.jpg",
-     "badge": "Hautes herbes",
-     "chiffres": [
-      [
-       "Par carte",
-       "jusqu'à 3"
-      ],
-      [
-       "Hardis",
-       "ils foncent sur toi"
-      ],
-      [
-       "Craintifs",
-       "ils filent"
-      ]
-     ],
-     "texte": "Ils bondissent au-dessus des hautes herbes. Touche-en un pour le combattre.",
-     "secret": false
-    },
-    {
-     "nom": "Shyns en vol",
-     "img": "wiki/img/shyns/route_lointaine.jpg",
-     "badge": "Décor",
-     "chiffres": [
-      [
-       "Par carte",
-       "2 ou 3"
-      ]
-     ],
-     "texte": "Lève les yeux : ils tournent au-dessus des routes.",
      "secret": false
     }
    ],
@@ -13329,8 +14977,6 @@ window.WIKI["shyns"] = {
       "Genre",
       "Niveaux sauvages",
       "Types sauvages",
-      "Paliers",
-      "Groupes",
       "Dresseurs",
       "Taille",
       "Cristaux",
@@ -13342,8 +14988,6 @@ window.WIKI["shyns"] = {
        "Route",
        "1–3",
        "Feu, Eau, Plante",
-       "1",
-       "0 %",
        "2",
        "104 × 64 m",
        "2",
@@ -13355,8 +14999,6 @@ window.WIKI["shyns"] = {
        "3–5",
        "Feu, Eau, Plante",
        "1",
-       "5 %",
-       "1",
        "104 × 64 m",
        "2",
        "Route 1 ↔ Route 3"
@@ -13366,8 +15008,6 @@ window.WIKI["shyns"] = {
        "Route",
        "7–9",
        "Feu, Eau, Plante",
-       "1",
-       "5 %",
        "2",
        "104 × 64 m",
        "2",
@@ -13379,8 +15019,6 @@ window.WIKI["shyns"] = {
        "9–11",
        "Feu, Eau, Plante",
        "1",
-       "5 %",
-       "1",
        "104 × 64 m",
        "2",
        "Route 5 ↔ Bio-Dôme"
@@ -13390,8 +15028,6 @@ window.WIKI["shyns"] = {
        "Croisement",
        "11–13",
        "Feu, Eau, Plante",
-       "1",
-       "10 %",
        "1",
        "104 × 64 m",
        "2",
@@ -13403,8 +15039,6 @@ window.WIKI["shyns"] = {
        "15–17",
        "Feu, Eau, Plante",
        "1",
-       "10 %",
-       "1",
        "104 × 64 m",
        "2",
        "Magmapolis ↔ Route 5"
@@ -13414,8 +15048,6 @@ window.WIKI["shyns"] = {
        "Route",
        "17–19",
        "Feu, Eau, Plante",
-       "1–2",
-       "10 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13426,8 +15058,6 @@ window.WIKI["shyns"] = {
        "Croisement",
        "19–21",
        "Feu, Eau, Plante",
-       "1–2",
-       "15 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13438,8 +15068,6 @@ window.WIKI["shyns"] = {
        "Route",
        "23–25",
        "Feu, Eau, Plante",
-       "1–2",
-       "15 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13450,8 +15078,6 @@ window.WIKI["shyns"] = {
        "Route",
        "25–27",
        "Feu, Eau, Plante",
-       "1–2",
-       "15 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13462,8 +15088,6 @@ window.WIKI["shyns"] = {
        "Croisement",
        "27–29",
        "Foudre, Métal, Glace, Terre",
-       "1–2",
-       "20 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13474,8 +15098,6 @@ window.WIKI["shyns"] = {
        "Route",
        "31–33",
        "Foudre, Métal, Glace, Terre",
-       "1–2",
-       "20 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13486,8 +15108,6 @@ window.WIKI["shyns"] = {
        "Route",
        "33–35",
        "Foudre, Métal, Glace, Terre",
-       "1–2",
-       "20 %",
        "3",
        "136 × 80 m",
        "2",
@@ -13497,9 +15117,7 @@ window.WIKI["shyns"] = {
        "Route 14",
        "Croisement",
        "35–37",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "25 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13509,9 +15127,7 @@ window.WIKI["shyns"] = {
        "Route 15",
        "Route",
        "39–41",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "25 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13521,9 +15137,7 @@ window.WIKI["shyns"] = {
        "Route 16",
        "Route",
        "41–43",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "25 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13533,9 +15147,7 @@ window.WIKI["shyns"] = {
        "Route 17",
        "Croisement",
        "43–45",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "30 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13545,9 +15157,7 @@ window.WIKI["shyns"] = {
        "Route 18",
        "Route",
        "47–49",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "30 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13557,9 +15167,7 @@ window.WIKI["shyns"] = {
        "Route 19",
        "Route",
        "49–51",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "30 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13569,9 +15177,7 @@ window.WIKI["shyns"] = {
        "Route 20",
        "Croisement",
        "51–53",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "35 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13581,9 +15187,7 @@ window.WIKI["shyns"] = {
        "Route 21",
        "Route",
        "55–57",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "35 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13593,9 +15197,7 @@ window.WIKI["shyns"] = {
        "Route 22",
        "Route",
        "57–59",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "35 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13605,9 +15207,7 @@ window.WIKI["shyns"] = {
        "Route 23",
        "Croisement",
        "59–61",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "40 %",
+       "Lumière, Ténèbres, Temps",
        "4",
        "152 × 88 m",
        "3",
@@ -13617,9 +15217,7 @@ window.WIKI["shyns"] = {
        "Route 24",
        "Route",
        "63–65",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "40 %",
+       "Lumière, Ténèbres, Temps",
        "4",
        "152 × 88 m",
        "3",
@@ -13630,8 +15228,6 @@ window.WIKI["shyns"] = {
        "Route",
        "17–19",
        "Feu, Eau, Plante",
-       "1–2",
-       "10 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13642,8 +15238,6 @@ window.WIKI["shyns"] = {
        "Croisement",
        "19–21",
        "Feu, Eau, Plante",
-       "1–2",
-       "15 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13654,8 +15248,6 @@ window.WIKI["shyns"] = {
        "Route",
        "23–25",
        "Feu, Eau, Plante",
-       "1–2",
-       "15 %",
        "2",
        "120 × 72 m",
        "2",
@@ -13666,8 +15258,6 @@ window.WIKI["shyns"] = {
        "Route",
        "33–35",
        "Foudre, Métal, Glace, Terre",
-       "1–2",
-       "20 %",
        "3",
        "136 × 80 m",
        "2",
@@ -13677,9 +15267,7 @@ window.WIKI["shyns"] = {
        "Route 29",
        "Croisement",
        "35–37",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "25 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13689,9 +15277,7 @@ window.WIKI["shyns"] = {
        "Route 30",
        "Route",
        "39–41",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "25 %",
+       "Foudre, Métal, Glace, Terre",
        "3",
        "136 × 80 m",
        "2",
@@ -13701,9 +15287,7 @@ window.WIKI["shyns"] = {
        "Route 31",
        "Route",
        "49–51",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "30 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13713,9 +15297,7 @@ window.WIKI["shyns"] = {
        "Route 32",
        "Croisement",
        "51–53",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "35 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13725,9 +15307,7 @@ window.WIKI["shyns"] = {
        "Route 33",
        "Route",
        "55–57",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "35 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13737,9 +15317,7 @@ window.WIKI["shyns"] = {
        "Route 34",
        "Route",
        "57–59",
-       "Foudre, Métal, Glace, Terre (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "35 %",
+       "Foudre, Métal, Glace, Terre",
        "4",
        "152 × 88 m",
        "3",
@@ -13749,9 +15327,7 @@ window.WIKI["shyns"] = {
        "Route 35",
        "Croisement",
        "59–61",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "40 %",
+       "Lumière, Ténèbres, Temps",
        "4",
        "152 × 88 m",
        "3",
@@ -13761,9 +15337,7 @@ window.WIKI["shyns"] = {
        "Route 36",
        "Route",
        "63–65",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "40 %",
+       "Lumière, Ténèbres, Temps",
        "4",
        "152 × 88 m",
        "3",
@@ -13773,9 +15347,7 @@ window.WIKI["shyns"] = {
        "Voie de Datapolis I",
        "Route",
        "65–67",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "40 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "168 × 96 m",
        "3",
@@ -13785,9 +15357,7 @@ window.WIKI["shyns"] = {
        "Carrefour Ouest",
        "Carrefour",
        "67–69",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "168 × 96 m",
        "3",
@@ -13797,9 +15367,7 @@ window.WIKI["shyns"] = {
        "Voie de Datapolis II",
        "Route",
        "71–73",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "168 × 96 m",
        "3",
@@ -13809,9 +15377,7 @@ window.WIKI["shyns"] = {
        "Voie du Nexus I",
        "Route",
        "73–75",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "168 × 96 m",
        "3",
@@ -13821,9 +15387,7 @@ window.WIKI["shyns"] = {
        "Carrefour Est",
        "Carrefour",
        "75–77",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "168 × 96 m",
        "3",
@@ -13833,9 +15397,7 @@ window.WIKI["shyns"] = {
        "Voie du Nexus II",
        "Route",
        "79–81",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "168 × 96 m",
        "3",
@@ -13845,9 +15407,7 @@ window.WIKI["shyns"] = {
        "Montée des Maîtres I",
        "Route",
        "81–83",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "184 × 104 m",
        "3",
@@ -13857,9 +15417,7 @@ window.WIKI["shyns"] = {
        "Carrefour Nord",
        "Carrefour",
        "83–85",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "184 × 104 m",
        "3",
@@ -13869,9 +15427,7 @@ window.WIKI["shyns"] = {
        "Montée des Maîtres II",
        "Route",
        "86–88",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "184 × 104 m",
        "3",
@@ -13881,9 +15437,7 @@ window.WIKI["shyns"] = {
        "Descente Suprême I",
        "Route",
        "88–90",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "184 × 104 m",
        "3",
@@ -13893,9 +15447,7 @@ window.WIKI["shyns"] = {
        "Carrefour Sud",
        "Carrefour",
        "90–92",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "184 × 104 m",
        "3",
@@ -13905,9 +15457,7 @@ window.WIKI["shyns"] = {
        "Descente Suprême II",
        "Route",
        "93–95",
-       "Lumière, Ténèbres, Temps (+ Feu, Eau, Plante rares)",
-       "1–3",
-       "45 %",
+       "Lumière, Ténèbres, Temps",
        "5",
        "184 × 104 m",
        "3",
@@ -13982,31 +15532,6 @@ window.WIKI["shyns"] = {
        "noyé dans les hautes herbes"
       ]
      ]
-    },
-    {
-     "titre": "Cristaux cachés : contenu",
-     "colonnes": [
-      "Niveau de la carte",
-      "Un cristal sur deux",
-      "L'autre"
-     ],
-     "lignes": [
-      [
-       "1–14",
-       "3 Simple Sphères",
-       "2 Potions"
-      ],
-      [
-       "15–39",
-       "3 Super Sphères",
-       "2 Super Potions"
-      ],
-      [
-       "40 et +",
-       "3 Hyper Sphères",
-       "2 Hyper Potions"
-      ]
-     ]
     }
    ]
   },
@@ -14016,7 +15541,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Comment gagner un badge",
-     "img": "wiki/img/shyns/arene.jpg",
+     "img": "wiki/img/shyns/arene2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -14125,7 +15650,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "4 Shyns, niv. 32–34"
+       "3 Shyns, niv. 32–34"
       ],
       [
        "Gain",
@@ -14150,7 +15675,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "4 Shyns, niv. 40–42"
+       "3 Shyns, niv. 40–42"
       ],
       [
        "Gain",
@@ -14175,7 +15700,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "4 Shyns, niv. 48–50"
+       "3 Shyns, niv. 48–50"
       ],
       [
        "Gain",
@@ -14200,7 +15725,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "5 Shyns, niv. 56–58"
+       "3 Shyns, niv. 56–58"
       ],
       [
        "Gain",
@@ -14225,7 +15750,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "5 Shyns, niv. 64–66"
+       "3 Shyns, niv. 64–66"
       ],
       [
        "Gain",
@@ -14250,7 +15775,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "5 Shyns, niv. 72–74"
+       "3 Shyns, niv. 72–74"
       ],
       [
        "Gain",
@@ -14275,7 +15800,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "5 Shyns, niv. 80–82"
+       "3 Shyns, niv. 80–82"
       ],
       [
        "Gain",
@@ -14287,15 +15812,11 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Sous-fifres",
-     "img": "wiki/img/shyns/arene.jpg",
+     "img": "wiki/img/shyns/arene2.jpg",
      "chiffres": [
       [
        "Niveau",
        "champion −6 et −5"
-      ],
-      [
-       "Rareté",
-       "Peu commun"
       ]
      ],
      "texte": "« Personne ne voit le champion sans passer par moi. »",
@@ -14323,7 +15844,7 @@ window.WIKI["shyns"] = {
        "ouverte"
       ]
      ],
-     "texte": "Le badge ouvre aussi la grotte de la ville. Les deux premiers badges ajoutent chacun un Shyn envoyé en combat (jusqu'à 3).",
+     "texte": "Le badge ouvre aussi la grotte de la ville.",
      "secret": false
     },
     {
@@ -14336,19 +15857,15 @@ window.WIKI["shyns"] = {
        "2 Shyns"
       ],
       [
-       "Badges 2–3",
+       "Ensuite",
        "3 Shyns"
       ],
       [
-       "Badges 4–6",
-       "4 Shyns"
-      ],
-      [
-       "Badges 7–10",
-       "5 Shyns"
+       "Objets équipés",
+       "dès le niveau 40"
       ]
      ],
-     "texte": "Tous du type de l'arène. L'as est 2 niveaux au-dessus du reste de l'équipe et d'une rareté supérieure.",
+     "texte": "Tous du type de l'arène. L'as est 2 niveaux au-dessus du reste de l'équipe. Rareté et comportements montent avec le niveau.",
      "secret": false
     }
    ],
@@ -14366,8 +15883,7 @@ window.WIKI["shyns"] = {
       "Niveaux",
       "Sous-fifres",
       "Supremium",
-      "Outil gagné",
-      "Shyns en combat ensuite"
+      "Outil gagné"
      ],
      "lignes": [
       [
@@ -14381,8 +15897,7 @@ window.WIKI["shyns"] = {
        "8 (as 10)",
        "4 et 5",
        "16 000",
-       "Hache",
-       "2"
+       "Hache"
       ],
       [
        "2",
@@ -14395,8 +15910,7 @@ window.WIKI["shyns"] = {
        "16 (as 18)",
        "12 et 13",
        "32 640",
-       "Torche",
-       "3"
+       "Torche"
       ],
       [
        "3",
@@ -14409,8 +15923,7 @@ window.WIKI["shyns"] = {
        "24 (as 26)",
        "20 et 21",
        "56 960",
-       "Jet d'Eau",
-       "3"
+       "Jet d'Eau"
       ],
       [
        "4",
@@ -14419,12 +15932,11 @@ window.WIKI["shyns"] = {
        "Cité Voltaïque",
        "Foudre",
        "Terre",
-       "4",
+       "3",
        "32 (as 34)",
        "28 et 29",
        "88 960",
-       "Conducteur",
-       "3"
+       "Conducteur"
       ],
       [
        "5",
@@ -14433,12 +15945,11 @@ window.WIKI["shyns"] = {
        "Mécanopolis",
        "Métal",
        "Foudre",
-       "4",
+       "3",
        "40 (as 42)",
        "36 et 37",
        "128 640",
-       "Aimant",
-       "3"
+       "Aimant"
       ],
       [
        "6",
@@ -14447,12 +15958,11 @@ window.WIKI["shyns"] = {
        "Cryosphère",
        "Glace",
        "Métal",
-       "4",
+       "3",
        "48 (as 50)",
        "44 et 45",
        "176 000",
-       "Marteau Cryo",
-       "3"
+       "Marteau Cryo"
       ],
       [
        "7",
@@ -14461,12 +15971,11 @@ window.WIKI["shyns"] = {
        "Tellurion",
        "Terre",
        "Glace",
-       "5",
+       "3",
        "56 (as 58)",
        "52 et 53",
        "231 040",
-       "Pioche",
-       "3"
+       "Pioche"
       ],
       [
        "8",
@@ -14475,12 +15984,11 @@ window.WIKI["shyns"] = {
        "Le Zénith",
        "Lumière",
        "Temps",
-       "5",
+       "3",
        "64 (as 66)",
        "60 et 61",
        "293 760",
-       "Prisme",
-       "3"
+       "Prisme"
       ],
       [
        "9",
@@ -14489,12 +15997,11 @@ window.WIKI["shyns"] = {
        "L'Abysse",
        "Ténèbres",
        "Lumière",
-       "5",
+       "3",
        "72 (as 74)",
        "68 et 69",
        "364 160",
-       "Lanterne d'Ombre",
-       "3"
+       "Lanterne d'Ombre"
       ],
       [
        "10",
@@ -14503,12 +16010,11 @@ window.WIKI["shyns"] = {
        "Le Nexus",
        "Temps",
        "Ténèbres",
-       "5",
+       "3",
        "80 (as 82)",
        "76 et 77",
        "442 240",
-       "Les dix badges",
-       "3"
+       "Les dix badges"
       ]
      ]
     }
@@ -14707,7 +16213,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Poche Outils",
-     "img": "wiki/img/shyns/montre_sac.jpg",
+     "img": "wiki/img/shyns/fusion.jpg",
      "badge": "Sac",
      "chiffres": [
       [
@@ -14798,7 +16304,7 @@ window.WIKI["shyns"] = {
      ]
     },
     {
-     "titre": "Portes à débloquer",
+     "titre": "Portes de la place de départ",
      "colonnes": [
       "Porte",
       "Côté",
@@ -14829,12 +16335,6 @@ window.WIKI["shyns"] = {
        "ouest",
        "6",
        "la prendre dans l'autre sens"
-      ],
-      [
-       "Route 36, depuis le Bio-Dôme",
-       "—",
-       "aucun badge ne suffit",
-       "la prendre dans l'autre sens"
       ]
      ]
     }
@@ -14850,7 +16350,7 @@ window.WIKI["shyns"] = {
      "badge": "Violet",
      "chiffres": [
       [
-       "Gardiens",
+       "Combats",
        "3"
       ],
       [
@@ -14859,7 +16359,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Butin",
-       "1 potion"
+       "potion, cristal, objet"
       ],
       [
        "Supremium",
@@ -14875,7 +16375,7 @@ window.WIKI["shyns"] = {
      "badge": "Doré",
      "chiffres": [
       [
-       "Gardiens",
+       "Combats",
        "4"
       ],
       [
@@ -14883,45 +16383,37 @@ window.WIKI["shyns"] = {
        "non"
       ],
       [
-       "Équipe",
-       "+1 place"
-      ],
-      [
        "Coffre",
        "potions, sphères"
-      ],
-      [
-       "Supremium",
-       "55 × un combat"
       ]
      ],
-     "texte": "Une seule fois, gros coffre, et une place de plus dans ton équipe (jusqu'à 5).",
+     "texte": "Une seule fois : un gros coffre et beaucoup de Supremium.",
      "secret": false
     },
     {
      "nom": "Les gardiens",
-     "img": "wiki/img/shyns/donjon_combat.jpg",
+     "img": "wiki/img/shyns/donjon_combat2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
-       "Rareté",
-       "Rare"
-      ],
-      [
-       "Dernier",
-       "Épique"
+       "Ennemis",
+       "1 à 3"
       ],
       [
        "Niveau",
-       "+1 par gardien"
+       "+1 par combat"
+      ],
+      [
+       "Rareté",
+       "monte avec le niveau"
       ]
      ],
-     "texte": "Tes Shyns gardent leurs blessures. Tu peux quitter après un gardien vaincu.",
+     "texte": "Autant de gardiens que de Shyns dans ton équipe. Entre deux combats : potions, continuer ou quitter.",
      "secret": false
     },
     {
      "nom": "Dimension parallèle",
-     "img": "wiki/img/shyns/distorsion_victoire.jpg",
+     "img": "wiki/img/shyns/donjon_dimension2.jpg",
      "chiffres": [],
      "texte": "Le combat se déroule sur un plateau flottant, à la couleur du portail.",
      "secret": false
@@ -15684,25 +17176,21 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Gardiens par deux",
-     "img": "wiki/img/shyns/donjon_combat.jpg",
-     "badge": "Règle",
+     "nom": "Trois shinys au choix",
+     "img": "wiki/img/shyns/hydraflux.png",
+     "badge": "Relais doré",
      "chiffres": [
       [
-       "1er gardien",
-       "seul"
-      ],
-      [
-       "Suivants",
-       "2 à la fois"
+       "Quand",
+       "le premier conquis"
       ]
      ],
-     "texte": "À partir du deuxième combat, et dès que tu as un badge, les gardiens arrivent à deux.",
+     "texte": "Trois shinys t'attendent au bout de ton premier Relais doré. Un seul te suivra.",
      "secret": false
     },
     {
      "nom": "Rien avant le dernier",
-     "img": "wiki/img/shyns/distorsion_victoire.jpg",
+     "img": "wiki/img/shyns/donjon_dimension2.jpg",
      "badge": "Règle",
      "chiffres": [],
      "texte": "Le coffre est au bout : rien n'est payé avant le dernier gardien. Si tu quittes en route, tu repars sans gain.",
@@ -15710,7 +17198,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Carte de donjon",
-     "img": "wiki/img/shyns/distorsion_portail.jpg",
+     "img": "wiki/img/shyns/distorsion_portail2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -15733,7 +17221,7 @@ window.WIKI["shyns"] = {
       "Donjon",
       "Genre",
       "Porte de côté de",
-      "Gardiens",
+      "Combats",
       "Niveaux",
       "Supremium",
       "Butin",
@@ -15747,7 +17235,7 @@ window.WIKI["shyns"] = {
        "3",
        "4–6",
        "4 752",
-       "1 Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15767,7 +17255,7 @@ window.WIKI["shyns"] = {
        "3",
        "12–14",
        "10 512",
-       "1 Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15787,7 +17275,7 @@ window.WIKI["shyns"] = {
        "3",
        "20–22",
        "19 728",
-       "1 Super Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15797,7 +17285,7 @@ window.WIKI["shyns"] = {
        "3",
        "20–22",
        "19 728",
-       "1 Super Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15827,7 +17315,7 @@ window.WIKI["shyns"] = {
        "3",
        "28–30",
        "32 400",
-       "1 Super Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15847,7 +17335,7 @@ window.WIKI["shyns"] = {
        "3",
        "36–38",
        "48 528",
-       "1 Super Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15857,7 +17345,7 @@ window.WIKI["shyns"] = {
        "3",
        "36–38",
        "48 528",
-       "1 Super Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15887,7 +17375,7 @@ window.WIKI["shyns"] = {
        "3",
        "44–46",
        "68 112",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15907,7 +17395,7 @@ window.WIKI["shyns"] = {
        "3",
        "52–54",
        "91 152",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15917,7 +17405,7 @@ window.WIKI["shyns"] = {
        "3",
        "52–54",
        "91 152",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15947,7 +17435,7 @@ window.WIKI["shyns"] = {
        "3",
        "60–62",
        "117 648",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15957,7 +17445,7 @@ window.WIKI["shyns"] = {
        "3",
        "60–62",
        "117 648",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -15987,7 +17475,7 @@ window.WIKI["shyns"] = {
        "3",
        "68–70",
        "147 600",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -16007,7 +17495,7 @@ window.WIKI["shyns"] = {
        "3",
        "76–78",
        "181 008",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -16027,7 +17515,7 @@ window.WIKI["shyns"] = {
        "3",
        "84–86",
        "217 872",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -16047,7 +17535,7 @@ window.WIKI["shyns"] = {
        "3",
        "91–93",
        "252 963",
-       "1 Hyper Potion",
+       "1 potion, parfois un cristal ou un objet",
        "oui"
       ],
       [
@@ -16102,27 +17590,6 @@ window.WIKI["shyns"] = {
        "5"
       ]
      ]
-    },
-    {
-     "titre": "Butin d'une Distorsion",
-     "colonnes": [
-      "Niveau de la Distorsion",
-      "Butin"
-     ],
-     "lignes": [
-      [
-       "4–14",
-       "1 Potion"
-      ],
-      [
-       "15–39",
-       "1 Super Potion"
-      ],
-      [
-       "40 et +",
-       "1 Hyper Potion"
-      ]
-     ]
     }
    ]
   },
@@ -16132,7 +17599,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Dresseurs des routes",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -16141,15 +17608,11 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "1 à 3 Shyns"
+       "2 ou 3 Shyns"
       ],
       [
        "Gain",
        "×3, une fois"
-      ],
-      [
-       "Rareté",
-       "Peu commun"
       ]
      ],
      "texte": "Leur niveau : celui de la route, plus leur rang sur la route.",
@@ -16162,7 +17625,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Équipe",
-       "Voltyx"
+       "Voltourson"
       ],
       [
        "Niveaux",
@@ -16173,7 +17636,7 @@ window.WIKI["shyns"] = {
        "2 322"
       ]
      ],
-     "texte": "« Hé ! Mon Voltyx est le plus rapide du quartier ! »",
+     "texte": "« Hé ! Mon Voltourson est le plus rapide du quartier ! »",
      "secret": false
     },
     {
@@ -16183,7 +17646,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Équipe",
-       "Sporidian, Abyssome"
+       "Sporigolo, Abyssou"
       ],
       [
        "Niveaux",
@@ -16199,12 +17662,12 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Technicien Rob",
-     "img": "wiki/img/shyns/dronix.png",
+     "img": "wiki/img/shyns/engrenage.png",
      "badge": "Route 2",
      "chiffres": [
       [
        "Équipe",
-       "Servomek, Dronix"
+       "Bricolbot, Tournœil"
       ],
       [
        "Niveaux",
@@ -16225,7 +17688,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Équipe",
-       "Marémence, Hydraflux"
+       "Petibulle, Hydrinou"
       ],
       [
        "Niveaux",
@@ -16246,7 +17709,7 @@ window.WIKI["shyns"] = {
      "chiffres": [
       [
        "Équipe",
-       "Braisor, Mycélink"
+       "Toubraise, Fourmignon"
       ],
       [
        "Niveaux",
@@ -16262,22 +17725,18 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Les autres dresseurs",
-     "img": "wiki/img/shyns/route.jpg",
+     "img": "wiki/img/shyns/route2.jpg",
      "chiffres": [
       [
        "En tout",
        "161 sur les routes"
       ],
       [
-       "Niv. 1–15",
-       "1 Shyn"
-      ],
-      [
-       "Niv. 16–31",
+       "Niv. 1–9",
        "2 Shyns"
       ],
       [
-       "Niv. 32 et +",
+       "Niv. 10 et +",
        "3 Shyns"
       ]
      ],
@@ -16286,7 +17745,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Payés une seule fois",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Gain",
      "chiffres": [
       [
@@ -16303,7 +17762,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Niveau d'un dresseur",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -16324,23 +17783,10 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Déjà battu",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Règle",
      "chiffres": [],
      "texte": "Un dresseur battu ne redemande pas de combat : il te redit simplement sa réplique de fin.",
-     "secret": false
-    },
-    {
-     "nom": "Un dresseur te repère",
-     "img": "wiki/img/shyns/dresseur.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Distance",
-       "7 m"
-      ]
-     ],
-     "texte": "Il se tourne vers toi, marche jusqu'à toi, te parle, puis le combat commence. Son premier Shyn se tient à côté de lui.",
      "secret": false
     }
    ],
@@ -16358,35 +17804,35 @@ window.WIKI["shyns"] = {
       [
        "Gamin Léo",
        "Route 1",
-       "Voltyx niv. 3",
+       "Voltourson niv. 3",
        "2 322",
-       "« Hé ! Mon Voltyx est le plus rapide du quartier ! »"
+       "« Hé ! Mon Voltourson est le plus rapide du quartier ! »"
       ],
       [
        "Randonneuse Mia",
        "Route 1",
-       "Sporidian niv. 3, Abyssome niv. 4",
+       "Sporigolo niv. 3, Abyssou niv. 4",
        "2 568",
        "« La brume est dense aujourd'hui. Un combat pour se réchauffer ? »"
       ],
       [
        "Technicien Rob",
        "Route 2",
-       "Servomek niv. 6, Dronix niv. 7",
+       "Bricolbot niv. 6, Tournœil niv. 7",
        "3 522",
        "« Mes machines sont réglées au millimètre. »"
       ],
       [
        "Pêcheuse Lys",
        "Route 3",
-       "Marémence niv. 7, Hydraflux niv. 8",
+       "Petibulle niv. 7, Hydrinou niv. 8",
        "3 912",
        "« Ça mord dans le flux ce matin ! »"
       ],
       [
        "Ermite Kai",
        "Route 3",
-       "Braisor niv. 8, Mycélink niv. 9",
+       "Toubraise niv. 8, Fourmignon niv. 9",
        "4 338",
        "« Peu de gens arrivent jusqu'ici. »"
       ]
@@ -16402,15 +17848,21 @@ window.WIKI["shyns"] = {
      ],
      "lignes": [
       [
-       "1–15",
+       "1–9",
        "1",
+       "2",
+       "1 938 à 4 338"
+      ],
+      [
+       "10–15",
        "1",
-       "1 938 à 7 650"
+       "3",
+       "4 800 à 7 650"
       ],
       [
        "16–31",
        "2",
-       "2",
+       "3",
        "8 328 à 24 072"
       ],
       [
@@ -16722,7 +18174,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Ligue des Maîtres",
-     "img": "wiki/img/shyns/ligue_des_maitres.jpg",
+     "img": "wiki/img/shyns/ligue_des_maitres2.jpg",
      "badge": "Nord",
      "chiffres": [
       [
@@ -16739,7 +18191,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipes",
-       "5 Shyns"
+       "3 Shyns"
       ]
      ],
      "texte": "Par la Montée des Maîtres, au nord de Mécanopolis. Le dernier vaincu active le téléporteur.",
@@ -16828,7 +18280,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "As",
-       "Panthéos"
+       "Séraphauve"
       ]
      ],
      "texte": "« La Ligue des Maîtres ne s'offre à personne. »",
@@ -16853,7 +18305,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipes",
-       "5 Shyns"
+       "3 Shyns"
       ]
      ],
      "texte": "Par la Descente Suprême, au sud du Bio-Dôme.",
@@ -16942,7 +18394,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "As",
-       "Éternarque"
+       "Éterméduse"
       ]
      ],
      "texte": "« Ici finit la route. Ou commence la légende. »",
@@ -16950,7 +18402,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Règles des ligues",
-     "img": "wiki/img/shyns/ligue_des_maitres.jpg",
+     "img": "wiki/img/shyns/ligue_des_maitres2.jpg",
      "badge": "Règle",
      "chiffres": [
       [
@@ -16959,7 +18411,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Équipe",
-       "4 + 1 as"
+       "2 + 1 as"
       ],
       [
        "Gain",
@@ -16989,8 +18441,8 @@ window.WIKI["shyns"] = {
       "Ligue",
       "Rang",
       "Maître",
-      "Équipe (Peu commun)",
-      "As (Rare)",
+      "Équipe",
+      "As",
       "Supremium"
      ],
      "lignes": [
@@ -16998,7 +18450,7 @@ window.WIKI["shyns"] = {
        "Maîtres",
        "1",
        "Maître Kael",
-       "4 Shyns niv. 87",
+       "2 Shyns niv. 87",
        "niv. 88",
        "505 840"
       ],
@@ -17006,7 +18458,7 @@ window.WIKI["shyns"] = {
        "Maîtres",
        "2",
        "Maître Doran",
-       "4 Shyns niv. 88",
+       "2 Shyns niv. 88",
        "niv. 89",
        "516 860"
       ],
@@ -17014,7 +18466,7 @@ window.WIKI["shyns"] = {
        "Maîtres",
        "3",
        "Maîtresse Sora",
-       "4 Shyns niv. 89",
+       "2 Shyns niv. 89",
        "niv. 90",
        "528 000"
       ],
@@ -17022,7 +18474,7 @@ window.WIKI["shyns"] = {
        "Maîtres",
        "4",
        "Maître Ferro",
-       "4 Shyns niv. 90",
+       "2 Shyns niv. 90",
        "niv. 91",
        "539 260"
       ],
@@ -17030,15 +18482,15 @@ window.WIKI["shyns"] = {
        "Maîtres",
        "5",
        "Maître Vahl",
-       "4 Shyns niv. 91",
-       "niv. 92 (Panthéos)",
+       "2 Shyns niv. 91",
+       "niv. 92 (Séraphauve)",
        "550 640"
       ],
       [
        "Suprême",
        "1",
        "Varek",
-       "4 Shyns niv. 94",
+       "2 Shyns niv. 94",
        "niv. 95",
        "585 500"
       ],
@@ -17046,7 +18498,7 @@ window.WIKI["shyns"] = {
        "Suprême",
        "2",
        "Nyx",
-       "4 Shyns niv. 95",
+       "2 Shyns niv. 95",
        "niv. 96",
        "597 360"
       ],
@@ -17054,7 +18506,7 @@ window.WIKI["shyns"] = {
        "Suprême",
        "3",
        "Spectre du Trône",
-       "4 Shyns niv. 96",
+       "2 Shyns niv. 96",
        "niv. 97",
        "609 340"
       ],
@@ -17062,7 +18514,7 @@ window.WIKI["shyns"] = {
        "Suprême",
        "4",
        "Zeyra",
-       "4 Shyns niv. 97",
+       "2 Shyns niv. 97",
        "niv. 98",
        "621 440"
       ],
@@ -17070,8 +18522,8 @@ window.WIKI["shyns"] = {
        "Suprême",
        "5",
        "Souverain Ultime",
-       "4 Shyns niv. 98",
-       "niv. 99 (Éternarque)",
+       "2 Shyns niv. 98",
+       "niv. 99 (Éterméduse)",
        "633 660"
       ]
      ]
@@ -17084,7 +18536,7 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Les grottes",
-     "img": "wiki/img/shyns/grotte.jpg",
+     "img": "wiki/img/shyns/grotte2.jpg",
      "badge": "Énigme",
      "chiffres": [
       [
@@ -17104,7 +18556,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Sylvagéon",
+     "nom": "Majesylve",
      "img": "wiki/img/shyns/leg_sylvageon.png",
      "badge": "Plante",
      "chiffres": [
@@ -17129,7 +18581,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Pyrogénis",
+     "nom": "Solphénix",
      "img": "wiki/img/shyns/leg_pyrogenis.png",
      "badge": "Feu",
      "chiffres": [
@@ -17154,7 +18606,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Abyssaleth",
+     "nom": "Abyssorque",
      "img": "wiki/img/shyns/leg_abyssaleth.png",
      "badge": "Eau",
      "chiffres": [
@@ -17179,7 +18631,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Voltgeist",
+     "nom": "Fantonnerre",
      "img": "wiki/img/shyns/leg_voltgeist.png",
      "badge": "Foudre",
      "chiffres": [
@@ -17204,7 +18656,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Chromégis",
+     "nom": "Chevacier",
      "img": "wiki/img/shyns/leg_chromegis.png",
      "badge": "Métal",
      "chiffres": [
@@ -17229,7 +18681,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Cryonarque",
+     "nom": "Cristalion",
      "img": "wiki/img/shyns/leg_cryonarque.png",
      "badge": "Glace",
      "chiffres": [
@@ -17254,7 +18706,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Tectonyx l'Ancien",
+     "nom": "Montaureau",
      "img": "wiki/img/shyns/leg_tectonyx.png",
      "badge": "Terre",
      "chiffres": [
@@ -17279,7 +18731,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Aurélios",
+     "nom": "Solaigle",
      "img": "wiki/img/shyns/leg_aurelios.png",
      "badge": "Lumière",
      "chiffres": [
@@ -17304,7 +18756,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Nihiléon",
+     "nom": "Cosmorsure",
      "img": "wiki/img/shyns/leg_nihileon.png",
      "badge": "Ténèbres",
      "chiffres": [
@@ -17329,7 +18781,7 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Chronovore",
+     "nom": "Dévoretemps",
      "img": "wiki/img/shyns/leg_chronovore.png",
      "badge": "Temps",
      "chiffres": [
@@ -17354,58 +18806,50 @@ window.WIKI["shyns"] = {
      "secret": true
     },
     {
-     "nom": "Panthéos",
+     "nom": "Séraphauve",
      "img": "wiki/img/shyns/leg_pantheos.png",
      "badge": "Lumière",
      "chiffres": [
       [
-       "Grotte",
-       "Le Nexus"
+       "Vu chez",
+       "Maître Vahl"
       ],
       [
        "Niveau",
        "92"
       ],
       [
-       "Rareté",
-       "Légendaire"
-      ],
-      [
        "Talent",
        "Garde"
       ]
      ],
-     "texte": "Il ne répond qu'après Chronovore et la Ligue des Maîtres. Seul indice : une griffure au dos de la tablette. Les mêmes runes, vues dans un miroir.",
+     "texte": "L'as du dernier maître de la ligue.",
      "secret": true
     },
     {
-     "nom": "Éternarque",
+     "nom": "Éterméduse",
      "img": "wiki/img/shyns/leg_eternarque.png",
      "badge": "Temps",
      "chiffres": [
       [
-       "Grotte",
-       "L'Abysse"
+       "Vu chez",
+       "Souverain Ultime"
       ],
       [
        "Niveau",
        "99"
       ],
       [
-       "Rareté",
-       "Légendaire"
-      ],
-      [
        "Talent",
        "Voile"
       ]
      ],
-     "texte": "Il ne répond qu'après Nihiléon et la Ligue Suprême. Seul indice : une griffure au dos de la tablette. Les mêmes runes, vues dans un miroir.",
+     "texte": "L'as du dernier maître de la ligue.",
      "secret": true
     },
     {
      "nom": "Capturer un légendaire",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Difficile",
      "chiffres": [
       [
@@ -17417,12 +18861,12 @@ window.WIKI["shyns"] = {
        "12 %"
       ],
       [
-       "Évolution",
-       "aucune"
+       "Suprême",
+       "à coup sûr"
       ],
       [
-       "Stats",
-       "×1,5"
+       "Évolution",
+       "aucune"
       ]
      ],
      "texte": "Affaiblis-le et inflige-lui des effets négatifs avant de lancer la sphère.",
@@ -17430,7 +18874,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "S'il te bat ou si tu le bats",
-     "img": "wiki/img/shyns/grotte.jpg",
+     "img": "wiki/img/shyns/grotte2.jpg",
      "badge": "Règle",
      "chiffres": [],
      "texte": "Vaincu sans être capturé, le légendaire se retire dans l'autel : il reviendra si tu le réveilles. Capturé, l'autel se tait pour de bon.",
@@ -17442,48 +18886,19 @@ window.WIKI["shyns"] = {
      "badge": "Règle",
      "chiffres": [
       [
-       "Statistiques",
-       "×1,5"
+       "Rareté",
+       "Légendaire"
       ],
       [
-       "Rareté",
-       "Légendaire (×1,26)"
+       "Comportement",
+       "Conquérant"
       ],
       [
        "Évolution",
        "aucune"
-      ],
-      [
-       "Taux de capture",
-       "12 sur 130"
       ]
      ],
-     "texte": "Douze espèces : dix dans les grottes des villes, deux qui ne se montrent qu'aux maîtres des ligues.",
-     "secret": true
-    },
-    {
-     "nom": "Réveiller une seconde présence",
-     "img": "wiki/img/shyns/grotte.jpg",
-     "badge": "Énigme",
-     "chiffres": [
-      [
-       "Avant",
-       "légendaire de la grotte capturé"
-      ],
-      [
-       "Le Nexus",
-       "+ Ligue des Maîtres"
-      ],
-      [
-       "L'Abysse",
-       "+ Ligue Suprême"
-      ],
-      [
-       "Runes",
-       "à rebours"
-      ]
-     ],
-     "texte": "Foule les quatre runes dans l'ordre inverse de la tablette, puis va à l'autel. Vaincu sans être capturé, il reviendra.",
+     "texte": "Douze espèces : dix dans les grottes des villes, deux chez les derniers maîtres des ligues.",
      "secret": true
     }
    ],
@@ -17502,7 +18917,7 @@ window.WIKI["shyns"] = {
      ],
      "lignes": [
       [
-       "Sylvagéon",
+       "Majesylve",
        "Plante",
        "Quadrupède",
        "Charge",
@@ -17512,7 +18927,7 @@ window.WIKI["shyns"] = {
        "Magenta, Verte, Cyan, Or"
       ],
       [
-       "Pyrogénis",
+       "Solphénix",
        "Feu",
        "Oiseau",
        "Célérité",
@@ -17522,7 +18937,7 @@ window.WIKI["shyns"] = {
        "Or, Cyan, Magenta, Verte"
       ],
       [
-       "Abyssaleth",
+       "Abyssorque",
        "Eau",
        "Poisson",
        "Courant",
@@ -17532,7 +18947,7 @@ window.WIKI["shyns"] = {
        "Verte, Magenta, Or, Cyan"
       ],
       [
-       "Voltgeist",
+       "Fantonnerre",
        "Foudre",
        "Blob",
        "Élastique",
@@ -17542,7 +18957,7 @@ window.WIKI["shyns"] = {
        "Cyan, Or, Verte, Magenta"
       ],
       [
-       "Chromégis",
+       "Chevacier",
        "Métal",
        "Bipède",
        "Garde",
@@ -17552,7 +18967,7 @@ window.WIKI["shyns"] = {
        "Magenta, Verte, Cyan, Or"
       ],
       [
-       "Cryonarque",
+       "Cristalion",
        "Glace",
        "Quadrupède",
        "Charge",
@@ -17562,7 +18977,7 @@ window.WIKI["shyns"] = {
        "Or, Cyan, Magenta, Verte"
       ],
       [
-       "Tectonyx l'Ancien",
+       "Montaureau",
        "Terre",
        "Golem",
        "Roc",
@@ -17572,7 +18987,7 @@ window.WIKI["shyns"] = {
        "Verte, Magenta, Or, Cyan"
       ],
       [
-       "Aurélios",
+       "Solaigle",
        "Lumière",
        "Oiseau",
        "Célérité",
@@ -17582,7 +18997,7 @@ window.WIKI["shyns"] = {
        "Cyan, Or, Verte, Magenta"
       ],
       [
-       "Nihiléon",
+       "Cosmorsure",
        "Ténèbres",
        "Serpent",
        "Venin",
@@ -17592,7 +19007,7 @@ window.WIKI["shyns"] = {
        "Magenta, Verte, Cyan, Or"
       ],
       [
-       "Chronovore",
+       "Dévoretemps",
        "Temps",
        "Serpent",
        "Venin",
@@ -17644,16 +19059,12 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Simple Sphère",
-     "img": "wiki/img/shyns/sphere.jpg",
-     "badge": "Capture",
+     "img": "wiki/img/shyns/rarete_1.png",
+     "badge": "Sphère",
      "chiffres": [
       [
        "Prix",
-       "300 Supremium"
-      ],
-      [
-       "Capture",
-       "×1,0"
+       "300"
       ],
       [
        "En vente",
@@ -17664,17 +19075,30 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Super Sphère",
-     "img": "wiki/img/shyns/sphere.jpg",
-     "badge": "Capture",
+     "nom": "Sphère Renforcée",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Sphère",
      "chiffres": [
       [
        "Prix",
-       "1 500 Supremium"
+       "700"
       ],
       [
-       "Capture",
-       "×1,6"
+       "En vente",
+       "partout"
+      ]
+     ],
+     "texte": "Capture plus sûre (x1,3).",
+     "secret": false
+    },
+    {
+     "nom": "Super Sphère",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "1 500"
       ],
       [
        "En vente",
@@ -17685,113 +19109,654 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Hyper Sphère",
-     "img": "wiki/img/shyns/sphere.jpg",
-     "badge": "Capture",
+     "nom": "Sphère Polie",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Sphère",
      "chiffres": [
       [
        "Prix",
-       "8 000 Supremium"
+       "3 500"
       ],
       [
-       "Capture",
-       "×2,5"
+       "En vente",
+       "dès Hydropole"
+      ]
+     ],
+     "texte": "Capture plus sûre (x2).",
+     "secret": false
+    },
+    {
+     "nom": "Hyper Sphère",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "8 000"
       ],
       [
        "En vente",
        "dès Cité Voltaïque"
       ]
      ],
-     "texte": "Capture très sûre (x2,5).",
+     "texte": "Capture plus sûre (x2,5).",
+     "secret": false
+    },
+    {
+     "nom": "Sphère Mythique",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "18 000"
+      ],
+      [
+       "En vente",
+       "dès Mécanopolis"
+      ]
+     ],
+     "texte": "Capture plus sûre (x3,1).",
+     "secret": false
+    },
+    {
+     "nom": "Sphère Divine",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "40 000"
+      ],
+      [
+       "En vente",
+       "dès Cryosphère"
+      ]
+     ],
+     "texte": "Capture plus sûre (x3,8).",
+     "secret": false
+    },
+    {
+     "nom": "Sphère Antique",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "90 000"
+      ],
+      [
+       "En vente",
+       "dès Tellurion"
+      ]
+     ],
+     "texte": "Capture plus sûre (x4,7).",
+     "secret": false
+    },
+    {
+     "nom": "Sphère Ancestrale",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "200 000"
+      ],
+      [
+       "En vente",
+       "dès Le Zénith"
+      ]
+     ],
+     "texte": "Capture plus sûre (x6).",
+     "secret": false
+    },
+    {
+     "nom": "Sphère Suprême",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Sphère",
+     "chiffres": [
+      [
+       "Prix",
+       "500 000"
+      ],
+      [
+       "En vente",
+       "dès L'Abysse"
+      ]
+     ],
+     "texte": "Capture à coup sûr.",
      "secret": false
     },
     {
      "nom": "Potion",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
-     "badge": "Soin",
+     "img": "wiki/img/shyns/rarete_1.png",
+     "badge": "Potion",
      "chiffres": [
       [
        "Prix",
-       "200 Supremium"
-      ],
-      [
-       "Soin",
-       "40 PV"
+       "200"
       ],
       [
        "En vente",
        "partout"
       ]
      ],
-     "texte": "Rend 40 PV à un Shyn.",
+     "texte": "Rend 40 PV à un Shyn, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Grande Potion",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "450"
+      ],
+      [
+       "En vente",
+       "partout"
+      ]
+     ],
+     "texte": "Rend 75 PV à un Shyn, hors combat.",
      "secret": false
     },
     {
      "nom": "Super Potion",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
-     "badge": "Soin",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Potion",
      "chiffres": [
       [
        "Prix",
-       "1 000 Supremium"
-      ],
-      [
-       "Soin",
-       "120 PV"
+       "1 000"
       ],
       [
        "En vente",
        "dès Magmapolis"
       ]
      ],
-     "texte": "Rend 120 PV à un Shyn.",
+     "texte": "Rend 120 PV à un Shyn, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Méga Potion",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "2 200"
+      ],
+      [
+       "En vente",
+       "dès Hydropole"
+      ]
+     ],
+     "texte": "Rend 220 PV à un Shyn, hors combat.",
      "secret": false
     },
     {
      "nom": "Hyper Potion",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
-     "badge": "Soin",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Potion",
      "chiffres": [
       [
        "Prix",
-       "5 000 Supremium"
-      ],
-      [
-       "Soin",
-       "400 PV"
+       "5 000"
       ],
       [
        "En vente",
        "dès Cité Voltaïque"
       ]
      ],
-     "texte": "Rend 400 PV à un Shyn.",
+     "texte": "Rend 400 PV à un Shyn, hors combat.",
      "secret": false
     },
     {
-     "nom": "Rappel",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
+     "nom": "Potion Mythique",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "11 000"
+      ],
+      [
+       "En vente",
+       "dès Mécanopolis"
+      ]
+     ],
+     "texte": "Rend 600 PV à un Shyn, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Potion Divine",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "25 000"
+      ],
+      [
+       "En vente",
+       "dès Cryosphère"
+      ]
+     ],
+     "texte": "Rend 800 PV à un Shyn, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Potion Antique",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "55 000"
+      ],
+      [
+       "En vente",
+       "dès Tellurion"
+      ]
+     ],
+     "texte": "Rend 1000 PV à un Shyn, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Potion Ancestrale",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "120 000"
+      ],
+      [
+       "En vente",
+       "dès Le Zénith"
+      ]
+     ],
+     "texte": "Rend tous ses PV à un Shyn, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Potion Suprême",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Potion",
+     "chiffres": [
+      [
+       "Prix",
+       "300 000"
+      ],
+      [
+       "En vente",
+       "dès L'Abysse"
+      ]
+     ],
+     "texte": "Soigne toute l'équipe, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Petit Rappel",
+     "img": "wiki/img/shyns/rarete_1.png",
      "badge": "Rappel",
      "chiffres": [
       [
        "Prix",
-       "2 000 Supremium"
-      ],
-      [
-       "Ranime à",
-       "50 % des PV"
+       "200"
       ],
       [
        "En vente",
        "partout"
       ]
      ],
-     "texte": "Ranime un Shyn K.O. avec la moitié de ses PV.",
+     "texte": "Ranime un Shyn K.O. avec 10 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Simple",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "400"
+      ],
+      [
+       "En vente",
+       "partout"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 20 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Renforcé",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "700"
+      ],
+      [
+       "En vente",
+       "dès Magmapolis"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 30 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Bon Rappel",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "1 200"
+      ],
+      [
+       "En vente",
+       "dès Hydropole"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 40 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "2 000"
+      ],
+      [
+       "En vente",
+       "dès Cité Voltaïque"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 50 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Mythique",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "5 000"
+      ],
+      [
+       "En vente",
+       "dès Mécanopolis"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 60 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Divin",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "12 000"
+      ],
+      [
+       "En vente",
+       "dès Cryosphère"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 70 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Antique",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "28 000"
+      ],
+      [
+       "En vente",
+       "dès Tellurion"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 80 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Ancestral",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "65 000"
+      ],
+      [
+       "En vente",
+       "dès Le Zénith"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec 90 % de ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Rappel Suprême",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Rappel",
+     "chiffres": [
+      [
+       "Prix",
+       "150 000"
+      ],
+      [
+       "En vente",
+       "dès L'Abysse"
+      ]
+     ],
+     "texte": "Ranime un Shyn K.O. avec tous ses PV, hors combat.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Commun",
+     "img": "wiki/img/shyns/rarete_1.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "5 000"
+      ],
+      [
+       "En vente",
+       "partout"
+      ]
+     ],
+     "texte": "Donne un autre comportement Commun.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Peu commun",
+     "img": "wiki/img/shyns/rarete_2.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "10 000"
+      ],
+      [
+       "En vente",
+       "partout"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Peu commun.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Rare",
+     "img": "wiki/img/shyns/rarete_3.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "20 000"
+      ],
+      [
+       "En vente",
+       "dès Magmapolis"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Rare.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Épique",
+     "img": "wiki/img/shyns/rarete_4.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "40 000"
+      ],
+      [
+       "En vente",
+       "dès Hydropole"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Épique.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Légendaire",
+     "img": "wiki/img/shyns/rarete_5.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "80 000"
+      ],
+      [
+       "En vente",
+       "dès Cité Voltaïque"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Légendaire.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Mythique",
+     "img": "wiki/img/shyns/rarete_6.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "160 000"
+      ],
+      [
+       "En vente",
+       "dès Mécanopolis"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Mythique.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Divin",
+     "img": "wiki/img/shyns/rarete_7.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "320 000"
+      ],
+      [
+       "En vente",
+       "dès Cryosphère"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Divin.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Antique",
+     "img": "wiki/img/shyns/rarete_8.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "640 000"
+      ],
+      [
+       "En vente",
+       "dès Tellurion"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Antique.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Ancestral",
+     "img": "wiki/img/shyns/rarete_9.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "1 250 000"
+      ],
+      [
+       "En vente",
+       "dès Le Zénith"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Ancestral.",
+     "secret": false
+    },
+    {
+     "nom": "Cristal Suprême",
+     "img": "wiki/img/shyns/rarete_10.png",
+     "badge": "Cristal",
+     "chiffres": [
+      [
+       "Prix",
+       "2 500 000"
+      ],
+      [
+       "En vente",
+       "dès L'Abysse"
+      ]
+     ],
+     "texte": "Fait monter un comportement au palier Suprême.",
+     "secret": false
+    },
+    {
+     "nom": "Leurre étoilé",
+     "img": "wiki/img/shyns/hydraflux.png",
+     "badge": "Leurre",
+     "chiffres": [
+      [
+       "Prix",
+       "500 000"
+      ],
+      [
+       "Durée",
+       "30 minutes"
+      ]
+     ],
+     "texte": "Shinys sauvages 3 fois plus fréquents, 30 minutes.",
      "secret": false
     },
     {
      "nom": "Boutiques et Bazar",
-     "img": "wiki/img/shyns/boutique.jpg",
+     "img": "wiki/img/shyns/bazar.jpg",
      "badge": "Achat",
      "chiffres": [
       [
@@ -17799,8 +19764,12 @@ window.WIKI["shyns"] = {
        "Supremium"
       ],
       [
-       "Par achat",
-       "jusqu'à 99"
+       "Rayons",
+       "4"
+      ],
+      [
+       "D'un coup",
+       "1, 5 ou 20"
       ]
      ],
      "texte": "Bazar Central au Quartier des Néons, une Boutique dans chaque ville.",
@@ -17808,15 +19777,15 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Le sac",
-     "img": "wiki/img/shyns/montre_sac.jpg",
+     "img": "wiki/img/shyns/fusion.jpg",
      "badge": "Montre",
      "chiffres": [
       [
        "Poches",
-       "4"
+       "6"
       ]
      ],
-     "texte": "Capture, Soins, Rappels et Outils.",
+     "texte": "Capture, Soins, Rappels, Cristaux, Équipement et Outils.",
      "secret": false
     },
     {
@@ -17825,19 +19794,11 @@ window.WIKI["shyns"] = {
      "badge": "Gratuit",
      "chiffres": [
       [
-       "Zones niv. 1–14",
-       "Simple / Potion"
-      ],
-      [
-       "Niv. 15–39",
-       "Super"
-      ],
-      [
-       "Niv. 40 et +",
-       "Hyper"
+       "Par carte",
+       "2 à 4"
       ]
      ],
-     "texte": "3 sphères ou 2 potions par cristal, selon le niveau de la carte.",
+     "texte": "Des sphères ou des potions à ramasser, meilleures sur les cartes de haut niveau.",
      "secret": false
     },
     {
@@ -17856,123 +19817,330 @@ window.WIKI["shyns"] = {
    ],
    "tableaux": [
     {
-     "titre": "Prix et effets",
+     "titre": "Sphères",
      "colonnes": [
+      "Rareté",
       "Objet",
-      "Poche",
-      "Prix",
       "Effet",
+      "Prix",
       "En vente"
      ],
      "lignes": [
       [
+       "Commun",
        "Simple Sphère",
-       "Capture",
+       "Capture un Shyn sauvage affaibli.",
        "300",
-       "capture ×1,0",
        "partout"
       ],
       [
+       "Peu commun",
+       "Sphère Renforcée",
+       "Capture plus sûre (x1,3).",
+       "700",
+       "partout"
+      ],
+      [
+       "Rare",
        "Super Sphère",
-       "Capture",
+       "Capture plus sûre (x1,6).",
        "1 500",
-       "capture ×1,6",
        "dès Magmapolis"
       ],
       [
+       "Épique",
+       "Sphère Polie",
+       "Capture plus sûre (x2).",
+       "3 500",
+       "dès Hydropole"
+      ],
+      [
+       "Légendaire",
        "Hyper Sphère",
-       "Capture",
+       "Capture plus sûre (x2,5).",
        "8 000",
-       "capture ×2,5",
        "dès Cité Voltaïque"
       ],
       [
+       "Mythique",
+       "Sphère Mythique",
+       "Capture plus sûre (x3,1).",
+       "18 000",
+       "dès Mécanopolis"
+      ],
+      [
+       "Divin",
+       "Sphère Divine",
+       "Capture plus sûre (x3,8).",
+       "40 000",
+       "dès Cryosphère"
+      ],
+      [
+       "Antique",
+       "Sphère Antique",
+       "Capture plus sûre (x4,7).",
+       "90 000",
+       "dès Tellurion"
+      ],
+      [
+       "Ancestral",
+       "Sphère Ancestrale",
+       "Capture plus sûre (x6).",
+       "200 000",
+       "dès Le Zénith"
+      ],
+      [
+       "Suprême",
+       "Sphère Suprême",
+       "Capture à coup sûr.",
+       "500 000",
+       "dès L'Abysse"
+      ]
+     ]
+    },
+    {
+     "titre": "Potions",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Effet",
+      "Prix",
+      "En vente"
+     ],
+     "lignes": [
+      [
+       "Commun",
        "Potion",
-       "Soins",
+       "Rend 40 PV à un Shyn, hors combat.",
        "200",
-       "rend 40 PV",
        "partout"
       ],
       [
+       "Peu commun",
+       "Grande Potion",
+       "Rend 75 PV à un Shyn, hors combat.",
+       "450",
+       "partout"
+      ],
+      [
+       "Rare",
        "Super Potion",
-       "Soins",
+       "Rend 120 PV à un Shyn, hors combat.",
        "1 000",
-       "rend 120 PV",
        "dès Magmapolis"
       ],
       [
+       "Épique",
+       "Méga Potion",
+       "Rend 220 PV à un Shyn, hors combat.",
+       "2 200",
+       "dès Hydropole"
+      ],
+      [
+       "Légendaire",
        "Hyper Potion",
-       "Soins",
+       "Rend 400 PV à un Shyn, hors combat.",
        "5 000",
-       "rend 400 PV",
        "dès Cité Voltaïque"
       ],
       [
-       "Rappel",
-       "Rappels",
-       "2 000",
-       "ranime avec 50 % des PV",
+       "Mythique",
+       "Potion Mythique",
+       "Rend 600 PV à un Shyn, hors combat.",
+       "11 000",
+       "dès Mécanopolis"
+      ],
+      [
+       "Divin",
+       "Potion Divine",
+       "Rend 800 PV à un Shyn, hors combat.",
+       "25 000",
+       "dès Cryosphère"
+      ],
+      [
+       "Antique",
+       "Potion Antique",
+       "Rend 1000 PV à un Shyn, hors combat.",
+       "55 000",
+       "dès Tellurion"
+      ],
+      [
+       "Ancestral",
+       "Potion Ancestrale",
+       "Rend tous ses PV à un Shyn, hors combat.",
+       "120 000",
+       "dès Le Zénith"
+      ],
+      [
+       "Suprême",
+       "Potion Suprême",
+       "Soigne toute l'équipe, hors combat.",
+       "300 000",
+       "dès L'Abysse"
+      ]
+     ]
+    },
+    {
+     "titre": "Rappels",
+     "colonnes": [
+      "Rareté",
+      "Objet",
+      "Effet",
+      "Prix",
+      "En vente"
+     ],
+     "lignes": [
+      [
+       "Commun",
+       "Petit Rappel",
+       "Ranime un Shyn K.O. avec 10 % de ses PV, hors combat.",
+       "200",
        "partout"
+      ],
+      [
+       "Peu commun",
+       "Rappel Simple",
+       "Ranime un Shyn K.O. avec 20 % de ses PV, hors combat.",
+       "400",
+       "partout"
+      ],
+      [
+       "Rare",
+       "Rappel Renforcé",
+       "Ranime un Shyn K.O. avec 30 % de ses PV, hors combat.",
+       "700",
+       "dès Magmapolis"
+      ],
+      [
+       "Épique",
+       "Bon Rappel",
+       "Ranime un Shyn K.O. avec 40 % de ses PV, hors combat.",
+       "1 200",
+       "dès Hydropole"
+      ],
+      [
+       "Légendaire",
+       "Rappel",
+       "Ranime un Shyn K.O. avec 50 % de ses PV, hors combat.",
+       "2 000",
+       "dès Cité Voltaïque"
+      ],
+      [
+       "Mythique",
+       "Rappel Mythique",
+       "Ranime un Shyn K.O. avec 60 % de ses PV, hors combat.",
+       "5 000",
+       "dès Mécanopolis"
+      ],
+      [
+       "Divin",
+       "Rappel Divin",
+       "Ranime un Shyn K.O. avec 70 % de ses PV, hors combat.",
+       "12 000",
+       "dès Cryosphère"
+      ],
+      [
+       "Antique",
+       "Rappel Antique",
+       "Ranime un Shyn K.O. avec 80 % de ses PV, hors combat.",
+       "28 000",
+       "dès Tellurion"
+      ],
+      [
+       "Ancestral",
+       "Rappel Ancestral",
+       "Ranime un Shyn K.O. avec 90 % de ses PV, hors combat.",
+       "65 000",
+       "dès Le Zénith"
+      ],
+      [
+       "Suprême",
+       "Rappel Suprême",
+       "Ranime un Shyn K.O. avec tous ses PV, hors combat.",
+       "150 000",
+       "dès L'Abysse"
       ]
      ]
     },
     {
-     "titre": "Articles par boutique",
+     "titre": "Cristaux d'humeur",
      "colonnes": [
-      "Boutique",
-      "Sphères",
-      "Potions",
-      "Rappel"
+      "Rareté",
+      "Objet",
+      "Effet",
+      "Prix",
+      "En vente"
      ],
      "lignes": [
       [
-       "Bazar Central (Quartier des Néons)",
-       "Simple",
-       "Potion",
-       "oui"
+       "Commun",
+       "Cristal Commun",
+       "Donne un autre comportement Commun.",
+       "5 000",
+       "partout"
       ],
       [
-       "Bio-Dôme",
-       "Simple",
-       "Potion",
-       "oui"
+       "Peu commun",
+       "Cristal Peu commun",
+       "Fait monter un comportement au palier Peu commun.",
+       "10 000",
+       "partout"
       ],
       [
-       "Magmapolis, Hydropole",
-       "Simple, Super",
-       "Potion, Super",
-       "oui"
+       "Rare",
+       "Cristal Rare",
+       "Fait monter un comportement au palier Rare.",
+       "20 000",
+       "dès Magmapolis"
       ],
       [
-       "Cité Voltaïque et suivantes",
-       "Simple, Super, Hyper",
-       "Potion, Super, Hyper",
-       "oui"
-      ]
-     ]
-    },
-    {
-     "titre": "Objets gratuits",
-     "colonnes": [
-      "Source",
-      "Ce qu'on reçoit"
-     ],
-     "lignes": [
-      [
-       "Cristal caché",
-       "3 sphères ou 2 potions, selon le niveau de la carte"
+       "Épique",
+       "Cristal Épique",
+       "Fait monter un comportement au palier Épique.",
+       "40 000",
+       "dès Hydropole"
       ],
       [
-       "Distorsion franchie",
-       "1 potion, selon le niveau"
+       "Légendaire",
+       "Cristal Légendaire",
+       "Fait monter un comportement au palier Légendaire.",
+       "80 000",
+       "dès Cité Voltaïque"
       ],
       [
-       "Relais doré conquis",
-       "3 à 7 potions, 5 à 9 sphères, 1 à 5 Rappels"
+       "Mythique",
+       "Cristal Mythique",
+       "Fait monter un comportement au palier Mythique.",
+       "160 000",
+       "dès Mécanopolis"
       ],
       [
-       "Quêtes et succès",
-       "sphères, potions, Rappels"
+       "Divin",
+       "Cristal Divin",
+       "Fait monter un comportement au palier Divin.",
+       "320 000",
+       "dès Cryosphère"
+      ],
+      [
+       "Antique",
+       "Cristal Antique",
+       "Fait monter un comportement au palier Antique.",
+       "640 000",
+       "dès Tellurion"
+      ],
+      [
+       "Ancestral",
+       "Cristal Ancestral",
+       "Fait monter un comportement au palier Ancestral.",
+       "1 250 000",
+       "dès Le Zénith"
+      ],
+      [
+       "Suprême",
+       "Cristal Suprême",
+       "Fait monter un comportement au palier Suprême.",
+       "2 500 000",
+       "dès L'Abysse"
       ]
      ]
     }
@@ -17983,8 +20151,25 @@ window.WIKI["shyns"] = {
    "titre": "Quêtes et succès",
    "cartes": [
     {
+     "nom": "Légende des Néons",
+     "img": "wiki/img/shyns/quartier2.jpg",
+     "badge": "Quête principale",
+     "chiffres": [
+      [
+       "Étapes",
+       "99"
+      ],
+      [
+       "Gain",
+       "des objets"
+      ]
+     ],
+     "texte": "Une longue quête qui enseigne tout Shyns, du premier Shyn jusqu'à la Ligue Suprême. L'étape en cours s'affiche sous la minicarte.",
+     "secret": false
+    },
+    {
      "nom": "Recevoir ton premier Shyn du Pr. Helix",
-     "img": "wiki/img/shyns/premier_shyn.jpg",
+     "img": "wiki/img/shyns/premier_shyn2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -17996,7 +20181,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Gagner un combat dans les hautes herbes de la Route 1",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -18008,7 +20193,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Capturer un Shyn sauvage",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -18020,7 +20205,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Battre les cinq dresseurs entre le Quartier des Néons et le Bio-Dôme",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -18047,7 +20232,7 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Conquérir un Relais doré : une place de plus dans ton équipe",
+     "nom": "Conquérir un Relais doré : un coffre plein et du Supremium",
      "img": "wiki/img/shyns/portail_or.png",
      "badge": "Histoire",
      "chiffres": [
@@ -18220,7 +20405,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Réveiller et capturer le légendaire d'une grotte de ville",
-     "img": "wiki/img/shyns/grotte.jpg",
+     "img": "wiki/img/shyns/grotte2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -18232,7 +20417,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Battre les cinq maîtres de la Ligue des Maîtres",
-     "img": "wiki/img/shyns/ligue_des_maitres.jpg",
+     "img": "wiki/img/shyns/ligue_des_maitres2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -18248,7 +20433,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Battre les cinq maîtres de la Ligue Suprême",
-     "img": "wiki/img/shyns/ligue_des_maitres.jpg",
+     "img": "wiki/img/shyns/ligue_des_maitres2.jpg",
      "badge": "Histoire",
      "chiffres": [
       [
@@ -18264,7 +20449,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Capturer 10 Shyns",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18280,7 +20465,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Capturer 50 Shyns",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18296,7 +20481,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Capturer 150 Shyns",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18312,7 +20497,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Gagner 25 combats",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18328,7 +20513,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Gagner 100 combats",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18344,7 +20529,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Gagner 400 combats",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18360,7 +20545,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Shynodex : posséder 30 espèces",
-     "img": "wiki/img/shyns/shynodex_ecran.jpg",
+     "img": "wiki/img/shyns/shynodex2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18376,7 +20561,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Shynodex : posséder 70 espèces",
-     "img": "wiki/img/shyns/shynodex_ecran.jpg",
+     "img": "wiki/img/shyns/shynodex2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18392,7 +20577,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Shynodex complet : toutes les espèces",
-     "img": "wiki/img/shyns/shynodex_ecran.jpg",
+     "img": "wiki/img/shyns/shynodex2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18472,7 +20657,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Capturer les dix légendaires des grottes",
-     "img": "wiki/img/shyns/grotte.jpg",
+     "img": "wiki/img/shyns/grotte2.jpg",
      "badge": "Succès",
      "chiffres": [
       [
@@ -18512,7 +20697,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Récompenses",
-     "img": "wiki/img/shyns/montre_quetes.jpg",
+     "img": "wiki/img/shyns/shynodex2.jpg",
      "badge": "À savoir",
      "chiffres": [
       [
@@ -18529,10 +20714,10 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Prendre sa récompense",
-     "img": "wiki/img/shyns/montre_quetes.jpg",
+     "img": "wiki/img/shyns/shynodex2.jpg",
      "badge": "Règle",
      "chiffres": [],
-     "texte": "Une fois l'objectif atteint, la récompense se prend dans l'onglet Quêtes de la montre, une seule fois.",
+     "texte": "Une fois l'objectif atteint, la récompense se prend dans l'onglet Succès de la montre, une seule fois.",
      "secret": false
     }
    ],
@@ -18578,7 +20763,7 @@ window.WIKI["shyns"] = {
       ],
       [
        "Histoire",
-       "Conquérir un Relais doré : une place de plus dans ton équipe",
+       "Conquérir un Relais doré : un coffre plein et du Supremium",
        "1",
        "5 × Super Sphère"
       ],
@@ -18803,16 +20988,16 @@ window.WIKI["shyns"] = {
    "cartes": [
     {
      "nom": "Combat sauvage gagné",
-     "img": "wiki/img/shyns/combat.jpg",
+     "img": "wiki/img/shyns/combat2.jpg",
      "badge": "Supremium",
      "chiffres": [
       [
-       "Formule",
-       "600 + 40 × niveau + 6 × niveau²"
-      ],
-      [
        "Niveau 1",
        "646"
+      ],
+      [
+       "Niveau 10",
+       "1 600"
       ],
       [
        "Niveau 50",
@@ -18823,12 +21008,12 @@ window.WIKI["shyns"] = {
        "64 600"
       ]
      ],
-     "texte": "Le niveau est celui de l'ennemi. Plus tu avances, plus un combat rapporte.",
+     "texte": "Le niveau est celui de l'ennemi.",
      "secret": false
     },
     {
      "nom": "Capture réussie",
-     "img": "wiki/img/shyns/sphere.jpg",
+     "img": "wiki/img/shyns/sphere2.jpg",
      "badge": "Supremium",
      "chiffres": [
       [
@@ -18840,7 +21025,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Dresseur battu",
-     "img": "wiki/img/shyns/dresseur.jpg",
+     "img": "wiki/img/shyns/dresseur2.jpg",
      "badge": "Supremium",
      "chiffres": [
       [
@@ -18861,7 +21046,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Champion battu",
-     "img": "wiki/img/shyns/arene.jpg",
+     "img": "wiki/img/shyns/arene2.jpg",
      "badge": "Supremium",
      "chiffres": [
       [
@@ -18898,7 +21083,7 @@ window.WIKI["shyns"] = {
        "252 963"
       ]
      ],
-     "texte": "Payée au dernier gardien. Rejouable, une par minute au plus.",
+     "texte": "Payée au dernier gardien. Rejouable.",
      "secret": false
     },
     {
@@ -18907,58 +21092,37 @@ window.WIKI["shyns"] = {
      "badge": "Supremium",
      "chiffres": [
       [
-       "Le premier",
+       "Gain",
+       "55 × un combat"
+      ],
+      [
+       "Niveau 5",
        "52 250"
       ],
       [
-       "Le dernier",
+       "Niveau 92",
        "3 028 520"
-      ],
-      [
-       "Gain",
-       "55 × un combat"
       ]
      ],
-     "texte": "Une seule fois chacun, au niveau de sa zone.",
+     "texte": "Une seule fois chacun.",
      "secret": false
     },
     {
-     "nom": "Duel d'entraînement",
-     "img": "wiki/img/shyns/duel.jpg",
+     "nom": "Entraînement contre des hologrammes",
+     "img": "wiki/img/shyns/duel_arene.jpg",
      "badge": "Supremium",
      "chiffres": [
       [
        "Gain",
-       "600 + 40 × niveau + 6 × niveau²"
+       "comme un combat"
       ]
      ],
-     "texte": "Contre l'équipe d'un autre joueur pilotée par le jeu, ou des hologrammes.",
-     "secret": false
-    },
-    {
-     "nom": "Plafond par heure",
-     "img": "wiki/img/shyns/montre_quetes.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Départ",
-       "150 000 / heure"
-      ],
-      [
-       "Par récompense unique",
-       "+60 000"
-      ],
-      [
-       "Entre deux gains",
-       "8 secondes"
-      ]
-     ],
-     "texte": "Le plafond des combats sauvages, duels, captures et Distorsions monte à chaque dresseur, champion ou Relais doré vaincu.",
+     "texte": "À la plateforme de duel, quand personne n'est là.",
      "secret": false
     },
     {
      "nom": "Mode invité",
-     "img": "wiki/img/shyns/quartier_des_neons.jpg",
+     "img": "wiki/img/shyns/quartier2.jpg",
      "badge": "Test",
      "chiffres": [
       [
@@ -18971,7 +21135,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Sans gain",
-     "img": "wiki/img/shyns/arene.jpg",
+     "img": "wiki/img/shyns/arene2.jpg",
      "badge": "Zéro",
      "chiffres": [
       [
@@ -18987,20 +21151,6 @@ window.WIKI["shyns"] = {
        "0 avant le dernier"
       ]
      ],
-     "texte": "Les sous-fifres d'arène, les combats entre joueurs et les gardiens avant le dernier ne donnent pas de Supremium.",
-     "secret": false
-    },
-    {
-     "nom": "Le serveur a le dernier mot",
-     "img": "wiki/img/shyns/montre_quetes.jpg",
-     "badge": "Règle",
-     "chiffres": [
-      [
-       "Niveau payé au plus",
-       "6 + 4 par récompense unique"
-      ]
-     ],
-     "texte": "Les gains sont calculés par le serveur. Le niveau d'ennemi payé est plafonné tant que tu n'as pas battu assez de dresseurs, de champions et de Relais dorés.",
      "secret": false
     }
    ],
@@ -19009,10 +21159,11 @@ window.WIKI["shyns"] = {
      "titre": "Supremium selon le niveau de l'ennemi",
      "colonnes": [
       "Niveau",
-      "Combat sauvage ou duel",
+      "Combat sauvage",
       "Dresseur (×3)",
       "Champion ou maître (×10)",
-      "Distorsion (×4,5, niveau +2)"
+      "Distorsion (×4,5, niveau +2)",
+      "Relais doré (une fois)"
      ],
      "lignes": [
       [
@@ -19020,556 +21171,96 @@ window.WIKI["shyns"] = {
        "646",
        "1 938",
        "6 460",
-       "3 483"
+       "3 483",
+       "35 530"
       ],
       [
        "5",
        "950",
        "2 850",
        "9 500",
-       "5 283"
+       "5 283",
+       "52 250"
       ],
       [
        "10",
        "1 600",
        "4 800",
        "16 000",
-       "8 748"
+       "8 748",
+       "88 000"
       ],
       [
        "20",
        "3 800",
        "11 400",
        "38 000",
-       "19 728"
+       "19 728",
+       "209 000"
       ],
       [
        "30",
        "7 200",
        "21 600",
        "72 000",
-       "36 108"
+       "36 108",
+       "396 000"
       ],
       [
        "40",
        "11 800",
        "35 400",
        "118 000",
-       "57 888"
+       "57 888",
+       "649 000"
       ],
       [
        "50",
        "17 600",
        "52 800",
        "176 000",
-       "85 068"
+       "85 068",
+       "968 000"
       ],
       [
        "60",
        "24 600",
        "73 800",
        "246 000",
-       "117 648"
+       "117 648",
+       "1 353 000"
       ],
       [
        "70",
        "32 800",
        "98 400",
        "328 000",
-       "155 628"
+       "155 628",
+       "1 804 000"
       ],
       [
        "80",
        "42 200",
        "126 600",
        "422 000",
-       "199 008"
+       "199 008",
+       "2 321 000"
       ],
       [
        "90",
        "52 800",
        "158 400",
        "528 000",
-       "247 788"
+       "247 788",
+       "2 904 000"
       ],
       [
        "100",
        "64 600",
        "193 800",
        "646 000",
-       "290 700"
-      ]
-     ]
-    },
-    {
-     "titre": "Plafond des gains de combat et de capture",
-     "colonnes": [
-      "Récompenses uniques gagnées",
-      "Plafond par heure",
-      "Niveau d'ennemi payé au plus"
-     ],
-     "lignes": [
-      [
-       "0",
-       "150 000",
-       "6"
-      ],
-      [
-       "1",
-       "210 000",
-       "10"
-      ],
-      [
-       "2",
-       "270 000",
-       "14"
-      ],
-      [
-       "5",
-       "450 000",
-       "26"
-      ],
-      [
-       "10",
-       "750 000",
-       "46"
-      ],
-      [
-       "15",
-       "1 050 000",
-       "66"
-      ],
-      [
-       "24",
-       "1 590 000",
-       "100"
-      ]
-     ]
-    },
-    {
-     "titre": "Ce qui paie une seule fois",
-     "colonnes": [
-      "Action",
-      "Gain",
-      "Rejouable"
-     ],
-     "lignes": [
-      [
-       "Combat sauvage",
-       "600 + 40 × niveau + 6 × niveau²",
-       "oui"
-      ],
-      [
-       "Capture",
-       "300",
-       "oui"
-      ],
-      [
-       "Duel d'entraînement",
-       "600 + 40 × niveau + 6 × niveau²",
-       "oui"
-      ],
-      [
-       "Distorsion",
-       "4,5 × un combat (niveau + 2)",
-       "oui, une par minute"
-      ],
-      [
-       "Dresseur",
-       "3 × un combat",
-       "non"
-      ],
-      [
-       "Champion, maître",
-       "10 × un combat",
-       "non"
-      ],
-      [
-       "Relais doré",
-       "55 × un combat",
-       "non"
-      ],
-      [
-       "Sous-fifre d'arène",
-       "0",
-       "—"
-      ],
-      [
-       "Gardien avant le dernier",
-       "0",
-       "—"
-      ],
-      [
-       "Combat entre joueurs",
-       "0",
-       "—"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "artefacts",
-   "titre": "Artéfacts",
-   "cartes": [
-    {
-     "nom": "Les artéfacts Shyns",
-     "img": "wiki/img/shyns/cristal.png",
-     "badge": "Portail",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "28"
-      ],
-      [
-       "Effets",
-       "6"
-      ],
-      [
-       "Cumul",
-       "oui"
-      ]
-     ],
-     "texte": "On les invoque au Portail de la ville. Chaque artéfact possédé donne son bonus, sans rien équiper.",
-     "secret": false
-    },
-    {
-     "nom": "Supremium gagné",
-     "img": "wiki/img/shyns/combat.jpg",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "5"
-      ],
-      [
-       "Au total",
-       "+4,1 %"
-      ]
-     ],
-     "texte": "Sur tout ce que paie le serveur : combats, dresseurs, champions, donjons, captures.",
-     "secret": false
-    },
-    {
-     "nom": "Expérience",
-     "img": "wiki/img/shyns/voltyx.png",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "5"
-      ],
-      [
-       "Au total",
-       "+5,1 %"
-      ]
-     ],
-     "texte": "Sur l'expérience gagnée après un combat.",
-     "secret": false
-    },
-    {
-     "nom": "Chance de capture",
-     "img": "wiki/img/shyns/sphere.jpg",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "5"
-      ],
-      [
-       "Au total",
-       "+5,2 %"
-      ]
-     ],
-     "texte": "Multiplie la chance de ta sphère.",
-     "secret": false
-    },
-    {
-     "nom": "Butin",
-     "img": "wiki/img/shyns/cristal.png",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "4"
-      ],
-      [
-       "Au total",
-       "+2,9 %"
-      ]
-     ],
-     "texte": "Une chance de trouver un objet de plus dans un cristal.",
-     "secret": false
-    },
-    {
-     "nom": "Prix des soins",
-     "img": "wiki/img/shyns/boutique_etagere.jpg",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "4"
-      ],
-      [
-       "Au total",
-       "−3 %"
-      ]
-     ],
-     "texte": "Rabais sur les potions et le Rappel, 25 % au plus.",
-     "secret": false
-    },
-    {
-     "nom": "Shyns rares",
-     "img": "wiki/img/shyns/rarete_4.png",
-     "badge": "Effet",
-     "chiffres": [
-      [
-       "Artéfacts",
-       "4"
-      ],
-      [
-       "Au total",
-       "+3,5 %"
-      ]
-     ],
-     "texte": "Les raretés Rare, Épique et Légendaire sortent un peu plus souvent.",
-     "secret": false
-    },
-    {
-     "nom": "Le Lien Absolu",
-     "img": "wiki/img/shyns/rarete_5.png",
-     "badge": "Suprême",
-     "chiffres": [
-      [
-       "Rareté",
-       "10"
-      ],
-      [
-       "Effet",
-       "×1,10"
-      ]
-     ],
-     "texte": "Renforce de 10 % tous les autres artéfacts Shyns.",
-     "secret": false
-    }
-   ],
-   "tableaux": [
-    {
-     "titre": "Les 28 artéfacts Shyns",
-     "colonnes": [
-      "Artéfact",
-      "Rareté",
-      "Effet",
-      "Valeur"
-     ],
-     "lignes": [
-      [
-       "Baie synthétique",
-       "1",
-       "Supremium gagné",
-       "+0,2 %"
-      ],
-      [
-       "Grelot de signal",
-       "1",
-       "Expérience",
-       "+0,2 %"
-      ],
-      [
-       "Capsule usée",
-       "1",
-       "Chance de capture",
-       "+0,2 %"
-      ],
-      [
-       "Plume irisée",
-       "1",
-       "Butin",
-       "+0,2 %"
-      ],
-      [
-       "Collier de fibre",
-       "2",
-       "Prix des soins",
-       "−0,3 %"
-      ],
-      [
-       "Gamelle chromée",
-       "2",
-       "Shyns rares",
-       "+0,3 %"
-      ],
-      [
-       "Sifflet à ultrasons",
-       "2",
-       "Supremium gagné",
-       "+0,3 %"
-      ],
-      [
-       "Carte du Quartier des Néons",
-       "2",
-       "Expérience",
-       "+0,3 %"
-      ],
-      [
-       "Capsule polie",
-       "3",
-       "Chance de capture",
-       "+0,4 %"
-      ],
-      [
-       "Badge de dresseur",
-       "3",
-       "Butin",
-       "+0,4 %"
-      ],
-      [
-       "Jouet à ressort",
-       "3",
-       "Prix des soins",
-       "−0,4 %"
-      ],
-      [
-       "Écaille prismatique",
-       "3",
-       "Shyns rares",
-       "+0,4 %"
-      ],
-      [
-       "Œuf tiède",
-       "4",
-       "Supremium gagné",
-       "+0,6 %"
-      ],
-      [
-       "Médaille de champion",
-       "4",
-       "Expérience",
-       "+0,6 %"
-      ],
-      [
-       "Capsule néon",
-       "4",
-       "Chance de capture",
-       "+0,6 %"
-      ],
-      [
-       "Griffe ancienne",
-       "5",
-       "Butin",
-       "+0,8 %"
-      ],
-      [
-       "Trophée de ligue",
-       "5",
-       "Prix des soins",
-       "−0,8 %"
-      ],
-      [
-       "Nid de cristal",
-       "5",
-       "Shyns rares",
-       "+0,8 %"
-      ],
-      [
-       "Œuf étoilé",
-       "6",
-       "Supremium gagné",
-       "+1 %"
-      ],
-      [
-       "Clé des Distorsions",
-       "6",
-       "Expérience",
-       "+1 %"
-      ],
-      [
-       "Croc du gardien",
-       "6",
-       "Chance de capture",
-       "+1 %"
-      ],
-      [
-       "Capsule maîtresse",
-       "7",
-       "Butin",
-       "+1,5 %"
-      ],
-      [
-       "Cœur de Distorsion",
-       "7",
-       "Prix des soins",
-       "−1,5 %"
-      ],
-      [
-       "Couronne de ligue",
-       "8",
-       "Shyns rares",
-       "+2 %"
-      ],
-      [
-       "Œuf primordial",
-       "8",
-       "Supremium gagné",
-       "+2 %"
-      ],
-      [
-       "Âme du premier Shyn",
-       "9",
-       "Expérience",
-       "+3 %"
-      ],
-      [
-       "Sceptre du Maître",
-       "9",
-       "Chance de capture",
-       "+3 %"
-      ],
-      [
-       "Le Lien Absolu",
-       "10",
-       "tous les autres artéfacts Shyns",
-       "×1,10"
-      ]
-     ]
-    },
-    {
-     "titre": "Total par effet",
-     "colonnes": [
-      "Effet",
-      "Tous les artéfacts",
-      "Avec Le Lien Absolu"
-     ],
-     "lignes": [
-      [
-       "Supremium gagné",
-       "+4,1 %",
-       "+4,51 %"
-      ],
-      [
-       "Expérience",
-       "+5,1 %",
-       "+5,61 %"
-      ],
-      [
-       "Chance de capture",
-       "+5,2 %",
-       "+5,72 %"
-      ],
-      [
-       "Butin",
-       "+2,9 %",
-       "+3,19 %"
-      ],
-      [
-       "Prix des soins",
-       "−3 %",
-       "−3,3 %"
-      ],
-      [
-       "Shyns rares",
-       "+3,5 %",
-       "+3,85 %"
+       "290 700",
+       "3 553 000"
       ]
      ]
     }
@@ -19580,8 +21271,50 @@ window.WIKI["shyns"] = {
    "titre": "Entre joueurs",
    "cartes": [
     {
-     "nom": "Combat entre joueurs",
-     "img": "wiki/img/shyns/duel.jpg",
+     "nom": "Plateforme de duel",
+     "img": "wiki/img/shyns/duel_plateforme.jpg",
+     "badge": "Station Shyns",
+     "chiffres": [
+      [
+       "Places",
+       "6"
+      ],
+      [
+       "Attente",
+       "30 secondes"
+      ]
+     ],
+     "texte": "Prends une place libre, défie quelqu'un qui attend, ou regarde un combat. Le joueur défié accepte ou refuse.",
+     "secret": false
+    },
+    {
+     "nom": "Règles d'une place",
+     "img": "wiki/img/shyns/duel_regles.jpg",
+     "badge": "Au choix",
+     "chiffres": [
+      [
+       "Niveau maximum",
+       "réglable"
+      ],
+      [
+       "Rareté maximum",
+       "réglable"
+      ],
+      [
+       "Objets équipés",
+       "oui / non"
+      ],
+      [
+       "Légendaires",
+       "oui / non"
+      ]
+     ],
+     "texte": "Celui qui prend la place choisit les règles. On peut aussi couper les comportements.",
+     "secret": false
+    },
+    {
+     "nom": "L'arène",
+     "img": "wiki/img/shyns/duel_arene.jpg",
      "badge": "Face à face",
      "chiffres": [
       [
@@ -19593,12 +21326,12 @@ window.WIKI["shyns"] = {
        "aucune"
       ]
      ],
-     "texte": "Sur l'aire de duel du hall. Les deux équipes arrivent en pleine forme : c'est pour l'honneur.",
+     "texte": "Une arène à gradins, avec des spectateurs. Tes Shyns ressortent comme ils sont entrés.",
      "secret": false
     },
     {
      "nom": "Échange face à face",
-     "img": "wiki/img/shyns/echange.jpg",
+     "img": "wiki/img/shyns/echange2.jpg",
      "badge": "Double validation",
      "chiffres": [
       [
@@ -19619,7 +21352,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Plateforme d'échange",
-     "img": "wiki/img/shyns/centre_de_soin.jpg",
+     "img": "wiki/img/shyns/centre_de_soin2.jpg",
      "badge": "Différé",
      "chiffres": [
       [
@@ -19636,7 +21369,7 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Classement des dresseurs",
-     "img": "wiki/img/shyns/ligue_des_maitres.jpg",
+     "img": "wiki/img/shyns/ligue_des_maitres2.jpg",
      "badge": "Top 20",
      "chiffres": [
       [
@@ -19656,121 +21389,66 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "Duel d'entraînement",
-     "img": "wiki/img/shyns/duel.jpg",
-     "badge": "Différé",
-     "chiffres": [
-      [
-       "Gain",
-       "600 + 40 × niveau + 6 × niveau²"
-      ],
-      [
-       "Adversaires",
-       "jusqu'à 5 équipes"
-      ]
-     ],
-     "texte": "À l'arène de la station : tu affrontes l'équipe d'un autre joueur, pilotée par le jeu. Personne de disponible : des hologrammes.",
-     "secret": false
-    },
-    {
-     "nom": "La station Shyns",
-     "img": "wiki/img/shyns/duel.jpg",
-     "badge": "Hall",
-     "chiffres": [
-      [
-       "Arène",
-       "duels"
-      ],
-      [
-       "Échanges",
-       "plateforme"
-      ],
-      [
-       "Départs",
-       "Quartier des Néons"
-      ]
-     ],
-     "texte": "Le hall où arrive le tube depuis Supreme City : aire de duels entre joueurs, échanges, et départ vers le Quartier des Néons.",
-     "secret": false
-    },
-    {
      "nom": "Reprendre son dépôt",
-     "img": "wiki/img/shyns/echange.jpg",
+     "img": "wiki/img/shyns/echange2.jpg",
      "badge": "Plateforme",
      "chiffres": [],
      "texte": "Tant que personne n'a échangé, tu peux reprendre le Shyn déposé sur la plateforme.",
      "secret": false
     }
    ],
-   "tableaux": [
-    {
-     "titre": "Les façons de jouer à plusieurs",
-     "colonnes": [
-      "Activité",
-      "Où",
-      "Déroulement",
-      "Gain"
-     ],
-     "lignes": [
-      [
-       "Combat entre joueurs",
-       "aire de duel du hall",
-       "on attend un autre joueur ; chacun choisit ses coups",
-       "aucun, ni expérience"
-      ],
-      [
-       "Duel d'entraînement",
-       "arène de la station",
-       "équipe d'un autre joueur pilotée par le jeu",
-       "600 + 40 × niveau + 6 × niveau²"
-      ],
-      [
-       "Échange face à face",
-       "hall",
-       "ajouter, valider, sceller (double validation)",
-       "—"
-      ],
-      [
-       "Plateforme d'échange",
-       "hall, guichets des villes (dès Hydropole)",
-       "déposer 1 Shyn, échangé avec le dépôt suivant",
-       "—"
-      ],
-      [
-       "Classement",
-       "écran Classement",
-       "20 premiers : badges, espèces, victoires",
-       "—"
-      ]
-     ]
-    }
-   ]
+   "tableaux": []
   },
   {
    "id": "montre",
    "titre": "Montre",
    "cartes": [
     {
-     "nom": "Deux montres",
-     "img": "wiki/img/shyns/montre_badges.jpg",
-     "badge": "Touche TAB",
+     "nom": "Équipe",
+     "img": "wiki/img/shyns/equipe2.jpg",
+     "badge": "Onglet",
      "chiffres": [
       [
-       "Dans la station",
-       "ÉQUIPE, DEX, BADGES, STOCK"
-      ],
-      [
-       "Sur la carte",
-       "ÉQUIPE, SAC, CARTE, TÉLÉPORT, QUÊTE, AIDE"
+       "Places",
+       "3"
       ]
      ],
-     "texte": "Les onglets changent selon l'endroit où tu es.",
+     "texte": "Compose ton équipe, renomme tes Shyns, ouvre leur fiche.",
      "secret": false
     },
     {
-     "nom": "TÉLÉPORT",
-     "img": "wiki/img/shyns/montre_teleporteurs.jpg",
-     "badge": "En partie",
+     "nom": "La fiche d'un Shyn",
+     "img": "wiki/img/shyns/plasma.png",
+     "badge": "Équipe",
+     "chiffres": [],
+     "texte": "Ses attaques, son comportement, son objet et le niveau de son évolution.",
+     "secret": false
+    },
+    {
+     "nom": "Sac",
+     "img": "wiki/img/shyns/fusion.jpg",
+     "badge": "Onglet",
+     "chiffres": [
+      [
+       "Poches",
+       "6"
+      ]
+     ],
+     "texte": "Capture, Soins, Rappels, Cristaux, Équipement, Outils.",
+     "secret": false
+    },
+    {
+     "nom": "Carte",
+     "img": "wiki/img/shyns/carte_du_monde.jpg",
+     "badge": "Onglet",
+     "chiffres": [],
+     "texte": "Le monde de Shyns et ta position.",
+     "secret": false
+    },
+    {
+     "nom": "Téléport",
+     "img": "wiki/img/shyns/montre_teleporteurs2.jpg",
+     "badge": "Onglet",
      "chiffres": [
       [
        "Lieux",
@@ -19781,43 +21459,17 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "CARTE",
-     "img": "wiki/img/shyns/montre_carte.jpg",
-     "badge": "En partie",
+     "nom": "Quêtes",
+     "img": "wiki/img/shyns/quartier2.jpg",
+     "badge": "Onglet",
      "chiffres": [],
-     "texte": "Le monde de Shyns et ta position.",
+     "texte": "La quête principale et ses prochaines étapes.",
      "secret": false
     },
     {
-     "nom": "ÉQUIPE",
-     "img": "wiki/img/shyns/montre_equipe.jpg",
-     "badge": "Partout",
-     "chiffres": [
-      [
-       "Places",
-       "2 à 5"
-      ]
-     ],
-     "texte": "Choisis qui entre en premier, renomme tes Shyns.",
-     "secret": false
-    },
-    {
-     "nom": "SAC",
-     "img": "wiki/img/shyns/montre_sac.jpg",
-     "badge": "En partie",
-     "chiffres": [
-      [
-       "Poches",
-       "4"
-      ]
-     ],
-     "texte": "Capture, Soins, Rappels, Outils.",
-     "secret": false
-    },
-    {
-     "nom": "DEX",
-     "img": "wiki/img/shyns/shynodex_ecran.jpg",
-     "badge": "Station",
+     "nom": "Dex",
+     "img": "wiki/img/shyns/shynodex2.jpg",
+     "badge": "Onglet",
      "chiffres": [
       [
        "Espèces",
@@ -19828,9 +21480,9 @@ window.WIKI["shyns"] = {
      "secret": false
     },
     {
-     "nom": "QUÊTE",
-     "img": "wiki/img/shyns/montre_quetes.jpg",
-     "badge": "En partie",
+     "nom": "Succès",
+     "img": "wiki/img/shyns/cristal.png",
+     "badge": "Onglet",
      "chiffres": [
       [
        "Histoire",
@@ -19841,15 +21493,15 @@ window.WIKI["shyns"] = {
        "16"
       ]
      ],
-     "texte": "La quête en cours, le fil de l'histoire et les succès, avec leurs récompenses à prendre.",
+     "texte": "Les récompenses à prendre.",
      "secret": false
     },
     {
-     "nom": "AIDE",
+     "nom": "Aide",
      "img": "wiki/img/shyns/types_cycles.jpg",
-     "badge": "En partie",
+     "badge": "Onglet",
      "chiffres": [],
-     "texte": "Qui bat qui, et les quatre étapes du jeu.",
+     "texte": "Qui bat qui, et les étapes du jeu.",
      "secret": false
     },
     {
@@ -19862,125 +21514,14 @@ window.WIKI["shyns"] = {
     },
     {
      "nom": "Sauvegarder et quitter",
-     "img": "wiki/img/shyns/montre_carte.jpg",
-     "badge": "Bouton",
+     "img": "wiki/img/shyns/quartier2.jpg",
+     "badge": "Touche Échap",
      "chiffres": [],
-     "texte": "En partie seulement : ta partie est enregistrée et tu reviens à la station. Elle l'est aussi après chaque combat, chaque capture et chaque achat.",
-     "secret": false
-    },
-    {
-     "nom": "BADGES",
-     "img": "wiki/img/shyns/montre_badges.jpg",
-     "badge": "Station",
-     "chiffres": [
-      [
-       "Badges",
-       "10"
-      ]
-     ],
-     "texte": "Les dix badges : en couleur quand tu les as.",
-     "secret": false
-    },
-    {
-     "nom": "STOCK",
-     "img": "wiki/img/shyns/stockage.jpg",
-     "badge": "Station",
-     "chiffres": [
-      [
-       "Réserve",
-       "200 Shyns"
-      ]
-     ],
-     "texte": "Tes Shyns en réserve.",
+     "texte": "Le bouton est dans le menu Échap. Ta partie est aussi enregistrée après chaque combat, chaque capture et chaque achat.",
      "secret": false
     }
    ],
-   "tableaux": [
-    {
-     "titre": "Onglets de la montre",
-     "colonnes": [
-      "Onglet",
-      "Où",
-      "Contenu"
-     ],
-     "lignes": [
-      [
-       "ÉQUIPE",
-       "station et partie",
-       "ordre d'entrée, surnoms (16 lettres), mise en réserve"
-      ],
-      [
-       "DEX",
-       "station",
-       "176 espèces : vues en gris, capturées en couleur"
-      ],
-      [
-       "BADGES",
-       "station",
-       "les dix badges"
-      ],
-      [
-       "STOCK",
-       "station",
-       "les Shyns en réserve"
-      ],
-      [
-       "SAC",
-       "partie",
-       "poches Capture, Soins, Rappels, Outils"
-      ],
-      [
-       "CARTE",
-       "partie",
-       "le monde, ta position, la légende"
-      ],
-      [
-       "TÉLÉPORT",
-       "partie",
-       "13 lieux, une fois activés"
-      ],
-      [
-       "QUÊTE",
-       "partie",
-       "19 quêtes d'histoire, 16 succès, récompenses à prendre"
-      ],
-      [
-       "AIDE",
-       "partie",
-       "qui bat qui, les quatre étapes"
-      ]
-     ]
-    },
-    {
-     "titre": "Légende de la carte",
-     "colonnes": [
-      "Couleur",
-      "Signification"
-     ],
-     "lignes": [
-      [
-       "Icône de type",
-       "ville : le type de son champion"
-      ],
-      [
-       "Bleu",
-       "route : hautes herbes et dresseurs"
-      ],
-      [
-       "Violet",
-       "Distorsion : donjon rejouable"
-      ],
-      [
-       "Doré",
-       "Relais doré : une seule fois, +1 place d'équipe"
-      ],
-      [
-       "Coupe",
-       "ligues : au nord et au sud"
-      ]
-     ]
-    }
-   ]
+   "tableaux": []
   }
  ]
 };

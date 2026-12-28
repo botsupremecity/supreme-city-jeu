@@ -117,14 +117,13 @@ p { text-wrap: pretty; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; isolation: isolate; min-height: 100svh; display: grid; align-items: center; padding: 96px 0 64px; overflow: hidden; }
-.hero-bg { position: absolute; inset: -3svh -2% auto; height: 108svh; z-index: -3; background: url("img/panorama.jpg?v=3") 70% 50% / cover no-repeat; transform: translate3d(calc(var(--mx, 0) * -14px), calc(var(--sy, 0) * .18px + var(--my, 0) * -9px), 0) scale(1.04); transition: transform .5s ease-out; will-change: transform; animation: bg-in 1.8s var(--ease) both; }
-@keyframes bg-in { from { opacity: 0; filter: blur(14px); } to { opacity: 1; filter: none; } }
+.hero-bg { position: absolute; inset: 0 0 auto; height: 100svh; min-height: 100%; z-index: -3; background: url("img/panorama.jpg?v=3") 70% 50% / cover no-repeat; }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -2;
   background: linear-gradient(90deg, rgba(8,7,13,.72) 0%, rgba(8,7,13,.76) 26%, rgba(8,7,13,.3) 48%, transparent 62%),
               linear-gradient(180deg, rgba(8,7,13,.45) 0%, transparent 20%, transparent 72%, var(--bg) 100%); }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: repeating-linear-gradient(180deg, rgba(255,235,180,.03) 0 1px, transparent 1px 4px); }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 620px); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
 .plate { display: inline-block; --c: 16px; --line: var(--gold); margin-top: 22px; }
 .plate .cut-in { background: #0e0d16; padding: 10px 26px 8px; }
 .plate h1 { font-size: clamp(34px, 5.3vw, 76px); color: var(--gold); letter-spacing: .09em; white-space: nowrap; }
@@ -140,7 +139,7 @@ p { text-wrap: pretty; }
 
 /* Fenêtre du launcher, en perspective */
 .stage { perspective: 1400px; animation: rise 1.1s var(--ease) both; animation-delay: .55s; }
-.shot { position: relative; transform: rotateY(9deg) rotateX(4deg); transform-style: preserve-3d; transition: transform .5s var(--ease); }
+.shot { position: relative; transform: rotateY(calc(-13deg + var(--ry, 0deg))) rotateX(calc(5deg + var(--rx, 0deg))); transform-style: preserve-3d; transition: transform .5s var(--ease); }
 .shot .cut { --c: 20px; --line: rgba(251,210,78,.6); }
 .shot img { width: 100%; }
 .shot::before { content: ""; position: absolute; inset: 8% -6% -12%; z-index: -1; background: radial-gradient(closest-side, rgba(251,210,78,.26), rgba(142,240,255,.10) 55%, transparent 75%); filter: blur(34px); }
@@ -179,18 +178,15 @@ section { padding: clamp(84px, 11vw, 150px) 0; position: relative; }
 .recit .actif button span { max-height: 90px; opacity: 1; color: var(--text); }
 .progres { height: 3px; margin-top: 24px; background: rgba(255,255,255,.1); }
 .progres i { display: block; height: 100%; background: linear-gradient(90deg, var(--cyan), var(--gold)); transform-origin: left; transform: scaleX(var(--p, 1)); }
-.scene { perspective: 1700px; }
-.feuille { position: relative; aspect-ratio: 16 / 9; width: min(100%, 132vh); margin-inline: auto; transform-style: preserve-3d; will-change: transform; }
-.feuille > div, .bat { position: absolute; inset: 0; }
-.plan, .photo { --k: 26px; clip-path: polygon(var(--k) 0, 100% 0, 100% calc(100% - var(--k)), calc(100% - var(--k)) 100%, 0 100%, 0 var(--k)); }
-.plan { background: linear-gradient(rgba(142,240,255,.055) 1px, transparent 1px) 0 0 / 100% 5.55%, linear-gradient(90deg, rgba(142,240,255,.055) 1px, transparent 1px) 0 0 / 3.125% 100%, radial-gradient(ellipse at 50% 65%, #14203a, #0a0a14 75%); }
+.feuille { position: relative; aspect-ratio: 16 / 9; width: min(100%, 132vh); margin-inline: auto; }
+.feuille > div, .feuille > canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.plan, .photo, #chantier { --k: 26px; clip-path: polygon(var(--k) 0, 100% 0, 100% calc(100% - var(--k)), calc(100% - var(--k)) 100%, 0 100%, 0 var(--k)); }
+.plan { background: linear-gradient(rgba(142,240,255,.055) 1px, transparent 1px) 0 0 / 100% 5.55%, linear-gradient(90deg, rgba(142,240,255,.055) 1px, transparent 1px) 0 0 / 3.125% 100%, radial-gradient(ellipse at 50% 55%, #16243f, #0a0a14 78%); }
 .plan svg { width: 100%; height: 100%; display: block; }
-.plan svg > * { stroke: #6d86c4; stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 0; }
-.plan svg .c { stroke: var(--cyan); } .plan svg .r { stroke: var(--pink); } .plan svg .sil { stroke: inherit; stroke-width: 2; }
-.photo img, .bat img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.feuille .bats, .feuille .gens { transform-style: preserve-3d; }
-.bat { will-change: transform, opacity; }
-.bat b { position: absolute; translate: -50% -100%; padding: 3px 10px 2px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; color: var(--ink); background: var(--c); clip-path: polygon(0 0, 100% 0, 100% 65%, calc(100% - 7px) 100%, 0 100%); }
+.plan path { stroke: #6d86c4; stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.plan .c { stroke: var(--cyan); }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.noms b { position: absolute; left: 0; top: 0; padding: 3px 10px 2px; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; color: var(--ink); background: var(--c); clip-path: polygon(0 0, 100% 0, 100% 65%, calc(100% - 7px) 100%, 0 100%); opacity: 0; will-change: transform, opacity; }
 .gens .moi { position: absolute; translate: -22px -100%; display: flex; align-items: center; gap: 10px; padding: 7px 16px 7px 7px; background: rgba(13,12,21,.94); border: 1px solid var(--gold); font-size: 13px; line-height: 1.2; color: var(--muted); white-space: nowrap; }
 .gens .moi::after { content: ""; position: absolute; left: 21px; top: 100%; width: 2px; height: 22px; background: var(--gold); }
 .gens .moi i { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--gold); color: var(--gold); font-style: normal; font-weight: 700; font-size: 17px; }
@@ -200,7 +196,7 @@ section { padding: clamp(84px, 11vw, 150px) 0; position: relative; }
 .monte.calme { height: auto; padding: 100px 0 !important; }
 .monte.calme .colle { position: static; height: auto; padding: 0; }
 .monte.calme .recit button span { max-height: 90px; opacity: 1; }
-.monte.calme .bats, .monte.calme .progres { display: none; }
+.monte.calme #chantier, .monte.calme .noms, .monte.calme .progres { display: none; }
 @media (max-width: 980px) {
   .monte { --pas: 260px; }
   .colle { height: 100svh; padding-top: 80px; }
@@ -208,7 +204,7 @@ section { padding: clamp(84px, 11vw, 150px) 0; position: relative; }
   .monte:not(.calme) .recit ol { margin-top: 20px; min-height: 100px; }
   .monte:not(.calme) .recit li:not(.actif) { display: none; }
   .progres { margin-top: 12px; }
-  .bat b { font-size: 9px; padding: 2px 5px 1px; letter-spacing: .04em; }
+  .noms b { font-size: 9px; padding: 2px 5px 1px; letter-spacing: .04em; }
   .gens .moi { font-size: 11px; padding: 4px 10px 4px 4px; } .gens .moi i { width: 24px; height: 24px; font-size: 13px; } .gens .moi b { font-size: 13px; }
   .feuille .jouer { width: auto; padding: 10px 20px; font-size: 15px; }
   .city .map { order: -1; }
@@ -275,7 +271,7 @@ section { padding: clamp(84px, 11vw, 150px) 0; position: relative; }
 .mur figure { position: relative; margin: 0; clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px); }
 .mur img { width: 100%; height: auto; }
 .mur figcaption { position: absolute; left: 0; bottom: 18px; padding: 5px 18px 4px 14px; font-weight: 700; font-size: 17px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); background: var(--gold); clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
-.cta::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--bg) 0%, rgba(8,7,13,.1) 16%, rgba(8,7,13,.12) 38%, rgba(8,7,13,.88) 64%, var(--bg) 84%), linear-gradient(90deg, var(--bg) 0%, transparent 16%, transparent 84%, var(--bg) 100%); }
+.cta::after { content: ""; pointer-events: none; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--bg) 0%, rgba(8,7,13,.1) 16%, rgba(8,7,13,.12) 38%, rgba(8,7,13,.88) 64%, var(--bg) 84%), linear-gradient(90deg, var(--bg) 0%, transparent 16%, transparent 84%, var(--bg) 100%); }
 .cta h2 { font-size: clamp(38px, 7vw, 92px); color: var(--gold); }
 .cta p { color: var(--text); font-size: clamp(18px, 1.8vw, 22px); margin: 18px auto 0; max-width: 28em; }
 .cta .actions { justify-content: center; }
@@ -314,7 +310,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   [data-r] { opacity: 1; transform: none; }
-  .hero-bg { transform: scale(1.02); }
   .fly { display: none; }
 }
 </style>
@@ -360,6 +355,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
           <a class="voir" href="notes.html">Voir les notes de version</a>
         </div>
       </div>
+      <div class="stage" aria-hidden="true">
+        <div class="shot" id="shot">
+          <span class="corner tr"></span><span class="corner bl"></span>
+          <div class="cut"><div class="cut-in"><img src="img/launcher.jpg?v=3" alt="" width="1120" height="660"></div></div>
+          <div class="cut tag br"><div class="cut-in">Le launcher</div></div>
+        </div>
+      </div>
     </div>
     <a class="scroll-cue" href="#jeu" aria-label="Découvrir le jeu">DÉCOUVRIR<i></i></a>
   </div>
@@ -382,27 +384,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       </div>
       <div class="scene">
         <div class="feuille" id="feuille" role="img" aria-label="Supreme City se construit : le plan, les bâtiments, la ville, les joueurs, puis la nuit">
-          <div class="plan"><svg viewBox="0 0 1600 900" fill="none">
-            <ellipse pathLength="1" cx="800" cy="640" rx="648" ry="335"/><ellipse pathLength="1" cx="800" cy="636" rx="596" ry="306"/>
-            <ellipse pathLength="1" class="c" cx="800" cy="607" rx="507" ry="290"/><ellipse pathLength="1" cx="795" cy="502" rx="205" ry="100"/><ellipse pathLength="1" class="c" cx="795" cy="500" rx="140" ry="66"/>
-            <path pathLength="1" d="M690 575 350 900M725 600 440 900"/><path pathLength="1" d="M655 480 205 560M665 455 230 500"/><path pathLength="1" d="M935 480 1390 540M925 455 1370 485"/><path pathLength="1" d="M860 412 960 310M885 418 1000 312"/><path pathLength="1" d="M900 590 1130 920M930 575 1200 900"/>
-            <ellipse pathLength="1" class="r" cx="572" cy="609" rx="25" ry="12"/><ellipse pathLength="1" class="r" cx="1229" cy="703" rx="45" ry="29"/><ellipse pathLength="1" class="r" cx="557" cy="478" rx="32" ry="16"/><ellipse pathLength="1" class="r" cx="1000" cy="443" rx="31" ry="13"/>
-            <polygon class="sil" points="790,8 803,8 812,118 836,122 842,165 850,228 868,240 877,240 887,170 903,262 903,350 897,480 850,500 835,535 795,530 780,470 757,400 735,340 713,400 705,465 698,465 688,380 690,262 707,180 727,255 745,232 757,220 757,165 772,122" stroke="#fbd24e" pathLength="1"/><polygon class="sil" points="905,250 908,205 935,203 965,255 972,262 970,335 993,340 980,395 900,395 903,350 905,262" stroke="#ff5a5a" pathLength="1"/><polygon class="sil" points="562,125 577,125 585,305 610,308 660,330 683,350 684,390 672,425 600,440 540,430 505,425 497,375 490,350 520,325 566,308" stroke="#6fb8ff" pathLength="1"/><polygon class="sil" points="1040,380 1060,375 1075,360 1088,378 1072,385 1062,425 1042,420" stroke="#ffb066" pathLength="1"/><polygon class="sil" points="1150,440 1170,400 1205,390 1217,365 1228,395 1255,405 1258,365 1283,372 1272,412 1290,470 1310,430 1322,425 1355,435 1340,450 1308,580 1278,582 1275,565 1220,572 1140,555 1145,480" stroke="#8ef0ff" pathLength="1"/><polygon class="sil" points="250,400 268,370 322,352 390,378 402,385 418,350 460,405 457,418 483,475 490,500 500,640 450,650 445,645 372,665 350,668 345,690 295,693 280,640 240,540 232,520 250,450" stroke="#5be39a" pathLength="1"/><polygon class="sil" points="733,335 760,400 772,455 782,535 795,580 805,555 850,520 855,495 930,480 985,485 1022,500 1040,530 1050,500 1055,430 1072,380 1085,435 1100,360 1123,312 1130,400 1150,400 1145,480 1130,600 1118,690 1097,795 1113,830 718,890 715,850 712,700 700,500 705,400 718,440" stroke="#c58bff" pathLength="1"/>
-          </svg></div>
-          <div class="photo jour"><img src="img/aerien.jpg?v=3" alt=""></div>
-          <div class="bats">
-            <div class="bat" style="--c:#fbd24e"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(49.38% 0.89%,50.19% 0.89%,50.75% 13.11%,52.25% 13.56%,52.62% 18.33%,53.12% 25.33%,54.25% 26.67%,54.81% 26.67%,55.44% 18.89%,56.44% 29.11%,56.44% 38.89%,56.06% 53.33%,53.12% 55.56%,52.19% 59.44%,49.69% 58.89%,48.75% 52.22%,47.31% 44.44%,45.94% 37.78%,44.56% 44.44%,44.06% 51.67%,43.62% 51.67%,43.00% 42.22%,43.12% 29.11%,44.19% 20.00%,45.44% 28.33%,46.56% 25.78%,47.31% 24.44%,47.31% 18.33%,48.25% 13.56%)"><b style="left:48.1%;top:23.9%">Hôtel de Ville</b></div>
-            <div class="bat" style="--c:#ff5a5a"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(56.56% 27.78%,56.75% 22.78%,58.44% 22.56%,60.31% 28.33%,60.75% 29.11%,60.62% 37.22%,62.06% 37.78%,61.25% 43.89%,56.25% 43.89%,56.44% 38.89%,56.56% 29.11%)"><b style="left:60.0%;top:23.9%">Casino</b></div>
-            <div class="bat" style="--c:#6fb8ff"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(35.12% 13.89%,36.06% 13.89%,36.56% 33.89%,38.12% 34.22%,41.25% 36.67%,42.69% 38.89%,42.75% 43.33%,42.00% 47.22%,37.50% 48.89%,33.75% 47.78%,31.56% 47.22%,31.06% 41.67%,30.62% 38.89%,32.50% 36.11%,35.38% 34.22%)"><b style="left:35.9%;top:33.3%">Surge</b></div>
-            <div class="bat" style="--c:#ffb066"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(65.00% 42.22%,66.25% 41.67%,67.19% 40.00%,68.00% 42.00%,67.00% 42.78%,66.38% 47.22%,65.12% 46.67%)"><b style="left:66.4%;top:38.9%">Le QG</b></div>
-            <div class="bat" style="--c:#8ef0ff"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(71.88% 48.89%,73.12% 44.44%,75.31% 43.33%,76.06% 40.56%,76.75% 43.89%,78.44% 45.00%,78.62% 40.56%,80.19% 41.33%,79.50% 45.78%,80.62% 52.22%,81.88% 47.78%,82.62% 47.22%,84.69% 48.33%,83.75% 50.00%,81.75% 64.44%,79.88% 64.67%,79.69% 62.78%,76.25% 63.56%,71.25% 61.67%,71.56% 53.33%)"><b style="left:77.2%;top:41.7%">Shyns</b></div>
-            <div class="bat" style="--c:#5be39a"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(15.62% 44.44%,16.75% 41.11%,20.12% 39.11%,24.38% 42.00%,25.12% 42.78%,26.12% 38.89%,28.75% 45.00%,28.56% 46.44%,30.19% 52.78%,30.62% 55.56%,31.25% 71.11%,28.12% 72.22%,27.81% 71.67%,23.25% 73.89%,21.88% 74.22%,21.56% 76.67%,18.44% 77.00%,17.50% 71.11%,15.00% 60.00%,14.50% 57.78%,15.62% 50.00%)"><b style="left:21.9%;top:40.0%">Eldoria</b></div>
-            <div class="bat" style="--c:#c58bff"><img src="img/aerien.jpg?v=3" alt="" style="clip-path:polygon(45.81% 37.22%,47.50% 44.44%,48.25% 50.56%,48.88% 59.44%,49.69% 64.44%,50.31% 61.67%,53.12% 57.78%,53.44% 55.00%,58.12% 53.33%,61.56% 53.89%,63.88% 55.56%,65.00% 58.89%,65.62% 55.56%,65.94% 47.78%,67.00% 42.22%,67.81% 48.33%,68.75% 40.00%,70.19% 34.67%,70.62% 44.44%,71.88% 44.44%,71.56% 53.33%,70.62% 66.67%,69.88% 76.67%,68.56% 88.33%,69.56% 92.22%,44.88% 98.89%,44.69% 94.44%,44.50% 77.78%,43.75% 55.56%,44.06% 44.44%,44.88% 48.89%)"><b style="left:57.8%;top:53.3%">Le Portail</b></div>
-          </div>
-          <div class="photo nuit"><img src="img/aerien-nuit.jpg?v=3" alt=""></div>
+          <div class="plan"><svg viewBox="0 0 1600 900" fill="none"><path pathLength="1" d="M351 292 398 276 446 261 495 249 545 238 595 230 646 223 697 218 748 216 800 215 852 216 903 218 954 223 1005 230 1055 238 1105 249 1154 261 1202 276 1249 292 1294 311 1338 331 1380 354 1420 379 1458 406 1492 436 1523 467 1551 501 1574 537 1593 575 1606 614 1613 656 1614 698 1608 742 1594 787 1572 832 1541 876 1502 920 1453 962 1396 1001 1330 1038 1256 1070 1174 1098 1087 1120 994 1137 898 1147 800 1150 702 1147 606 1137 513 1120 426 1098 344 1070 270 1038 204 1001 147 962 98 920 59 876 28 832 6 787 -8 742 -14 698 -13 656 -6 614 7 575 26 537 49 501 77 467 108 436 142 406 180 379 220 354 262 331 306 311 351 292"/><path pathLength="1" d="M455 349 490 336 527 324 564 314 602 305 641 298 680 293 720 289 760 286 800 285 840 286 880 289 920 293 959 298 998 305 1036 314 1073 324 1110 336 1145 349 1178 364 1210 380 1240 398 1268 418 1293 439 1316 461 1336 485 1352 510 1366 537 1375 564 1380 593 1380 622 1376 651 1367 681 1353 711 1333 740 1307 769 1277 797 1240 823 1199 847 1152 869 1101 889 1046 905 988 919 927 928 864 934 800 936 736 934 673 928 612 919 554 905 499 889 448 869 401 847 360 823 323 797 293 769 267 740 247 711 233 681 224 651 220 622 220 593 225 564 234 537 248 510 264 485 284 461 307 439 332 418 360 398 390 380 422 364 455 349"/><path pathLength="1" d="M472 358 505 345 539 334 575 324 611 316 648 309 685 304 723 300 762 298 800 297 838 298 877 300 915 304 952 309 989 316 1025 324 1061 334 1095 345 1128 358 1160 372 1190 388 1218 405 1244 424 1268 444 1289 465 1307 488 1322 512 1334 537 1342 563 1346 589 1346 617 1342 644 1332 672 1318 700 1299 727 1275 754 1245 780 1211 804 1172 826 1128 847 1080 865 1029 880 974 892 918 901 859 906 800 908 741 906 682 901 626 892 571 880 520 865 472 847 428 826 389 804 355 780 325 754 301 727 282 700 268 672 258 644 254 617 254 589 258 563 266 537 278 512 293 488 311 465 332 444 356 424 382 405 410 388 440 372 472 358"/><path pathLength="1" class="c" d="M550 401 575 390 601 381 627 374 655 367 683 362 712 357 741 354 770 352 800 352 830 352 859 354 888 357 917 362 945 367 973 374 999 381 1025 390 1050 401 1073 412 1095 424 1115 438 1134 452 1150 467 1164 484 1176 501 1186 518 1193 537 1197 556 1198 575 1196 595 1190 614 1181 634 1169 653 1154 672 1135 690 1113 707 1087 724 1059 738 1027 752 994 763 958 773 920 781 881 787 841 790 800 791 759 790 719 787 680 781 642 773 606 763 573 752 541 738 513 724 487 707 465 690 446 672 431 653 419 634 410 614 404 595 402 575 403 556 407 537 414 518 424 501 436 484 450 467 466 452 485 438 505 424 527 412 550 401"/><path pathLength="1" d="M656 459 670 452 685 447 700 442 716 438 732 435 749 432 766 430 783 429 800 429 817 429 834 430 851 432 868 435 884 438 900 442 915 447 930 452 944 459 956 465 968 473 979 481 988 489 997 498 1004 507 1009 517 1013 527 1015 537 1016 547 1015 558 1013 568 1009 578 1003 588 995 598 986 608 975 617 962 625 948 633 933 640 916 647 899 652 880 657 861 661 841 663 821 665 800 666 779 665 759 663 739 661 720 657 701 652 684 647 667 640 652 633 638 625 625 617 614 608 605 598 597 588 591 578 587 568 585 558 584 547 585 537 587 527 591 517 596 507 603 498 612 489 621 481 632 473 644 465 656 459"/><path pathLength="1" class="c" d="M699 482 709 478 719 474 730 470 741 467 752 465 764 463 776 462 788 461 800 461 812 461 824 462 836 463 848 465 859 467 870 470 881 474 891 478 901 482 909 487 917 492 925 498 931 504 936 510 941 516 944 523 947 530 948 537 948 544 947 551 945 558 942 565 938 572 932 578 926 585 918 591 909 596 900 602 889 606 878 611 866 614 854 617 841 620 827 621 814 622 800 623 786 622 773 621 759 620 746 617 734 614 722 611 711 606 700 602 691 596 682 591 674 585 668 578 662 572 658 565 655 558 653 551 652 544 652 537 653 530 656 523 659 516 664 510 669 504 675 498 683 492 691 487 699 482"/><path pathLength="1" d="M823 457 869 299"/><path pathLength="1" d="M954 524 1310 493"/><path pathLength="1" d="M876 618 1100 858"/><path pathLength="1" d="M684 600 355 780"/><path pathLength="1" d="M664 499 366 416"/><path pathLength="1" style="stroke:#fbd24e" d="M732 500 744 495 757 490 771 487 785 486 800 485 815 486 829 487 843 490 856 495 868 500 878 506 886 513 893 520 897 528 899 537 898 545 895 554 890 562 882 569 872 576 860 582 846 587 832 590 816 592 800 593 784 592 768 590 754 587 740 582 728 576 718 569 710 562 705 554 702 545 701 537 703 528 707 520 714 513 722 506 732 500"/><path pathLength="1" style="stroke:#ff5a5a" d="M997 377 1005 374 1013 371 1023 369 1033 368 1043 368 1054 368 1064 369 1074 371 1084 374 1093 377 1101 381 1107 385 1112 390 1116 395 1118 401 1119 406 1118 411 1115 416 1110 421 1104 425 1097 428 1088 431 1078 433 1068 435 1057 435 1046 435 1035 433 1024 431 1014 428 1005 425 998 421 991 416 986 411 983 406 981 401 981 395 983 390 986 385 991 381 997 377"/><path pathLength="1" style="stroke:#ffb066" d="M1150 491 1154 489 1158 488 1163 487 1168 486 1173 486 1179 486 1184 487 1190 488 1195 489 1199 491 1204 493 1207 496 1210 498 1212 501 1214 504 1214 507 1214 510 1212 513 1210 515 1207 517 1204 519 1200 521 1195 522 1189 523 1184 523 1178 523 1173 522 1167 521 1162 519 1157 517 1153 515 1150 513 1147 510 1145 507 1144 504 1143 501 1144 498 1145 496 1147 493 1150 491"/><path pathLength="1" style="stroke:#8ef0ff" d="M1097 601 1107 595 1119 590 1133 587 1147 585 1162 584 1178 585 1193 587 1208 590 1223 595 1236 601 1248 607 1259 615 1268 623 1274 632 1279 642 1280 651 1280 660 1276 669 1270 678 1262 685 1252 692 1239 697 1225 701 1209 703 1193 704 1176 703 1160 701 1143 697 1128 692 1114 685 1102 678 1092 669 1084 660 1078 651 1075 642 1075 632 1077 623 1081 615 1088 607 1097 601"/><path pathLength="1" style="stroke:#c58bff" d="M660 743 672 736 685 731 700 728 715 726 730 725 745 726 760 728 774 731 787 736 799 743 809 750 817 758 823 768 827 777 828 788 827 798 824 808 818 818 809 827 799 835 786 842 772 848 757 852 741 855 724 856 708 855 692 852 677 848 663 842 652 835 642 827 634 818 629 808 626 798 626 788 629 777 633 768 640 758 649 750 660 743"/><path pathLength="1" style="stroke:#5be39a" d="M354 539 365 535 377 531 390 528 402 527 415 526 427 527 439 528 450 531 460 535 469 539 476 544 481 550 484 557 486 564 485 571 482 578 478 586 471 593 463 599 453 605 441 610 429 614 416 617 402 619 389 619 375 619 363 617 351 614 341 610 333 605 326 599 321 593 319 586 318 578 319 571 323 564 328 557 335 550 344 544 354 539"/><path pathLength="1" style="stroke:#6fb8ff" d="M585 340 596 335 609 332 622 330 635 328 649 328 663 328 676 330 688 332 700 335 710 340 719 345 726 350 731 356 733 363 734 369 733 376 729 383 723 389 715 395 705 401 694 406 681 409 667 412 653 414 638 414 623 414 609 412 596 409 584 406 574 401 565 395 559 389 555 383 553 376 553 369 556 363 560 356 567 350 575 345 585 340"/></svg></div>
+          <div class="photo jour"><img src="img/jeu/jour.jpg?v=5" alt=""></div>
+          <canvas id="chantier" width="1600" height="900"></canvas>
+          <div class="noms"><b style="--c:#fbd24e">Hôtel de Ville</b><b style="--c:#ff5a5a">Casino</b><b style="--c:#ffb066">Le QG</b><b style="--c:#8ef0ff">Shyns</b><b style="--c:#c58bff">Le Portail</b><b style="--c:#5be39a">Eldoria</b><b style="--c:#6fb8ff">Surge</b></div>
+          <div class="photo nuit"><img src="img/jeu/nuit.jpg?v=5" alt=""></div>
           <div class="gens">
-            <div class="moi" style="left:35%;top:78%"><i>T</i><span><b>Toi</b>Connecté avec Discord</span></div>
-            <u style="left:28%;top:84%;--c:#8ef0ff"></u><u style="left:41%;top:66%;--c:#ff5fc8"></u><u style="left:73%;top:74%;--c:#5be39a"></u><u style="left:80%;top:68%;--c:#fbd24e"></u><u style="left:36%;top:56%;--c:#c58bff"></u>
+            <div class="moi" style="left:61.9%;top:88.1%"><i>T</i><span><b>Toi</b>Connecté avec Discord</span></div>
+            <u style="left:31.5%;top:87.3%;--c:#8ef0ff"></u><u style="left:34.8%;top:74.4%;--c:#ff5fc8"></u><u style="left:59.6%;top:73.0%;--c:#5be39a"></u><u style="left:59.3%;top:98.9%;--c:#fbd24e"></u><u style="left:21.1%;top:75.8%;--c:#c58bff"></u>
           </div>
           <a class="btn jouer" href="#installer">À toi de jouer</a>
         </div>
@@ -425,22 +414,22 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         <ol class="spots">
           <li data-spot="1" data-r style="--c: var(--gold); --d:0"><span class="num">1</span><div><h3>Hôtel de Ville</h3><p>Quêtes, récompenses, tenues et classement.</p></div></li>
           <li data-spot="2" data-r style="--c: #ff5a5a; --d:1"><span class="num">2</span><div><h3>Casino</h3><p>Roulette, blackjack, poker, machines à sous.</p></div></li>
-          <li data-spot="3" data-r style="--c: #6fb8ff; --d:2"><span class="num">3</span><div><h3>Surge</h3><p>L'arène, ses champions et ses hordes.</p></div></li>
+          <li data-spot="3" data-r style="--c: #ffb066; --d:2"><span class="num">3</span><div><h3>Le QG</h3><p>Les jeux entre amis.</p></div></li>
           <li data-spot="4" data-r style="--c: var(--cyan); --d:3"><span class="num">4</span><div><h3>Shyns</h3><p>Capture, équipe, combats et duels.</p></div></li>
-          <li data-spot="5" data-r style="--c: #5be39a; --d:4"><span class="num">5</span><div><h3>Eldoria</h3><p>Le royaume, ses donjons et sa tour.</p></div></li>
-          <li data-spot="6" data-r style="--c: #c58bff; --d:5"><span class="num">6</span><div><h3>Le Portail</h3><p>Les invocations et le Panthéon.</p></div></li>
-          <li data-spot="7" data-r style="--c: #ffb066; --d:6"><span class="num">7</span><div><h3>Le QG</h3><p>Les jeux entre amis.</p></div></li>
+          <li data-spot="5" data-r style="--c: #c58bff; --d:4"><span class="num">5</span><div><h3>Le Portail</h3><p>Les invocations et le Panthéon.</p></div></li>
+          <li data-spot="6" data-r style="--c: #5be39a; --d:5"><span class="num">6</span><div><h3>Eldoria</h3><p>Le royaume, ses donjons et sa tour.</p></div></li>
+          <li data-spot="7" data-r style="--c: #6fb8ff; --d:6"><span class="num">7</span><div><h3>Surge</h3><p>L'arène, ses champions et ses hordes.</p></div></li>
         </ol>
 
         <div class="cut map" data-r="zoom"><div class="cut-in">
           <canvas id="plateau" width="1040" height="585" role="img" aria-label="Vue aérienne de Supreme City : l'Hôtel de Ville au centre, entouré du Casino, de Surge, de Shyns, d'Eldoria, du Portail et du QG"></canvas>
           <button class="pin" data-spot="1" style="--c: var(--gold); --n:0" aria-label="Hôtel de Ville"><span class="num">1</span></button>
           <button class="pin" data-spot="2" style="--c: #ff5a5a; --n:1" aria-label="Casino"><span class="num">2</span></button>
-          <button class="pin" data-spot="3" style="--c: #6fb8ff; --n:2" aria-label="Surge"><span class="num">3</span></button>
+          <button class="pin" data-spot="3" style="--c: #ffb066; --n:2" aria-label="Le QG"><span class="num">3</span></button>
           <button class="pin" data-spot="4" style="--c: var(--cyan); --n:3" aria-label="Shyns"><span class="num">4</span></button>
-          <button class="pin" data-spot="5" style="--c: #5be39a; --n:4" aria-label="Eldoria"><span class="num">5</span></button>
-          <button class="pin" data-spot="6" style="--c: #c58bff; --n:5" aria-label="Le Portail"><span class="num">6</span></button>
-          <button class="pin" data-spot="7" style="--c: #ffb066; --n:6" aria-label="Le QG"><span class="num">7</span></button>
+          <button class="pin" data-spot="5" style="--c: #c58bff; --n:4" aria-label="Le Portail"><span class="num">5</span></button>
+          <button class="pin" data-spot="6" style="--c: #5be39a; --n:5" aria-label="Eldoria"><span class="num">6</span></button>
+          <button class="pin" data-spot="7" style="--c: #6fb8ff; --n:6" aria-label="Surge"><span class="num">7</span></button>
         </div></div>
       </div>
     </div>
@@ -455,31 +444,31 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <div class="cards">
         <article class="cut card wide" data-r><div class="cut-in">
           <figure><img src="img/casino-interieur.jpg?v=3" alt="L'intérieur du casino : grande salle noir et or" width="1100" height="663" loading="lazy"></figure>
-          <div class="body"><span class="n">01 — CASINO</span><h3>Un casino noir et or</h3><p>Roulette, blackjack, poker et machines à sous. Installe-toi à une table, seul ou avec les autres joueurs.</p></div>
+          <div class="body"><span class="n">CASINO</span><h3>Un casino noir et or</h3><p>Roulette, blackjack, poker et machines à sous. Installe-toi à une table, seul ou avec les autres joueurs.</p></div>
         </div></article>
         <article class="cut card" data-r style="--d:1"><div class="cut-in">
           <figure><img src="img/int-mairie.jpg?v=3" alt="L'intérieur de l'Hôtel de Ville : une statue géante au centre d'un hall doré" width="1600" height="900" loading="lazy"></figure>
-          <div class="body"><span class="n">02 — HÔTEL DE VILLE</span><h3>Le cœur de la ville</h3><p>Quêtes, récompenses, tenues, et les statues géantes des meilleurs joueurs.</p></div>
+          <div class="body"><span class="n">HÔTEL DE VILLE</span><h3>Le cœur de la ville</h3><p>Quêtes, récompenses, tenues, et les statues géantes des meilleurs joueurs.</p></div>
         </div></article>
         <article class="cut card" data-r><div class="cut-in">
           <figure><img src="img/int-portail.jpg?v=3" alt="L'intérieur du Portail : un grand vortex au bout d'un sol miroir" width="1600" height="900" loading="lazy"></figure>
-          <div class="body"><span class="n">03 — PORTAIL</span><h3>L'antre des artéfacts</h3><p>Lance une invocation devant le vortex et complète ta collection, du plus commun au Suprême.</p></div>
+          <div class="body"><span class="n">PORTAIL</span><h3>L'antre des artéfacts</h3><p>Lance une invocation devant le vortex et complète ta collection, du plus commun au Suprême.</p></div>
         </div></article>
         <article class="cut card" data-r style="--d:1"><div class="cut-in">
           <figure><img src="img/shyns-arene.jpg?v=3" alt="Une arène de Shyns : un combat devant des gradins remplis" width="1600" height="900" loading="lazy"></figure>
-          <div class="body"><span class="n">04 — SHYNS</span><h3>Des arènes pleines à craquer</h3><p>Capture tes Shyns, monte ton équipe et affronte dresseurs et joueurs devant la foule.</p></div>
+          <div class="body"><span class="n">SHYNS</span><h3>Des arènes pleines à craquer</h3><p>Capture tes Shyns, monte ton équipe et affronte dresseurs et joueurs devant la foule.</p></div>
         </div></article>
         <article class="cut card" data-r style="--d:2"><div class="cut-in">
           <figure><img src="img/int-surge.jpg?v=3" alt="L'intérieur de Surge : l'arène souterraine et ses champions" width="1600" height="900" loading="lazy"></figure>
-          <div class="body"><span class="n">05 — SURGE</span><h3>L'arène des champions</h3><p>Choisis ton champion et ta carte, puis survis à la horde jusqu'au boss.</p></div>
+          <div class="body"><span class="n">SURGE</span><h3>L'arène des champions</h3><p>Choisis ton champion et ta carte, puis survis à la horde jusqu'au boss.</p></div>
         </div></article>
         <article class="cut card wide" data-r><div class="cut-in">
           <figure><img src="img/int-eldoria.jpg?v=3" alt="L'intérieur d'Eldoria : l'arbre-monde sous une nef de pierre et de vitraux" width="1600" height="900" loading="lazy"></figure>
-          <div class="body"><span class="n">06 — ELDORIA</span><h3>Au pied de l'arbre-monde</h3><p>Auberge, banque, ateliers et portails vers l'exploration, les donjons et la tour. Ton aventure part d'ici.</p></div>
+          <div class="body"><span class="n">ELDORIA</span><h3>Au pied de l'arbre-monde</h3><p>Auberge, banque, ateliers et portails vers l'exploration, les donjons et la tour. Ton aventure part d'ici.</p></div>
         </div></article>
         <article class="cut card" data-r style="--d:1"><div class="cut-in">
           <figure><img src="img/int-qg.jpg?v=3" alt="Une salle du QG : une table ronde sous un anneau de lumière, entourée de livres" width="1600" height="900" loading="lazy"></figure>
-          <div class="body"><span class="n">07 — LE QG</span><h3>Le repaire entre amis</h3><p>Un lieu pour se retrouver et jouer ensemble, sans rien miser.</p></div>
+          <div class="body"><span class="n">LE QG</span><h3>Le repaire entre amis</h3><p>Un lieu pour se retrouver et jouer ensemble, sans rien miser.</p></div>
         </div></article>
       </div>
     </div>
@@ -500,13 +489,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
             </a>
           </div>
           <p class="note" data-r style="--d:4"><b>Windows affiche « Windows a protégé votre ordinateur » ?</b> C'est normal pour un jeu indépendant sans certificat payant. Clique sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</p>
-      <div class="stage" data-r aria-hidden="true" style="margin-top:44px">
-        <div class="shot" id="shot">
-          <span class="corner tr"></span><span class="corner bl"></span>
-          <div class="cut"><div class="cut-in"><img src="img/launcher.jpg?v=3" alt="" width="1120" height="660"></div></div>
-          <div class="cut tag br"><div class="cut-in">Le launcher</div></div>
-        </div>
-      </div>
         </div>
 
         <ol class="steps">
@@ -528,10 +510,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   <!-- ================= APPEL FINAL ================= -->
   <section class="cta" id="fin">
     <div class="mur" aria-hidden="true"><div class="mur-in">
-      <div class="colonne"><figure><img src="img/mur-01.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Le Portail</figcaption></figure><figure><img src="img/mur-02.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Eldoria</figcaption></figure><figure><img src="img/mur-03.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Surge</figcaption></figure><figure><img src="img/mur-04.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Le casino</figcaption></figure></div>
-      <div class="colonne"><figure><img src="img/mur-05.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Arènes Shyns</figcaption></figure><figure><img src="img/mur-06.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Hôtel de Ville</figcaption></figure><figure><img src="img/mur-07.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>La ville</figcaption></figure><figure><img src="img/mur-08.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Shyns</figcaption></figure></div>
-      <div class="colonne"><figure><img src="img/mur-09.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Surge</figcaption></figure><figure><img src="img/mur-10.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Le QG</figcaption></figure><figure><img src="img/mur-11.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Eldoria</figcaption></figure><figure><img src="img/mur-12.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Arènes Shyns</figcaption></figure></div>
-      <div class="colonne"><figure><img src="img/mur-13.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>La ville</figcaption></figure><figure><img src="img/mur-14.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Surge</figcaption></figure><figure><img src="img/mur-15.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Hôtel de Ville</figcaption></figure><figure><img src="img/mur-16.jpg?v=3" alt="" width="720" height="405" loading="lazy"><figcaption>Eldoria</figcaption></figure></div>
+      <div class="colonne"><figure><img src="img/mur-01.jpg?v=3" data-grand="img/mur-01-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Le Portail</figcaption></figure><figure><img src="img/mur-02.jpg?v=3" data-grand="img/mur-02-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Eldoria</figcaption></figure><figure><img src="img/mur-03.jpg?v=3" data-grand="img/mur-03-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Surge</figcaption></figure><figure><img src="img/mur-04.jpg?v=3" data-grand="img/mur-04-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Le casino</figcaption></figure></div>
+      <div class="colonne"><figure><img src="img/mur-05.jpg?v=3" data-grand="img/mur-05-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Arènes Shyns</figcaption></figure><figure><img src="img/mur-06.jpg?v=3" data-grand="img/mur-06-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Hôtel de Ville</figcaption></figure><figure><img src="img/mur-07.jpg?v=3" data-grand="img/mur-07-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>La ville</figcaption></figure><figure><img src="img/mur-08.jpg?v=3" data-grand="img/mur-08-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Shyns</figcaption></figure></div>
+      <div class="colonne"><figure><img src="img/mur-09.jpg?v=3" data-grand="img/mur-09-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Surge</figcaption></figure><figure><img src="img/mur-10.jpg?v=3" data-grand="img/mur-10-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Le QG</figcaption></figure><figure><img src="img/mur-11.jpg?v=3" data-grand="img/mur-11-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Eldoria</figcaption></figure><figure><img src="img/mur-12.jpg?v=3" data-grand="img/mur-12-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Arènes Shyns</figcaption></figure></div>
+      <div class="colonne"><figure><img src="img/mur-13.jpg?v=3" data-grand="img/mur-13-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>La ville</figcaption></figure><figure><img src="img/mur-14.jpg?v=3" data-grand="img/mur-14-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Surge</figcaption></figure><figure><img src="img/mur-15.jpg?v=3" data-grand="img/mur-15-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Hôtel de Ville</figcaption></figure><figure><img src="img/mur-16.jpg?v=3" data-grand="img/mur-16-g.jpg" alt="" width="720" height="405" loading="lazy"><figcaption>Eldoria</figcaption></figure></div>
     </div></div>
     <div class="wrap">
       <h2 data-r="zoom">La ville t'attend.</h2>
@@ -625,13 +607,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  // La ville de l'accueil a un peu de profondeur : elle glisse légèrement avec la souris.
-  var hero = document.getElementById("hero");
+  // La fenêtre du launcher suit légèrement la souris ; le fond, lui, ne bouge jamais.
+  var hero = document.getElementById("hero"), shot = document.getElementById("shot");
   if (!reduce && window.matchMedia("(hover: hover)").matches) {
     hero.addEventListener("pointermove", function (e) {
-      hero.style.setProperty("--mx", (e.clientX / window.innerWidth * 2 - 1).toFixed(3));
-      hero.style.setProperty("--my", (e.clientY / window.innerHeight * 2 - 1).toFixed(3));
+      var r = hero.getBoundingClientRect();
+      shot.style.setProperty("--ry", (((e.clientX - r.left) / r.width - 0.5) * 9).toFixed(2) + "deg");
+      shot.style.setProperty("--rx", ((0.5 - (e.clientY - r.top) / r.height) * 7).toFixed(2) + "deg");
     });
+    hero.addEventListener("pointerleave", function () { shot.style.setProperty("--ry", "0deg"); shot.style.setProperty("--rx", "0deg"); });
   }
 
   // Lucioles dans le hero.
@@ -653,28 +637,48 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     var sec = document.getElementById("jeu"), f = document.getElementById("feuille");
     if (reduce) { sec.classList.add("calme"); return; }
     var q = function (s) { return Array.prototype.slice.call(sec.querySelectorAll(s)); };
-    var traits = q(".plan svg > *:not(.sil)"), sils = q(".sil"), bats = q(".bat"), noms = q(".bat b"), lis = q("#etapes li");
-    var gens = q(".gens > *"), jour = q(".jour")[0], nuit = q(".nuit")[0], jouer = q(".jouer")[0], plan = q(".plan")[0];
+    var traits = q(".plan path"), noms = q(".noms b"), lis = q("#etapes li"), gens = q(".gens > *"), jour = q(".jour")[0], nuit = q(".nuit")[0], jouer = q(".jouer")[0];
+    var cv = document.getElementById("chantier"), cx = cv.getContext("2d");
+    // Les bâtiments, filmés seuls dans le jeu pendant qu'ils tournent : une bande de vues chacun, rangés du plus loin au plus près pour le dessin.
+    var BATS = /*BATS*/[{"f":"surge","n":6,"c":"#6fb8ff","v":16,"w":267,"h":349,"x":507,"y":88,"bx":644,"by":369,"r":91,"nx":638,"ny":84},{"f":"casino","n":1,"c":"#ff5a5a","v":16,"w":221,"h":271,"x":940,"y":187,"bx":1050,"by":401,"r":69,"nx":1051,"ny":190},{"f":"qg","n":2,"c":"#ffb066","v":16,"w":97,"h":103,"x":1131,"y":427,"bx":1179,"by":504,"r":35,"nx":1247,"ny":389},{"f":"mairie","n":0,"c":"#fbd24e","v":16,"w":280,"h":521,"x":660,"y":96,"bx":800,"by":537,"r":99,"nx":800,"ny":92},{"f":"eldoria","n":5,"c":"#5be39a","v":16,"w":271,"h":311,"x":256,"y":334,"bx":402,"by":571,"r":83,"nx":394,"ny":342},{"f":"shyns","n":3,"c":"#8ef0ff","v":16,"w":284,"h":286,"x":1045,"y":438,"bx":1177,"by":642,"r":102,"nx":1184,"ny":438},{"f":"portail","n":4,"c":"#c58bff","v":16,"w":328,"h":484,"x":561,"y":412,"bx":727,"by":788,"r":101,"nx":728,"ny":459}];
+    BATS.forEach(function (b) { b.im = new Image(); b.im.onload = function () { b.ok = true; if (p >= 0) { dessine(); } }; });
+    new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { BATS.forEach(function (b) { b.im.src = "img/jeu/" + b.f + ".webp?v=5"; }); o.disconnect(); } }, { rootMargin: "1500px 0px" }).observe(sec);
     var cible = 0, p = -1, tourne = false, actif = -1;
     var t = function (a, b) { var x = Math.min(1, Math.max(0, (p - a) / (b - a))); return x * x * (3 - 2 * x); };
     function dessine() {
-      var plat = t(.78, .95), u = f.offsetWidth / 900;
-      f.style.transform = "rotateX(" + 46 * (1 - plat) + "deg) rotateZ(" + -16 * (1 - plat) + "deg) scale(" + (.86 + .14 * plat) + ")";
-      traits.forEach(function (e, i) { e.style.strokeDashoffset = 1 - t(-.06 + i * .011, .07 + i * .011); });
-      sils.forEach(function (e, i) { e.style.strokeDashoffset = 1 - t(.12 + i * .012, .2 + i * .012); });
-      var pose = t(.4, .56);
-      bats.forEach(function (e, i) {
-        var d = .19 + i * .027, k = t(d, d + .08);
-        e.style.opacity = t(d, d + .035) * (1 - t(.565, .6));
-        e.style.transform = "translateZ(" + ((1 - k) * 260 + 46 * (1 - pose) + 1 + i * .3) * u + "px)";
-        noms[i].style.opacity = t(d + .05, d + .08) * (1 - t(.5, .56));
+      var u = f.offsetWidth / 1600;
+      traits.forEach(function (e, i) { e.style.strokeDashoffset = 1 - t(-.06 + i * .009, .08 + i * .009); });
+      // chaque bâtiment descend en tournant sur lui-même et se pose à sa place exacte, avec son ombre et une onde de lumière
+      cx.clearRect(0, 0, 1600, 900);
+      var fin = 1 - t(.6, .63);
+      cx.globalAlpha = 1;
+      if (fin > 0) {
+        BATS.forEach(function (b) {
+          var d = .17 + b.n * .033, x = Math.min(1, Math.max(0, (p - d) / .1)), k = 1 - Math.pow(1 - x, 3), o = (p - d - .085) / .06;
+          b.k = k; b.vu = x > 0;
+          if (x <= 0) { return; }
+          cx.globalAlpha = .5 * k * (1 - t(.45, .55)); cx.fillStyle = "#02030a"; cx.beginPath(); cx.ellipse(b.bx, b.by, b.r * (.6 + .5 * k), b.r * .5 * (.6 + .5 * k), 0, 0, 7); cx.fill();
+          if (o > 0 && o < 1) { cx.globalAlpha = 1 - o; cx.strokeStyle = b.c; cx.lineWidth = 5 * (1 - o) + 1; cx.beginPath(); cx.ellipse(b.bx, b.by, b.r * (1 + o * .9), b.r * .55 * (1 + o * .9), 0, 0, 7); cx.stroke(); }
+        });
+        BATS.forEach(function (b) {
+          if (!b.vu || !b.ok) { return; }
+          var v = Math.min(b.v - 1, Math.round(b.k * (b.v - 1))), z = 1 + .3 * (1 - b.k), haut = (1 - b.k) * 420;
+          cx.globalAlpha = Math.min(1, b.k * 2.2) * fin;
+          cx.drawImage(b.im, v * b.w, 0, b.w, b.h, b.bx + (b.x - b.bx) * z, b.by + (b.y - b.by) * z - haut, b.w * z, b.h * z);
+        });
+      }
+      noms.forEach(function (e, i) {
+        var d = .17 + i * .033 + .07, b = BATS.filter(function (x) { return x.n === i; })[0];
+        if (!b) { return; }
+        e.style.opacity = t(d, d + .03) * (1 - t(.52, .57));
+        e.style.transform = "translate(" + b.nx * u + "px," + b.ny * u + "px) translate(-50%,-100%)";
       });
-      var r = t(.4, .6) * 115;
-      jour.style.webkitMaskImage = jour.style.maskImage = r > 114 ? "none" : "radial-gradient(ellipse at 50% 60%, #000 " + (r - 14) + "%, transparent " + r + "%)";
+      var r = t(.44, .61) * 125;
+      jour.style.webkitMaskImage = jour.style.maskImage = r > 124 ? "none" : "radial-gradient(ellipse at 50% 50%, #000 " + (r - 16) + "%, transparent " + r + "%)";
       jour.style.visibility = r > 0 ? "visible" : "hidden";
-      gens.forEach(function (e, i) { var d = .6 + i * .022, k = t(d, d + .08); e.style.opacity = t(d, d + .04) * (1 - t(.93, .98)); e.style.transform = "translateZ(" + ((1 - k) * 200 + 6) * u + "px)"; });
-      nuit.style.opacity = t(.79, .93); nuit.style.transform = "translateZ(2px)";
-      var j = t(.93, 1); jouer.style.opacity = j; jouer.style.transform = "translateZ(12px) translateY(" + (1 - j) * 24 + "px)"; jouer.style.visibility = j > .05 ? "visible" : "hidden";
+      gens.forEach(function (e, i) { var d = .62 + i * .022, k = t(d, d + .07); e.style.opacity = k * (1 - t(.93, .98)); e.style.transform = "translateY(" + (1 - k) * -60 + "px)"; });
+      nuit.style.opacity = t(.79, .92);
+      var j = t(.92, .99); jouer.style.opacity = j; jouer.style.transform = "translateY(" + (1 - j) * 24 + "px)"; jouer.style.visibility = j > .05 ? "visible" : "hidden";
       sec.style.setProperty("--p", p.toFixed(4));
       var n = Math.min(4, Math.max(0, Math.floor(p * 5)));
       if (n !== actif) { actif = n; lis.forEach(function (l, i) { l.className = i === n ? "actif" : i < n ? "fait" : ""; }); }
@@ -703,7 +707,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     var N = 240, MAX = 125, ACC = 170, D = Math.PI / 180;
     var cv = document.getElementById("plateau"), cx = cv.getContext("2d"), pins = document.querySelectorAll(".pin");
     // place dans la ville (angle, distance, hauteur visée, hauteur du repère), angle de la caméra, grossissement
-    var LIEUX = [[0, 0, 60, 150, 200, 1.12], [90, 175, 45, 95, 325, 1.5], [18, 175, 30, 60, 30, 1.3], [162, 175, 30, 65, 172, 1.35], [306, 175, 35, 85, 318, 1.35], [234, 175, 50, 110, 216, 1.3], [126, 175, 15, 40, 146, 1.9]];
+    var LIEUX = [[0, 0, 60, 150, 200, 1.12], [90, 175, 45, 95, 60, 1.35], [126, 175, 15, 40, 146, 1.9], [162, 175, 30, 65, 172, 1.35], [234, 175, 50, 110, 216, 1.3], [306, 175, 35, 85, 318, 1.35], [18, 175, 30, 60, 30, 1.3]];
     var im = [], cible = 0, a = LIEUX[0][4], v = 0, zoom = 1, fx = 0, fy = 0, fz = 20, avant = 0, tourne = false, charge = false, vu = -1;
     // même caméra que dans le jeu : 700 m du centre, 430 m de haut, champ de 40 degrés
     function ecran(ang, x, y, z) {
@@ -790,5 +794,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   })();
 })();
 </script>
+<script src="zoom.js?v=1" defer></script>
 </body>
 </html>

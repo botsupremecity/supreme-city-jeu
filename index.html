@@ -638,10 +638,15 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     var traits = q(".plan path"), noms = q(".noms b"), lis = q("#etapes li"), gens = q(".gens > *"), jour = q(".jour")[0], nuit = q(".nuit")[0], jouer = q(".jouer")[0];
     var cv = document.getElementById("chantier"), cx = cv.getContext("2d");
     // Les bâtiments, filmés seuls dans le jeu pendant qu'ils tournent : une bande de vues chacun, rangés du plus loin au plus près pour le dessin.
-    var BATS = /*BATS*/[{"f":"surge","n":5,"c":"#6fb8ff","v":16,"w":267,"h":349,"x":507,"y":88,"bx":644,"by":369,"r":91,"nx":638,"ny":84},{"f":"casino","n":1,"c":"#ff5a5a","v":16,"w":221,"h":271,"x":940,"y":187,"bx":1050,"by":401,"r":69,"nx":1051,"ny":190},{"f":"mairie","n":0,"c":"#fbd24e","v":16,"w":280,"h":521,"x":660,"y":96,"bx":800,"by":537,"r":99,"nx":800,"ny":92},{"f":"eldoria","n":4,"c":"#5be39a","v":16,"w":271,"h":311,"x":256,"y":334,"bx":402,"by":571,"r":83,"nx":394,"ny":342},{"f":"shyns","n":2,"c":"#8ef0ff","v":16,"w":284,"h":286,"x":1045,"y":438,"bx":1177,"by":642,"r":102,"nx":1184,"ny":438},{"f":"portail","n":3,"c":"#c58bff","v":16,"w":328,"h":484,"x":561,"y":412,"bx":727,"by":788,"r":101,"nx":728,"ny":459}];
-    BATS.forEach(function (b) { b.im = new Image(); b.im.onload = function () { b.ok = true; if (p >= 0) { dessine(); } }; });
-    new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { BATS.forEach(function (b) { b.im.src = "img/jeu/" + b.f + ".webp?v=6"; }); o.disconnect(); } }, { rootMargin: "3000px 0px" }).observe(sec);
-    var cible = 0, p = -1, tourne = false, actif = -1;
+    var BATS = /*BATS*/[{"f":"surge","n":5,"c":"#6fb8ff","v":48,"w":268,"h":349,"x":506,"y":88,"bx":644,"by":369,"r":91,"nx":638,"ny":84},{"f":"casino","n":1,"c":"#ff5a5a","v":48,"w":221,"h":271,"x":940,"y":187,"bx":1050,"by":401,"r":69,"nx":1051,"ny":190},{"f":"mairie","n":0,"c":"#fbd24e","v":48,"w":280,"h":521,"x":660,"y":96,"bx":800,"by":537,"r":99,"nx":800,"ny":92},{"f":"eldoria","n":4,"c":"#5be39a","v":48,"w":271,"h":312,"x":256,"y":333,"bx":402,"by":571,"r":83,"nx":394,"ny":342},{"f":"shyns","n":2,"c":"#8ef0ff","v":48,"w":285,"h":286,"x":1045,"y":438,"bx":1177,"by":642,"r":102,"nx":1184,"ny":438},{"f":"portail","n":3,"c":"#c58bff","v":48,"w":328,"h":485,"x":561,"y":411,"bx":727,"by":788,"r":101,"nx":728,"ny":459}];
+    BATS.forEach(function (b) { b.im = new Image(); b.im.onload = function () {
+      // vues décodées d'avance (moitié moins grandes sur téléphone) : rien à préparer pendant l'animation
+      var petit = f.offsetWidth < 700 ? .5 : 1, pret = function (i, e) { b.im = i; b.e = e; b.ok = true; if (p >= 0) { dessine(); } };
+      if (!window.createImageBitmap) { pret(b.im, 1); return; }
+      createImageBitmap(b.im, { resizeWidth: Math.round(b.im.width * petit), resizeHeight: Math.round(b.im.height * petit), resizeQuality: "medium" }).then(function (i) { pret(i, petit); }, function () { pret(b.im, 1); });
+    }; });
+    new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { BATS.forEach(function (b) { b.im.src = "img/jeu/" + b.f + ".webp?v=7"; }); o.disconnect(); } }, { rootMargin: "3000px 0px" }).observe(sec);
+    var cible = 0, p = -1, elan = 0, avant = 0, tourne = false, actif = -1;
     var t = function (a, b) { var x = Math.min(1, Math.max(0, (p - a) / (b - a))); return x * x * (3 - 2 * x); };
     function dessine() {
       var u = f.offsetWidth / 1600;
@@ -660,9 +665,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
         });
         BATS.forEach(function (b) {
           if (!b.vu || !b.ok) { return; }
-          var v = Math.min(b.v - 1, Math.round(b.k * (b.v - 1))), z = 1 + .3 * (1 - b.k), haut = (1 - b.k) * 420;
-          cx.globalAlpha = Math.min(1, b.k * 2.2) * fin;
-          cx.drawImage(b.im, v * b.w, 0, b.w, b.h, b.bx + (b.x - b.bx) * z, b.by + (b.y - b.by) * z - haut, b.w * z, b.h * z);
+          // entre deux vues, la suivante apparaît par-dessus la première : la rotation est continue
+          var v = b.k * (b.v - 1), v0 = Math.min(b.v - 1, Math.floor(v)), mel = v - v0, z = 1 + .3 * (1 - b.k), haut = (1 - b.k) * 420, al = Math.min(1, b.k * 2.2) * fin;
+          var pose = function (n, a) { cx.globalAlpha = a; cx.drawImage(b.im, n % 8 * b.w * b.e, (n >> 3) * b.h * b.e, b.w * b.e, b.h * b.e, b.bx + (b.x - b.bx) * z, b.by + (b.y - b.by) * z - haut, b.w * z, b.h * z); };
+          pose(v0, al); if (mel > .02 && v0 < b.v - 1) { pose(v0 + 1, al * mel); }
         });
       }
       noms.forEach(function (e, i) {
@@ -681,10 +687,12 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       var n = Math.min(4, Math.max(0, Math.floor(p * 5)));
       if (n !== actif) { actif = n; lis.forEach(function (l, i) { l.className = i === n ? "actif" : i < n ? "fait" : ""; }); }
     }
-    function boucle() {
-      var e = cible - p;
-      if (Math.abs(e) < .0004) { p = cible; dessine(); tourne = false; return; }
-      p += e * .16; dessine(); requestAnimationFrame(boucle);
+    function boucle(m) {
+      // un ressort amorti, calé sur le temps : la molette avance par crans, l'image glisse d'un cran à l'autre sans à-coup, quel que soit l'écran
+      var dt = Math.min(.034, avant ? (m - avant) / 1000 : .008); avant = m;
+      for (var i = 0; i < 4; i++) { var h = dt / 4; elan += ((cible - p) * 49 - elan * 14) * h; elan = Math.max(-.8, Math.min(.8, elan)); p += elan * h; }
+      if (Math.abs(cible - p) < .0004 && Math.abs(elan) < .002) { p = cible; elan = 0; avant = 0; tourne = false; } else { requestAnimationFrame(boucle); }
+      dessine();
     }
     function lire() {
       var b = sec.getBoundingClientRect();
@@ -702,10 +710,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
   // La ville : un plateau tournant. Il accélère, plafonne, puis freine ; changer de cible en route garde l'élan.
   (function () {
-    var N = 240, MAX = 125, ACC = 170, D = Math.PI / 180;
+    var N = 240, MAX = 230, ACC = 170, FREIN = 62, D = Math.PI / 180;
     var cv = document.getElementById("plateau"), cx = cv.getContext("2d"), pins = document.querySelectorAll(".pin");
     // place dans la ville (angle, distance, hauteur visée, hauteur du repère), angle de la caméra, grossissement
-    var LIEUX = [[0, 0, 60, 150, 200, 1.12], [90, 175, 45, 95, 60, 1.35], [162, 175, 30, 65, 172, 1.35], [234, 175, 50, 110, 216, 1.3], [306, 175, 35, 85, 318, 1.35], [18, 175, 30, 60, 30, 1.3]];
+    var LIEUX = [[0, 0, 60, 150, 199.5, 1.12], [90, 175, 45, 95, 60, 1.35], [162, 175, 30, 65, 172.5, 1.35], [234, 175, 50, 110, 216, 1.3], [306, 175, 35, 85, 318, 1.35], [18, 175, 30, 60, 30, 1.3]];
     var im = [], cible = 0, a = LIEUX[0][4], v = 0, zoom = 1, fx = 0, fy = 0, fz = 20, avant = 0, tourne = false, charge = false, vu = -1;
     // même caméra que dans le jeu : 700 m du centre, 430 m de haut, champ de 40 degrés
     function ecran(ang, x, y, z) {
@@ -723,10 +731,12 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       return -1;
     }
     function dessine() {
-      var q = image(a), W = cv.width, H = cv.height, w = cv.clientWidth, h = cv.clientHeight;
-      var ang = q < 0 ? a : q * 360 / N, c = ecran(ang, fx, fy, fz);
+      var f = ((a / 360 * N) % N + N) % N, q0 = Math.floor(f), q1 = (q0 + 1) % N, mel = f - q0, deux = im[q0] && im[q0].ok && im[q1] && im[q1].ok, q = deux ? q0 : image(a), W = cv.width, H = cv.height, w = cv.clientWidth, h = cv.clientHeight;
+      var ang = q < 0 || deux ? a : q * 360 / N, c = ecran(ang, fx, fy, fz);
       var ox = Math.min(0, Math.max(1 - zoom, .5 - c[0] * zoom)), oy = Math.min(0, Math.max(1 - zoom, .52 - c[1] * zoom));
-      if (q >= 0) { cx.drawImage(im[q], ox * W, oy * H, zoom * W, zoom * H); vu = q; }
+      if (q >= 0) { cx.drawImage(im[q], ox * W, oy * H, zoom * W, zoom * H); vu = q;
+        // entre deux vues, la suivante se fond dans la première : la ville tourne sans marches
+        if (deux && mel > .01) { cx.globalAlpha = mel; cx.drawImage(im[q1], ox * W, oy * H, zoom * W, zoom * H); cx.globalAlpha = 1; } }
       pins.forEach(function (e, i) {
         var l = lieu(i), s = ecran(ang, l[0], l[1], l[3]), X = s[0] * zoom + ox, Y = s[1] * zoom + oy;
         e.style.transform = "translate(" + X * w + "px," + Y * h + "px)";
@@ -738,9 +748,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       var dt = Math.min(.05, (t - avant) / 1000 || .016); avant = t;
       var l = LIEUX[cible], p = lieu(cible), d = ((l[4] - a) % 360 + 540) % 360 - 180;
       if (Math.abs(d) > 140 && d * v < 0 && Math.abs(v) > 25) { d += v > 0 ? 360 : -360; }     // presque à l'opposé : on continue dans le même sens
-      var veut = Math.sign(d) * Math.min(MAX, Math.sqrt(2 * ACC * .8 * Math.abs(d)));
+      var veut = Math.sign(d) * Math.min(MAX, Math.sqrt(2 * FREIN * Math.abs(d)), Math.abs(d) * 2.4 + .4);     // freinage doux, puis arrivée en glissant
       v += Math.max(-ACC * dt, Math.min(ACC * dt, veut - v));
-      if (Math.abs(d) < .6 && Math.abs(v) < 14) { a = l[4]; v = 0; } else { a += v * dt; }
+      if (Math.abs(d) < .03 && Math.abs(v) < 2) { a = l[4]; v = 0; } else { a += v * dt; }
       // le grossissement attend que la ville ait presque fini de tourner
       var g = 1 + (l[5] - 1) * Math.max(0, 1 - Math.abs(d) / 70), m = 1 - Math.exp(-dt * 4.5);
       zoom += (g - zoom) * m; fx += (p[0] - fx) * m; fy += (p[1] - fy) * m; fz += (p[2] - fz) * m;

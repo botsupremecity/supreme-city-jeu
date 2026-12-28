@@ -144,13 +144,6 @@ p { text-wrap: pretty; }
 .fly { position: absolute; bottom: -10px; z-index: -1; border-radius: 50%; opacity: 0; animation: fly linear infinite; }
 @keyframes fly { 0% { transform: translate3d(0,0,0); opacity: 0; } 10%, 80% { opacity: var(--o, .6); } 100% { transform: translate3d(var(--dx, 20px), -92vh, 0); opacity: 0; } }
 
-/* ---------- Bandeau défilant ---------- */
-.marquee { border-block: 1px solid var(--gold-faint); background: var(--bg-2); overflow: hidden; padding: 16px 0; }
-.marquee div { display: flex; width: max-content; animation: slide 36s linear infinite; }
-.marquee span { display: flex; align-items: center; gap: 34px; padding-right: 34px; font-weight: 700; font-size: 17px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
-.marquee span::after { content: ""; width: 9px; height: 9px; background: var(--dot, var(--gold)); rotate: 45deg; }
-@keyframes slide { to { transform: translateX(-50%); } }
-
 /* ---------- Sections ---------- */
 section { padding: clamp(84px, 11vw, 150px) 0; position: relative; }
 .alt { background: var(--bg-2); border-block: 1px solid rgba(255,255,255,.04); }
@@ -324,7 +317,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <a class="scroll-cue" href="#jeu" aria-label="Découvrir le jeu">DÉCOUVRIR<i></i></a>
   </div>
 
-  <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
 
   <!-- ================= LE JEU ================= -->
   <section id="jeu" class="alt">
@@ -522,18 +514,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       }
     })
     .catch(function () {});
-
-  // Bandeau défilant (contenu doublé pour boucler sans couture).
-  var names = [["Casino", "#fbd24e"], ["Shyns", "#8ef0ff"], ["Surge", "#6fb8ff"], ["Eldoria", "#5be39a"], ["Le Portail", "#c58bff"], ["Hôtel de Ville", "#fbd24e"], ["Garde-robe", "#ff5fc8"], ["Supremium", "#fbd24e"]];
-  var marquee = document.getElementById("marquee");
-  for (var pass = 0; pass < 2; pass++) {
-    names.forEach(function (n) {
-      var s = document.createElement("span");
-      s.textContent = n[0];
-      s.style.setProperty("--dot", n[1]);
-      marquee.appendChild(s);
-    });
-  }
 
   // Apparition des blocs au défilement.
   var io = new IntersectionObserver(function (entries) {

@@ -25,9 +25,15 @@
     im.alt = i.alt; cap.textContent = t ? t.textContent : l ? l.textContent : i.alt;
     var fig = z.querySelector("figure"); fig.style.animation = "none"; void fig.offsetWidth; fig.style.animation = "";
   }
-  document.addEventListener("pointerover", function (e) { if (e.target.tagName === "IMG" && bonne(e.target)) { e.target.classList.add("zoomable"); } });
+  // L'image visée, même sous un voile décoratif ; jamais à travers un lien, un bouton ou un texte.
+  function visee(e) {
+    var t = e.target; if (!t.closest || t.closest("a,button,.feuille,.nav,dialog")) { return null; }
+    if (t.tagName === "IMG") { return bonne(t) ? t : null; }
+    return document.elementsFromPoint(e.clientX, e.clientY).filter(function (i) { return i.tagName === "IMG" && t.contains(i) && bonne(i); })[0] || null;
+  }
+  document.addEventListener("pointermove", function (e) { if (e.target.classList) { e.target.classList.toggle("zoomable", !!visee(e)); } });
   document.addEventListener("click", function (e) {
-    var i = e.target; if (i.tagName !== "IMG" || !bonne(i)) { return; }
+    var i = visee(e); if (!i) { return; }
     liste = Array.prototype.filter.call(groupe(i).querySelectorAll("img"), bonne); z.classList.toggle("seule", liste.length < 2);
     montre(liste.indexOf(i)); z.showModal();
   });

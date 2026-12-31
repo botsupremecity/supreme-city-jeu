@@ -38,7 +38,8 @@
 .carte .ch span { font-size:13px; padding:2px 7px; background:rgba(255,255,255,.06); color:var(--muted); }
 .carte .ch b { color:var(--text); font-weight:700; margin-left:4px; }
 .carte p { font-size:14.5px; color:var(--muted); line-height:1.3; }
-.carte.sans .tx { padding-top:14px; }
+.carte.sans .tx { padding-top:10px; }
+.carte.sans .badge, .carte.sans .secret { position:static; align-self:flex-start; margin:12px 0 -4px 12px; }
 .tabs { display:grid; grid-template-columns:minmax(0,1fr); gap:22px; margin-top:26px; } .tab { min-width:0; }
 .tab h3 { font-size:17px; color:var(--acc); margin-bottom:8px; letter-spacing:.08em; }
 .tab .dz { overflow-x:auto; background:var(--panel); border-top:2px solid var(--acc); }
@@ -74,14 +75,16 @@ dialog img { display:block; max-width:100%; max-height:86vh; }
 <footer><div class="wrap"><span>SUPREME CITY · Le hub 3D du Discord</span><span>Police Rajdhani — licence SIL Open Font</span></div></footer>
 <script src="wiki/data/ville.js"></script>
 <script src="wiki/data/casino.js"></script>
+<script src="wiki/data/qg.js"></script>
 <script src="wiki/data/shyns.js"></script>
 <script src="wiki/data/surge.js"></script>
 <script src="wiki/data/eldoria.js"></script>
+<script src="wiki/data/nouveautes.js"></script>
 <script src="wiki/data/masque.js"></script>
 <script>
 (function () {
   "use strict";
-  var W = window.WIKI || {}, ORDRE = ["ville", "casino", "shyns", "surge", "eldoria"].filter(function (k) { return W[k]; });
+  var W = window.WIKI || {}, ORDRE = ["nouveautes", "ville", "casino", "qg", "shyns", "surge", "eldoria"].filter(function (k) { return W[k]; });
   var MASQUE = window.WIKI_MASQUE || {};   // ce que l'on ne montre pas : { "jeu": true, "jeu/onglet": true, "jeu/onglet/Nom de la carte": true }
   var $ = function (id) { return document.getElementById(id); };
   function el(t, c, txt) { var e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; }

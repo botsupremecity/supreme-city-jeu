@@ -1675,7 +1675,7 @@ window.WIKI["casino"] = {
        "1 sur 37"
       ]
      ],
-     "texte": "Le zéro est vert : il fait perdre couleurs, pair et impair, moitiés et douzaines. Seule une mise sur le zéro lui-même gagne.",
+     "texte": "Le zéro est vert : il fait perdre toutes les autres mises. Seule une mise sur le zéro lui-même gagne.",
      "secret": false,
      "groupe": "Les mises"
     },
@@ -1696,6 +1696,24 @@ window.WIKI["casino"] = {
      "texte": "1-12, 13-24 ou 25-36.",
      "secret": false,
      "groupe": "Les mises"
+    },
+    {
+     "secret": false,
+     "groupe": "Les mises",
+     "nom": "Colonne (2 à 1)",
+     "img": "wiki/img/casino/rl_colonne.png",
+     "badge": "×3",
+     "chiffres": [
+      [
+       "Gain",
+       "2 fois la mise"
+      ],
+      [
+       "Chance",
+       "12 sur 37"
+      ]
+     ],
+     "texte": "Une ligne entière du tapis : douze numéros. Le zéro n'en fait pas partie."
     },
     {
      "nom": "Rouge",
@@ -1881,6 +1899,22 @@ window.WIKI["casino"] = {
      "groupe": "La table"
     },
     {
+     "secret": false,
+     "groupe": "La table",
+     "nom": "Chauds et froids",
+     "chiffres": [
+      [
+       "Chauds",
+       "5 numéros"
+      ],
+      [
+       "Froids",
+       "5 numéros"
+      ]
+     ],
+     "texte": "Les numéros les plus et les moins sortis. Chaque tirage reste un pur hasard."
+    },
+    {
      "nom": "Taux de retour",
      "img": "wiki/img/casino/roue.jpg",
      "badge": "Moyenne",
@@ -1919,6 +1953,13 @@ window.WIKI["casino"] = {
       ],
       [
        "Douzaine (1-12, 13-24, 25-36)",
+       "12",
+       "32,43 %",
+       "2 fois la mise",
+       "300"
+      ],
+      [
+       "Colonne (2 à 1)",
        "12",
        "32,43 %",
        "2 fois la mise",
@@ -2206,7 +2247,7 @@ window.WIKI["casino"] = {
        "Après 30 s d'absence"
       ]
      ],
-     "texte": "Une main en cours est jouée « rester » à ta place et payée normalement. Une mise pas encore distribuée t'est rendue.",
+     "texte": "Ta main reste comme elle est et elle est payée. Une mise pas encore distribuée t'est rendue. Rassieds-toi à la même place : tu joues à la manche suivante.",
      "secret": false,
      "groupe": "La manche"
     }
@@ -2546,6 +2587,27 @@ window.WIKI["casino"] = {
      "texte": "Si tu n'as pas assez pour suivre, tu es à tapis : tu ne joues que la part du pot que tu peux couvrir (pots annexes).",
      "secret": false,
      "groupe": "La partie"
+    },
+    {
+     "secret": false,
+     "groupe": "La partie",
+     "nom": "Mise que personne ne suit",
+     "chiffres": [],
+     "texte": "Ce que tu as misé de plus que tous les autres t'est rendu avant de montrer les cartes."
+    },
+    {
+     "secret": false,
+     "groupe": "La partie",
+     "nom": "Égalité",
+     "chiffres": [],
+     "texte": "Le pot est partagé. Les jetons qui restent vont aux premiers gagnants après le donneur."
+    },
+    {
+     "secret": false,
+     "groupe": "La partie",
+     "nom": "Petit tapis",
+     "chiffres": [],
+     "texte": "Un tapis plus petit qu'une vraie relance ne permet pas de relancer à ceux qui ont déjà parlé : ils suivent ou se couchent."
     },
     {
      "nom": "Recave",
@@ -3037,7 +3099,7 @@ window.WIKI["casino"] = {
        "48 m"
       ]
      ],
-     "texte": "Grand salon noir et or sous un dôme. Le bar est au centre, chaque jeu a sa salle autour.",
+     "texte": "Grand salon cyberpunk sous un dôme, chrome sombre et néons doux. Le bar est au centre, chaque jeu a sa salle autour.",
      "secret": false
     },
     {
@@ -3147,7 +3209,7 @@ window.WIKI["casino"] = {
      "img": "wiki/img/casino/salle_entree.jpg",
      "badge": "Entrée",
      "chiffres": [],
-     "texte": "Cordons de velours, porte de sortie, et les deux panneaux du classement : meilleur bilan et plus gros gains.",
+     "texte": "Un videur robot, la porte de sortie, et les deux panneaux du classement : meilleur bilan et plus gros gains.",
      "secret": false
     },
     {
@@ -3170,6 +3232,13 @@ window.WIKI["casino"] = {
      ],
      "texte": "Un croupier à la roulette, trois au blackjack, deux au poker. Chacun te parle et t'explique son jeu.",
      "secret": false
+    },
+    {
+     "secret": false,
+     "nom": "Cartes et jetons",
+     "img": "wiki/img/casino/jetons.jpg",
+     "chiffres": [],
+     "texte": "Des cartes et des jetons au style de la ville. Les cartes sont les mêmes à toutes les tables et au QG."
     }
    ]
   },

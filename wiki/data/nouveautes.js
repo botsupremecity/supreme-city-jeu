@@ -33,13 +33,8 @@ window.WIKI["nouveautes"] = {
     {
      "nom": "Une grande quête",
      "badge": "8 chapitres",
-     "chiffres": [
-      [
-       "Pour commencer",
-       "parle à Sélène"
-      ]
-     ],
-     "texte": "« De nouveau venu à Suprême » te présente tout, puis t'emmène jusqu'au sommet.",
+     "chiffres": [],
+     "texte": "Une grande quête qui traverse toute la ville. À toi de la découvrir.",
      "secret": false
     },
     {

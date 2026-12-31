@@ -1,15 +1,15 @@
 {
   "version": "0.4.6",
   "url": "https://github.com/botsupremecity/supreme-city-jeu/releases/latest/download/SupremeCity-Setup.exe",
-  "sha256": "c654f06151d70dc21ec278e9b2016f578fee23cad6daca73bfe8137ef337c18d",
-  "size": 1259992100,
+  "sha256": "3fcc4771a3d70b4fcd17922e20be7a6d15122765a27f4631b5fbd156cf92b30c",
+  "size": 2824569,
   "notes": [
-    "Voir les autres joueurs bouger en temps réel, quand on se croise",
-    "Duels de Shyns : le combat ne se coupe plus en plein milieu avec « connexion perdue »",
-    "Raretés des Shyns beaucoup plus fortes : jusqu'à +225 % en Suprême",
-    "Objets des Shyns : une statistique de plus toutes les deux raretés, jusqu'à cinq",
-    "Les premiers casques à choisir dans PROFIL > TENUE",
-    "Le personnage ne reste plus figé après une table du casino ou la montre",
-    "Hôtel de Ville et Portail : ascenseur corrigé, barrières au bord de l'île"
+    "Nouveau départ : tout le monde repart à zéro",
+    "Tenues : trente tenues pour homme et femme, pièces de dos animées, dashs, auras et traînées",
+    "Shyns : 610 Shyns à découvrir",
+    "Surge et Eldoria : des combats plus beaux",
+    "Le QG : cinq jeux entre amis sous l'Hôtel de Ville",
+    "Sorties : appuie sur E devant la porte ; en combat, garde E 1,5 seconde",
+    "Sécurité améliorée et nombreuses corrections"
   ]
 }

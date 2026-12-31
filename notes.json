@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.1.7",
+  "date": "2026-12-31",
+  "notes": [
+   "Nouveau départ : tout le monde repart à zéro",
+   "Tenues : trente tenues pour homme et femme, pièces de dos animées, dashs, auras et traînées",
+   "Shyns : 610 Shyns à découvrir",
+   "Surge et Eldoria : des combats plus beaux",
+   "Le QG : cinq jeux entre amis sous l'Hôtel de Ville",
+   "Sorties : appuie sur E devant la porte ; en combat, garde E 1,5 seconde",
+   "Sécurité améliorée et nombreuses corrections"
+  ]
+ },
+ {
   "version": "0.1.6",
   "date": "2026-12-27",
   "notes": [

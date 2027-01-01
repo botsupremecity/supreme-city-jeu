@@ -1,5 +1,5 @@
 window.WIKI = window.WIKI || {};
-window.WIKI["ville"] = {
+window.WIKI.ville = {
  "titre": "La ville",
  "accroche": "Une ville néon sous la pluie : un Hôtel de Ville, un Portail, quatre jeux.",
  "couleur": "#fbd24e",
@@ -1584,6 +1584,7 @@ window.WIKI["ville"] = {
     },
     {
      "nom": "Pièces de dos",
+     "img": "wiki/img/ville/effets/dos_10.jpg",
      "chiffres": [
       [
        "En vente",
@@ -1596,6 +1597,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Propulseurs articulés",
      "badge": "Commun",
+     "img": "wiki/img/ville/effets/dos_01.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1608,6 +1610,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Ailes à propulseurs",
      "badge": "Peu commun",
+     "img": "wiki/img/ville/effets/dos_02.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1620,6 +1623,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Cercle magique",
      "badge": "Rare",
+     "img": "wiki/img/ville/effets/dos_03.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1632,6 +1636,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Anneau élémentaire",
      "badge": "Épique",
+     "img": "wiki/img/ville/effets/dos_04.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1644,6 +1649,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Tambours du tonnerre",
      "badge": "Légendaire",
+     "img": "wiki/img/ville/effets/dos_05.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1656,6 +1662,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Soie céleste",
      "badge": "Mythique",
+     "img": "wiki/img/ville/effets/dos_06.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1668,6 +1675,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Six lames de plasma",
      "badge": "Divin",
+     "img": "wiki/img/ville/effets/dos_07.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1680,6 +1688,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Dix orbes noirs",
      "badge": "Antique",
+     "img": "wiki/img/ville/effets/dos_08.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1692,6 +1701,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Esprit dragon",
      "badge": "Ancestral",
+     "img": "wiki/img/ville/effets/dos_09.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1704,6 +1714,7 @@ window.WIKI["ville"] = {
     {
      "nom": "Six ailes célestes",
      "badge": "Suprême",
+     "img": "wiki/img/ville/effets/dos_10.jpg",
      "chiffres": [
       [
        "Prix",
@@ -1987,6 +1998,7 @@ window.WIKI["ville"] = {
     },
     {
      "nom": "Jetpack",
+     "img": "wiki/img/ville/effets/jetpack_10.jpg",
      "chiffres": [
       [
        "Modèles",
@@ -2002,6 +2014,7 @@ window.WIKI["ville"] = {
     },
     {
      "nom": "Dash",
+     "img": "wiki/img/ville/effets/dash_10.jpg",
      "chiffres": [
       [
        "Modèles",
@@ -2017,6 +2030,7 @@ window.WIKI["ville"] = {
     },
     {
      "nom": "Trail",
+     "img": "wiki/img/ville/effets/trail_10.jpg",
      "chiffres": [
       [
        "Modèles",
@@ -2032,6 +2046,7 @@ window.WIKI["ville"] = {
     },
     {
      "nom": "Aura",
+     "img": "wiki/img/ville/effets/aura_10.jpg",
      "chiffres": [
       [
        "Modèles",
@@ -2072,6 +2087,566 @@ window.WIKI["ville"] = {
      "nom": "Vu par les autres",
      "chiffres": [],
      "texte": "Les autres joueurs voient tes effets, et toi les leurs.",
+     "secret": false
+    },
+    {
+     "nom": "Souffle ionique",
+     "badge": "Commun",
+     "img": "wiki/img/ville/effets/jetpack_01.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "30 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Nappe d'air",
+     "badge": "Peu commun",
+     "img": "wiki/img/ville/effets/jetpack_02.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "75 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Quatre diamants",
+     "badge": "Rare",
+     "img": "wiki/img/ville/effets/jetpack_03.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "180 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Arc captif",
+     "badge": "Épique",
+     "img": "wiki/img/ville/effets/jetpack_04.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "450 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Auréole",
+     "badge": "Légendaire",
+     "img": "wiki/img/ville/effets/jetpack_05.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "1 200 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Mercure vif",
+     "badge": "Mythique",
+     "img": "wiki/img/ville/effets/jetpack_06.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "3 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Voilure",
+     "badge": "Divin",
+     "img": "wiki/img/ville/effets/jetpack_07.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "7 500 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Éclats en orbite",
+     "badge": "Antique",
+     "img": "wiki/img/ville/effets/jetpack_08.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "18 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Ailes d'aurore",
+     "badge": "Ancestral",
+     "img": "wiki/img/ville/effets/jetpack_09.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "45 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Singularité",
+     "badge": "Suprême",
+     "img": "wiki/img/ville/effets/jetpack_10.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "90 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix jetpacks",
+     "secret": false
+    },
+    {
+     "nom": "Souffle",
+     "badge": "Commun",
+     "img": "wiki/img/ville/effets/dash_01.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "30 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Lame d'eau",
+     "badge": "Peu commun",
+     "img": "wiki/img/ville/effets/dash_02.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "75 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Pose longue",
+     "badge": "Rare",
+     "img": "wiki/img/ville/effets/dash_03.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "180 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Foudre rampante",
+     "badge": "Épique",
+     "img": "wiki/img/ville/effets/dash_04.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "450 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Échos",
+     "badge": "Légendaire",
+     "img": "wiki/img/ville/effets/dash_05.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "1 200 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Métal liquide",
+     "badge": "Mythique",
+     "img": "wiki/img/ville/effets/dash_06.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "3 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Brèche",
+     "badge": "Divin",
+     "img": "wiki/img/ville/effets/dash_07.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "7 500 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Temps suspendu",
+     "badge": "Antique",
+     "img": "wiki/img/ville/effets/dash_08.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "18 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Constellation",
+     "badge": "Ancestral",
+     "img": "wiki/img/ville/effets/dash_09.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "45 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Horizon",
+     "badge": "Suprême",
+     "img": "wiki/img/ville/effets/dash_10.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "90 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix dashs",
+     "secret": false
+    },
+    {
+     "nom": "Pas de lumière",
+     "badge": "Commun",
+     "img": "wiki/img/ville/effets/trail_01.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "30 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Braises",
+     "badge": "Peu commun",
+     "img": "wiki/img/ville/effets/trail_02.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "75 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Fil de lumière",
+     "badge": "Rare",
+     "img": "wiki/img/ville/effets/trail_03.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "180 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Courant vagabond",
+     "badge": "Épique",
+     "img": "wiki/img/ville/effets/trail_04.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "450 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Sceaux",
+     "badge": "Légendaire",
+     "img": "wiki/img/ville/effets/trail_05.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "1 200 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Mercure vivant",
+     "badge": "Mythique",
+     "img": "wiki/img/ville/effets/trail_06.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "3 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Jardin de cristal",
+     "badge": "Divin",
+     "img": "wiki/img/ville/effets/trail_07.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "7 500 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Marée",
+     "badge": "Antique",
+     "img": "wiki/img/ville/effets/trail_08.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "18 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Traîne d'aurore",
+     "badge": "Ancestral",
+     "img": "wiki/img/ville/effets/trail_09.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "45 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Voie lactée",
+     "badge": "Suprême",
+     "img": "wiki/img/ville/effets/trail_10.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "90 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix trails",
+     "secret": false
+    },
+    {
+     "nom": "Flux vital",
+     "badge": "Commun",
+     "img": "wiki/img/ville/effets/aura_01.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "30 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Braises de plasma",
+     "badge": "Peu commun",
+     "img": "wiki/img/ville/effets/aura_02.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "75 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Arcs électriques",
+     "badge": "Rare",
+     "img": "wiki/img/ville/effets/aura_03.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "180 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Spirale cinétique",
+     "badge": "Épique",
+     "img": "wiki/img/ville/effets/aura_04.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "450 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Ondes de choc néon",
+     "badge": "Légendaire",
+     "img": "wiki/img/ville/effets/aura_05.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "1 200 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Émanation maudite",
+     "badge": "Mythique",
+     "img": "wiki/img/ville/effets/aura_06.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "3 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Pression écarlate",
+     "badge": "Divin",
+     "img": "wiki/img/ville/effets/aura_07.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "7 500 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Éclats de prisme",
+     "badge": "Antique",
+     "img": "wiki/img/ville/effets/aura_08.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "18 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Constellation",
+     "badge": "Ancestral",
+     "img": "wiki/img/ville/effets/aura_09.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "45 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
+     "secret": false
+    },
+    {
+     "nom": "Suprême",
+     "badge": "Suprême",
+     "img": "wiki/img/ville/effets/aura_10.jpg",
+     "chiffres": [
+      [
+       "Prix",
+       "90 000 000"
+      ]
+     ],
+     "texte": "",
+     "groupe": "Les dix auras",
      "secret": false
     }
    ],
@@ -3264,47 +3839,6 @@ window.WIKI["ville"] = {
    ],
    "tableaux": [
     {
-     "titre": "Les huit chapitres",
-     "colonnes": [
-      "Chapitre",
-      "En deux mots"
-     ],
-     "lignes": [
-      [
-       "1. L'arrivée",
-       "Dash, jetpack, récompenses, montre, tenue"
-      ],
-      [
-       "2. Les quatre maisons",
-       "Casino, Shyns, Surge, Eldoria, puis le Portail"
-      ],
-      [
-       "3. Habitué",
-       "Bouger, invoquer, porter un effet"
-      ],
-      [
-       "4. Collectionneur",
-       "20 artéfacts, 1 000 000 de Supremium, Portail niveau 3"
-      ],
-      [
-       "5. Passionné",
-       "50 artéfacts, 10 000 000 de Supremium"
-      ],
-      [
-       "6. Fortune",
-       "Un artéfact Suprême, 100 000 000 de Supremium"
-      ],
-      [
-       "7. Légende",
-       "Finir la quête de chaque jeu"
-      ],
-      [
-       "8. Suprême",
-       "La collection complète"
-      ]
-     ]
-    },
-    {
      "titre": "Quêtes des personnages",
      "colonnes": [
       "Quête",
@@ -3322,7 +3856,7 @@ window.WIKI["ville"] = {
       [
        "Un peu de goût",
        "Basile",
-       "Porte 3 styles à la fois",
+       "Mélange 2 tenues différentes",
        "2 000"
       ],
       [
